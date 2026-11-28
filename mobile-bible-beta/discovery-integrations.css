@@ -317,3 +317,7 @@
 .mobile-beta.beta-light #readerSearchModal .discovery-hit{color:#213f49!important;border-left-color:#347b90!important}
 .mobile-beta.beta-light #readerSearchModal .discovery-hit::after{color:#497782}
 @media(max-width:749px){.mobile-beta #readerSearchModal .modal-content,.mobile-beta #sotwDiscoveryDetail .modal-content{width:calc(100vw - 12px)!important;height:calc(100% - 12px)!important;border-radius:12px}}
+
+/* Resource category labels are not individual resource rows. */
+.mobile-beta #readerSearchModal .sotw-search-expandable>summary,.mobile-beta #readerSearchModal .jacob-search-results>summary{border-left-color:transparent!important}
+.mobile-beta.beta-light #readerSearchModal .sotw-search-expandable>summary,.mobile-beta.beta-light #readerSearchModal .jacob-search-results>summary{border-left-color:transparent!important}
