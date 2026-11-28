@@ -306,8 +306,14 @@
 .mobile-beta #readerSearchModal #modernSearchResults{flex:1 1 0!important;min-height:0!important;align-content:start;overflow-y:auto}
 .mobile-beta #readerSearchModal .shared-context-nav:not([hidden]),.mobile-beta #sotwDiscoveryDetail .shared-context-nav:not([hidden]){flex:0 0 auto;margin-top:auto;box-sizing:border-box}
 .mobile-beta #readerSearchModal .discovery-search-loading{margin:0;font-size:12px;min-height:0}
-.mobile-beta #readerSearchModal .discovery-hit{display:flex!important;align-items:center;justify-content:space-between;gap:8px;min-height:44px;font:750 19px/1.3 system-ui!important;letter-spacing:-.015em;border-left:3px solid #80c7d6!important;padding:7px 3px 7px 8px!important;margin:2px 0 3px!important;color:#f1f9fb}
+/* Same heading geometry as Verse Tools: accent belongs to the heading,
+   separator belongs to its surrounding row. */
+.mobile-beta #readerSearchModal .discovery-hit{display:flex!important;align-items:center;justify-content:space-between;gap:10px;box-sizing:border-box;min-height:44px;font:750 19px/1.3 system-ui!important;letter-spacing:-.015em;border:0!important;border-left:3px solid #80c7d6!important;border-radius:0!important;padding:7px 3px 7px 8px!important;margin:2px 0 3px!important;color:#f1f9fb!important}
+.mobile-beta #readerSearchModal .search-topic-row{min-width:0;border-bottom:1px solid #4b6670;padding:0 0 5px}
+.mobile-beta.beta-light #readerSearchModal .search-topic-row{border-color:#b6cdd4}
+.mobile-beta #readerSearchModal .sotw-search-topics-group>.sotw-search-expandable{border-bottom:0!important}
+.mobile-beta #readerSearchModal .discovery-hit::before{content:none!important}
 .mobile-beta #readerSearchModal .discovery-hit::after{content:'›';flex:none;color:#a5cbd6;font:700 21px/1 system-ui}
-.mobile-beta.beta-light #readerSearchModal .discovery-hit{color:#213f49;border-left-color:#347b90!important}
+.mobile-beta.beta-light #readerSearchModal .discovery-hit{color:#213f49!important;border-left-color:#347b90!important}
 .mobile-beta.beta-light #readerSearchModal .discovery-hit::after{color:#497782}
 @media(max-width:749px){.mobile-beta #readerSearchModal .modal-content,.mobile-beta #sotwDiscoveryDetail .modal-content{width:calc(100vw - 12px)!important;height:calc(100% - 12px)!important;border-radius:12px}}

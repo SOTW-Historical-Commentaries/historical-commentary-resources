@@ -133,8 +133,10 @@ function wrapHistoricalTopics(){
  if(!group)return;
  // A late topic response must join the same expandable source section.
  const target=group.querySelector(":scope > .sotw-search-expandable")||group;
- for(const hit of Array.from(searchResults.children).filter(n=>n.classList.contains("discovery-hit")))
-  target.append(hit);
+ for(const hit of Array.from(searchResults.children).filter(n=>n.classList.contains("discovery-hit"))){
+  const row=document.createElement("div");row.className="search-topic-row";
+  row.append(hit);target.append(row);
+ }
 }
 function makeExpandable(section,type,query){
  if(!["name","questions","topic","scripture"].includes(type)||
