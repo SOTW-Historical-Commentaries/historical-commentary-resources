@@ -63,8 +63,8 @@ const {chromium}=require('playwright-core');
    'Redundant BSB original-language order panel must be absent');
   assert.equal(await page.locator('.discovery-study .discovery-launch').count(),2,
    'Study retains Related Bible Topics plus opt-in source-linked Bible Questions');
-  assert.match(await page.locator('.discovery-study').first().locator('.discovery-launch').innerText(),/Bible Topics/);
-  assert.match(await page.locator('#sotwVerseQuestions .discovery-launch').innerText(),/Bible Questions/);
+  assert.match(await page.locator('.discovery-study').first().locator('.discovery-launch').innerText(),/Bible Topics/i);
+  assert.match(await page.locator('#sotwVerseQuestions .discovery-launch').innerText(),/Bible Questions/i);
   // Word-by-Word remains the single full original-language study for BSB.
   await page.locator('#originalLanguageEntry').waitFor({state:'visible'});
   await page.locator('#originalLanguageEntry').click();
@@ -117,7 +117,7 @@ const {chromium}=require('playwright-core');
   await page.locator('#studyClose').click();
   await page.locator('#modernMoreButton').click();
   await page.locator('#readerMoreModal.is-open').waitFor({state:'visible'});
-  assert.match(await page.locator('#readerMoreModal .modal-head').innerText(),/About & Sources/);
+  assert.match(await page.locator('#readerMoreModal .modal-head').innerText(),/About & Sources/i);
   assert(!requests.some(u=>u.includes('/people-time-place/accepted/')),
    'Reader must never request the retired people/place directory');
   assert.deepEqual(errors,[],'No uncaught browser JavaScript errors');

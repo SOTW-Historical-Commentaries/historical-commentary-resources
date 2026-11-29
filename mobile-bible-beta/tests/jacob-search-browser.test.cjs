@@ -82,7 +82,7 @@ const {chromium}=require('playwright-core');
   });
   await page.locator('#modernSearchButton').click();
   await input.fill('Exodus 13:12');
-  const open=page.locator('#modernSearchResults button.search-hit').filter({hasText:'Open Exodus 13:12'});
+  const open=page.locator('#modernSearchResults button.reader-address-hit').filter({hasText:/^Exodus 13:12$/i});
   await open.waitFor({state:'visible'});await open.click();
   await page.waitForURL(/book=EXO&chapter=13&verse=12&translation=BSB/);
   await page.locator('#verses .reader-verse[data-verse="12"]').waitFor({state:'visible'});
