@@ -32,21 +32,19 @@ const {chromium}=require('playwright-core');
   await input.fill('Forgiveness');
   await page.locator('.discovery-hit').first().waitFor({state:'visible',timeout:45000});
   const searchText=await page.locator('#modernSearchResults').innerText();
-  assert.match(searchText,/Historical Bible Topics/i);
+  assert.match(searchText,/Bible Topics/i);
   assert(!/People, Places & Events|Accepted People/i.test(searchText));
   await page.locator('.discovery-hit').first().click();
   await page.locator('#sotwDiscoveryDetail.is-open').waitFor({state:'visible'});
-  await page.locator('.discovery-topic-group').first().waitFor({state:'visible',timeout:45000});
-  assert.match(await page.locator('#sotwDiscoveryDetail .discovery-heading').first().innerText(),/Historical Bible Topic/);
-  const group=page.locator('#sotwDiscoveryDetail .discovery-topic-group').first();
+  await page.locator('.discovery-subtopic-references').first().waitFor({state:'visible',timeout:45000});
+  assert.match(await page.locator('#sotwDiscoveryDetail .discovery-heading').first().innerText(),/Forgiveness/i);
+  const group=page.locator('#sotwDiscoveryDetail .discovery-subtopic-references').first();
   assert.match(await group.locator('summary').innerText(),/OF ENEMIES/i);
-  assert.match(await group.locator('summary').innerText(),/18 passages/);
-  assert.equal(await group.locator('.discovery-citation').count(),4,
-   'Only a few readable source citations should be initially visible');
-  assert.match(await group.locator('.discovery-citation').first().innerText(),/Exodus 23:4/);
-  await group.locator('.discovery-more').click();
-  assert.equal(await group.locator('.discovery-citation').count(),18,
-   'Expanded source subsection must retain all 18 mapped citations');
+  assert.equal(await group.getAttribute('open'),null);
+  await group.locator('summary').click();
+  await group.locator('.discovery-inline-trigger').first().waitFor({state:'visible'});
+  assert.equal(await group.locator('.discovery-inline-trigger').count(),18,'All 18 mapped citations remain available');
+  assert.match(await group.locator('.discovery-inline-trigger').first().getAttribute('data-raw-citation'),/Exodus 23:4/);
   const allText=await page.locator('#sotwDiscoveryDetail').innerText();
   assert(!/Person ·|Evidence gate:|Additional references are preserved/i.test(allText));
   await page.locator('#sotwDiscoveryDetail .modal-close').click();
@@ -54,7 +52,7 @@ const {chromium}=require('playwright-core');
   input=page.locator('#modernSearchInput');
   await input.fill('Jesus');
   await page.locator('.discovery-hit').first().waitFor({state:'visible',timeout:45000});
-  assert(!/PEOPLE, PLACES|· person|· place|· event/i.test(
+  assert(!/PEOPLE, PLACES & EVENTS|· person|· place|· event/i.test(
    await page.locator('#modernSearchResults').innerText()));
   await input.fill('Genesis 1:1');
   await page.locator('#modernSearchResults .search-hit').first().click();
@@ -65,8 +63,8 @@ const {chromium}=require('playwright-core');
    'Redundant BSB original-language order panel must be absent');
   assert.equal(await page.locator('.discovery-study .discovery-launch').count(),2,
    'Study retains Related Bible Topics plus opt-in source-linked Bible Questions');
-  assert.match(await page.locator('.discovery-study').first().locator('.discovery-launch').innerText(),/Related Bible Topics/);
-  assert.match(await page.locator('#sotwVerseQuestions .discovery-launch').innerText(),/Bible Questions/);
+  assert.match(await page.locator('.discovery-study').first().locator('.discovery-launch').innerText(),/Bible Topics/i);
+  assert.match(await page.locator('#sotwVerseQuestions .discovery-launch').innerText(),/Bible Questions/i);
   // Word-by-Word remains the single full original-language study for BSB.
   await page.locator('#originalLanguageEntry').waitFor({state:'visible'});
   await page.locator('#originalLanguageEntry').click();
@@ -119,7 +117,7 @@ const {chromium}=require('playwright-core');
   await page.locator('#studyClose').click();
   await page.locator('#modernMoreButton').click();
   await page.locator('#readerMoreModal.is-open').waitFor({state:'visible'});
-  assert.match(await page.locator('#readerMoreModal .modal-head').innerText(),/About & Sources/);
+  assert.match(await page.locator('#readerMoreModal .modal-head').innerText(),/About & Sources/i);
   assert(!requests.some(u=>u.includes('/people-time-place/accepted/')),
    'Reader must never request the retired people/place directory');
   assert.deepEqual(errors,[],'No uncaught browser JavaScript errors');

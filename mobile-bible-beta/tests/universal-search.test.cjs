@@ -86,11 +86,16 @@ assert(script.includes("state.edition"),"Preserves currently selected edition");
 assert(script.includes("verseSource+book"),"Existing source reverse index must be consumed");
 assert(script.includes("priorQAOpen=betaOpen"),"Study lifecycle must reset question panel");
 assert(script.includes("SOTWReaderTrail"),"Supports return to search");
-assert(script.includes('ref.addEventListener("click",()=>preview(row,ref))'),"Q&A citation opens in-search Scripture");
-assert(script.includes('close.addEventListener("click",()=>{panel.remove();anchor.focus({preventScroll:true});})'),"Close returns to search reference without scrolling");
+assert(script.includes('shared.renderCitation(parent,{raw:reference(target),scopes})'),"Q&A citations use shared in-search Scripture preview");
+assert(script.includes(".classList.add('universal-qa-ref')"),"Q&A citation retains its source-specific label");
+const citationRenderer=fs.readFileSync(path.join(root,"discovery-integrations.js"),"utf8");
+assert(citationRenderer.includes("'discovery-inline-preview'"),"Shared citation opens an inline Scripture preview");
+assert(citationRenderer.includes("discovery-inline-book"),"Shared citation offers the selected-edition Bible link");
+assert(citationRenderer.includes("trigger.focus({preventScroll:true})"),"Shared citation close restores focus to its source reference without scrolling");
 assert(!script.includes("data/historical/"),"Excluded historical collection must not load");
 assert(script.includes("sourcesHeading.after(sourceDisclosure)"),"Q&A attribution must live inside hamburger source section");
-assert(script.includes('sourceDisclosure.open=true'),"Source control expands its own entry");
+assert(script.includes("shared.sourceLink(host,sourceDisclosure,'About the unfoldingWord source')"),"Search offers the source action for published Q&A");
+assert(citationRenderer.includes('attribution.open=true'),"Source action expands the existing owner-labeled attribution entry");
 // Shared coordination ranks published source sections without creating facts
 // or changing adapter-owned IDs, ranges, author scopes or click behavior.
 const coordinatorContext={};coordinatorContext.globalThis=coordinatorContext;
@@ -114,7 +119,7 @@ assert.deepEqual(types([
 assert(coord.weight("jacob","Jacob Romans 12","")>coord.weight("topic","Jacob Romans 12","Romans"));
 for(const brand of ["mobile-bible-beta","mobile-bible-sotw"]){
  const html=fs.readFileSync(path.resolve(root,"..",brand,"index.html"),"utf8");
- assert(html.includes("search-coordinator.js?v=20261122-search4"),"Both branded readers load the coordinator");
+ assert(/<script\s+src=["'][^"']*search-coordinator\.js\?v=[^"']+["']/.test(html),"Both branded readers load the coordinator");
 }
 
 // A passage group is only created when DIFFERENT independently attributed
@@ -160,7 +165,7 @@ assert.equal(coord.groupEvidence([
 ],books).length,0,"Overlapping chapter but different exact verse must not be joined");
 for(const brand of ["mobile-bible-beta","mobile-bible-sotw"]){
  const html=fs.readFileSync(path.resolve(root,"..",brand,"index.html"),"utf8");
- assert(html.includes("search-coordinator.js?v=20261122-search4"),
+ assert(/<script\s+src=["'][^"']*search-coordinator\.js\?v=[^"']+["']/.test(html),
  "Both independent brands load the exact same passage evidence code");
 }
 

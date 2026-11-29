@@ -475,7 +475,7 @@ function referenceButton(parent,ref){
  async function openPreview(){
   const edition=state.edition;
   trigger.setAttribute('aria-expanded','true');
-  const close=button(heading,'×',()=>{panel.remove();close.remove();trigger.setAttribute('aria-expanded','false');},'discovery-inline-close');
+  const close=button(heading,'×',()=>{panel.remove();close.remove();trigger.setAttribute('aria-expanded','false');trigger.focus({preventScroll:true});},'discovery-inline-close');
   close.setAttribute('aria-label','Close '+label+' preview');
   const panel=el('div','discovery-inline-preview');
   const body=el('div','discovery-inline-text','Loading Scripture…');panel.append(body);

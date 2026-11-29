@@ -316,8 +316,10 @@ assert.equal(core.readerSectionTitle({title:'Against Joseph by Potiphar’s wife
  'Against Joseph by Potiphar’s wife');
 assert(script.includes("'Show '+remaining+' more '"),'Expansion must identify only the hidden passage count');
 assert(!script.includes("Indexed citation: "),'Raw index jargon must not appear to readers');
-assert(script.includes("link.setAttribute('aria-label','Read '+label"),
- 'Complete original reference remains navigable and accessible');
+assert(script.includes("link.setAttribute('aria-label','Open '+label+' in Bible')")&&
+ script.includes("trigger.dataset.rawCitation=ref.raw")&&
+ script.includes("link.href=location.pathname+"),
+ 'Complete source reference retains its raw citation and a verified Bible destination');
 
 assert(!script.includes('accepted-source.json')&&!script.includes('ACCEPTED='),
  'People/Places/Events directory must not be loaded by the public reader');
@@ -325,37 +327,44 @@ assert(!script.includes('rankEntities')&&!script.includes('showEntity('));
 assert(!script.includes('sourceJson(BSB+')&&!script.includes('discovery-bsb'),
  'Redundant source-language order panel must be absent');
 assert(!css.includes('.discovery-word-grid')&&!css.includes('.discovery-original-body'));
-assert(script.includes("'Related Bible Topics'")&&script.includes("'Explore topics ›'")&&script.includes('sourceHeading('));
+assert(script.includes("'Bible Topics'")&&script.includes("'Explore topics ›'")&&script.includes('sourceHeading('));
 assert(css.includes('border:0;border-radius:11px;background:transparent'),'Topics launcher should not have nested border');
-assert(script.includes('group.open=false;host.append(group);'),'All historical topic headings must start collapsed');
+assert(script.includes("const group=el('details','discovery-topic-group discovery-verse-topic')")&&
+ script.includes('host.append(group);resetTopicDisclosure(group);'),
+ 'Historical topic headings use initially closed native disclosures');
 assert(!script.includes("expandList(verseBody,titles,(parent,t)=>button(parent,t.title,()=>showTopic(t)"),'No extra topic selection layer');
 assert(script.includes("reverseIndex(book)"));
-assert(script.includes('Preserve the original, complete historical citation')&&script.includes('expandList('),
- 'Each source reference retains its complete published wording with compact progressive disclosure');
-assert(script.includes("'discovery-citation jacob-passage-link'")&&script.includes('wrapper.append(link);parent.append(wrapper)'),'Topic citation must be a navigable verified link with original text');
+assert(script.includes('trigger.dataset.rawCitation=ref.raw')&&script.includes('citationLabel(ref,targets)')&&script.includes('expandList('),
+ 'Exact source citation is retained alongside progressive verified Scripture references');
+assert(script.includes("'discovery-citation jacob-passage-link discovery-inline-book'")&&script.includes('panel.append(link)'),
+ 'Topic citation provides a verified Bible link inside the shared inline preview');
 assert(script.includes("topicsButton.setAttribute('aria-expanded','false')")&&
  script.includes("topicsButton.setAttribute('aria-expanded','true')")&&
  script.includes("if(!verseBody.hidden){closeVerseTopics();return;}"),
  'Related Bible Topics must be a real two-way accessible disclosure');
-assert(script.includes("Close topics ↑")&&script.includes("()=>closeVerseTopics(true)"),
- 'Long Topics sections must have an accessible close action at the bottom');
+assert(script.includes('const topicContext=createContextNavigation(')&&script.includes('closeCategory:closeVerseTopics')&&
+ script.includes("rootCloseAria='Close all topics'"),
+ 'Long Topics sections use the shared accessible Close Topics navigation footer');
 assert(css.includes(".discovery-study .discovery-section-title")&&
  css.includes(".discovery-study .discovery-verse-topic>.discovery-topic-summary")&&
  css.includes(".discovery-study .discovery-citation"),
  'Mobile subsection, topic and verse references must have separate typography');
-assert(!script.includes('innerHTML='),'Source text must never become executable HTML');
+assert(!script.includes('innerHTML=ref.raw')&&!script.includes('insertAdjacentHTML(')&&
+ script.includes("trigger.dataset.rawCitation=ref.raw")&&
+ script.includes("link.innerHTML='<svg"),
+ 'Source citations are text, and the sole HTML insertion is a fixed local icon');
 assert(!script.includes('eval('));
 assert(html.includes("const moreModal=modalLayer('readerMoreModal','About & Sources')"));
-assert(html.includes('discovery-integrations.js?v=20261124-discovery25'));
-assert(html.includes('reader-return.js?v=20261123-return4'),'Reader must load return navigation');
-assert(html.includes('study-ux-repair.js?v=20261118-reader166'),'Reader must load current Strong’s repair');
+assert(html.includes('discovery-integrations.js?v=20261128-lexclear1'));
+assert(html.includes('reader-return.js?v=20261128-finalnav1'),'Reader must load return navigation');
+assert(html.includes('study-ux-repair.js?v=20261128-websteronly1'),'Reader must load current Strong’s repair');
 assert(html.includes('m.counts?.chapters'),'Exodus-style manifests must be accepted with verified chapter counts');
 assert(study.includes('canonicalStrongsEntryKey(id)'),'Padded BSB Strong’s IDs must resolve to canonical dictionary keys');
-assert(html.includes('discovery-integrations.css?v=20261123-compact3'));
-assert(sw.includes("PREFIX='sotw-mobile-bible-beta-shell-'")&&sw.includes("CACHE=PREFIX+'v0216'"));
+assert(html.includes('discovery-integrations.css?v=20261128-spacing1'));
+assert(sw.includes("PREFIX='sotw-mobile-bible-beta-shell-'")&&sw.includes("CACHE=PREFIX+'v0253'"));
 assert(sw.includes('./reader-return.js'),'PWA must precache the return script');
 assert(sw.includes('./jacob-search.js'),'PWA must precache published Jacob search');
-assert(html.includes('jacob-search.js?v=20261118-jacobsearch2'));
+assert(html.includes('jacob-search.js?v=20261124-jacobsearch6'));
 assert(sw.includes('./discovery-integrations.js')&&sw.includes('./discovery-integrations.css'));
 assert(study.includes('renderBsbWordByWord')&&study.includes("if(state.edition==='BSB')"),
  'Full publisher-aligned BSB Word-by-Word must remain intact');

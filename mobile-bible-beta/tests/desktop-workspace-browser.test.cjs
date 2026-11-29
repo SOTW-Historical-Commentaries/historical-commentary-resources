@@ -20,7 +20,7 @@ const {chromium}=require("playwright-core");
   await launch.click();
   const topics=page.locator('#sotwVerseTopicsBody .discovery-verse-topic');
   await topics.first().waitFor({state:"visible"});
-  const footer=page.locator('.shared-context-nav');await footer.waitFor({state:"visible"});
+  const footer=page.locator('nav.shared-context-nav[aria-label="Topics navigation"]');await footer.waitFor({state:"visible"});
   assert.equal(await page.locator('#sotwVerseTopicsBody .shared-bottom-collapse').count(),0);
   assert.equal(await page.locator('#sotwVerseTopicsBody .discovery-more').count(),0);
   assert.equal(await footer.getByRole('button',{name:/Show fewer/}).count(),0);
