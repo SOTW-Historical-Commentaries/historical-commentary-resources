@@ -76,7 +76,7 @@ assert.equal(core.rank([noReference],"Moses",10).length,0); // unsupported citat
 assert.equal(core.rank(rows,"and the of",10).length,0);
 for(const brand of ["mobile-bible-beta","mobile-bible-sotw"]){
  const html=fs.readFileSync(path.resolve(root,"..",brand,"index.html"),"utf8");
- assert(html.includes("universal-search.js?v=20261128-example1"));
+ assert(html.includes("universal-search.js?v=20261128-example2"));
  assert(html.includes("universal-search.css?v=20261128-accent1"));
  assert(html.includes("id='readerSourcesAttribution'"),"Sources & Attribution section must be mounted in hamburger");
 }

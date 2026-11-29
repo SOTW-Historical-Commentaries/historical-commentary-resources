@@ -238,7 +238,7 @@ searchInput.addEventListener("input",()=>{
  },240);
 });
 searchNote.textContent="Find a Scripture address, Historical Bible Topic, Bible Question, or Jacob Lannom commentary.";
-searchInput.placeholder="John 3:16, Abraham, Faith, or Lannom Romans";
+searchInput.placeholder="John 3:16, Faith, Lannom";
 
 /* Optional source-linked questions while studying a verse. Scripture stays primary. */
 const qaVerseSection=textNode("section","discovery-study","");

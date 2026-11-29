@@ -883,7 +883,7 @@ for(const [edition,details] of Object.entries(editionText)){
 const searchModal=modalLayer('readerSearchModal','Find Scripture');
 const searchNote=document.createElement('p');searchNote.className='modern-panel-desc';searchNote.textContent='Jump to a book or reference. Words and phrases search the current chapter in this preview.';
 searchModal.panel.append(searchNote);
-const searchInput=document.createElement('input');searchInput.id='modernSearchInput';searchInput.type='search';searchInput.autocomplete='off';searchInput.setAttribute('aria-label','Search Scripture');searchInput.placeholder='John 3:16, Abraham, Faith, or Lannom Romans';searchModal.panel.append(searchInput);
+const searchInput=document.createElement('input');searchInput.id='modernSearchInput';searchInput.type='search';searchInput.autocomplete='off';searchInput.setAttribute('aria-label','Search Scripture');searchInput.placeholder='John 3:16, Faith, Lannom';searchModal.panel.append(searchInput);
 const searchResults=document.createElement('div');searchResults.id='modernSearchResults';searchModal.panel.append(searchResults);
 // iOS Safari's layout viewport does not shrink when its keyboard opens.
 // Anchor the search sheet to the *visual* viewport, and scroll only results,
@@ -1772,11 +1772,11 @@ editionModal.veil.addEventListener('click',event=>{
 },true);
 </script>
 <script src="./study-ux-repair.js?v=20261118-reader166"></script>
-<script src="./discovery-integrations.js?v=20261128-example1"></script>
+<script src="./discovery-integrations.js?v=20261128-example2"></script>
 <script src="./reader-return.js?v=20261124-return6"></script>
 <script src="./jacob-search.js?v=20261124-jacobsearch6"></script>
 <script src="./reader-trail.js?v=20261127-topics-full1"></script>
-<script src="./universal-search.js?v=20261128-example1"></script>
+<script src="./universal-search.js?v=20261128-example2"></script>
 <script src="./approved-names-search.js?v=20261128-searchfinish1"></script>
 <script src="./search-coordinator.js?v=20261128-heading1"></script>
 <script src="./desktop-prebeta.js?v=20261125-desk4"></script>
