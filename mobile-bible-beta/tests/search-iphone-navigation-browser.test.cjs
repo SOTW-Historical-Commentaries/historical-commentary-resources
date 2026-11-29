@@ -76,9 +76,10 @@ const assert=require("node:assert/strict"),{chromium}=require("playwright-core")
    await page.waitForTimeout(650);
    const after=await page.evaluate(()=>globalThis.__searchMutations);
    assert(after-before<12,"Search mutation observer loop did not settle: "+before+" -> "+after);
-   await card.locator(".universal-name-open").click();
-   await card.locator(".universal-name-detail").waitFor({state:"visible"});
-   await card.locator(".universal-name-detail .universal-qa-ref").first().click();
+   await card.locator(":scope > summary").click();
+   await card.locator(".universal-name-definition").waitFor({state:"visible"});
+   await card.locator(".universal-name-citations .discovery-inline-trigger").first().click();
+   await card.locator(".discovery-inline-book").first().click();
    await page.waitForFunction(()=>state.book==="GEN"&&state.chapter===6&&
     state.verse===8&&state.edition==="KJV1769");
    await page.locator("#sotwTrailOpen").waitFor({state:"visible"});

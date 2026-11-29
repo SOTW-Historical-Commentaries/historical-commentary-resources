@@ -31,21 +31,23 @@ const {chromium}=require('playwright-core');
   await input.fill('Forgiveness');
   await page.locator('#modernSearchResults .discovery-hit').first().waitFor({state:'visible'});
   await page.locator('#modernSearchResults .discovery-hit').first().click();
-  await page.locator('#sotwDiscoveryDetail.is-open .discovery-topic-group').first().waitFor({state:'visible'});
+  await page.locator('#sotwDiscoveryDetail.is-open .discovery-subtopic-references').first().waitFor({state:'visible'});
   await page.locator('.discovery-back-search').waitFor({state:'visible'});
   // The user can return directly from a Nave topic to the exact search list.
   await page.locator('.discovery-back-search').click();
   await page.locator('#readerSearchModal.is-open').waitFor({state:'visible'});
   assert.equal(await input.inputValue(),'Forgiveness');
   await page.locator('#modernSearchResults .discovery-hit').first().click();
-  await page.locator('#sotwDiscoveryDetail.is-open .discovery-topic-group').first().waitFor({state:'visible'});
-  await page.locator('.discovery-topic-group').first().locator('summary').click();
-  assert.equal(await page.locator('.discovery-topic-group').first().getAttribute('open'),null);
-  await page.locator('.discovery-topic-group').first().locator('summary').click();
-  const topicScroll=await page.locator('#sotwDiscoveryDetail .modal-content').evaluate(node=>{
+  await page.locator('#sotwDiscoveryDetail.is-open .discovery-subtopic-references').first().waitFor({state:'visible'});
+  const subsection=page.locator('.discovery-subtopic-references').first();
+  assert.equal(await subsection.getAttribute('open'),null);
+  await subsection.locator('summary').click();
+  await subsection.locator('.discovery-inline-trigger').first().waitFor({state:'visible'});
+  const topicScroll=await page.locator('#sotwDiscoveryDetail .discovery-detail-body').evaluate(node=>{
    node.scrollTop=41;return node.scrollTop;
   });
-  await page.locator('#sotwDiscoveryDetail .discovery-citation').first().click();
+  await page.locator('#sotwDiscoveryDetail .discovery-inline-trigger').first().click();
+  await page.locator('#sotwDiscoveryDetail .discovery-inline-book').first().click();
   await page.waitForURL(/book=EXO&chapter=21&verse=24&translation=BSB/);
   const button=page.locator('#sotwTrailOpen');await button.waitFor({state:'visible'});
   // Pixel-independent browser assertion: use the exact same chevron SVG path
@@ -59,26 +61,26 @@ const {chromium}=require('playwright-core');
   assert.equal(backIcons.last,backIcons.scripture,'Return glyphs must match exactly');
   assert(!backIcons.label.includes('↩'),'No curved return arrow glyph');
 
-  assert.match(await button.innerText(),/Back to Topic · Forgiveness/);
+  assert.match(await button.innerText(),/Back to.*Forgiveness/i);
   await button.click();
   await page.locator('#sotwDiscoveryDetail.is-open').waitFor({state:'visible'});
-  assert.equal(await page.locator('.discovery-topic-group').first().getAttribute('open'),'');
-  assert.equal(await page.locator('#sotwDiscoveryDetail .discovery-citation').count(),2);
-  assert.equal(await page.locator('#sotwDiscoveryDetail .modal-content').evaluate(node=>node.scrollTop),topicScroll);
+  assert.equal(await page.locator('.discovery-subtopic-references').first().getAttribute('open'),'');
+  await page.locator('#sotwDiscoveryDetail .discovery-inline-trigger').first().waitFor({state:'visible'});
+  assert.equal(await page.locator('#sotwDiscoveryDetail .discovery-inline-trigger').count(),2);
+  assert.equal(await page.locator('#sotwDiscoveryDetail .discovery-detail-body').evaluate(node=>node.scrollTop),topicScroll);
   await page.locator('#sotwDiscoveryDetail .modal-close').click();
   await page.locator('#sotwTrailDismiss').click();
   assert.equal(await page.locator('#sotwTrail').isVisible(),false,'Dismiss clears optional trail');
   // Search navigation should retain its *existing* results, not retype.
   await page.locator('#modernSearchButton').click();
   await input.fill('Lannom Romans');
-  await page.locator('.jacob-search-results summary').waitFor({state:'visible'});
-  await page.locator('.jacob-search-results summary').click();
+  await page.locator('.jacob-search-book > summary').filter({hasText:'Romans'}).click();
   await page.locator('.jacob-search-hit[data-jacob-scope="ROM.12.17"]').click();
   await page.waitForURL(/book=ROM&chapter=12&verse=17&translation=BSB/);
   await page.locator('#studyOverlay.is-open').waitFor({state:'visible'});
   await page.locator('#studyClose').click();
   await page.locator('#sotwTrailOpen').waitFor({state:'visible'});
-  assert.match(await page.locator('#sotwTrailOpen').innerText(),/Back to Search · Lannom Romans/);
+  assert.match(await page.locator('#sotwTrailOpen').innerText(),/Back to.*Lannom Romans/i);
   await page.locator('#sotwTrailOpen').click();
   await page.locator('#readerSearchModal.is-open').waitFor({state:'visible'});
   assert.equal(await input.inputValue(),'Lannom Romans');

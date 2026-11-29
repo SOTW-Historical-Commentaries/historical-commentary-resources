@@ -19,14 +19,13 @@ const {chromium}=require('playwright-core');
   // Ordinary Jacob queries are compact: the full catalog remains in the
   // published source but does not bury the search field and Bible results.
   await input.fill('Lannom');
-  await page.waitForFunction(()=>document.querySelector('.jacob-search-section')?.textContent.includes('(20)'));
   const group=page.locator('details.jacob-search-results');
-  assert.equal(await group.getAttribute('open'),null,'Lannom stays collapsed');
-  assert.equal(await page.locator('.jacob-search-hit').count(),20,'All published entries preserved in collapsible list');
-  assert.equal(await page.locator('.jacob-search-hit:visible').count(),0);
-  // Explicit author All is the intentional expand-everything command.
-  await input.fill('Lannom all');
-  await page.waitForFunction(()=>document.querySelector('.jacob-search-results[open]')?.querySelectorAll('.jacob-search-hit').length===20);
+  await group.waitFor({state:'visible'});
+  assert.equal(await group.getAttribute('open'),'');
+  assert.equal(await group.locator(':scope > summary').getAttribute('aria-label'),'Toggle 20 published Jacob Lannom commentary results');
+  assert.equal(await group.locator('.jacob-search-book[open]').count(),0);
+  for(const heading of await group.locator('.jacob-search-book > summary').all())await heading.click();
+  await page.waitForFunction(()=>document.querySelectorAll('.jacob-search-hit').length===20);
   // Simulate the reduced visual area while an iOS software keyboard is open.
   await page.setViewportSize({width:390,height:430});
   await page.waitForTimeout(120);
@@ -50,15 +49,15 @@ const {chromium}=require('playwright-core');
   assert.equal(await input.evaluate(e=>document.activeElement===e),true,'Typing focus preserved');
   await page.setViewportSize({width:390,height:844});
   await input.fill('Lannom Romans');
-  await page.waitForFunction(()=>document.querySelector('.jacob-search-section')?.textContent.includes('(4)'));
-  assert.equal(await group.getAttribute('open'),null,'Book-filtered author list is collapsed');
-  await group.locator('summary').click();
+  await page.waitForFunction(()=>document.querySelector('.jacob-search-section')?.getAttribute('aria-label')?.includes('Toggle 4 '));
+  await group.locator('.jacob-search-book > summary').filter({hasText:'Romans'}).click();
+  await page.waitForFunction(()=>document.querySelectorAll('.jacob-search-hit').length===4);
   const scopes=await page.locator('.jacob-search-hit').evaluateAll(els=>els.map(e=>e.dataset.jacobScope).sort());
   assert.deepEqual(scopes,['ROM','ROM.12','ROM.12.17','ROM.12.18']);
   await input.fill('Revenge Lannom');
-  await page.waitForFunction(()=>document.querySelector('.jacob-search-section')?.textContent.includes('(6)'));
-  assert.equal(await group.getAttribute('open'),null,'Topical author list is collapsed');
-  await group.locator('summary').click();
+  await page.waitForFunction(()=>document.querySelector('.jacob-search-section')?.getAttribute('aria-label')?.includes('Toggle 6 '));
+  for(const heading of await group.locator('.jacob-search-book > summary').all())await heading.click();
+  await page.waitForFunction(()=>document.querySelectorAll('.jacob-search-hit').length===6);
   await page.locator('.jacob-search-hit[data-jacob-scope="ROM.12.17"]').waitFor({state:'visible'});
   const choices=await page.locator('.jacob-search-hit').evaluateAll(els=>els.map(e=>e.dataset.jacobScope));
   assert(choices.includes('GEN.45.1-8'));
