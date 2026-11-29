@@ -19,6 +19,7 @@
   let currentSourceWord=null;
   let resumeWordByWord=false;
   let dictionaryReturnToAtlas=false;
+  let atlasReturn=null;
   // Publisher BSB IDs may include zero padding (G0591), while the SOTW
   // Strong's lexicon is indexed by unpadded canonical IDs (strongs:G591).
   // Preserve source display; normalize ONLY dictionary lookups.
@@ -177,7 +178,8 @@
     left.append(original);card.append(left);wrapper.append(card);
     if(id){
       card.setAttribute('aria-label','Study '+(displayWord||descriptor.word)+' '+id.replace('strongs:',''));
-      card.addEventListener('click',()=>renderSourceDetail(row));
+      card.setAttribute('aria-expanded','false');
+      card.addEventListener('click',()=>renderSourceDetail(row,wrapper,card));
     }else{
       card.disabled=true;card.setAttribute('aria-label','Source word without a Strong’s identifier');
     }
@@ -219,6 +221,7 @@
           event.stopPropagation();
           if(!websterDefinitionsFor(englishWord).length)return;
           dictionaryReturnToAtlas=true;
+          atlasReturn={nodes:Array.from(studyOverlayBody.children).filter(n=>n.id!=='voices'),scroll:studyOverlayBody.scrollTop,request:modernStudyRequest,focus:dictionary};
           showWebsterDictionary(englishWord);
         });
         // Reserve a small footer INSIDE the main card instead of placing a
@@ -374,7 +377,7 @@
   /* A tap on an attested original-language source word puts its short Strong's
      explanation immediately below the verse, without requiring a second click
      or leaving the main study. Full lexical detail is a separate opt-in. */
-  async function renderSourceDetail(row){
+  async function renderSourceDetail(row,wrapper,anchor){
     const descriptor=sourceLabel(row);
     const id=row.strongs_ids.find(x=>/^strongs:[HG]\d+$/.test(x));
     if(!id||row.verse_id!==state.book+'.'+state.chapter+'.'+modernStudyVerse)return;
@@ -385,18 +388,16 @@
     const pad=n=>String(n).padStart(5,'0');
     const url='https://raw.githubusercontent.com/SOTW-Original-Languages/original-language-resources/main/study-data/v1/lexicon/'+letter+'/'+letter+pad(first)+'-'+pad(last)+'.json';
     const request=modernStudyRequest,generation=languageGeneration;
-    currentSourceWord=row;
-    hideStudyLayer();
-    betaWordDetail.replaceChildren();currentLexical=null;
-    const box=document.createElement('div');box.className='language-detail';
+    if(studyView!=='source-forms'||!wrapper?.isConnected)return;
+    const existing=wrapper.querySelector('.atlas-inline-detail');
+    if(existing){existing.remove();anchor.setAttribute('aria-expanded','false');return;}
+    anchor.setAttribute('aria-expanded','true');
+    const box=document.createElement('div');box.className='language-detail atlas-inline-detail';
     const heading=document.createElement('h3');heading.textContent=descriptor.word+' · '+id.replace('strongs:','');
     const head=document.createElement('div');head.className='lexical-quick-heading';
     const clear=document.createElement('button');clear.type='button';clear.className='lexical-quick-clear';clear.textContent='Close word ×';clear.setAttribute('aria-label','Close selected word definition');
     clear.addEventListener('click',()=>{
-      currentSourceWord=null;currentLexical=null;
-      betaWordDetail.replaceChildren();
-      modernStudyCard.querySelectorAll('.is-open').forEach(node=>node.classList.remove('is-open'));
-      languageButton.focus({preventScroll:true});
+      box.remove();anchor.setAttribute('aria-expanded','false');anchor.focus({preventScroll:true});
     });
     head.append(heading,clear);box.append(head);
     if(descriptor.secondary){
@@ -409,11 +410,11 @@
     }
     const loading=document.createElement('p');loading.className='modern-panel-desc';
     loading.textContent='Loading short Strong’s definition…';
-    box.append(loading);betaWordDetail.append(box);
+    box.append(loading);wrapper.insertBefore(box,wrapper.querySelector('.word-sequence-dictionary'));
     box.scrollIntoView({block:'nearest'});
     try{
       const data=await getJson(url);
-      if(request!==modernStudyRequest||generation!==languageGeneration||currentSourceWord!==row||!box.isConnected||
+      if(request!==modernStudyRequest||generation!==languageGeneration||!box.isConnected||studyView!=='source-forms'||
          !document.body.classList.contains('study-open'))return;
       loading.remove();
       const found=data.entries?.[canonicalStrongsEntryKey(id)]||data.entries?.[id];
@@ -428,17 +429,9 @@
       const def=document.createElement('p');def.className='definition';
       def.textContent=sotwQuickDisplayMeaning(found.definitions.concise_source_authored,id);
       box.append(def);
-      currentLexical={row:found,id,english:descriptor.word};
-      // Longer digital-source material is not exposed in this quick reader.
-      if(typeof offerWebster1828==='function'){
-        if(sotwWebsterData)offerWebster1828(descriptor.word,request);
-        else getSotwWebster1828().then(()=>{
-          if(request===modernStudyRequest&&currentSourceWord===row&&box.isConnected&&
-             document.body.classList.contains('study-open'))offerWebster1828(descriptor.word,request);
-        }).catch(()=>{});
-      }
+      // The existing sibling Webster action remains attached to this word.
     }catch{
-      if(request===modernStudyRequest&&currentSourceWord===row)
+      if(request===modernStudyRequest&&box.isConnected)
         loading.textContent='The Strong’s source definition could not be loaded.';
     }
   }
@@ -562,7 +555,9 @@
     if(studyView==='dictionary'&&dictionaryReturnToAtlas){
       event.stopImmediatePropagation();
       dictionaryReturnToAtlas=false;
-      renderSourceList();
+      const saved=atlasReturn;atlasReturn=null;
+      if(saved&&saved.request===modernStudyRequest){openStudyLayer('source-forms','WORD by WORD');studyOverlayBody.append(...saved.nodes);studyOverlayBody.scrollTop=saved.scroll;saved.focus?.focus({preventScroll:true});}
+      else renderSourceList();
       return;
     }
     if(studyView==='source-word-detail'){
@@ -579,7 +574,7 @@
   };
   const earlierClose=betaCloseSheet;
   betaCloseSheet=function(){
-    ++languageGeneration;languageEvidence=[];currentSourceWord=null;dictionaryReturnToAtlas=false;
+    ++languageGeneration;languageEvidence=[];currentSourceWord=null;dictionaryReturnToAtlas=false;atlasReturn=null;
     languageButton.hidden=true;
     earlierClose();
   };

@@ -393,3 +393,11 @@
 .mobile-beta.beta-light #studyOverlayBody .dictionary-entry{color:#273d44;border-bottom-color:#b6cdd4!important}
 .mobile-beta.beta-light #studyOverlayBody .dictionary-entry strong{color:#587c87}
 .mobile-beta.beta-light #studyOverlayBody:has(.dictionary-entry) .word-summary-head,.mobile-beta.beta-light #studyWordDetail .lexical-quick-heading h3{border-left-color:#347b90;color:#213f49}
+
+/* Inline Strong's detail stays in the word sequence, not the study overview. */
+.mobile-beta #studyOverlayBody .atlas-inline-detail{background:transparent!important;border:0!important;border-radius:0!important;margin:4px 0 8px;padding:8px 8px 4px 18px!important}
+.mobile-beta #studyOverlayBody .atlas-inline-detail .lexical-quick-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.mobile-beta #studyOverlayBody .atlas-inline-detail h3{font:750 17px/1.3 system-ui;margin:0}
+.mobile-beta #studyOverlayBody .atlas-inline-detail .lexical-quick-clear{border:0;background:transparent;color:inherit;min-height:44px;font:650 12px system-ui;cursor:pointer;flex:none}
+.mobile-beta #studyOverlayBody .word-sequence-main[aria-expanded=true] .word-atlas-head::after{content:'⌃'!important}
+.mobile-beta #studyOverlayBody .word-sequence-main[aria-expanded=false] .word-atlas-head::after{content:'⌄'!important}
