@@ -85,6 +85,7 @@ function qaSnapshot(anchor){
  scroll:document.querySelector('section[aria-label="Commentary comparison"]')?.scrollTop||0};
 }
 function capture(type,anchor){
+ if(type==='commentary'&&studyView==='author'&&activeAuthor){const pane=document.getElementById('studyOverlayBody');return {kind:'commentary',label:activeAuthor.name,book:state.book,chapter:state.chapter,verse:Number(modernStudyVerse)||state.verse,edition:state.edition,author:{...activeAuthor},scroll:pane.scrollTop,previews:[...pane.querySelectorAll('.discovery-inline-trigger')].map((n,i)=>n.getAttribute('aria-expanded')==='true'?i:-1).filter(i=>i>=0),details:[...pane.querySelectorAll('details')].map((n,i)=>n.open?i:-1).filter(i=>i>=0)};}
  if(type==='study-qa')return qaSnapshot(anchor);
  return type==='study-topic'?studyTopicSnapshot(anchor):
   type==='topic'?topicSnapshot():searchSnapshot();
@@ -98,7 +99,7 @@ function paint(){
 function commit(snapshot){
  if(!snapshot)return;
  // Do not save a failed navigation that never left its source context.
- if(snapshot.kind==='study-topic'||snapshot.kind==='study-qa'){
+ if(snapshot.kind==='study-topic'||snapshot.kind==='study-qa'||snapshot.kind==='commentary'){
   if(document.body.classList.contains('study-open'))return;
  }else{
   const target=snapshot.kind==='topic'?document.getElementById('sotwDiscoveryDetail'):search;
@@ -110,6 +111,15 @@ function clear(){last=null;paint();}
 async function restore(){
  if(!last)return false;
  const snap=last;
+ if(snap.kind==='commentary'){
+  if(!await root.SOTWReaderReturn?.returnToStudySource?.(snap))return false;
+  modernStudyVerse=snap.verse;chooseVerse(snap.verse);betaOpen();openAuthorCommentary(snap.author);
+  const pane=document.getElementById('studyOverlayBody');
+  if(studyView!=='author'||!pane.querySelector('.voice'))return false;
+  for(const i of snap.details)pane.querySelectorAll('details')[i]?.setAttribute('open','');
+  for(const i of snap.previews)pane.querySelectorAll('.discovery-inline-trigger')[i]?.click();
+  requestAnimationFrame(()=>{pane.scrollTop=snap.scroll;});clear();return true;
+ }
  if(snap.kind==='study-qa'){
   const same=state.book===snap.book&&state.chapter===snap.chapter&&state.verse===snap.verse&&state.edition===snap.edition&&state.bible?.book_code===snap.book&&Number(state.bible?.chapter)===snap.chapter&&state.bible?.edition_id===snap.edition;
   if(!same&&!await root.SOTWReaderReturn?.returnToStudySource?.(snap))return false;

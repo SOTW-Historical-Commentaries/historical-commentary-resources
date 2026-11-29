@@ -455,3 +455,12 @@
 .mobile-beta.beta-light #studyOverlayBody .voice .voice-title strong{border-left-color:#347b90;color:#213f49!important}
 .mobile-beta.beta-light #studyOverlayBody .jacob-scripture-group h4{color:#587c87}
 .mobile-beta.beta-light #studyOverlayBody .jacob-passage-link{color:#205a69!important}
+
+/* Flat return actions: keep each dismiss control adjacent to its own label. */
+.mobile-beta #sotwReturnGroup,.mobile-beta #sotwTrail{width:max-content!important;max-width:100%!important;flex:0 1 auto!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important;gap:2px}
+.mobile-beta #sotwReturnToPassage,.mobile-beta #sotwTrailOpen{min-width:0!important;max-width:min(280px,70vw);padding:5px 2px!important;min-height:44px;flex:0 1 auto!important}
+.mobile-beta #sotwReturnDismiss,.mobile-beta #sotwTrailDismiss{border:0!important;background:transparent!important;min-width:40px;min-height:44px;padding:4px 8px!important;flex:none}
+.mobile-beta #studyOverlayBack,.mobile-beta .jacob-back-search,.mobile-beta .discovery-back-search{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;color:#b8dce5!important;min-height:44px;padding:6px 4px!important;width:auto!important}
+.mobile-beta.beta-light #studyOverlayBack,.mobile-beta.beta-light .jacob-back-search,.mobile-beta.beta-light .discovery-back-search{color:#205a69!important}
+.mobile-beta #studyOverlayBody .jacob-scripture-list .discovery-inline-trigger{min-height:44px;text-align:left}
+.mobile-beta #studyOverlayBody .jacob-scripture-list .discovery-inline-book{min-height:44px;text-decoration:none}

@@ -124,7 +124,7 @@ async function follow(anchor){
  const saved=origin||snapshot();if(!saved)return;
  const prior=loadedSnapshot();
  const trail=anchor.classList.contains('discovery-citation')?
- SOTWReaderTrail.capture(anchor.closest('#sotwVerseQuestions')?'study-qa':anchor.closest('#sotwVerseTopicsBody')?'study-topic':anchor.closest('#readerSearchModal')?'search':'topic',anchor):null;
+ SOTWReaderTrail.capture(anchor.closest('#studyOverlayBody .voice')?'commentary':anchor.closest('#sotwVerseQuestions')?'study-qa':anchor.closest('#sotwVerseTopicsBody')?'study-topic':anchor.closest('#readerSearchModal')?'search':'topic',anchor):null;
  busy=true;
  try{
   if(!await verified(book,chapter,verse))throw Error('Invalid Scripture reference');

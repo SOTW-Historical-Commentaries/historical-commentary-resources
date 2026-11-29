@@ -487,7 +487,7 @@ body.mobile-beta{background:#10171c;color:#d4dce0;font-family:system-ui,-apple-s
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@400&amp;family=M+PLUS+1p:wght@300;400;500;700&amp;display=swap">
 <link rel="stylesheet" href="./asv-facsimile.css?v=20261117-reader13">
 <link rel="stylesheet" href="./study-ux-repair.css?v=20261118-reader162">
-<link rel="stylesheet" href="./discovery-integrations.css?v=20261128-flat1">
+<link rel="stylesheet" href="./discovery-integrations.css?v=20261128-finalnav1">
 <link rel="stylesheet" href="../mobile-bible-beta/universal-search.css?v=20261128-accent1">
 <link rel="stylesheet" href="../mobile-bible-beta/desktop-workspace.css?v=20261128-type1">
 </head>
@@ -649,7 +649,10 @@ function appendJacobScriptureReferences(parent,entry,showIncoming=true){
    a.className='jacob-passage-link';a.href=href;
    a.textContent=routing.label(record.scope);
    a.setAttribute('aria-label','Read '+routing.label(record.scope)+' in '+EDITIONS[state.edition][0]);
-   li.append(a);
+   const scope=routing.parse(record.scope);
+   const scopes=scope?.hasVerse?Array.from({length:scope.endVerse-scope.verse+1},(_,i)=>scope.book+'.'+scope.chapter+'.'+(scope.verse+i)):scope?.hasChapter?[scope.book+'.'+scope.chapter]:[];
+   const inline=scopes.length&&globalThis.SOTWDiscoveryCore?.renderCitation?.(li,{raw:routing.label(record.scope),scopes});
+   if(!inline)li.append(a);
    const type=document.createElement('span');type.className='jacob-relation-type';
    type.textContent=' · '+routing.relationshipName(record.relation);
    li.append(type);
@@ -1340,15 +1343,7 @@ function displayCommentaryChooser(){
 }
 function appendVisibleCommentary(container,text){
  const t=String(text||'').trim();if(!t)return;
- const parts=t.length>1050?splitCommentaryPreview(t,850):null;
- const hasMore=!!(parts&&parts.remaining);
- const preview=document.createElement('p');preview.className='copy';
- preview.textContent=hasMore?parts.preview+'…':t;container.append(preview);
- if(hasMore){
-  const details=document.createElement('details');const summary=document.createElement('summary');summary.textContent='Continue reading';
-  const rest=document.createElement('div');rest.className='copy';rest.textContent=parts.remaining;
-  details.append(summary,rest);container.append(details);
- }
+ const prose=document.createElement('p');prose.className='copy';prose.textContent=t;container.append(prose);
 }
 function createVisibleAuthorCard(name,kind){
  const c=voiceCard(name,kind==='Pastoral Commentary'?'jacob':'historic');
@@ -1740,9 +1735,9 @@ editionModal.veil.addEventListener('click',event=>{
 </script>
 <script src="./study-ux-repair.js?v=20261128-websteronly1"></script>
 <script src="./discovery-integrations.js?v=20261128-lexclear1"></script>
-<script src="./reader-return.js?v=20261124-return6"></script>
+<script src="./reader-return.js?v=20261128-finalnav1"></script>
 <script src="./jacob-search.js?v=20261124-jacobsearch6"></script>
-<script src="./reader-trail.js?v=20261127-topics-full1"></script>
+<script src="./reader-trail.js?v=20261128-finalnav1"></script>
 <script src="../mobile-bible-beta/universal-search.js?v=20261128-example2"></script>
 <script src="../mobile-bible-beta/approved-names-search.js?v=20261128-searchfinish1"></script>
 <script src="../mobile-bible-beta/search-coordinator.js?v=20261128-heading1"></script>
