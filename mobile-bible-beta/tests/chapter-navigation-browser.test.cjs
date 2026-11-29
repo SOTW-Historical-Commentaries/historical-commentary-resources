@@ -9,7 +9,7 @@ try{for(const brand of ["mobile-bible-beta","mobile-bible-sotw"])for(const width
  await next.waitFor({state:"visible"});assert.equal(await footer.count(),1);assert.equal(await page.locator("#modernReaderHeader #chapterFooter, #verses #chapterFooter").count(),0);
  assert.equal(await prev.isVisible(),false);assert.equal(await next.getAttribute("aria-label"),"Next chapter: Genesis 2");
  await page.waitForFunction(()=>document.body.classList.contains("chapter-footer-visible")&&document.querySelector("#verses").getBoundingClientRect().bottom<=document.querySelector("#chapterFooter").getBoundingClientRect().top+2);
- const rect=await footer.boundingBox();assert(rect.height>=89&&rect.height<=91);assert(Math.abs(rect.y+rect.height-844)<2);assert.equal(await next.evaluate(e=>getComputedStyle(e).fontSize),'26px');assert.equal(await next.locator('svg').evaluate(e=>getComputedStyle(e).width),'30px');
+ const rect=await footer.boundingBox();assert(rect.height>=49&&rect.height<=51);assert(Math.abs(rect.y+rect.height-844)<2);const styles=await next.evaluate(e=>{const target=document.body.classList.contains('desktop-workspace')?document.getElementById('desktop-chapter'):document.getElementById('readerLocation');const a=getComputedStyle(e),b=getComputedStyle(target);return [[a.fontSize,a.fontWeight,a.fontFamily,a.color],[b.fontSize,b.fontWeight,b.fontFamily,b.color]]});assert.deepEqual(styles[0],styles[1]);assert.equal(await next.locator('svg').evaluate(e=>getComputedStyle(e).width),'20px');
  await page.locator("#verses").evaluate(e=>e.scrollTop=200);assert(Math.abs((await footer.boundingBox()).y-rect.y)<2);
  await next.click();await page.waitForFunction(()=>state.book==="GEN"&&state.chapter===2&&state.bible?.chapter===2&&!document.querySelector(".chapter-previous").disabled);
  assert.equal(await prev.getAttribute("aria-label"),"Previous chapter: Genesis 1");assert.deepEqual(await page.evaluate(()=>[state.edition,state.verse,document.body.classList.contains("study-open")]),["BSB",1,false]);
@@ -22,5 +22,5 @@ try{for(const brand of ["mobile-bible-beta","mobile-bible-sotw"])for(const width
  if(width===390)assert.equal(await footer.isVisible(),false);
  await page.locator("#studyClose").click();await footer.waitFor({state:"visible"});
  assert.deepEqual(errors,[]);await ctx.close();
- }console.log("PASS: single enlarged pinned chapter footer, both brands and widths, book boundaries, translation, study isolation");}
+ }console.log("PASS: single compact typography-matched pinned chapter footer, both brands and widths, book boundaries, translation, study isolation");}
  finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
