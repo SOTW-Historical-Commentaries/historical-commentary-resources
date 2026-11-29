@@ -98,6 +98,9 @@ const {chromium}=require("playwright-core");
    assert.equal(await page.locator("#readerSourcesAttribution #universalSearchAttribution").count(),1,
     "Closing source dialog restores the original hamburger attribution entry");
    assert(await input.isVisible(),"Source inspection retains the search");
+   // The search modal correctly shields the header. Close it before using
+   // the independent hamburger source menu.
+   await page.locator("#readerSearchModal .modal-close").click();
    await page.locator("#modernMoreButton").click();
    assert.equal(await page.locator("#readerSourcesAttribution #universalSearchAttribution").count(),1,
     "Published Q&A source is accessible from the source menu without duplication");
