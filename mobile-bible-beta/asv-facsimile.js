@@ -15,6 +15,7 @@ function compareAsvRef(a,b){
  return x[0]===y[0]?(x[1]===y[1]?0:x[1]<y[1]?-1:1):x[0]<y[0]?-1:1;
 }
 function scanCovers(page,ref){
+ if(!page)return false;
  const left=compareAsvRef(page.first_verse,ref),right=compareAsvRef(page.last_verse,ref);
  return page.type==='scripture'&&left!==null&&right!==null&&left<=0&&right>=0&&
  typeof page.volume==='string'&&Number.isInteger(page.volume_pdf_page);
@@ -80,7 +81,7 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
   const page=await pdf.getPage(number);
   if(stale())return;
   const natural=page.getViewport({scale:1});
-  const baseWidth=desktop?Math.max(100,Math.min(holder.clientWidth-12,(holder.clientHeight-12)*natural.width/natural.height)):Math.max(230,Math.min(window.innerWidth-58,680));
+  const baseWidth=desktop?Math.max(100,holder.clientWidth-2):Math.max(230,Math.min(window.innerWidth-58,680));
   const factor=Math.min(1.8,window.devicePixelRatio||1);
   const viewport=page.getViewport({scale:baseWidth/natural.width*scale*factor});
   const canvas=document.createElement('canvas');
@@ -164,58 +165,128 @@ betaOpen=function(){beforeAsvStudyOpen();offerAsvScan();};
 const beforeAsvStudyClose=betaCloseSheet;
 betaCloseSheet=function(){++asvRenderSerial;asvScanButton.hidden=true;activeAsvScan=null;beforeAsvStudyClose();};
 
-/* Desktop-only temporary split mode. Keep the live reader and study DOM intact. */
-let desktopAsv=null,desktopScanGeneration=0;
+/* Synchronized desktop ASV workspace. Physical page spans are authoritative. */
+let desktopAsv=null,desktopScanGeneration=0,desktopFollowGeneration=0;
 const desktopAsvMedia=matchMedia('(min-width:1100px) and (pointer:fine)');
+const desktopAsvIndexes=new Map();
+function clearAsvMarkers(){readerView.querySelectorAll('.asv-page-boundary').forEach(n=>n.remove())}
 function closeDesktopAsv(){
  if(!desktopAsv)return;
- const old=desktopAsv;desktopAsv=null;++desktopScanGeneration;
- old.observer.disconnect();old.root.remove();
- document.body.classList.remove('asv-desktop-open');
- if(state.book===old.book&&state.chapter===old.chapter&&state.edition===old.edition&&modernStudyVerse===old.verse){
-  requestAnimationFrame(()=>{readerView.scrollTop=old.scroll;const body=document.getElementById('studyBodyScroll');if(body)body.scrollTop=old.studyScroll; if(asvScanButton.isConnected&&!asvScanButton.hidden)asvScanButton.focus({preventScroll:true});});
+ const x=desktopAsv;desktopAsv=null;++desktopScanGeneration;++desktopFollowGeneration;
+ x.observer.disconnect();x.root.remove();clearAsvMarkers();
+ document.body.classList.remove('asv-desktop-open');document.body.style.removeProperty('--asv-workspace-height');
+ if(state.book===x.book&&state.chapter===x.chapter&&state.edition===x.edition&&modernStudyVerse===x.verse&&!x.moved){
+  requestAnimationFrame(()=>{readerView.scrollTop=x.scroll;const body=document.getElementById('studyBodyScroll');if(body)body.scrollTop=x.studyScroll;if(!asvScanButton.hidden)asvScanButton.focus({preventScroll:true})});
+ }else if(!document.body.classList.contains('study-open')){requestAnimationFrame(()=>{const n=readerView.querySelector('[data-verse="'+state.verse+'"]');if(n)readerView.scrollTop+=n.getBoundingClientRect().top-readerView.getBoundingClientRect().top-8;})}
+}
+function validDesktopPage(p){return p?.type==='scripture'&&typeof p.volume==='string'&&Number.isInteger(p.volume_pdf_page)&&typeof p.first_verse==='string'&&typeof p.last_verse==='string'}
+async function desktopIndex(book){
+ if(desktopAsvIndexes.has(book))return desktopAsvIndexes.get(book);
+ const slug=BOOKS.find(b=>b.code===book)?.slug;if(!slug)throw Error('Unknown book');
+ const index=await getJson(ASV_SCAN_ROOT+encodeURIComponent(slug)+'/page-index.json');
+ if(index.edition_id!=='ASV1901'||index.book_code!==book||!Array.isArray(index.pages))throw Error('Invalid ASV index');
+ const ctx={slug,index};desktopAsvIndexes.set(book,ctx);return ctx;
+}
+function markDesktopPages(x){
+ clearAsvMarkers();
+ if(x.ctx.index.book_code!==state.book||state.edition!=='ASV1901')return;
+ for(const p of x.ctx.index.pages){
+  if(!validDesktopPage(p))continue;
+  const [book,c,v]=p.first_verse.split('.');
+  if(book!==state.book||Number(c)!==state.chapter)continue;
+  const verse=readerView.querySelector('.reader-verse[data-verse="'+Number(v)+'"]');if(!verse)continue;
+  const marker=document.createElement('span');marker.className='asv-page-boundary';
+  marker.textContent='Page '+(p.printed_page??'unmarked')+(p.page_begins_with_verse_continuation?' · verse '+v+' continues':'');
+  marker.dataset.page=String(p.source_pdf_page);marker.setAttribute('role','separator');marker.setAttribute('aria-label',marker.textContent);
+  const jacob=verse.previousElementSibling;const anchor=jacob?.dataset.jacobVerse===v?jacob:verse;
+  anchor.before(marker);
  }
 }
 function openDesktopAsv(ctx){
  if(!desktopAsvMedia.matches)return;
- if(desktopAsv){desktopAsv.ctx=ctx;desktopAsv.index=ctx.pageIndex;desktopAsv.zoom=1;drawDesktopAsv();return;}
+ if(desktopAsv){followDesktopAsv(state.book+'.'+state.chapter+'.'+modernStudyVerse);return}
  const root=document.createElement('section');root.id='desktopAsvPane';root.setAttribute('aria-label','Original ASV 1901 printed page');
  const bar=document.createElement('div');bar.className='desktop-asv-bar';
  const heading=document.createElement('strong');heading.textContent='Original ASV · 1901';
  const close=document.createElement('button');close.type='button';close.textContent='Close ×';close.setAttribute('aria-label','Close original ASV workspace');close.onclick=closeDesktopAsv;bar.append(heading,close);
- const meta=document.createElement('div');meta.className='asv-metadata';
- const tools=document.createElement('div');tools.className='desktop-asv-tools';
- function button(label,action){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=action;tools.append(b);return b}
- const prev=button('‹ Previous page',()=>stepDesktopAsv(-1));
- const fit=button('Fit page',()=>{desktopAsv.zoom=1;drawDesktopAsv()});
- const minus=button('−',()=>{desktopAsv.zoom=Math.max(.75,desktopAsv.zoom-.25);drawDesktopAsv()});minus.setAttribute('aria-label','Zoom out');
- const plus=button('+',()=>{desktopAsv.zoom=Math.min(3,desktopAsv.zoom+.25);drawDesktopAsv()});plus.setAttribute('aria-label','Zoom in');
- const next=button('Next page ›',()=>stepDesktopAsv(1));
+ const meta=document.createElement('span');meta.className='asv-metadata';
+ const tools=document.createElement('nav');tools.className='desktop-asv-tools';tools.setAttribute('aria-label','Printed page navigation');
+ function button(label,d){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=()=>stepDesktopAsv(d);return b}
+ const prev=button('‹ Previous page',-1),next=button('Next page ›',1);tools.append(prev,meta,next);
  const area=document.createElement('div');area.className='asv-canvas-area';
- const status=document.createElement('div');status.className='asv-metadata';status.setAttribute('role','status');
- const direct=document.createElement('a');direct.textContent='Open original PDF';direct.target='_blank';direct.rel='noopener noreferrer';
- root.append(bar,meta,tools,area,status,direct);
- const observer=new ResizeObserver(()=>{if(desktopAsv?.root===root){sizeWorkspace();drawDesktopAsv()}});
- desktopAsv={root,ctx,index:ctx.pageIndex,zoom:1,meta,prev,next,fit,minus,plus,area,status,direct,observer,book:state.book,chapter:state.chapter,edition:state.edition,verse:modernStudyVerse,scroll:readerView.scrollTop,studyScroll:document.getElementById('studyBodyScroll')?.scrollTop||0};
+ const status=document.createElement('div');status.className='asv-desktop-status';status.setAttribute('role','status');
+ const direct=document.createElement('a');direct.textContent='Open original PDF';direct.target='_blank';direct.rel='noopener noreferrer';direct.hidden=true;
+ root.append(bar,area,status,direct,tools);
+ let width=0;
+ const observer=new ResizeObserver(()=>{if(desktopAsv?.root===root){sizeWorkspace();if(area.clientWidth!==width){width=area.clientWidth;drawDesktopAsv()}}});
+ desktopAsvIndexes.set(ctx.index.book_code,ctx);
+ desktopAsv={root,ctx,index:ctx.pageIndex,meta,prev,next,area,status,direct,observer,book:state.book,chapter:state.chapter,edition:state.edition,verse:modernStudyVerse,scroll:readerView.scrollTop,studyScroll:document.getElementById('studyBodyScroll')?.scrollTop||0,busy:false,moved:false};
  document.querySelector('.layout').prepend(root);document.body.classList.add('asv-desktop-open');
- function sizeWorkspace(){if(desktopAsv?.root!==root)return;document.body.style.setProperty('--asv-workspace-height',Math.max(240,window.innerHeight-root.getBoundingClientRect().top-4)+'px');}
- sizeWorkspace();observer.observe(area);drawDesktopAsv();close.focus({preventScroll:true});
+ function sizeWorkspace(){if(desktopAsv?.root!==root)return;document.body.style.setProperty('--asv-workspace-height',Math.max(240,window.innerHeight-root.getBoundingClientRect().top-4)+'px')}
+ sizeWorkspace();width=area.clientWidth;observer.observe(area);markDesktopPages(desktopAsv);drawDesktopAsv();close.focus({preventScroll:true});
 }
-function desktopAsvNeighbor(d){
- const x=desktopAsv;if(!x)return -1;
- for(let i=x.index+d;i>=0&&i<x.ctx.index.pages.length;i+=d){const p=x.ctx.index.pages[i];if(p.type==='scripture'&&p.volume&&Number.isInteger(p.volume_pdf_page))return i}
+function desktopAsvNeighbor(x,d){
+ for(let i=x.index+d;i>=0&&i<x.ctx.index.pages.length;i+=d){if(validDesktopPage(x.ctx.index.pages[i]))return i}
  return -1;
 }
-function stepDesktopAsv(d){const i=desktopAsvNeighbor(d);if(i<0)return;desktopAsv.index=i;drawDesktopAsv()}
-function drawDesktopAsv(){
- const x=desktopAsv;if(!x)return;
- const p=x.ctx.index.pages[x.index];if(!p)return;
- const serial=++desktopScanGeneration;
- x.meta.textContent='Printed p. '+(p.printed_page??'unmarked')+' · '+asvHumanRange(p.first_verse,p.last_verse);
- x.prev.disabled=desktopAsvNeighbor(-1)<0;x.next.disabled=desktopAsvNeighbor(1)<0;
- x.minus.disabled=x.zoom<=.75;x.plus.disabled=x.zoom>=3;x.fit.textContent=x.zoom===1?'Fit page':'Fit page ('+Math.round(x.zoom*100)+'%)';
- x.direct.href=asvScanUrl(x.ctx,p);x.status.textContent='Loading original scanned page…';
- renderAsvCanvas(x.ctx,p,x.area,x.status,x.zoom,0,null,{stale:()=>desktopAsv!==x||serial!==desktopScanGeneration||!x.area.isConnected});
+function adjacentAsvBook(x,d){return BOOKS[BOOKS.findIndex(b=>b.code===x.ctx.index.book_code)+d]}
+function updateDesktopPageButtons(x){
+ x.prev.disabled=x.busy||(desktopAsvNeighbor(x,-1)<0&&!adjacentAsvBook(x,-1));
+ x.next.disabled=x.busy||(desktopAsvNeighbor(x,1)<0&&!adjacentAsvBook(x,1));
 }
+function desktopReaderReady(){return state.edition==='ASV1901'&&state.bible?.book_code===state.book&&Number(state.bible.chapter)===state.chapter&&state.bible.edition_id===state.edition}
+async function stepDesktopAsv(d){
+ const x=desktopAsv;if(!x||x.busy)return;
+ x.busy=true;++desktopFollowGeneration;updateDesktopPageButtons(x);
+ const prior={book:state.book,chapter:state.chapter,verse:state.verse,edition:state.edition,index:state.index,bible:state.bible,scroll:readerView.scrollTop};let changed=false;
+ try{
+  let ctx=x.ctx,i=desktopAsvNeighbor(x,d);
+  if(i<0){const b=adjacentAsvBook(x,d);if(!b)return;ctx=await desktopIndex(b.code);const ids=ctx.index.pages.map((p,i)=>validDesktopPage(p)?i:-1).filter(i=>i>=0);i=d>0?ids[0]:ids[ids.length-1]}
+  if(desktopAsv!==x||!Number.isInteger(i))return;
+  const p=ctx.index.pages[i];const [book,c,v]=p.first_verse.split('.'),chapter=Number(c),verse=Number(v);
+  if(!BOOKS.some(b=>b.code===book)||!Number.isInteger(chapter)||!Number.isInteger(verse))throw Error('Invalid page mapping');
+  betaCloseSheet();modernPendingJump=null;changed=true;
+  state.book=book;state.chapter=chapter;state.verse=verse;document.getElementById('book').value=book;
+  if(prior.book!==book)await loadBook(false);else if(prior.chapter!==chapter){document.getElementById('chapter').value=String(chapter);await loadChapter(false)}
+  if(desktopAsv!==x)return;
+  if(!desktopReaderReady()||state.book!==book||state.chapter!==chapter||!modernSourceVerse(verse))throw Error('Mapped Scripture unavailable');
+  x.ctx=ctx;x.index=i;x.moved=true;markDesktopPages(x);chooseVerse(verse);modernJumpToVerse(verse);drawDesktopAsv();
+ }catch(_){
+  if(desktopAsv===x){if(changed&&state.edition===prior.edition){Object.assign(state,prior);document.getElementById('book').value=prior.book;fillNumbers(document.getElementById('chapter'),BOOKS.find(b=>b.code===prior.book).chapterCount,prior.chapter);fillNumbers(document.getElementById('verse'),Number(prior.index?.verse_count||prior.bible?.verses.length||1),prior.verse);renderBible();chooseVerse(prior.verse);readerView.scrollTop=prior.scroll}x.status.textContent='Could not open the mapped Scripture page.';x.status.classList.add('asv-error')}
+ }finally{requestAnimationFrame(()=>requestAnimationFrame(()=>{if(desktopAsv===x){x.busy=false;updateDesktopPageButtons(x)}}))}
+}
+function drawDesktopAsv(){
+ const x=desktopAsv;if(!x)return;const p=x.ctx.index.pages[x.index];if(!validDesktopPage(p))return;
+ const serial=++desktopScanGeneration;x.meta.textContent='Page '+(p.printed_page??'unmarked');updateDesktopPageButtons(x);
+ x.direct.href=asvScanUrl(x.ctx,p);x.direct.hidden=true;x.status.classList.remove('asv-error');x.status.textContent='';x.area.replaceChildren();x.area.scrollTop=0;
+ renderAsvCanvas(x.ctx,p,x.area,x.status,1,0,x.direct,{stale:()=>desktopAsv!==x||serial!==desktopScanGeneration||!x.area.isConnected}).then(()=>{if(desktopAsv===x&&serial===desktopScanGeneration)x.status.classList.toggle('asv-error',!x.direct.hidden)});
+}
+async function followDesktopAsv(ref){
+ const x=desktopAsv;if(!x||x.busy)return;
+ if(state.edition!=='ASV1901'){closeDesktopAsv();return}
+ if(!desktopReaderReady())return;
+ const generation=++desktopFollowGeneration;
+ try{
+  const book=ref.split('.')[0],ctx=await desktopIndex(book);
+  if(desktopAsv!==x||x.busy||generation!==desktopFollowGeneration||state.book!==book)return;
+  // Preserve an explicitly selected continuation page when the same verse overlaps.
+  const current=ctx.index.book_code===x.ctx.index.book_code&&scanCovers(ctx.index.pages[x.index],ref);
+  const i=current?x.index:ctx.index.pages.findIndex(p=>scanCovers(p,ref));
+  if(i<0)throw Error('No mapped page');
+  if(ctx.index.book_code!==x.ctx.index.book_code||i!==x.index){x.ctx=ctx;x.index=i;x.moved=true;drawDesktopAsv()}
+  if(!readerView.querySelector('.asv-page-boundary')||x.markedChapter!==state.book+'.'+state.chapter){markDesktopPages(x);x.markedChapter=state.book+'.'+state.chapter}
+ }catch(_){if(desktopAsv===x&&generation===desktopFollowGeneration){x.area.replaceChildren();x.status.textContent='Original page mapping unavailable.';x.status.classList.add('asv-error');x.direct.hidden=true}}
+}
+const desktopAsvChoose=chooseVerse;chooseVerse=function(n){const r=desktopAsvChoose.apply(this,arguments);if(desktopAsv&&!desktopAsv.busy&&Number(state.verse)===Number(n))followDesktopAsv(state.book+'.'+state.chapter+'.'+n);return r};
+const desktopAsvRender=renderBible;renderBible=function(){const r=desktopAsvRender.apply(this,arguments);if(desktopAsv){if(state.edition!=='ASV1901')closeDesktopAsv();else{desktopAsv.markedChapter='';if(desktopAsv.ctx.index.book_code===state.book)markDesktopPages(desktopAsv);if(!desktopAsv.busy)followDesktopAsv(state.book+'.'+state.chapter+'.'+state.verse)}}return r};
+let desktopAsvScrollFrame=0;
+readerView.addEventListener('scroll',()=>{
+ if(!desktopAsv||desktopAsv.busy||modernProgrammaticScroll||document.body.classList.contains('study-open')||desktopAsvScrollFrame)return;
+ desktopAsvScrollFrame=requestAnimationFrame(()=>{desktopAsvScrollFrame=0;const x=desktopAsv;if(!x||x.busy||modernProgrammaticScroll||!desktopReaderReady()||document.body.classList.contains('study-open'))return;
+ const pane=readerView.getBoundingClientRect(),line=pane.top+Math.min(36,pane.height*.1);
+ const verses=Array.from(readerView.querySelectorAll('.reader-verse'));const verse=verses.find(n=>n.getBoundingClientRect().bottom>line&&n.getBoundingClientRect().top<pane.bottom);
+ if(verse){const n=Number(verse.dataset.verse);x.moved=true;followDesktopAsv(state.book+'.'+state.chapter+'.'+n)}
+ });
+},{passive:true});
 desktopAsvMedia.addEventListener('change',()=>{if(!desktopAsvMedia.matches)closeDesktopAsv()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&desktopAsv&&!document.body.classList.contains('study-open'))closeDesktopAsv()});
