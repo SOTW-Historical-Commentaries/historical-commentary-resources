@@ -151,8 +151,8 @@
     // Card is a container with two sibling actions. Never nest a dictionary
     // button inside the word button; that causes unreliable mobile taps.
     const wrapper=document.createElement('div');wrapper.className='word-sequence-card';
-    const card=document.createElement('button');card.type='button';
-    card.className='language-choice word-sequence-main';
+    const card=document.createElement('div');
+    card.className='word-sequence-main word-sequence-static';
     const left=document.createElement('div');left.className='word-atlas-text';
     const top=document.createElement('div');top.className='word-atlas-head';
     const word=document.createElement('strong');
@@ -176,13 +176,6 @@
       grammar.textContent=descriptor.morph;left.append(grammar);
     }
     left.append(original);card.append(left);wrapper.append(card);
-    if(id){
-      card.setAttribute('aria-label','Study '+(displayWord||descriptor.word)+' '+id.replace('strongs:',''));
-      card.setAttribute('aria-expanded','false');
-      card.addEventListener('click',()=>renderSourceDetail(row,wrapper,card));
-    }else{
-      card.disabled=true;card.setAttribute('aria-label','Source word without a Strong’s identifier');
-    }
     const match=id.match(/^strongs:([HG])(\d+)$/);
     const lang=match?.[1],num=Number(match?.[2]||0);
     if(Number.isInteger(num)&&num>0&&num<=(lang==='H'?8674:5624)){
@@ -228,7 +221,7 @@
         // second 36px row below the meaning. The separately tappable dictionary
         // button keeps its 36px target while visually sharing unused card space.
         wrapper.classList.add('has-webster');
-        wrapper.append(dictionary);
+        top.append(dictionary);
       }).catch(()=>{/* Absent dictionary data must not display a dead control. */});
     }
     return wrapper;
@@ -377,64 +370,6 @@
   /* A tap on an attested original-language source word puts its short Strong's
      explanation immediately below the verse, without requiring a second click
      or leaving the main study. Full lexical detail is a separate opt-in. */
-  async function renderSourceDetail(row,wrapper,anchor){
-    const descriptor=sourceLabel(row);
-    const id=row.strongs_ids.find(x=>/^strongs:[HG]\d+$/.test(x));
-    if(!id||row.verse_id!==state.book+'.'+state.chapter+'.'+modernStudyVerse)return;
-    const match=id.match(/^strongs:([HG])(\d+)$/),letter=match[1],number=Number(match[2]);
-    const bound=letter==='H'?8674:5624;
-    if(!Number.isInteger(number)||number<1||number>bound)return;
-    const first=Math.floor((number-1)/250)*250+1,last=Math.min(first+249,bound);
-    const pad=n=>String(n).padStart(5,'0');
-    const url='https://raw.githubusercontent.com/SOTW-Original-Languages/original-language-resources/main/study-data/v1/lexicon/'+letter+'/'+letter+pad(first)+'-'+pad(last)+'.json';
-    const request=modernStudyRequest,generation=languageGeneration;
-    if(studyView!=='source-forms'||!wrapper?.isConnected)return;
-    const existing=wrapper.querySelector('.atlas-inline-detail');
-    if(existing){existing.remove();anchor.setAttribute('aria-expanded','false');return;}
-    anchor.setAttribute('aria-expanded','true');
-    const box=document.createElement('div');box.className='language-detail atlas-inline-detail';
-    const heading=document.createElement('h3');heading.textContent=descriptor.word+' · '+id.replace('strongs:','');
-    const head=document.createElement('div');head.className='lexical-quick-heading';
-    const clear=document.createElement('button');clear.type='button';clear.className='lexical-quick-clear';clear.textContent='Close word ×';clear.setAttribute('aria-label','Close selected word definition');
-    clear.addEventListener('click',()=>{
-      box.remove();anchor.setAttribute('aria-expanded','false');anchor.focus({preventScroll:true});
-    });
-    head.append(heading,clear);box.append(head);
-    if(descriptor.secondary){
-      const sub=document.createElement('p');sub.className='morphology';sub.textContent=descriptor.secondary;
-      box.append(sub);
-    }
-    if(descriptor.morph){
-      const morph=document.createElement('p');morph.className='morphology';
-      morph.textContent='Source morphology: '+descriptor.morph;box.append(morph);
-    }
-    const loading=document.createElement('p');loading.className='modern-panel-desc';
-    loading.textContent='Loading short Strong’s definition…';
-    box.append(loading);wrapper.insertBefore(box,wrapper.querySelector('.word-sequence-dictionary'));
-    box.scrollIntoView({block:'nearest'});
-    try{
-      const data=await getJson(url);
-      if(request!==modernStudyRequest||generation!==languageGeneration||!box.isConnected||studyView!=='source-forms'||
-         !document.body.classList.contains('study-open'))return;
-      loading.remove();
-      const found=data.entries?.[canonicalStrongsEntryKey(id)]||data.entries?.[id];
-      if(!found||!found.definitions?.concise_source_authored){
-        const warning=document.createElement('p');warning.className='modern-panel-desc';
-        warning.textContent='Short Strong’s source definition unavailable.';box.append(warning);
-        return;
-      }
-      const original=document.createElement('p');original.className='word-summary-meta';
-      original.textContent=[found.headword,found.transliteration].filter(Boolean).join(' · ');
-      box.append(original);
-      const def=document.createElement('p');def.className='definition';
-      def.textContent=sotwQuickDisplayMeaning(found.definitions.concise_source_authored,id);
-      box.append(def);
-      // The existing sibling Webster action remains attached to this word.
-    }catch{
-      if(request===modernStudyRequest&&box.isConnected)
-        loading.textContent='The Strong’s source definition could not be loaded.';
-    }
-  }
   languageButton.addEventListener('click',renderSourceList);
 
   /* Passage, verse, selected word lexical detail, optional source forms,
