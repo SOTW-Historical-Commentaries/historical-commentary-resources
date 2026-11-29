@@ -705,8 +705,8 @@ function createContextNavigation({pane,body,categoryHeading,closeCategory,catego
   const parents=[];for(let d=active?.parentElement.closest('details[open]');d&&body.contains(d);d=d.parentElement.closest('details[open]')){const title=d.querySelector(':scope > summary')?.textContent.trim();if(title)parents.unshift(title);}
   crumb.textContent=[category,...parents,...(active?[name]:[])].join(' › ');
   const shortName=footer.dataset.contextSurface==='search'?({'Bible Questions':'Q&A','Bible Topics':'Topics','Lannom Commentary':'Commentary'}[name]||name):name;
-  close.textContent=active?(active.classList.contains('discovery-subtopic-references')?'Close subsection ×':shortName.length>32?'Close section ×':'Close '+shortName+' ×'):rootCloseLabel;
-  close.setAttribute('aria-label',active?'Close '+name:rootCloseAria);
+  close.textContent=active?(active.classList.contains('discovery-subtopic-references')?'Close subsection ×':shortName.length>32?'Close section ×':'Close '+shortName+' ×'):(typeof rootCloseLabel==='function'?rootCloseLabel():rootCloseLabel);
+  close.setAttribute('aria-label',active?'Close '+name:(typeof rootCloseAria==='function'?rootCloseAria():rootCloseAria));
  }
  function schedule(){if(!frame)frame=requestAnimationFrame(update);}
  body.addEventListener('toggle',e=>{if(e.target.matches('details')&&e.target.open)active=e.target;schedule();},true);
@@ -732,7 +732,7 @@ const topicContext=createContextNavigation({pane:overviewPane,body:verseBody,cat
 root.SOTWContextNavigation={create:createContextNavigation,qaOwnsOverview};
 const searchContext=createContextNavigation({pane:searchResults,body:searchResults,categoryHeading:searchInput,closeCategory:()=>searchModal.panel.querySelector('.modal-close')?.click(),categoryName:'Search results',isActive:()=>searchModal.veil.classList.contains('is-open')&&!!searchInput.value.trim()&&searchResults.childElementCount>0,visibilityRoot:searchModal.veil,rootCloseLabel:'Close search ×',rootCloseAria:'Close search',showWhenFits:true});
 const overlayPane=document.getElementById('studyOverlayBody'),overlayRoot=document.getElementById('studyOverlay');
-const overlayContext=createContextNavigation({pane:overlayPane,body:overlayPane,categoryHeading:document.getElementById('studyOverlayTitle'),closeCategory:()=>document.getElementById('studyOverlayBack')?.click(),categoryName:()=>document.getElementById('studyOverlayTitle').textContent||'Study',isActive:()=>overlayRoot.classList.contains('is-open'),visibilityRoot:overlayRoot,rootCloseLabel:'Back to tools',rootCloseAria:'Back to previous study view',showWhenFits:false});
+const overlayContext=createContextNavigation({pane:overlayPane,body:overlayPane,categoryHeading:document.getElementById('studyOverlayTitle'),closeCategory:()=>document.getElementById('studyOverlayBack')?.click(),categoryName:()=>document.getElementById('studyOverlayTitle').textContent||'Study',isActive:()=>overlayRoot.classList.contains('is-open'),visibilityRoot:overlayRoot,rootCloseLabel:()=>studyView==='author'?'Back to commentary':studyView==='choices'?'Close commentary ×':studyView==='facsimile'?'Close printed page ×':'Back to tools',rootCloseAria:()=>studyView==='author'?'Back to commentary authors':studyView==='choices'?'Close commentary':studyView==='facsimile'?'Close printed page':'Back to previous study view',showWhenFits:false});
 let verseSeq=0;
 function closeVerseTopics(restoreFocus=false){
  ++verseSeq; // Invalidate any pending historical shard response.
