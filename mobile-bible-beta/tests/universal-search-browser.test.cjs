@@ -104,8 +104,10 @@ const {chromium}=require("playwright-core");
    await page.locator("#modernMoreButton").click();
    assert.equal(await page.locator("#readerSourcesAttribution #universalSearchAttribution").count(),1,
     "Published Q&A source is accessible from the source menu without duplication");
-   assert.equal(await page.locator("#readerSourcesAttribution .more-resource").count(),7,
-    "Existing six source notices and approved name attribution remain together");
+   assert.equal(await page.locator("#readerSourcesAttribution .more-resource").count(),8,
+    "Existing six notices plus published Q&A and approved-name attribution remain together");
+   assert.equal(await page.locator("#readerSourcesAttribution #approvedNameSourceAttribution").count(),1,
+    "The approved-name source remains present exactly once");
    const img=page.locator("#readerMoreModal .reader-citation-identity img");
    assert.equal(await img.count(),1,"Owned reader mark remains on citation screen");
    await page.waitForFunction(()=>{const x=document.querySelector(
