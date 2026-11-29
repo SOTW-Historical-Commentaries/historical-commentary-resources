@@ -48,7 +48,7 @@ const {chromium}=require("playwright-core");
     "Inline preview never navigates underlying Scripture");
    assert(await input.isVisible(),"Search remains open while preview is shown");
    assert.equal(await input.inputValue(),"Who was the Word with?");
-   await inline.locator(".discovery-inline-close").click();
+   await hit.locator(".discovery-inline-heading .discovery-inline-close").click();
    assert.equal(await hit.locator(".discovery-inline-preview").count(),0);
    assert(await ref.evaluate(el=>document.activeElement===el),
     "Closing inline Scripture returns keyboard focus to the exact citation");
@@ -85,7 +85,7 @@ const {chromium}=require("playwright-core");
     '[data-qa-id="utq:v91:2KI:18:4:ndxy"] .discovery-inline-text p'));
    assert.match(await bronze.innerText(),/18:4/);
    assert(await input.isVisible(),"Bronze-serpent citation remains in Search");
-   await bronze.locator(".discovery-inline-close").click();
+   await snake.locator(".discovery-inline-heading .discovery-inline-close").click();
    assert(await snake.isVisible(),"Closing preview retains the question");
    await page.locator(".universal-qa-section .discovery-link").click();
    const attribution=page.locator("#sotwTopicAttribution.is-open");
