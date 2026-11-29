@@ -2,7 +2,7 @@
 const ASV_SCAN_ROOT='https://raw.githubusercontent.com/SOTW-ASV-1901/asv-1901-resources/main/data/asv1901/';
 const asvScanButton=document.createElement('button');asvScanButton.id='asvSourceEntry';
 asvScanButton.type='button';asvScanButton.hidden=true;
-const asvButtonName=document.createElement('span');asvButtonName.textContent='View original 1901 printed page';asvButtonName.classList.add('asv-tool-heading');
+const asvButtonName=document.createElement('span');asvButtonName.textContent='Original printed page';asvButtonName.classList.add('asv-tool-heading');
 const asvButtonPage=document.createElement('small');asvButtonPage.textContent='›';
 asvScanButton.append(asvButtonName,asvButtonPage);
 modernStudyCard.after(asvScanButton);

@@ -264,7 +264,7 @@
   async function renderBsbWordByWord(){
     const gen=++bsbWordByWordGeneration,request=modernStudyRequest;
     const book=state.book,chapter=state.chapter,verse=modernStudyVerse,edition=state.edition;
-    openStudyLayer('source-forms','Word-by-Word');
+    openStudyLayer('source-forms','WORD by WORD');
     currentSourceWord=null;
     for(const child of Array.from(studyOverlayBody.children)){
       if(child.id!=='voices')child.remove();
@@ -333,7 +333,7 @@
   }
   function renderSourceList(){
     if(state.edition==='BSB'){renderBsbWordByWord();return;}
-    openStudyLayer('source-forms','Word-by-Word');
+    openStudyLayer('source-forms','WORD by WORD');
     currentSourceWord=null;
     for(const child of Array.from(studyOverlayBody.children)){
       if(child.id!=='voices')child.remove();
