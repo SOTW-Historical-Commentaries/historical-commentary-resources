@@ -13,6 +13,7 @@ on:
       - "mobile-bible-beta/tests/chapter-navigation-browser.test.cjs"
       - "mobile-bible-beta/tests/discovery-browser.test.cjs"
       - "mobile-bible-beta/study-ux-repair.js"
+      - "mobile-bible-beta/tests/word-link-parity-browser.test.cjs"
       - "mobile-bible-beta/discovery-integrations.js"
       - "mobile-bible-beta/index.html"
       - "mobile-bible-beta/search-coordinator.js"
@@ -85,6 +86,9 @@ jobs:
             if curl -fsS http://127.0.0.1:8765/mobile-bible-beta/ >/dev/null; then break; fi
             sleep 1
           done
+      - name: Verify inline and Word by Word lexical link parity
+        if: ${{ !cancelled() && steps.serve.outcome == 'success' }}
+        run: node mobile-bible-beta/tests/word-link-parity-browser.test.cjs
       - name: Verify desktop original ASV workspace and mobile isolation
         if: ${{ !cancelled() && steps.serve.outcome == 'success' }}
         run: node mobile-bible-beta/tests/asv-desktop-browser.test.cjs
