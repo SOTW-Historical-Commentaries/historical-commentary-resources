@@ -177,7 +177,17 @@ function questionCitations(parent,row){
   const scopes=Array.from({length:last-first+1},(_,i)=>code+'.'+chapter+'.'+(first+i));
   const before=parent.children.length;
   if(shared.renderCitation(parent,{raw:reference(target),scopes})){
-   parent.children[before]?.querySelector('.discovery-inline-trigger')?.classList.add('universal-qa-ref');
+   const entry=parent.children[before];
+   entry?.querySelector('.discovery-inline-trigger')?.classList.add('universal-qa-ref');
+   // Q&A book navigation uses the existing verified reader transition so the
+   // active search query, selected edition and return trail survive.
+   // Study-origin citations retain the shared direct-link behavior.
+   entry?.addEventListener('click',event=>{
+    const link=event.target.closest?.('a.discovery-inline-book');
+    if(!link||!searchModal.veil.classList.contains('is-open'))return;
+    event.preventDefault();
+    navigate([null,null,null,[target]],link);
+   });
   }
  }
 }
