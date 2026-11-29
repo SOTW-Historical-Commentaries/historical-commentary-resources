@@ -107,6 +107,8 @@ const {chromium}=require('playwright-core');
     a.id='verified-topic-reference';a.className='discovery-citation jacob-passage-link';
     a.href=location.pathname+'?book=GEN&chapter=1&verse=1&translation=BSB';
     a.textContent='Genesis 1:1';
+    // The synthetic citation belongs to the reading surface, not behind the pinned footer.
+    a.style.cssText='position:fixed;top:50%;left:12px;z-index:58;background:Canvas;color:CanvasText;padding:8px';
     document.body.append(a);
    });
    await p.locator('#verified-topic-reference').click();
