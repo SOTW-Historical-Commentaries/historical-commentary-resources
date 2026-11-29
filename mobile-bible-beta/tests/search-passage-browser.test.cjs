@@ -37,40 +37,62 @@ const {chromium}=require("playwright-core");
     return !!globalThis.SOTWSearchCoordinatorCore;
    });
    assert(install,"The shared source-qualified grouping runtime is installed");
-   const group=page.locator("#modernSearchResults > .sotw-passage-evidence");
-   await group.waitFor({state:"visible"});
-   assert.match(await group.innerText(),/Shared Scripture citations/);
-   assert.match(await group.innerText(),/2 Kings 18:4/);
-   await group.locator("summary").click();
-   const buttons=group.locator("button");
-   assert.equal(await buttons.count(),3,"One verified source per type, plus Scripture open");
-   assert.match(await group.innerText(),/same verse/);
-   await group.getByRole("button",{name:/View Historical index/}).click();
-   assert(await page.locator(".discovery-hit").first().isVisible());
-   // A mismatched exact verse must not create a cross-source group.
+   // The approved interface keeps citations inside their source results.
+   // Retain exact cross-source evidence checks without restoring the retired panel.
+   const inspect=()=>page.evaluate(()=>{
+    const records=[...document.querySelectorAll("#modernSearchResults [data-search-evidence]")]
+     .flatMap(el=>JSON.parse(el.dataset.searchEvidence));
+    return globalThis.SOTWSearchCoordinatorCore.groupEvidence(records,BOOKS);
+   });
+   const groups=await inspect();
+   assert.equal(groups.length,1);
+   assert.equal(groups[0].key,"2KI.18.4");
+   assert.deepEqual(groups[0].members.map(m=>m.id).sort(),
+    ["NEUU:TOPIC:serpent","utq:v91:2KI:18:4:ndxy"].sort());
+   await page.evaluate(()=>{
+    const out=document.getElementById("modernSearchResults");
+    const retired=document.createElement("section");
+    retired.className="sotw-passage-evidence";out.prepend(retired);
+    globalThis.SOTWSearchCoordinator.refresh();
+   });
+   await page.waitForFunction(()=>!document.querySelector(".sotw-passage-evidence"));
+   assert.equal(await page.locator("#modernSearchResults [data-search-evidence]").count(),3,
+    "Coordinator retains the independent source results");
    await page.evaluate(()=>{
     const t=document.querySelector(".discovery-hit");
     const x=JSON.parse(t.dataset.searchEvidence);x[0].targets[0].verse=5;
     t.dataset.searchEvidence=JSON.stringify(x);
     globalThis.SOTWSearchCoordinator.refresh();
    });
-   await page.waitForFunction(()=>!document.querySelector(".sotw-passage-evidence"));
-   await page.evaluate(()=>{
-    const t=document.querySelector(".discovery-hit");
-    const x=JSON.parse(t.dataset.searchEvidence);x[0].targets[0].verse=4;
-    t.dataset.searchEvidence=JSON.stringify(x);
-    globalThis.SOTWSearchCoordinator.refresh();
-   });
-   await group.waitFor({state:"visible"});
-   await group.locator("summary").click();
-   await group.getByRole("button",{name:/Open 2 Kings 18:4/}).click();
+   assert.deepEqual(await inspect(),[],"Different verses and title-only evidence cannot form a group");
+   // Replace the controlled fixture with the real published source adapter.
+   const input=page.locator("#modernSearchInput");
+   await input.fill("Moses snake on stick");
+   const hit=page.locator('.universal-qa-card[data-qa-id="utq:v91:2KI:18:4:ndxy"]');
+   await hit.waitFor({state:"visible"});
+   await hit.locator(":scope > summary").click();
+   const citation=hit.locator(".universal-qa-ref").first();
+   assert.match(await citation.innerText(),/2 (?:Kin|Kings) 18:4/);
+   await citation.click();
+   const preview=hit.locator(".discovery-inline-preview");
+   await preview.waitFor({state:"visible"});
+   await page.waitForFunction(()=>!!document.querySelector(
+    '[data-qa-id="utq:v91:2KI:18:4:ndxy"] .discovery-inline-text p'));
+   assert.match(await preview.innerText(),/18:4/);
+   assert.equal(await page.evaluate(()=>state.book),"GEN");
+   const link=preview.locator("a.discovery-inline-book");
+   assert.match(await link.getAttribute("href"),/book=2KI.*chapter=18.*verse=4.*translation=KJV1769/);
+   await link.click();
    await page.waitForFunction(()=>state.book==="2KI"&&state.chapter===18&&state.verse===4&&
-     state.edition==="KJV1769",null,{timeout:45000});
-   assert.equal(await page.locator("#readerEdition").innerText(),"KJV ▾");
+     state.edition==="KJV1769");
    await page.locator("#sotwTrailOpen").waitFor({state:"visible"});
+   await page.locator("#sotwTrailOpen").click();
+   assert.equal(await input.inputValue(),"Moses snake on stick");
+   await hit.waitFor({state:"visible"});
+   assert.equal(await page.locator(".sotw-passage-evidence").count(),0);
    assert.deepEqual(errors,[],"No browser errors in "+brand);
    await ctx.close();
   }
-  console.log("PASS: independently branded readers show and navigate only shared canonical Scripture citations");
+  console.log("PASS: independently branded readers retain exact shared evidence and navigate source-owned Scripture citations");
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exit(1)});
