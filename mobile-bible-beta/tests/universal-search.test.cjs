@@ -94,7 +94,8 @@ assert(citationRenderer.includes("discovery-inline-book"),"Shared citation offer
 assert(citationRenderer.includes("trigger.focus({preventScroll:true})"),"Shared citation close restores focus to its source reference without scrolling");
 assert(!script.includes("data/historical/"),"Excluded historical collection must not load");
 assert(script.includes("sourcesHeading.after(sourceDisclosure)"),"Q&A attribution must live inside hamburger source section");
-assert(script.includes('sourceDisclosure.open=true'),"Source control expands its own entry");
+assert(script.includes("shared.sourceLink(host,sourceDisclosure,'About the unfoldingWord source')"),"Search offers the source action for published Q&A");
+assert(citationRenderer.includes('attribution.open=true'),"Source action expands the existing owner-labeled attribution entry");
 // Shared coordination ranks published source sections without creating facts
 // or changing adapter-owned IDs, ranges, author scopes or click behavior.
 const coordinatorContext={};coordinatorContext.globalThis=coordinatorContext;
