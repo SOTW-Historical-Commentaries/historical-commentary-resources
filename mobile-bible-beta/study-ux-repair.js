@@ -106,8 +106,8 @@
   function normalizeAtlasWord(value){
     return String(value||'').toLocaleLowerCase().replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu,'');
   }
-  function englishAtlasRows(pieces){
-    const rows=languageEvidence.filter(sourceValidity);
+  function englishAtlasRows(pieces,evidence=languageEvidence){
+    const rows=evidence.filter(sourceValidity);
     const assigned=new Map(),used=new Set();
     const words=pieces.filter(piece=>!(/^\s+$/u.test(piece)));
     if(['ASV1901','WEBSTER1833'].includes(state.edition)){
@@ -119,7 +119,7 @@
         if(!assigned.has(index)){assigned.set(index,row);used.add(row);}
       }
     }else if(state.edition==='KJV1769'){
-      const groups=new Map(),counts=new Map();
+      const groups=new Map();
       for(const row of rows){
         if(row.source_location_kind!=='tagged_word_ordinal_not_full_verse_token')continue;
         const key=normalizeAtlasWord(row.source_locator?.tagged_surface);
@@ -406,50 +406,36 @@
       break;
     }
   };
-  /* KJV tagged rows are not token offsets. On the displayed KJV verse only,
-     match a unique, case-insensitive English surface that occurs exactly once
-     in BOTH the source-tagged set and the verse. Never infer repeated words,
-     morphology or Greek alignment from an ordinal. */
+  /* Both English-token surfaces consume the SAME resolver. Retain published
+     ASV/Webster offsets and the existing KJV atlas occurrence-count rule.
+     BSB phrase glosses remain separate: they do not supply token offsets. */
   const previouslyAligned=modernLoadAlignedWords;
   modernLoadAlignedWords=async function(request){
-    if(state.edition!=='KJV1769')return previouslyAligned(request);
+    const edition=state.edition;
+    if(!['KJV1769','ASV1901','WEBSTER1833'].includes(edition))return previouslyAligned(request);
     const book=state.book,chapter=state.chapter,verse=modernStudyVerse;
     try{
       const evidence=await getJson(chapterEvidenceUrl(book,chapter));
       if(request!==modernStudyRequest||!document.body.classList.contains('study-open')||
-         state.book!==book||state.chapter!==chapter||modernStudyVerse!==verse)return;
-      const rows=(evidence.verses?.[book+'.'+chapter+'.'+verse]?.KJV1769||[])
-        .filter(r=>r.verse_id===book+'.'+chapter+'.'+verse&&
-          r.source_location_kind==='tagged_word_ordinal_not_full_verse_token'&&
-          (r.strongs_ids||[]).some(id=>/^strongs:[HG]\d+$/.test(id)));
-      const raw=(modernSourceVerse(verse)?.spans||[]).map(x=>x.text||'').join('')
-        .replace(/^\s*[¶§]+\s*/u,'');
+         state.book!==book||state.chapter!==chapter||modernStudyVerse!==verse||state.edition!==edition)return;
+      if(evidence.book_code!==book||Number(evidence.chapter)!==Number(chapter))return;
+      const rows=evidence.verses?.[book+'.'+chapter+'.'+verse]?.[edition]||[];
+      const raw=displayVerseText(modernSourceVerse(verse)).replace(/^\s*[¶§]+\s*/u,'');
       const pieces=raw.match(/\s+|\S+/gu)||[];
-      const norm=x=>String(x||'').toLocaleLowerCase().replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu,'');
-      const grouped=new Map();
-      for(const row of rows){const key=norm(row.source_locator?.tagged_surface);if(!key)continue;
-        if(!grouped.has(key))grouped.set(key,[]);grouped.get(key).push(row);}
-      const occurrences=new Map();
-      for(const piece of pieces){if(/^\s+$/u.test(piece))continue;
-        const key=norm(piece);if(key)occurrences.set(key,(occurrences.get(key)||0)+1);}
+      const {assigned}=englishAtlasRows(pieces,rows);
       let position=0;const fragment=document.createDocumentFragment();
       for(const piece of pieces){
         if(/^\s+$/u.test(piece)){fragment.append(document.createTextNode(piece));continue;}
-        const key=norm(piece),matches=grouped.get(key)||[];
-        if(key&&occurrences.get(key)===1&&matches.length===1){
-          fragment.append(modernWordButton(piece,matches[0],position,request));
-        }else fragment.append(document.createTextNode(piece));
+        const row=assigned.get(position);
+        fragment.append(row?modernWordButton(piece,row,position,request):document.createTextNode(piece));
         position++;
       }
       modernStudyCard.replaceChildren(fragment);
       if(typeof addEnglishWordTargets==='function')addEnglishWordTargets();
-    }catch{/* No proven match: Scripture remains unlinked, never guessed. */}
+    }catch{/* No supported association: keep the verse readable. */}
   };
 
-  /* English word-to-Greek/Hebrew display only for ASV/Webster 1833 source-
-     verified English token alignment. KJV and BSB word associations do not
-     assert an English offset. Their original-language evidence is accessed
-     through the separate source-forms control. */
+  /* Inline Strong's details use the same source row as WORD by WORD. */
   modernWordButton=function(token,row,index,request){
     const btn=document.createElement('button');btn.type='button';btn.className='word-target';
     btn.dataset.wordIndex=String(index);btn.textContent=token;
