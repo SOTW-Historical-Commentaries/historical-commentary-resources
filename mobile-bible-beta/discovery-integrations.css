@@ -411,3 +411,47 @@
 .mobile-beta #studyOverlayBody .word-sequence-card.has-webster .word-atlas-head .word-sequence-dictionary{position:static!important;margin:0 0 0 auto!important;white-space:nowrap;flex-shrink:0;min-height:44px!important;padding:4px 2px!important}
 .mobile-beta #studyOverlayBody .dictionary-entry{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0 0 12px!important;margin:8px 0 12px!important;border-bottom:1px solid #4b6670!important}
 .mobile-beta.beta-light #studyOverlayBody .dictionary-entry{background:transparent!important;border-bottom-color:#b6cdd4!important}
+
+/* Shared flat study presentation, both layouts and brands.
+   Keep Scripture preview, source classification, active controls and reading fonts. */
+.mobile-beta.study-open #studyBodyScroll .discovery-study,
+.mobile-beta.study-open #studyBodyScroll #modernCommentaryMenu{
+ background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;margin:0!important;padding:0!important;
+}
+.mobile-beta.study-open #studyBodyScroll #originalLanguageEntry,
+.mobile-beta.study-open #studyBodyScroll .discovery-study>.discovery-launch,
+.mobile-beta.study-open #studyBodyScroll #modernCommentaryMenu .study-launch,
+.mobile-beta.study-open #studyBodyScroll #asvSourceEntry:not([hidden]){
+ background:transparent!important;border:0!important;border-bottom:1px solid #526b75!important;border-radius:0!important;box-shadow:none!important;color:inherit!important;padding:10px 4px!important;margin:0!important;min-height:46px!important;
+}
+.mobile-beta.study-open #studyBodyScroll .discovery-study .discovery-topic-summary,
+.mobile-beta.study-open #studyBodyScroll .discovery-study .discovery-verse-topic{
+ background:transparent!important;border-radius:0!important;box-shadow:none!important;
+}
+.mobile-beta.study-open #studyBodyScroll .discovery-study .discovery-verse-body:not([hidden]){padding:0 7px 9px}
+.mobile-beta .discovery-study-source,.mobile-beta .shared-qa-study-source{position:static!important;box-shadow:none!important}
+.mobile-beta.beta-light.study-open #studyBodyScroll #originalLanguageEntry,
+.mobile-beta.beta-light.study-open #studyBodyScroll .discovery-study>.discovery-launch,
+.mobile-beta.beta-light.study-open #studyBodyScroll #modernCommentaryMenu .study-launch,
+.mobile-beta.beta-light.study-open #studyBodyScroll #asvSourceEntry:not([hidden]){border-bottom-color:#b6cdd4!important;background:transparent!important}
+.mobile-beta #studyOverlayBody .voice,.mobile-beta #studyOverlayBody .voice.jacob,
+.mobile-beta.beta-light #studyOverlayBody .voice,.mobile-beta.beta-light #studyOverlayBody .voice.jacob{
+ background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;margin:0 0 12px!important;padding:0!important;
+}
+.mobile-beta #studyOverlayBody .voice .voice-title,.mobile-beta.beta-light #studyOverlayBody .voice .voice-title{
+ background:transparent!important;border:0!important;border-bottom:1px solid #526b75!important;border-radius:0!important;padding:7px 0 10px!important;margin:0!important;
+}
+.mobile-beta #studyOverlayBody .voice .voice-title strong{
+ font:750 19px/1.3 system-ui!important;letter-spacing:-.015em;border-left:3px solid #80c7d6;padding:5px 8px;
+}
+.mobile-beta #studyOverlayBody .voice .voice-body{padding:12px 0!important;background:transparent!important;border:0!important;border-radius:0!important}
+.mobile-beta #studyOverlayBody .voice-body .jacob-scripture-group{background:transparent!important;border:0!important;border-top:1px solid #526b75!important;border-radius:0!important;box-shadow:none!important;padding:12px 0 0!important}
+.mobile-beta #studyOverlayBody .jacob-scripture-group h4{font:700 13px/1.4 system-ui;text-transform:uppercase;letter-spacing:.07em;color:#a9c5cf}
+.mobile-beta #studyOverlayBody .jacob-scripture-list li{border-bottom:1px solid #4b6670;padding:8px 0}
+.mobile-beta #studyOverlayBody .jacob-passage-link{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;min-height:44px;padding:9px 4px!important;color:#bde2eb!important;text-decoration:underline;text-underline-offset:3px}
+.mobile-beta #studyOverlayBody .voice-body details{background:transparent!important;border:0!important;border-top:1px solid #4b6670!important;border-radius:0!important;box-shadow:none!important;padding:8px 0!important}
+.mobile-beta #studyOverlayBody .voice-body details>summary{min-height:44px;padding:8px 0;cursor:pointer}
+.mobile-beta.beta-light #studyOverlayBody .voice .voice-title,.mobile-beta.beta-light #studyOverlayBody .voice-body .jacob-scripture-group,.mobile-beta.beta-light #studyOverlayBody .voice-body details,.mobile-beta.beta-light #studyOverlayBody .jacob-scripture-list li{border-color:#b6cdd4!important}
+.mobile-beta.beta-light #studyOverlayBody .voice .voice-title strong{border-left-color:#347b90;color:#213f49!important}
+.mobile-beta.beta-light #studyOverlayBody .jacob-scripture-group h4{color:#587c87}
+.mobile-beta.beta-light #studyOverlayBody .jacob-passage-link{color:#205a69!important}
