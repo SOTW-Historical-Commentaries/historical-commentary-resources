@@ -20,10 +20,8 @@ function measure(){
  if(!visible)return;
  const selector=desktop?document.getElementById("desktop-chapter"):document.getElementById("readerLocation");
  const typography=getComputedStyle(selector||document.getElementById("readerLocation"));
- const arrow=getComputedStyle(document.getElementById("readerNavToggle"));
- footer.style.setProperty("--chapter-footer-font",[typography.fontStyle,typography.fontWeight,typography.fontSize+"/"+typography.lineHeight,typography.fontFamily].join(" "));
- footer.style.setProperty("--chapter-footer-ink",typography.color);
- footer.style.setProperty("--chapter-footer-chevron",arrow.color);
+ footer.style.setProperty("--chapter-footer-font",[typography.fontStyle,typography.fontWeight,(parseFloat(typography.fontSize)*0.85)+"px/"+(parseFloat(typography.lineHeight)*0.85||"normal")+(Number.isFinite(parseFloat(typography.lineHeight))?"px":""),typography.fontFamily].join(" "));
+ footer.style.setProperty("--chapter-footer-chevron",getComputedStyle(footer).color);
  const rect=readerView.getBoundingClientRect();
  footer.style.setProperty("--chapter-footer-left",(desktop?Math.max(0,rect.left):0)+"px");
  footer.style.setProperty("--chapter-footer-width",(desktop?rect.width:document.documentElement.clientWidth)+"px");
