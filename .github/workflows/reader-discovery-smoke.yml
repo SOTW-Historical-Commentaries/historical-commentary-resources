@@ -5,6 +5,9 @@ on:
   pull_request:
   push:
     paths:
+      - "mobile-bible-beta/chapter-navigation.js"
+      - "mobile-bible-beta/chapter-navigation.css"
+      - "mobile-bible-beta/tests/chapter-navigation-browser.test.cjs"
       - "mobile-bible-beta/index.html"
       - "mobile-bible-beta/search-coordinator.js"
       - "mobile-bible-beta/universal-search.js"
@@ -63,6 +66,8 @@ jobs:
           node-version: '22'
       - name: JavaScript syntax gates
         run: |
+          node --check mobile-bible-beta/chapter-navigation.js
+          node --check mobile-bible-beta/tests/chapter-navigation-browser.test.cjs
           node --check mobile-bible-beta/discovery-integrations.js
           node --check mobile-bible-beta/tests/search-topic-intent-browser.test.cjs
           node --check mobile-bible-beta/tests/search-passage-browser.test.cjs
