@@ -77,6 +77,6 @@ async function workerChecks(dir,own,sibling){
 }
 Promise.all([
  ...(globalThis._pendingTestRuns||[]),
- workerChecks('mobile-bible-beta','sotw-mobile-bible-beta-shell-v0258','sotw-mobile-bible-sotw-shell-v0076'),
- workerChecks('mobile-bible-sotw','sotw-mobile-bible-sotw-shell-v0076','sotw-mobile-bible-beta-shell-v0258')
+ workerChecks('mobile-bible-beta','sotw-mobile-bible-beta-shell-v0259','sotw-mobile-bible-sotw-shell-v0077'),
+ workerChecks('mobile-bible-sotw','sotw-mobile-bible-sotw-shell-v0077','sotw-mobile-bible-beta-shell-v0259')
 ]).then(()=>console.log('PASS shared ASV link recovery and both SW cache ownership')).catch(e=>{console.error(e);process.exitCode=1});
