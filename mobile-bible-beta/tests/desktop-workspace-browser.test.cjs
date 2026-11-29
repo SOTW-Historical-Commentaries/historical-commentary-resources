@@ -15,12 +15,26 @@ const {chromium}=require("playwright-core");
   await page.evaluate(()=>{searchModal.veil.classList.remove('is-open');searchResults.replaceChildren();searchInput.value='';});
   await footer.waitFor({state:'hidden'});
  }
+ async function checkChapterNavigation(page){
+  const next=page.locator('.chapter-boundary-end .chapter-next');
+  await next.waitFor({state:'visible'});
+  assert.equal(await next.getAttribute('aria-label'),'Next chapter: Genesis 4');
+  await next.click();
+  await page.waitForFunction(()=>state.book==='GEN'&&state.chapter===4&&state.bible?.chapter===4);
+  assert.equal(await page.evaluate(()=>state.edition),'BSB');
+  assert(!await page.locator('body').evaluate(e=>e.classList.contains('study-open')));
+  const previous=page.locator('.chapter-boundary-start .chapter-previous');
+  await previous.click();
+  await page.waitForFunction(()=>state.book==='GEN'&&state.chapter===3&&state.bible?.chapter===3);
+  assert.equal(await page.evaluate(()=>state.verse),1);
+  assert(!await page.locator('body').evaluate(e=>e.classList.contains('study-open')));
+ }
  async function checkBottomCollapse(page){
   const launch=page.locator('#studyBodyScroll .discovery-launch').filter({hasText:"Bible Topics"});
   await launch.click();
   const topics=page.locator('#sotwVerseTopicsBody .discovery-verse-topic');
   await topics.first().waitFor({state:"visible"});
-  const footer=page.locator('.shared-context-nav');await footer.waitFor({state:"visible"});
+  const footer=page.locator('nav.shared-context-nav[aria-label="Topics navigation"]');await footer.waitFor({state:"visible"});
   assert.equal(await page.locator('#sotwVerseTopicsBody .shared-bottom-collapse').count(),0);
   assert.equal(await page.locator('#sotwVerseTopicsBody .discovery-more').count(),0);
   assert.equal(await footer.getByRole('button',{name:/Show fewer/}).count(),0);
@@ -43,7 +57,7 @@ const {chromium}=require("playwright-core");
     const errors=[];page.on("pageerror",e=>errors.push(String(e)));
     await page.goto("http://127.0.0.1:8765/"+brand+"/?book=GEN&chapter=3&verse=19&translation=BSB",{waitUntil:"domcontentloaded"});
     const v=page.locator('#verses .reader-verse[data-verse="19"]');
-    await v.waitFor({state:"visible"});
+    await v.waitFor({state:"visible"});await checkChapterNavigation(page);
     await checkSearchFooter(page);
     await page.locator("#desktop-book").waitFor({state:"visible"});
     assert.equal(await page.locator("#desktop-book").inputValue(),"GEN");
