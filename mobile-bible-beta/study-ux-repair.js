@@ -390,7 +390,15 @@
     betaWordDetail.replaceChildren();currentLexical=null;
     const box=document.createElement('div');box.className='language-detail';
     const heading=document.createElement('h3');heading.textContent=descriptor.word+' · '+id.replace('strongs:','');
-    box.append(heading);
+    const head=document.createElement('div');head.className='lexical-quick-heading';
+    const clear=document.createElement('button');clear.type='button';clear.className='lexical-quick-clear';clear.textContent='Close word ×';clear.setAttribute('aria-label','Close selected word definition');
+    clear.addEventListener('click',()=>{
+      currentSourceWord=null;currentLexical=null;
+      betaWordDetail.replaceChildren();
+      modernStudyCard.querySelectorAll('.is-open').forEach(node=>node.classList.remove('is-open'));
+      languageButton.focus({preventScroll:true});
+    });
+    head.append(heading,clear);box.append(head);
     if(descriptor.secondary){
       const sub=document.createElement('p');sub.className='morphology';sub.textContent=descriptor.secondary;
       box.append(sub);
@@ -405,7 +413,7 @@
     box.scrollIntoView({block:'nearest'});
     try{
       const data=await getJson(url);
-      if(request!==modernStudyRequest||generation!==languageGeneration||currentSourceWord!==row||
+      if(request!==modernStudyRequest||generation!==languageGeneration||currentSourceWord!==row||!box.isConnected||
          !document.body.classList.contains('study-open'))return;
       loading.remove();
       const found=data.entries?.[canonicalStrongsEntryKey(id)]||data.entries?.[id];
@@ -425,7 +433,7 @@
       if(typeof offerWebster1828==='function'){
         if(sotwWebsterData)offerWebster1828(descriptor.word,request);
         else getSotwWebster1828().then(()=>{
-          if(request===modernStudyRequest&&currentSourceWord===row&&
+          if(request===modernStudyRequest&&currentSourceWord===row&&box.isConnected&&
              document.body.classList.contains('study-open'))offerWebster1828(descriptor.word,request);
         }).catch(()=>{});
       }
