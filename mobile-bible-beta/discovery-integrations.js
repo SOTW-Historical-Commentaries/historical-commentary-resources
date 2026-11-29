@@ -590,7 +590,7 @@ async function appendTopicSearch(query,current){
    for(const t of topics){
     const key=norm(readerTopicTitle(t.title)),group=byTitle.get(key);
     if(!group||displayed.size>=8||displayed.has(key))continue;
-    if(!label)label=searchResults.appendChild(el('h4','discovery-search-label','Historical Bible Topics'));
+    if(!label)label=searchResults.appendChild(el('h4','discovery-search-label','Bible Topics'));
     displayed.add(key);
     const hit=button(searchResults,group.title,()=>showTopic(group),'search-hit discovery-hit');
     Promise.allSettled(group.members.map(async member=>{
@@ -651,8 +651,8 @@ searchModal.veil.addEventListener('click',()=>{
 // Verse-specific reverse index references. Never infer a separate link for
 // every verse in a chapter or claim that historical topic tags are doctrine.
 const verseDiscovery=el('section','discovery-study');
-const topicsButton=button(verseDiscovery,'Related Bible Topics',()=>showVerseTopics(),'discovery-launch');
-topicsButton.replaceChildren(el('span','discovery-launch-label','Related Bible Topics'),el('small','discovery-launch-meta','Explore topics ›'));
+const topicsButton=button(verseDiscovery,'Bible Topics',()=>showVerseTopics(),'discovery-launch');
+topicsButton.replaceChildren(el('span','discovery-launch-label','Bible Topics'),el('small','discovery-launch-meta','Explore topics ›'));
 const verseBody=el('div','discovery-verse-body');verseBody.hidden=true;verseDiscovery.append(verseBody);
 topicsButton.setAttribute('aria-expanded','false');
 topicsButton.setAttribute('aria-controls','sotwVerseTopicsBody');
@@ -704,7 +704,7 @@ function createContextNavigation({pane,body,categoryHeading,closeCategory,catego
   const parentName=parent&&parent!==active?parent.querySelector(':scope > summary')?.textContent.trim():null;
   const parents=[];for(let d=active?.parentElement.closest('details[open]');d&&body.contains(d);d=d.parentElement.closest('details[open]')){const title=d.querySelector(':scope > summary')?.textContent.trim();if(title)parents.unshift(title);}
   crumb.textContent=[category,...parents,...(active?[name]:[])].join(' › ');
-  const shortName=footer.dataset.contextSurface==='search'?({'Bible Questions':'Q&A','Historical Bible Topics':'Topics','Lannom Commentary':'Commentary'}[name]||name):name;
+  const shortName=footer.dataset.contextSurface==='search'?({'Bible Questions':'Q&A','Bible Topics':'Topics','Lannom Commentary':'Commentary'}[name]||name):name;
   close.textContent=active?(active.classList.contains('discovery-subtopic-references')?'Close subsection ×':shortName.length>32?'Close section ×':'Close '+shortName+' ×'):rootCloseLabel;
   close.setAttribute('aria-label',active?'Close '+name:rootCloseAria);
  }

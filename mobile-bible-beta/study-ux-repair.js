@@ -47,7 +47,7 @@
     // supplies BSB English-order rank + publisher gloss for each source word.
     // It must not depend on our separate three-verse verified-token pilot.
     if(edition==='BSB'){
-      const name=document.createElement('span');name.textContent='Word-by-Word';
+      const name=document.createElement('span');name.textContent='WORD by WORD';
       const meta=document.createElement('small');meta.textContent='BSB interlinear ›';
       languageButton.replaceChildren(name,meta);languageButton.hidden=false;
       if(resumeWordByWord){resumeWordByWord=false;renderSourceList();}
@@ -67,7 +67,7 @@
       }
       const greek=BOOKS.findIndex(b=>b.code===book)>=39;
       const name=document.createElement('span');
-      name.textContent='Word-by-Word';
+      name.textContent='WORD by WORD';
       const meta=document.createElement('small');
       meta.textContent='Explore this verse ›';
       languageButton.replaceChildren(name,meta);

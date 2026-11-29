@@ -16,7 +16,7 @@ const {chromium}=require("playwright-core");
   await footer.waitFor({state:'hidden'});
  }
  async function checkBottomCollapse(page){
-  const launch=page.locator('#studyBodyScroll .discovery-launch').filter({hasText:"Related Bible Topics"});
+  const launch=page.locator('#studyBodyScroll .discovery-launch').filter({hasText:"Bible Topics"});
   await launch.click();
   const topics=page.locator('#sotwVerseTopicsBody .discovery-verse-topic');
   await topics.first().waitFor({state:"visible"});
@@ -70,12 +70,12 @@ const {chromium}=require("playwright-core");
     await page.locator('#verses .reader-verse[data-verse="19"].is-studying').waitFor({state:"visible"});
     assert(!await page.locator("#modernStudyVerse").isVisible(),"Duplicate verse hidden on desktop");
     assert(!await page.locator("#studyHeading").isVisible(),"Duplicate heading hidden on desktop");
-    await page.locator('#studyBodyScroll .discovery-launch').filter({hasText:"Related Bible Topics"}).click();
+    await page.locator('#studyBodyScroll .discovery-launch').filter({hasText:"Bible Topics"}).click();
     await page.locator('#sotwVerseTopicsBody .discovery-verse-topic>.discovery-topic-summary').first().waitFor({state:"visible"});
     const topicStyle=await page.locator('#sotwVerseTopicsBody .discovery-verse-topic>.discovery-topic-summary').first().evaluate(el=>({border:getComputedStyle(el).borderLeftWidth,font:getComputedStyle(el).fontSize}));
     assert.equal(topicStyle.border,"3px","Mobile topic accent bar reused");
     assert.equal(topicStyle.font,"19px","Mobile topic typography reused");
-    await page.locator('#studyBodyScroll .discovery-launch').filter({hasText:"Related Bible Topics"}).click();
+    await page.locator('#studyBodyScroll .discovery-launch').filter({hasText:"Bible Topics"}).click();
     await checkBottomCollapse(page);
     const g=await page.evaluate(()=>{
      const rect=s=>{const e=document.querySelector(s);if(!e)return null;const r=e.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height,right:r.right,bottom:r.bottom}};

@@ -338,3 +338,10 @@
 .mobile-beta.beta-light #studyBodyScroll :is(.discovery-verse-topic,.shared-qa-row)>summary{color:#213f49!important;border-left-color:#347b90!important}
 .mobile-beta.beta-light #studyBodyScroll :is(.discovery-verse-topic,.shared-qa-row)>summary::after{color:#497782}
 .mobile-beta.beta-light #studyBodyScroll :is(.discovery-verse-topic,.shared-qa-row){border-bottom-color:#b6cdd4!important}
+
+/* Shared interface heading typography, without changing Scripture text. */
+.mobile-beta #studyBodyScroll .discovery-launch-label,.mobile-beta #studyBodyScroll .study-launch>strong,.mobile-beta #studyBodyScroll #originalLanguageEntry>span:first-child,.mobile-beta #studyBodyScroll .asv-tool-heading{font:700 13px/1.4 system-ui!important;letter-spacing:.07em;text-transform:uppercase;color:#a9c5cf}
+.mobile-beta #studyBodyScroll #originalLanguageEntry>span:first-child{text-transform:none}
+.mobile-beta.beta-light #studyBodyScroll :is(.discovery-launch-label,.study-launch>strong,#originalLanguageEntry>span:first-child,.asv-tool-heading){color:#587c87}
+.mobile-beta #readerSearchModal .sotw-search-expandable>summary,.mobile-beta #readerSearchModal .jacob-search-results>summary{font:700 13px/1.4 system-ui!important;letter-spacing:.07em;text-transform:uppercase;color:#a9c5cf}
+.mobile-beta.beta-light #readerSearchModal :is(.sotw-search-expandable,.jacob-search-results)>summary{color:#587c87}
