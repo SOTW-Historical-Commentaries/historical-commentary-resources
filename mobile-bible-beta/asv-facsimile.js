@@ -64,7 +64,8 @@ function ensureAsvPdfLib(){
  }).catch(e=>{asvPdfLibPromise=null;throw e});
  return asvPdfLibPromise;
 }
-async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback){
+async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop=null){
+ const stale=()=>desktop?desktop.stale():serial!==asvRenderSerial||!holder.isConnected;
  try{
   const lib=await ensureAsvPdfLib();
   const pdfUrl=asvScanUrl(ctx,p).split('#')[0];
@@ -73,13 +74,13 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback){
    asvPdfDocuments.set(pdfUrl,task.promise.catch(e=>{asvPdfDocuments.delete(pdfUrl);throw e}));
   }
   const pdf=await asvPdfDocuments.get(pdfUrl);
-  if(serial!==asvRenderSerial||!holder.isConnected)return;
+  if(stale())return;
   const number=p.volume_pdf_page;
   if(number<1||number>pdf.numPages)throw Error('Page outside scanned volume');
   const page=await pdf.getPage(number);
-  if(serial!==asvRenderSerial||!holder.isConnected)return;
+  if(stale())return;
   const natural=page.getViewport({scale:1});
-  const baseWidth=Math.max(230,Math.min(window.innerWidth-58,680));
+  const baseWidth=desktop?Math.max(100,Math.min(holder.clientWidth-12,(holder.clientHeight-12)*natural.width/natural.height)):Math.max(230,Math.min(window.innerWidth-58,680));
   const factor=Math.min(1.8,window.devicePixelRatio||1);
   const viewport=page.getViewport({scale:baseWidth/natural.width*scale*factor});
   const canvas=document.createElement('canvas');
@@ -90,12 +91,12 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback){
   const context=canvas.getContext('2d',{alpha:false});
   if(!context)throw Error('Canvas unavailable');
   await page.render({canvasContext:context,viewport}).promise;
-  if(serial!==asvRenderSerial||!holder.isConnected)return;
+  if(stale())return;
   holder.replaceChildren(canvas);
   status.textContent='Original scan ready';
   if(fallback)fallback.hidden=true;
  }catch(err){
-  if(serial!==asvRenderSerial||!holder.isConnected)return;
+  if(stale())return;
   holder.replaceChildren();
   status.textContent='Inline scan unavailable on this device.';
   if(fallback)fallback.hidden=false;
@@ -154,6 +155,7 @@ function renderAsvScanPage(ctx,i){
 }
 asvScanButton.addEventListener('click',()=>{
  if(state.edition!=='ASV1901'||!activeAsvScan)return;
+ if(document.body.classList.contains('desktop-workspace')){openDesktopAsv(activeAsvScan);return;}
  openStudyLayer('facsimile','Original ASV · 1901');
  renderAsvScanPage(activeAsvScan,activeAsvScan.pageIndex);
 });
@@ -161,3 +163,59 @@ const beforeAsvStudyOpen=betaOpen;
 betaOpen=function(){beforeAsvStudyOpen();offerAsvScan();};
 const beforeAsvStudyClose=betaCloseSheet;
 betaCloseSheet=function(){++asvRenderSerial;asvScanButton.hidden=true;activeAsvScan=null;beforeAsvStudyClose();};
+
+/* Desktop-only temporary split mode. Keep the live reader and study DOM intact. */
+let desktopAsv=null,desktopScanGeneration=0;
+const desktopAsvMedia=matchMedia('(min-width:1100px) and (pointer:fine)');
+function closeDesktopAsv(){
+ if(!desktopAsv)return;
+ const old=desktopAsv;desktopAsv=null;++desktopScanGeneration;
+ old.observer.disconnect();old.root.remove();
+ document.body.classList.remove('asv-desktop-open');
+ if(state.book===old.book&&state.chapter===old.chapter&&state.edition===old.edition&&modernStudyVerse===old.verse){
+  requestAnimationFrame(()=>{readerView.scrollTop=old.scroll;const body=document.getElementById('studyBodyScroll');if(body)body.scrollTop=old.studyScroll; if(asvScanButton.isConnected&&!asvScanButton.hidden)asvScanButton.focus({preventScroll:true});});
+ }
+}
+function openDesktopAsv(ctx){
+ if(!desktopAsvMedia.matches)return;
+ if(desktopAsv){desktopAsv.ctx=ctx;desktopAsv.index=ctx.pageIndex;desktopAsv.zoom=1;drawDesktopAsv();return;}
+ const root=document.createElement('section');root.id='desktopAsvPane';root.setAttribute('aria-label','Original ASV 1901 printed page');
+ const bar=document.createElement('div');bar.className='desktop-asv-bar';
+ const heading=document.createElement('strong');heading.textContent='Original ASV · 1901';
+ const close=document.createElement('button');close.type='button';close.textContent='Close ×';close.setAttribute('aria-label','Close original ASV workspace');close.onclick=closeDesktopAsv;bar.append(heading,close);
+ const meta=document.createElement('div');meta.className='asv-metadata';
+ const tools=document.createElement('div');tools.className='desktop-asv-tools';
+ function button(label,action){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=action;tools.append(b);return b}
+ const prev=button('‹ Previous page',()=>stepDesktopAsv(-1));
+ const fit=button('Fit page',()=>{desktopAsv.zoom=1;drawDesktopAsv()});
+ const minus=button('−',()=>{desktopAsv.zoom=Math.max(.75,desktopAsv.zoom-.25);drawDesktopAsv()});minus.setAttribute('aria-label','Zoom out');
+ const plus=button('+',()=>{desktopAsv.zoom=Math.min(3,desktopAsv.zoom+.25);drawDesktopAsv()});plus.setAttribute('aria-label','Zoom in');
+ const next=button('Next page ›',()=>stepDesktopAsv(1));
+ const area=document.createElement('div');area.className='asv-canvas-area';
+ const status=document.createElement('div');status.className='asv-metadata';status.setAttribute('role','status');
+ const direct=document.createElement('a');direct.textContent='Open original PDF';direct.target='_blank';direct.rel='noopener noreferrer';
+ root.append(bar,meta,tools,area,status,direct);
+ const observer=new ResizeObserver(()=>{if(desktopAsv?.root===root){sizeWorkspace();drawDesktopAsv()}});
+ desktopAsv={root,ctx,index:ctx.pageIndex,zoom:1,meta,prev,next,fit,minus,plus,area,status,direct,observer,book:state.book,chapter:state.chapter,edition:state.edition,verse:modernStudyVerse,scroll:readerView.scrollTop,studyScroll:document.getElementById('studyBodyScroll')?.scrollTop||0};
+ document.querySelector('.layout').prepend(root);document.body.classList.add('asv-desktop-open');
+ function sizeWorkspace(){if(desktopAsv?.root!==root)return;document.body.style.setProperty('--asv-workspace-height',Math.max(240,window.innerHeight-root.getBoundingClientRect().top-4)+'px');}
+ sizeWorkspace();observer.observe(area);drawDesktopAsv();close.focus({preventScroll:true});
+}
+function desktopAsvNeighbor(d){
+ const x=desktopAsv;if(!x)return -1;
+ for(let i=x.index+d;i>=0&&i<x.ctx.index.pages.length;i+=d){const p=x.ctx.index.pages[i];if(p.type==='scripture'&&p.volume&&Number.isInteger(p.volume_pdf_page))return i}
+ return -1;
+}
+function stepDesktopAsv(d){const i=desktopAsvNeighbor(d);if(i<0)return;desktopAsv.index=i;drawDesktopAsv()}
+function drawDesktopAsv(){
+ const x=desktopAsv;if(!x)return;
+ const p=x.ctx.index.pages[x.index];if(!p)return;
+ const serial=++desktopScanGeneration;
+ x.meta.textContent='Printed p. '+(p.printed_page??'unmarked')+' · '+asvHumanRange(p.first_verse,p.last_verse);
+ x.prev.disabled=desktopAsvNeighbor(-1)<0;x.next.disabled=desktopAsvNeighbor(1)<0;
+ x.minus.disabled=x.zoom<=.75;x.plus.disabled=x.zoom>=3;x.fit.textContent=x.zoom===1?'Fit page':'Fit page ('+Math.round(x.zoom*100)+'%)';
+ x.direct.href=asvScanUrl(x.ctx,p);x.status.textContent='Loading original scanned page…';
+ renderAsvCanvas(x.ctx,p,x.area,x.status,x.zoom,0,null,{stale:()=>desktopAsv!==x||serial!==desktopScanGeneration||!x.area.isConnected});
+}
+desktopAsvMedia.addEventListener('change',()=>{if(!desktopAsvMedia.matches)closeDesktopAsv()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&desktopAsv&&!document.body.classList.contains('study-open'))closeDesktopAsv()});

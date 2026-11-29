@@ -39,3 +39,28 @@
 .mobile-beta.beta-light #asvScanContent .asv-native-link{
  color:#315e6c;border-color:#b6cfd2;background:transparent
 }
+
+/* Desktop ASV workspace: one original scan and the existing reader on the right. */
+@media(min-width:1100px) and (pointer:fine){
+.mobile-beta.asv-desktop-open main{max-width:none!important;padding:12px 20px 0!important}
+.mobile-beta.asv-desktop-open .layout{grid-template-columns:minmax(0,3fr) minmax(0,2fr)!important;gap:16px!important;position:relative;align-items:start!important}
+.mobile-beta.asv-desktop-open #desktopAsvPane{grid-column:1;grid-row:1;min-width:0;display:flex;flex-direction:column;gap:8px;height:var(--asv-workspace-height,calc(100svh - 160px));overflow:hidden;padding:0 14px 8px 0;border-right:1px solid #526b75;box-sizing:border-box}
+.mobile-beta.asv-desktop-open .layout>.scripture{grid-column:2!important;grid-row:1!important;min-width:0!important}
+.mobile-beta.asv-desktop-open .layout>section[aria-label="Commentary comparison"]{display:none!important}
+.mobile-beta.asv-desktop-open.study-open .layout>section[aria-label="Commentary comparison"]{display:flex!important;grid-column:2!important;grid-row:1!important;position:relative!important;top:0!important;z-index:61!important;height:var(--asv-workspace-height,calc(100svh - 160px))!important;min-height:0!important;max-height:none!important;padding:0 12px 8px!important;border:0!important;background:#152129!important;overflow:hidden!important}
+.mobile-beta.beta-light.asv-desktop-open.study-open .layout>section[aria-label="Commentary comparison"]{background:#f8faf8!important}
+.mobile-beta.asv-desktop-open.study-open .layout>.scripture{visibility:hidden}
+.mobile-beta.asv-desktop-open.study-open #studyBodyScroll{flex:1 1 auto!important;max-height:none!important;min-height:0!important;overflow-y:auto!important}
+.mobile-beta.asv-desktop-open.study-open #studyBodyScroll #studyHeading,.mobile-beta.asv-desktop-open.study-open #studyBodyScroll #modernStudyVerse{display:block!important}
+.mobile-beta.asv-desktop-open.study-open #studyOverlay{inset:54px 0 0!important}
+.mobile-beta.asv-desktop-open.study-open #chapterFooter{display:none!important}
+.mobile-beta.asv-desktop-open #studyShade{display:none!important}
+.mobile-beta.asv-desktop-open .word-sequence-nav button{display:inline-flex!important}
+.mobile-beta.asv-desktop-open #desktopAsvPane .asv-canvas-area{flex:1 1 0;min-height:0;overflow:auto;overscroll-behavior:contain}
+.mobile-beta.asv-desktop-open #desktopAsvPane .asv-canvas-area canvas{margin:0 auto;box-sizing:border-box}
+.mobile-beta.asv-desktop-open .desktop-asv-bar,.mobile-beta.asv-desktop-open .desktop-asv-tools{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.mobile-beta.asv-desktop-open #desktopAsvPane button{border:0;background:transparent;color:inherit;font:600 14px system-ui;padding:8px 4px;cursor:pointer}
+.mobile-beta.asv-desktop-open #desktopAsvPane button:disabled{opacity:.35;cursor:default}
+.mobile-beta.asv-desktop-open #desktopAsvPane a{font:12px system-ui;color:inherit;text-decoration:underline}
+.mobile-beta.asv-desktop-open #verses{height:calc(var(--asv-workspace-height,calc(100svh - 160px)) - 58px)!important;max-height:calc(var(--asv-workspace-height,calc(100svh - 160px)) - 58px)!important;overflow-y:auto!important}
+}
