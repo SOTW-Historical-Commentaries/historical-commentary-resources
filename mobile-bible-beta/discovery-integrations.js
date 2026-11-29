@@ -774,7 +774,8 @@ async function showVerseTopics(){
    const group=el('details','discovery-topic-group discovery-verse-topic');
    group.dataset.topicIndex=String(index);host.append(group);resetTopicDisclosure(group);
    const summary=el('summary','discovery-topic-summary');
-   summary.append(el('span','',readerTopicTitle(topic.title)));group.append(summary);
+   // groupVerseTopics already applies the shared display formatter, exactly as Search.
+   summary.append(el('span','',topic.title));group.append(summary);
    const content=el('div','discovery-topic-content');group.append(content);
    let loaded=false,pending=null;
    group.loadTopicContent=()=>{

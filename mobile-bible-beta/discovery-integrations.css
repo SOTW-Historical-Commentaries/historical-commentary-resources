@@ -321,3 +321,20 @@
 /* Resource category labels are not individual resource rows. */
 .mobile-beta #readerSearchModal .sotw-search-expandable>summary,.mobile-beta #readerSearchModal .jacob-search-results>summary{border-left-color:transparent!important}
 .mobile-beta.beta-light #readerSearchModal .sotw-search-expandable>summary,.mobile-beta.beta-light #readerSearchModal .jacob-search-results>summary{border-left-color:transparent!important}
+
+/* Search is the visual reference for resource headings in Verse Tools.
+   Category labels remain unaccented; only individual resource rows carry an accent. */
+.mobile-beta #studyBodyScroll .discovery-launch-label,
+.mobile-beta #studyBodyScroll .study-launch>strong{font:700 11px/1.4 system-ui!important;text-transform:uppercase;letter-spacing:.07em;color:#a9c5cf}
+.mobile-beta.beta-light #studyBodyScroll .discovery-launch-label,
+.mobile-beta.beta-light #studyBodyScroll .study-launch>strong{color:#587c87}
+.mobile-beta #studyBodyScroll .discovery-verse-topic,
+.mobile-beta #studyBodyScroll .shared-qa-row{border-bottom:1px solid #4b6670!important;padding:0 0 5px!important}
+.mobile-beta #studyBodyScroll .discovery-verse-topic>.discovery-topic-summary,
+.mobile-beta #studyBodyScroll .shared-qa-row>summary{display:flex!important;align-items:center;justify-content:space-between;gap:10px;box-sizing:border-box;list-style:none;min-height:44px;border:0!important;border-left:3px solid #80c7d6!important;border-radius:0!important;background:transparent!important;padding:7px 3px 7px 8px!important;margin:2px 0 3px!important;color:#f1f9fb!important;font:750 19px/1.3 system-ui!important;letter-spacing:-.015em}
+.mobile-beta #studyBodyScroll :is(.discovery-verse-topic,.shared-qa-row)>summary::-webkit-details-marker{display:none}
+.mobile-beta #studyBodyScroll :is(.discovery-verse-topic,.shared-qa-row)>summary::after{content:'⌄'!important;flex:none;color:#a5cbd6;font:700 21px/1 system-ui}
+.mobile-beta #studyBodyScroll :is(.discovery-verse-topic,.shared-qa-row)[open]>summary::after{content:'⌃'!important}
+.mobile-beta.beta-light #studyBodyScroll :is(.discovery-verse-topic,.shared-qa-row)>summary{color:#213f49!important;border-left-color:#347b90!important}
+.mobile-beta.beta-light #studyBodyScroll :is(.discovery-verse-topic,.shared-qa-row)>summary::after{color:#497782}
+.mobile-beta.beta-light #studyBodyScroll :is(.discovery-verse-topic,.shared-qa-row){border-bottom-color:#b6cdd4!important}
