@@ -26,6 +26,8 @@ const {chromium}=require('playwright-core');
   assert.equal(await group.locator('.jacob-search-book[open]').count(),0);
   for(const heading of await group.locator('.jacob-search-book > summary').all())await heading.click();
   await page.waitForFunction(()=>document.querySelectorAll('.jacob-search-hit').length===20);
+  // Disclosure clicks intentionally move focus; resume typing before simulating the keyboard.
+  await input.focus();
   // Simulate the reduced visual area while an iOS software keyboard is open.
   await page.setViewportSize({width:390,height:430});
   await page.waitForTimeout(120);

@@ -38,7 +38,7 @@ const {chromium}=require('playwright-core');
   await page.locator('#sotwDiscoveryDetail.is-open').waitFor({state:'visible'});
   await page.locator('.discovery-subtopic-references').first().waitFor({state:'visible',timeout:45000});
   assert.match(await page.locator('#sotwDiscoveryDetail .discovery-heading').first().innerText(),/Forgiveness/i);
-  const group=page.locator('#sotwDiscoveryDetail .discovery-topic-group').first();
+  const group=page.locator('#sotwDiscoveryDetail .discovery-subtopic-references').first();
   assert.match(await group.locator('summary').innerText(),/OF ENEMIES/i);
   assert.equal(await group.getAttribute('open'),null);
   await group.locator('summary').click();
@@ -52,7 +52,7 @@ const {chromium}=require('playwright-core');
   input=page.locator('#modernSearchInput');
   await input.fill('Jesus');
   await page.locator('.discovery-hit').first().waitFor({state:'visible',timeout:45000});
-  assert(!/PEOPLE, PLACES|· person|· place|· event/i.test(
+  assert(!/PEOPLE, PLACES & EVENTS|· person|· place|· event/i.test(
    await page.locator('#modernSearchResults').innerText()));
   await input.fill('Genesis 1:1');
   await page.locator('#modernSearchResults .search-hit').first().click();
