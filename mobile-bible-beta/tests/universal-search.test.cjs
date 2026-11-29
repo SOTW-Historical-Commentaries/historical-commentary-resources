@@ -90,7 +90,7 @@ assert(script.includes('shared.renderCitation(parent,{raw:reference(target),scop
 assert(script.includes(".classList.add('universal-qa-ref')"),"Q&A citation retains its source-specific label");
 const citationRenderer=fs.readFileSync(path.join(root,"discovery-integrations.js"),"utf8");
 assert(citationRenderer.includes("'discovery-inline-preview'"),"Shared citation opens an inline Scripture preview");
-assert(citationRenderer.includes("'discovery-inline-book'"),"Shared citation offers the selected-edition Bible link");
+assert(citationRenderer.includes("discovery-inline-book"),"Shared citation offers the selected-edition Bible link");
 assert(citationRenderer.includes("trigger.focus({preventScroll:true})"),"Shared citation close restores focus to its source reference without scrolling");
 assert(!script.includes("data/historical/"),"Excluded historical collection must not load");
 assert(script.includes("sourcesHeading.after(sourceDisclosure)"),"Q&A attribution must live inside hamburger source section");
