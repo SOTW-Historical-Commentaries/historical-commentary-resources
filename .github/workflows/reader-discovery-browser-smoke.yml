@@ -82,10 +82,10 @@ jobs:
             if curl -fsS http://127.0.0.1:8765/mobile-bible-beta/ >/dev/null; then break; fi
             sleep 1
           done
-      - name: Verify desktop Scripture and study layout in both brands, with mobile isolation
-        run: node mobile-bible-beta/tests/desktop-workspace-browser.test.cjs
       - name: Verify previous and next Scripture chapters in both brands and layouts
         run: node mobile-bible-beta/tests/chapter-navigation-browser.test.cjs
+      - name: Verify desktop Scripture and study layout in both brands, with mobile isolation
+        run: node mobile-bible-beta/tests/desktop-workspace-browser.test.cjs
       - name: Verify Universal Search questions, source menu and passage return in both readers
         run: node mobile-bible-beta/tests/universal-search-browser.test.cjs
       - name: Verify exact shared-source Scripture passage grouping and in-Bible return
