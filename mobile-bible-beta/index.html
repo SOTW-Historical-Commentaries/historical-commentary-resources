@@ -936,10 +936,10 @@ async function readerShare(verse=state.verse,scope=''){
   catch{window.prompt('Copy this Study Bible link:',url)}
  }
 }
-const moreModal=modalLayer('readerMoreModal','About & Sources');
+const moreModal=modalLayer('readerMoreModal','Reader Menu');
 moreModal.panel.setAttribute('aria-label','About Servants of the Way sources and appearance settings');
 const moreIntro=document.createElement('p');moreIntro.className='modern-panel-desc';
-moreIntro.textContent='Appearance and source information for this reader. These are credits and explanations, not extra commentary on the selected verse.';
+moreIntro.textContent='Explore the resources available in this reader and learn how to use them.';
 moreModal.panel.append(moreIntro);
 const aboutReaderIdentity=document.createElement('div');aboutReaderIdentity.className='reader-citation-identity';
 const aboutReaderMark=document.createElement('img');aboutReaderMark.src='./icons/cgbc-sotw/icon-192.png';aboutReaderMark.alt='Servants of the Way reader identity';aboutReaderMark.loading='eager';
@@ -965,7 +965,7 @@ sourcesSection.className='more-sources-section';
 sourcesSection.setAttribute('aria-labelledby','readerSourcesHeading');
 const sourcesHeading=document.createElement('h3');
 sourcesHeading.id='readerSourcesHeading';
-sourcesHeading.textContent='Sources & Attribution';
+sourcesHeading.textContent='Explore Our Resources';
 sourcesSection.append(sourcesHeading);moreModal.panel.append(sourcesSection);
 function syncMoreAppearance(){appearanceState.textContent=document.body.classList.contains('beta-light')?'Light mode · Switch to dark':'Dark mode · Switch to light';}
 function addMoreResource(title,description,links){
@@ -983,25 +983,39 @@ function addMoreResource(title,description,links){
  }
  sourcesSection.append(disclosure);
 }
-addMoreResource('Bible translations',
- 'Read KJV 1769, ASV 1901, Berean Standard Bible, and Webster 1833 as distinct published editions. The translation selector chooses which Bible text you are reading.',
- [{title:'KJV source',url:'https://github.com/SOTW-KJV-1769/kjv-1769-resources'},
-  {title:'ASV source',url:'https://github.com/SOTW-ASV-1901/asv-1901-resources'},
-  {title:'BSB source',url:'https://github.com/SOTW-BSB/-bsb-resources'},
-  {title:'Webster 1833 source',url:'https://github.com/SOTW-WEBSTER-1833/webster-1833-resources'}]);
-addMoreResource('Historical commentary',
- 'Explore Matthew Henry, John Calvin, Adam Clarke, Jamieson-Fausset-Brown, Keil-Delitzsch, and John Gill where they are indexed for a passage. These are historical perspectives, not additional Bible text. Availability and coverage differ by author and verse.',
- [{title:'Author and source catalog',url:'../api/v3/authors.json'}]);
-addMoreResource('Original languages and dictionaries',
- 'Verified Hebrew and Greek source forms, Strong’s references, and lexicon entries appear only where attested. Webster’s 1828 English dictionary is a separate reference from the Webster 1833 Bible translation.',
- [{title:'Original-language resource catalog',url:'https://github.com/SOTW-Original-Languages/original-language-resources'},
-  {title:'Webster 1828 source license',url:'https://github.com/SOTW-Original-Languages/original-language-resources/blob/main/LICENSE_WEBSTER_SOURCE.txt'}]);
-addMoreResource('Jacob Lannom',
- 'Jacob Lannom is a living SOTW partner. His pastoral commentary is presented separately from Scripture and the historical writers, with passage-based coverage and source attribution.',
- [{title:'Jacob commentary coverage',url:'../api/jacob-lannom/v1/coverage.json'}]);
-addMoreResource('About Servants of the Way',
- 'This reader puts Scripture first, with optional passage-based commentary, dictionaries, and language study. Resources are attributed to their own sources, and some are unavailable for particular passages.',
- [{title:'Available commentary coverage',url:'../api/v3/navigation-coverage/v1/manifest.json'}]);
+
+addMoreResource('Bible Translations','KJV 1769: standardized King James text. ASV 1901: American Standard Version with original printed-page archive. Webster 1833: historical revision of the King James Bible. BSB: modern English public-domain Bible. Choose an edition using the translation selector.');
+addMoreResource('Historical Commentaries & Bibliographies','Explore historical exposition alongside Scripture. Coverage varies by author and passage.');
+const historicalDetails=sourcesSection.lastElementChild;
+for(const [name,description] of [["Matthew Henry","1662–1714. Associated with the Wales–England border region; pastoral ministry principally in England. Commentary on the Whole Bible, 1706–1721."],["John Calvin","1509–1564. Born in Noyon, France; principal Reformation ministry in Geneva. Commentaries on Genesis, 1554 (Genesis)."],["Adam Clarke","1762–1832. Born in County Londonderry, Ireland; Methodist ministry and scholarship chiefly in England. The Holy Bible with a Commentary and Critical Notes, 1810–1826."],["Jamieson–Fausset–Brown","Robert Jamieson (1802–1880); Andrew R. Fausset (1821–1910); David Brown (1803–1897). Robert Jamieson and David Brown worked in Scotland; Andrew R. Fausset worked in England. Commentary Critical and Explanatory on the Whole Bible, 1871."],["Keil & Delitzsch","Carl Friedrich Keil (1807–1888); Franz Delitzsch (1813–1890). German scholars who worked across the nineteenth-century German states and empire. Biblical Commentary on the Old Testament, 1861–1891."],["John Gill","1697–1771. Born in Kettering, England; ministered in London. Exposition of the Old and New Testaments, 1746–1766."]]){
+ const h=document.createElement('h4');h.textContent=name;
+ const p=document.createElement('p');p.textContent=description;
+ historicalDetails.append(h,p);
+}
+addMoreResource('Pastoral Commentary','Jacob Lannom’s passage-based pastoral commentary is presented separately from Scripture and historical authors.');
+addMoreResource('Original Language Resources','Explore attested Hebrew and Greek forms, Strong’s references, lexicons and available word alignment. Coverage varies by passage and translation.');
+addMoreResource('Historical Bible Archive','The ASV 1901 original printed-page archive provides a facsimile reference alongside the digital edition.');
+addMoreResource('Bible Study Tools','Explore the following resources alongside Scripture.');
+const toolsDetails=sourcesSection.lastElementChild;
+for(const [name,description] of [
+ ['Webster’s Dictionary (1828)','Historical English definitions, separate from the Webster 1833 Bible.'],
+ ['Bible Topics','Explore Scripture by subject.'],
+ ['Word-by-Word Study','Explore available original-language evidence and word meanings.'],
+ ['Bible Questions & Answers','In development; not linked here yet.'],
+ ['Bible Quizzes','In development; not linked here yet.']
+]){
+ const h=document.createElement('h4');h.textContent=name;
+ const p=document.createElement('p');p.textContent=description;toolsDetails.append(h,p);
+}
+const infoHeading=document.createElement('h3');infoHeading.textContent='Reader Information';sourcesSection.append(infoHeading);
+addMoreResource('Using the Bible Reader','Choose a book and chapter using the location selector, choose a translation, or use search. Select a verse to open its available study resources. Use Appearance to switch reading modes.');
+addMoreResource('About Servants of the Way','Scripture first, with optional commentary, dictionaries and language study. Resources are attributed to their own sources.');
+addMoreResource('Licenses & Source Information','Source repositories, publisher credits and available coverage. Rights and attribution vary by resource.',[{"title":"KJV source","url":"https://github.com/SOTW-KJV-1769/kjv-1769-resources"},{"title":"ASV source","url":"https://github.com/SOTW-ASV-1901/asv-1901-resources"},{"title":"BSB source","url":"https://github.com/SOTW-BSB/-bsb-resources"},{"title":"Webster 1833 source","url":"https://github.com/SOTW-WEBSTER-1833/webster-1833-resources"},{"title":"Author and source catalog","url":"../api/v3/authors.json"},{"title":"Original-language resource catalog","url":"https://github.com/SOTW-Original-Languages/original-language-resources"},{"title":"Webster 1828 source license","url":"https://github.com/SOTW-Original-Languages/original-language-resources/blob/main/LICENSE_WEBSTER_SOURCE.txt"},{"title":"Jacob commentary coverage","url":"../api/jacob-lannom/v1/coverage.json"},{"title":"Available commentary coverage","url":"../api/v3/navigation-coverage/v1/manifest.json"}]);
+const licenseSummary=sourcesSection.lastElementChild.querySelector('summary');licenseSummary.textContent='▸ Licenses & Source Information';
+moreModal.panel.append(shareVerseAction);
+shareVerseAction.textContent='Share Scripture';
+shareVerseAction.style.fontSize='0.85rem';
+const ministryFooter=document.createElement('p');ministryFooter.className='modern-panel-desc';ministryFooter.style.textAlign='center';ministryFooter.append(document.createTextNode('Resources and study tools provided freely, without advertisements, by:'),document.createElement('br'),document.createTextNode('Servants of the Way'));moreModal.panel.append(ministryFooter);
 const openModal=modal=>{for(const el of [navModal.veil,editionModal.veil,searchModal.veil,moreModal.veil])el.classList.remove('is-open');modal.veil.classList.add('is-open');};
 $('readerLocation').addEventListener('click',()=>openModal(navModal));
 $('readerEdition').addEventListener('click',()=>{
