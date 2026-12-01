@@ -17,6 +17,7 @@ body.beta-light #sotwTitlePage .title-leaf{background:#fff}
 body.beta-light #sotwTitlePage .title-logo-light{display:block}
 body.beta-light #sotwTitlePage .title-logo-dark{display:none}
 #sotwTitlePage h1{font:500 clamp(40px,8vw,60px)/1.15 Georgia,serif;margin:0 0 8px;color:inherit}
+#sotwTitlePage h1:focus{outline:none}
 #sotwTitlePage h2{font:600 19px/1.4 Georgia,serif;margin:20px 0 8px;color:inherit}
 #sotwTitlePage p{font:16px/1.65 Georgia,serif;margin:4px 0;color:inherit}
 #sotwTitlePage hr{width:70px;border:0;border-top:1px solid currentColor;opacity:.35;margin:22px auto}
@@ -30,7 +31,7 @@ const page=document.createElement('dialog');page.id='sotwTitlePage';page.setAttr
 page.innerHTML=`<article class="title-leaf">
 <img class="title-logo-dark" src="../mobile-bible-sotw/branding/v1/SOTW_Bible_and_Name_Transparent.png" alt="Servants of the Way">
 <img class="title-logo-light" src="../mobile-bible-sotw/branding/v1/Bible_and_Wordmark_Dark_Grey_4x_Transparent.png" alt="Servants of the Way">
-<h1 id="sotwTitleHeading">Holy Bible</h1><p><em>Scripture &amp; Study Resources</em></p><hr>
+<h1 id="sotwTitleHeading" tabindex="-1" autofocus>Holy Bible</h1><p><em>Scripture &amp; Study Resources</em></p><hr>
 <h2>Public Domain Bible Translations</h2>
 <p>King James Version · 1769<br>American Standard Version · 1901<br>Webster’s Bible · 1833<br>Berean Standard Bible · 2016<br><em>Released into the public domain in 2023</em></p><hr>
 <h2>Original Historical Bible Archive</h2><p>American Standard Version · 1901<br>Original Printed Bible Facsimile<br><em>Certified by Princeton Theological Seminary Library</em></p><hr>
@@ -40,10 +41,10 @@ page.innerHTML=`<article class="title-leaf">
 <hr><h2>Original Language Resources</h2><p>Hebrew · Greek · Aramaic<br>Strong’s References<br>Lexicons &amp; Morphology</p>
 <h2>Additional Study Resources</h2><p>Webster’s Dictionary · 1828<br>Bible Topics · Scripture Questions</p><hr>
 <p><em>Resources and study tools provided freely, without advertisements, by:<br>Servants of the Way</em></p>
-<button type="button" autofocus>Return to Scripture</button></article>`;
+<button type="button">Return to Scripture</button></article>`;
 document.body.append(page);
 brand.setAttribute('role','button');brand.tabIndex=0;brand.setAttribute('aria-label','Open Holy Bible title page');brand.setAttribute('aria-haspopup','dialog');
-const open=()=>{if(!page.open){page.showModal();page.scrollTop=0;}};
+const open=()=>{if(!page.open){page.showModal();page.querySelector("#sotwTitleHeading").focus({preventScroll:true});page.scrollTop=0;requestAnimationFrame(()=>{if(page.open)page.scrollTop=0;});}};
 let keyboard=false;
 brand.addEventListener('pointerdown',()=>{keyboard=false;brand.removeAttribute('data-title-keyboard');});
 brand.addEventListener('focus',()=>{if(brand.matches(':focus-visible'))brand.setAttribute('data-title-keyboard','');});
