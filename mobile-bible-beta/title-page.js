@@ -5,7 +5,7 @@ if(!brand||document.getElementById('sotwTitlePage'))return;
 const style=document.createElement('style');
 style.textContent=`
 #modernReaderHeader .reader-brandmark[role=button]{cursor:pointer}
-#modernReaderHeader .reader-brandmark:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+#modernReaderHeader .reader-brandmark[data-title-keyboard]:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 #sotwTitlePage{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0;box-sizing:border-box;background:#152129;color:#e5eff1;overflow:auto;overscroll-behavior:contain}
 #sotwTitlePage::backdrop{background:#152129}
 body.beta-light #sotwTitlePage{background:#EDF1EE;color:#234653}
@@ -32,19 +32,26 @@ page.innerHTML=`<article class="title-leaf">
 <img class="title-logo-light" src="../mobile-bible-sotw/branding/v1/Bible_and_Wordmark_Dark_Grey_4x_Transparent.png" alt="Servants of the Way">
 <h1 id="sotwTitleHeading">Holy Bible</h1><p><em>Scripture &amp; Study Resources</em></p><hr>
 <h2>Public Domain Bible Translations</h2>
-<p>King James Version · 1769<br>American Standard Version · 1901<br>Webster’s Bible · 1833<br>Berean Standard Bible</p><hr>
-<h2>Historical Commentaries</h2>
+<p>King James Version · 1769<br>American Standard Version · 1901<br>Webster’s Bible · 1833<br>Berean Standard Bible · 2016<br><em>Released into the public domain in 2023</em></p><hr>
+<h2>Original Historical Bible Archive</h2><p>American Standard Version · 1901<br>Original Printed Bible Facsimile<br><em>Certified by Princeton Theological Seminary Library</em></p><hr>
+<h2>Public Domain Historical Commentaries</h2>
 <p>John Calvin · 1554 (Genesis)<br>Matthew Henry · 1706–1721<br>John Gill · 1746–1766<br>Adam Clarke · 1810–1826<br>Keil &amp; Delitzsch · 1861–1891<br>Jamieson, Fausset &amp; Brown · 1871</p><hr>
 <h2>Pastoral Commentary</h2><p>Jacob Lannom</p>
-<h2>Additional Study Resources</h2><p>Hebrew &amp; Greek · Strong’s references<br>Webster’s Dictionary · 1828<br>Bible Topics · Scripture Questions</p><hr>
+<hr><h2>Original Language Resources</h2><p>Hebrew · Greek · Aramaic<br>Strong’s References<br>Lexicons &amp; Morphology</p>
+<h2>Additional Study Resources</h2><p>Webster’s Dictionary · 1828<br>Bible Topics · Scripture Questions</p><hr>
 <p><em>Resources and study tools provided freely, without advertisements, by Servants of the Way.</em></p>
 <button type="button" autofocus>Return to Scripture</button></article>`;
 document.body.append(page);
 brand.setAttribute('role','button');brand.tabIndex=0;brand.setAttribute('aria-label','Open Holy Bible title page');brand.setAttribute('aria-haspopup','dialog');
 const open=()=>{if(!page.open){page.showModal();page.scrollTop=0;}};
-brand.addEventListener('click',open);
-brand.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+let keyboard=false;
+brand.addEventListener('pointerdown',()=>{keyboard=false;brand.removeAttribute('data-title-keyboard');});
+brand.addEventListener('focus',()=>{if(brand.matches(':focus-visible'))brand.setAttribute('data-title-keyboard','');});
+brand.addEventListener('click',e=>{keyboard=e.detail===0;open();});
+page.addEventListener('pointerdown',()=>{keyboard=false;});
+page.addEventListener('keydown',()=>{keyboard=true;});
+brand.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();keyboard=true;open();}});
 page.querySelector('button').addEventListener('click',()=>page.close());
 page.querySelectorAll('img').forEach(img=>{img.addEventListener('click',()=>page.close());});
-page.addEventListener('close',()=>brand.focus({preventScroll:true}));
+page.addEventListener('close',()=>{if(keyboard){brand.setAttribute('data-title-keyboard','');brand.focus({preventScroll:true});}else{brand.removeAttribute('data-title-keyboard');brand.blur();}});
 })();
