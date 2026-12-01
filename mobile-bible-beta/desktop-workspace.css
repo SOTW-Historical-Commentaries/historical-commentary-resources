@@ -378,3 +378,8 @@ body.mobile-beta.beta-light :is(.modal-close,.edition-option,.search-hit,.univer
 body.mobile-beta.beta-light :is(#readerNavModal,#readerSearchModal,#readerMoreModal) :is(input,select){background:#FFFFFF!important;color:#234653!important;border-color:#A9BFBA!important}
 body.mobile-beta.beta-light :is(#readerNavModal,#readerSearchModal,#readerMoreModal) input::placeholder{color:#52666D!important}
 body.mobile-beta.beta-light :is(#modernReaderHeader,#studyOverlay,#readerSearchModal,#readerNavModal,#readerMoreModal) :is(button,select,input,a):focus-visible{outline-color:#28778B!important}
+
+/* 2026-11-30: light-mode field-test follow-up. Match the root canvas
+   behind the fixed chapter footer; restore readable About introduction. */
+:root:has(body.mobile-beta.beta-light){background:#EDF1EE!important;color-scheme:light}
+body.mobile-beta.beta-light #readerMoreModal .modern-panel-desc{color:#52666D!important}
