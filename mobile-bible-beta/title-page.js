@@ -39,7 +39,7 @@ page.innerHTML=`<article class="title-leaf">
 <h2>Pastoral Commentary</h2><p>Jacob Lannom</p>
 <hr><h2>Original Language Resources</h2><p>Hebrew · Greek · Aramaic<br>Strong’s References<br>Lexicons &amp; Morphology</p>
 <h2>Additional Study Resources</h2><p>Webster’s Dictionary · 1828<br>Bible Topics · Scripture Questions</p><hr>
-<p><em>Resources and study tools provided freely, without advertisements, by Servants of the Way.</em></p>
+<p><em>Resources and study tools provided freely, without advertisements, by:<br>Servants of the Way</em></p>
 <button type="button" autofocus>Return to Scripture</button></article>`;
 document.body.append(page);
 brand.setAttribute('role','button');brand.tabIndex=0;brand.setAttribute('aria-label','Open Holy Bible title page');brand.setAttribute('aria-haspopup','dialog');
