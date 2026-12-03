@@ -907,19 +907,22 @@ function readerShareUrl(verse=state.verse,jacobScope=''){
 async function readerShare(verse=state.verse,scope=''){
  const url=readerShareUrl(verse,scope);
  if(!url){setStatus('Wait for verified Scripture to load before sharing.',true);return;}
- const parsed=scope?parseScope(scope):null;
- const labelBook=parsed?(BOOKS.find(b=>b.code===parsed.book)?.name||parsed.book):bookInfo().name;
- const label=labelBook+' '+(parsed?(parsed.chapter||1):state.chapter)+':'+(parsed?(parsed.from||1):verse);
+ const accepted=scope&&state.jacob.find(e=>e.scopeKey===scope&&typeof e.commentary==='string'&&e.commentary.trim());
+ const edition=EDITIONS[state.edition]?.[0]||state.edition;
+ const reference=accepted?formatScope(accepted.scopeKey):bookInfo().name+' '+state.chapter+':'+verse;
+ const kind=accepted?.scopeType==='BOOK_OVERVIEW'?' · Book Overview':accepted?.scopeType==='CHAPTER_INTRODUCTION'?' · Chapter Introduction':'';
+ const label=accepted?reference+' | Jacob Lannom'+kind:reference+' | '+edition;
+ const title=label;
+ const text=accepted?label+' — '+"Servants of the Way"+' Scripture Commentary':label+' — '+"Servants of the Way"+' Bible Reader';
+ const message=text+'\n'+url;
  try{
-  if(typeof navigator.share==='function'){
-   await navigator.share({title:scope?'Jacob Lannom commentary · '+label:'Study Bible · '+label,url});return;
-  }
-  if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(url);setStatus('Share link copied: '+label);return;}
-  window.prompt('Copy this Study Bible link:',url);
+  if(typeof navigator.share==='function'){await navigator.share({title,text,url});return;}
+  if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(message);setStatus('Share details copied: '+label);return;}
+  window.prompt('Copy this Study Bible share message:',message);
  }catch(error){
   if(error?.name==='AbortError')return;
-  try{await navigator.clipboard.writeText(url);setStatus('Share link copied: '+label)}
-  catch{window.prompt('Copy this Study Bible link:',url)}
+  try{await navigator.clipboard.writeText(message);setStatus('Share details copied: '+label)}
+  catch{window.prompt('Copy this Study Bible share message:',message)}
  }
 }
 const moreModal=modalLayer('readerMoreModal','Reader Menu');
