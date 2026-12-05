@@ -570,6 +570,12 @@ body.mobile-beta #readerMoreModal .reader-info-target > summary:after{display:no
 body.mobile-beta #readerMoreModal .reader-info-target > details.more-resource{margin:0!important}
 body.mobile-beta #readerMoreModal .reader-info-target > .reader-library-overview{border-bottom:1px solid #53666d!important}
 body.mobile-beta #readerMoreModal .reader-info-target > details.more-resource > summary{min-height:44px}
+
+body.mobile-beta .historical-intro-actions>button{font-family:"M PLUS 1p",system-ui,sans-serif!important;white-space:normal!important;min-width:0}
+body.mobile-beta .historical-intro-actions>button:disabled{opacity:.38;cursor:default}
+body.mobile-beta #readerMoreModal .reader-current-preface{display:none!important}
+body.mobile-beta #readerMoreModal .reader-current-preface.reader-info-target{display:block!important}
+body.mobile-beta #readerMoreModal .reader-current-preface .historical-original-copy{white-space:pre-wrap;overflow-wrap:anywhere}
 </style>
 </head>
 <body class="mobile-beta">
@@ -1075,7 +1081,7 @@ function historicalLibraryLink(label,path){const a=document.createElement('butto
 function historicalOpeningRoutes(data,author,book,chapter){
  if(data?.book_id!==book||data?.snapshot_id!==BOOKS.find(b=>b.code===book)?.snapshot)return {book:[],chapter:[]};
  const rows=(data.author_sections?.[author]||[]).filter(r=>r.author_id===author&&r.status==='active'&&r.content_preserved_in_original_json===true&&r.eligible_books?.includes(book)&&r.source?.chapter_file&&r.source?.section_id);
- return {book:chapter===1?rows.filter(r=>r.scope==='book'&&(['book_introduction','book_preface'].includes(r.role)||(r.role==='book_or_collection_introduction'&&/book introduction/i.test(r.title)))&&!/collection introduction/i.test(r.title)):[],chapter:rows.filter(r=>r.scope==='chapter'&&r.role==='chapter_introduction'&&r.source.chapter_file.endsWith('/'+book+'/'+chapter+'.json')&&(!r.passage_start||r.passage_start===book+'.'+chapter+'.1'))};
+ return {book:rows.filter(r=>['book','book_group','work'].includes(r.scope)&&['book_introduction','book_preface','volume_preface','translator_preface','group_introduction','book_or_collection_introduction'].includes(r.role)),chapter:rows.filter(r=>r.scope==='chapter'&&r.role==='chapter_introduction'&&r.source.chapter_file.endsWith('/'+book+'/'+chapter+'.json')&&(!r.passage_start||r.passage_start===book+'.'+chapter+'.1'))};
 }
 async function historicalReadSection(route){
  const path=String(route.source?.chapter_file||'');
@@ -1154,7 +1160,7 @@ readerInfoBack.addEventListener('click',()=>{
  if(previous){readerInfoShow(previous.target);requestAnimationFrame(()=>{moreModal.panel.scrollTop=previous.scroll;previous.origin?.focus({preventScroll:true});});}
  else moreModal.veil.classList.remove('is-open');
 });
-new MutationObserver(()=>{if(!moreModal.veil.classList.contains('is-open')){const origin=readerInfoOrigin;readerInfoOrigin=null;readerInfoTrail.length=0;readerInfoShow(null);moreModal.panel.scrollTop=0;origin?.focus({preventScroll:true});}}).observe(moreModal.veil,{attributes:true,attributeFilter:['class']});
+new MutationObserver(()=>{if(!moreModal.veil.classList.contains('is-open')){const origin=readerInfoOrigin;readerInfoOrigin=null;readerInfoTrail.length=0;readerInfoShow(null);for(const [key,node] of readerLibraryTargets)if(key.startsWith('current-preface/')){node.remove();readerLibraryTargets.delete(key);}moreModal.panel.scrollTop=0;origin?.focus({preventScroll:true});}}).observe(moreModal.veil,{attributes:true,attributeFilter:['class']});
 document.addEventListener('click',event=>{
  const origin=event.target.closest('button,a');if(!origin)return;
  const paths={'About the Nave/Torrey historical source':'study-tools/bible-topics/','About the unfoldingWord source':'study-tools/questions-and-answers/'};
@@ -1232,6 +1238,7 @@ function historicalEnhanceMenu(){
   const overviewTitle=document.createElement('summary');overviewTitle.textContent=author?'Life, ministry & commentary history':'Overview & full information';overview.append(overviewTitle);
   for(const p of fallback)overview.append(p);
   const content=document.createElement('div');content.className='reader-library-content';overview.append(content);item.append(overview);
+  if(author){overviewTitle.textContent=title+' · Life, ministry & commentary history';readerLibraryTargets.set('author-profile/'+author+'/',overview);}
   const primaryPath=paths[0];item.querySelector(':scope > summary').addEventListener('click',event=>{event.preventDefault();if(readerInfoTarget!==item)openReaderInformation(primaryPath,event.currentTarget);});
   let loaded=false,busy=false;overview.addEventListener('toggle',async()=>{if(!overview.open||loaded||busy)return;busy=true;content.textContent='Loading library information…';try{
    const fragments=await Promise.all(paths.map(readerLibraryContent));content.replaceChildren(...fragments);for(const p of fallback)p.hidden=true;loaded=true;
@@ -1602,18 +1609,41 @@ studyOverlayBack.addEventListener('click',()=>{
 let historicalOpeningSequence=0;
 function historicalLoadOpening(book,chapter){return getJson('../api/v3/navigation-coverage/v1/books/'+book+'.json').then(data=>HIST.map(([id,name])=>({id,name,kind:'Historical Commentary',routes:historicalOpeningRoutes(data,id,book,chapter)})));}
 function historicalAddOpeningAuthors(seq,book,chapter,launch,count){
- historicalLoadOpening(book,chapter).then(list=>{if(seq!==historicalOpeningSequence||state.book!==book||state.chapter!==chapter||modernStudyVerse!==1)return;let changed=false;for(const a of list)if((a.routes.book.length||a.routes.chapter.length)&&!availableAuthors.some(x=>x.id===a.id)){availableAuthors.push({id:a.id,name:a.name,kind:a.kind});changed=true;}if(!changed)return;count.textContent=availableAuthors.length+' available  ›';if(!launch.isConnected)modernCommentaryMenu.append(launch);if(studyView==='choices')displayCommentaryChooser();}).catch(()=>{});
+ historicalLoadOpening(book,chapter).then(list=>{if(seq!==historicalOpeningSequence||state.book!==book||state.chapter!==chapter||modernStudyVerse!==1)return;let changed=false;for(const a of list)if(((chapter===1&&a.routes.book.length)||a.routes.chapter.length)&&!availableAuthors.some(x=>x.id===a.id)){availableAuthors.push({id:a.id,name:a.name,kind:a.kind});changed=true;}if(!changed)return;count.textContent=availableAuthors.length+' available  ›';if(!launch.isConnected)modernCommentaryMenu.append(launch);if(studyView==='choices')displayCommentaryChooser();}).catch(()=>{});
 }
+
 function historicalOpeningControls(body,author,book,chapter,gen){
- const bar=document.createElement('div');bar.className='historical-intro-actions';const about=historicalLibraryLink('About Author','commentators/'+author.id+'/');about.setAttribute('aria-label','About '+author.name);bar.append(about);const panel=document.createElement('section');panel.className='historical-intro-panel';panel.hidden=true;body.prepend(bar,panel);
- historicalLoadOpening(book,chapter).then(async list=>{
-  const route=list.find(x=>x.id===author.id)?.routes;if(!route)return;
-  const groups=await Promise.all(['book','chapter'].map(async key=>({key,items:(await Promise.allSettled(route[key].map(historicalReadSection))).filter(r=>r.status==='fulfilled').map(r=>r.value)})));
-  if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id||state.book!==book||state.chapter!==chapter||modernStudyVerse!==1||!bar.isConnected)return;
-  const buttons=[];let active=null;
-  function close(){panel.hidden=true;panel.replaceChildren();for(const b of buttons)b.setAttribute('aria-expanded','false');const prior=active;active=null;prior?.focus();}
-  for(const group of groups){if(!group.items.length)continue;const b=document.createElement('button');b.type='button';b.textContent=group.key==='book'?'Book Intro':'Chapter Intro';b.setAttribute('aria-expanded','false');b.setAttribute('aria-label',(group.key==='book'?'Book introduction':'Chapter introduction')+' by '+author.name);b.addEventListener('click',()=>{if(active===b){close();return;}active=b;for(const btn of buttons)btn.setAttribute('aria-expanded',String(btn===b));panel.replaceChildren();panel.hidden=false;const c=document.createElement('button');c.type='button';c.textContent='Close introduction';c.className='historical-intro-close';c.addEventListener('click',close);panel.append(c);for(const item of group.items)historicalSectionContent(panel,item);});buttons.push(b);bar.insertBefore(b,about);}
- }).catch(()=>{});
+ const bar=document.createElement('div');bar.className='historical-intro-actions';
+ const about=historicalLibraryLink('About Author','author-profile/'+author.id+'/');about.setAttribute('aria-label','About '+author.name);
+ const controls=new Map();
+ for(const [key,label] of [['book','Book Preface'],['chapter','Chapter Preface']]){
+  const b=document.createElement('button');b.type='button';b.textContent=label;b.disabled=true;b.setAttribute('aria-label',label+' by '+author.name+' (checking source availability)');controls.set(key,b);bar.append(b);
+ }
+ bar.append(about);body.prepend(bar);
+ historicalLoadOpening(book,chapter).then(list=>{
+  if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id||state.book!==book||state.chapter!==chapter||!bar.isConnected)return;
+  const route=list.find(x=>x.id===author.id)?.routes;
+  for(const [key,b] of controls){
+   const records=route?.[key]||[];
+   b.setAttribute('aria-label',b.textContent+' by '+author.name+(records.length?'':' (not available for this selection)'));
+   if(!records.length)continue;
+   b.disabled=false;
+   b.addEventListener('click',()=>{
+    const path='current-preface/'+author.id+'/'+book+'/'+chapter+'/'+key;
+    const prior=readerLibraryTargets.get(path);if(prior)prior.remove();
+    const target=document.createElement('details');target.className='more-resource reader-current-preface';
+    const title=document.createElement('summary');title.textContent=b.textContent+' · '+bookInfo().name+(key==='chapter'?' '+chapter:'');target.append(title);
+    const content=document.createElement('div');content.className='reader-library-content';target.append(content);
+    sourcesSection.append(target);readerLibraryTargets.set(path,target);
+    content.textContent='Loading original source…';
+    if(!openReaderInformation(path,b)){target.remove();readerLibraryTargets.delete(path);return;}
+    Promise.allSettled(records.map(historicalReadSection)).then(results=>{
+     if(!target.isConnected)return;content.replaceChildren();
+     for(const result of results){if(result.status==='fulfilled')historicalSectionContent(content,result.value);else{const p=document.createElement('p');p.textContent='An original section is temporarily unavailable. Close and reopen to retry.';content.append(p);}}
+    });
+   });
+  }
+ }).catch(()=>{for(const b of controls.values())b.setAttribute('aria-label',b.textContent+' (source availability could not be checked)');});
 }
 
 /* Overwrite the beta's former full-scroll author cards with an availability-gated door */
@@ -1726,7 +1756,7 @@ function openAuthorCommentary(author){
  const inds=state.index?.verse_routes?.[String(modernStudyVerse)]?.[author.id]||[];
  if(!inds.length&&modernStudyVerse!==1)return;
  const body=createVisibleAuthorCard(author.name,'Historical Commentary');
- if(modernStudyVerse===1)historicalOpeningControls(body,author,state.book,state.chapter,gen);
+ historicalOpeningControls(body,author,state.book,state.chapter,gen);
  if(!inds.length){const note=document.createElement('p');note.className='modern-panel-desc';note.textContent='No original verse commentary is indexed at this location. Available introductory material is above.';body.append(note);return;}
  const loading=document.createElement('p');loading.className='modern-panel-desc';loading.textContent='Loading commentary…';body.append(loading);
  const u=snapshotRoot()+'authors/'+author.id+'/'+state.book+'/'+state.chapter+'.json';
