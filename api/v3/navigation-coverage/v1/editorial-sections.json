@@ -6021,6 +6021,298 @@
           "end": 4109
         }
       ]
+    },
+    "9486689a97d50fabcf7a31502991c7aea79470ba3c4e6fb8a0ad90c29941a15a": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JHN:P:john-original-book-introduction",
+      "role": "book_or_collection_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/1.json",
+        "chapter_file_sha256": "bbe405b5a3b200a42fb4f9b6bec73380c02cc140666782c89f2c8077d548d9cf",
+        "section_id": "nav:matthew-henry:JHN:P:john-original-book-introduction",
+        "source_entry_id": "sword:mhc:JHN.1.1-5:4:226:22757",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "9486689a97d50fabcf7a31502991c7aea79470ba3c4e6fb8a0ad90c29941a15a",
+        "character_span": [
+          58,
+          5340
+        ]
+      },
+      "text_length": 3650,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JHN:P:john-original-book-introduction:reading:1",
+          "title": "John and the Gospel’s setting",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1332
+        },
+        {
+          "id": "nav:matthew-henry:JHN:P:john-original-book-introduction:reading:2",
+          "title": "John’s distinctive testimony",
+          "heading_kind": "editorial",
+          "start": 1332,
+          "end": 2856
+        },
+        {
+          "id": "nav:matthew-henry:JHN:P:john-original-book-introduction:reading:3",
+          "title": "The opening testimony to Christ",
+          "heading_kind": "editorial",
+          "start": 2856,
+          "end": 3650
+        }
+      ]
+    },
+    "5a54aff8e7199bd3c5db5cd6f7d8b7a0fe9d0110aff599fcd5f2de863d56957a": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JUD:P:book-introduction-jude-original-book-introduction-5a54aff",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jude-2026-11-15/authors/matthew-henry/JUD/1.json",
+        "chapter_file_sha256": "695aeef3189fd0cba800d6dd6db86fb11cc1922fb078e8adaece67daa760177f",
+        "section_id": "nav:matthew-henry:JUD:P:book-introduction-jude-original-book-introduction-5a54aff",
+        "source_entry_id": "sword:mhc:JUD.1.1-2:26:390:16398",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "5a54aff8e7199bd3c5db5cd6f7d8b7a0fe9d0110aff599fcd5f2de863d56957a",
+        "character_span": [
+          0,
+          5118
+        ]
+      },
+      "text_length": 3917,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JUD:P:book-introduction-jude-original-book-introduction-5a54aff:reading:1",
+          "title": "The general epistle and its purpose",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 954
+        },
+        {
+          "id": "nav:matthew-henry:JUD:P:book-introduction-jude-original-book-introduction-5a54aff:reading:2",
+          "title": "Truth, holiness and early errors",
+          "heading_kind": "editorial",
+          "start": 954,
+          "end": 2441
+        },
+        {
+          "id": "nav:matthew-henry:JUD:P:book-introduction-jude-original-book-introduction-5a54aff:reading:3",
+          "title": "The epistle’s warnings and exhortations",
+          "heading_kind": "editorial",
+          "start": 2441,
+          "end": 3917
+        }
+      ]
+    },
+    "f64ea04f72c0212a458f11561dcdd4fe097c7a62eed7c255e424c609994bcc26": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:LUK:P:luke-original-book-introduction",
+      "role": "book_or_collection_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/1.json",
+        "chapter_file_sha256": "31b3f54925b4d9388e1823fc28315989b71febb2a779f6a455da1daea17a0233",
+        "section_id": "nav:matthew-henry:LUK:P:luke-original-book-introduction",
+        "source_entry_id": "sword:mhc:LUK.1.1-4:3:226:17848",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "f64ea04f72c0212a458f11561dcdd4fe097c7a62eed7c255e424c609994bcc26",
+        "character_span": [
+          58,
+          5874
+        ]
+      },
+      "text_length": 4632,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:LUK:P:luke-original-book-introduction:reading:1",
+          "title": "Luke’s identity and traditions",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1193
+        },
+        {
+          "id": "nav:matthew-henry:LUK:P:luke-original-book-introduction:reading:2",
+          "title": "The Gospel’s style and possible date",
+          "heading_kind": "editorial",
+          "start": 1193,
+          "end": 3308
+        },
+        {
+          "id": "nav:matthew-henry:LUK:P:luke-original-book-introduction:reading:3",
+          "title": "The opening narrative and the mystery of godliness",
+          "heading_kind": "editorial",
+          "start": 3308,
+          "end": 4632
+        }
+      ]
+    },
+    "b0f92c17de9542b0186e71bd024352e328f6bea333ee539dfd8ba3e0a49d9536": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:MRK:P:mark-original-book-introduction",
+      "role": "book_or_collection_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-mark-2026-11-12/authors/matthew-henry/MRK/1.json",
+        "chapter_file_sha256": "ebbf4a301ca069f24b9c192cb3b70825c0b6d6151663c462b647c731b0b5a5c3",
+        "section_id": "nav:matthew-henry:MRK:P:mark-original-book-introduction",
+        "source_entry_id": "sword:mhc:MRK.1.1-8:2:226:21062",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "b0f92c17de9542b0186e71bd024352e328f6bea333ee539dfd8ba3e0a49d9536",
+        "character_span": [
+          58,
+          7595
+        ]
+      },
+      "text_length": 5296,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:MRK:P:mark-original-book-introduction:reading:1",
+          "title": "Mark’s identity and apostolic connections",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1210
+        },
+        {
+          "id": "nav:matthew-henry:MRK:P:mark-original-book-introduction:reading:2",
+          "title": "Tradition and the Gospel’s authority",
+          "heading_kind": "editorial",
+          "start": 1210,
+          "end": 3083
+        },
+        {
+          "id": "nav:matthew-henry:MRK:P:mark-original-book-introduction:reading:3",
+          "title": "The distinctive testimony of Mark",
+          "heading_kind": "editorial",
+          "start": 3083,
+          "end": 4684
+        },
+        {
+          "id": "nav:matthew-henry:MRK:P:mark-original-book-introduction:reading:4",
+          "title": "The opening public ministry of Christ",
+          "heading_kind": "editorial",
+          "start": 4684,
+          "end": 5296
+        }
+      ]
+    },
+    "eb482aac63e871226211afe75f90b2fef07836aaf9e7979394a95bd4019950a5": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PHM:P:philemon-original-book-introduction",
+      "role": "book_or_collection_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-philemon-2026-11-14/authors/matthew-henry/PHM/1.json",
+        "chapter_file_sha256": "4398b7c0fdce5c3ba916efd5a3b47d59082ede92bad721dc58294d59f0f41fb0",
+        "section_id": "nav:matthew-henry:PHM:P:philemon-original-book-introduction",
+        "source_entry_id": "sword:mhc:PHM.1.1-7:18:398:24015",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "eb482aac63e871226211afe75f90b2fef07836aaf9e7979394a95bd4019950a5",
+        "character_span": [
+          0,
+          5907
+        ]
+      },
+      "text_length": 5090,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PHM:P:philemon-original-book-introduction:reading:1",
+          "title": "The occasion of the letter",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1022
+        },
+        {
+          "id": "nav:matthew-henry:PHM:P:philemon-original-book-introduction:reading:2",
+          "title": "Conversion and Paul’s appeal for reconciliation",
+          "heading_kind": "editorial",
+          "start": 1022,
+          "end": 2370
+        },
+        {
+          "id": "nav:matthew-henry:PHM:P:philemon-original-book-introduction:reading:3",
+          "title": "The preservation and practical use of the epistle",
+          "heading_kind": "editorial",
+          "start": 2370,
+          "end": 4105
+        },
+        {
+          "id": "nav:matthew-henry:PHM:P:philemon-original-book-introduction:reading:4",
+          "title": "Intercession and the outline of the letter",
+          "heading_kind": "editorial",
+          "start": 4105,
+          "end": 5090
+        }
+      ]
+    },
+    "c85576533d8fd6cab7c7cc6af20b4ae8ec65b4f2061a3a01614b28ce07c12468": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ROM:P:romans-original-book-introduction",
+      "role": "book_or_collection_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-romans-2026-11-12/authors/matthew-henry/ROM/1.json",
+        "chapter_file_sha256": "1027d9360ffd24e8de91bae4fe92d5f633ebb3eb05bc56c8bd2bc484fb5be2a1",
+        "section_id": "nav:matthew-henry:ROM:P:romans-original-book-introduction",
+        "source_entry_id": "sword:mhc:ROM.1.1-7:6:225:19263",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "c85576533d8fd6cab7c7cc6af20b4ae8ec65b4f2061a3a01614b28ce07c12468",
+        "character_span": [
+          58,
+          7657
+        ]
+      },
+      "text_length": 5297,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ROM:P:romans-original-book-introduction:reading:1",
+          "title": "Paul and the canonical Epistles",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1622
+        },
+        {
+          "id": "nav:matthew-henry:ROM:P:romans-original-book-introduction:reading:2",
+          "title": "The setting and method of Romans",
+          "heading_kind": "editorial",
+          "start": 1622,
+          "end": 3157
+        },
+        {
+          "id": "nav:matthew-henry:ROM:P:romans-original-book-introduction:reading:3",
+          "title": "The doctrinal part: salvation and grace",
+          "heading_kind": "editorial",
+          "start": 3157,
+          "end": 4108
+        },
+        {
+          "id": "nav:matthew-henry:ROM:P:romans-original-book-introduction:reading:4",
+          "title": "The practical part and conclusion",
+          "heading_kind": "editorial",
+          "start": 4108,
+          "end": 4913
+        },
+        {
+          "id": "nav:matthew-henry:ROM:P:romans-original-book-introduction:reading:5",
+          "title": "The opening case for justification by faith",
+          "heading_kind": "editorial",
+          "start": 4913,
+          "end": 5297
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -7186,6 +7478,93 @@
       "source_observations": [
         "3 John begins with the explicit John Reynolds completion credit; preserved intact.",
         "James content_plain begins 'ames'; apparent missing initial letter retained for separate source review."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "79f7eb8f2a6c944acf47981041cf3817f6840fbc",
+      "method": "Finish Matthew Henry collection book/group editorial dispositions. Preserve posthumous contributor credits and short works; no scope or source changes.",
+      "records": [
+        {
+          "title": "John · Original Book Introduction",
+          "section_id": "nav:matthew-henry:JHN:P:john-original-book-introduction",
+          "hash": "9486689a97d50fabcf7a31502991c7aea79470ba3c4e6fb8a0ad90c29941a15a",
+          "sections": 3,
+          "length": 3650,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Jude · Original Book Introduction",
+          "section_id": "nav:matthew-henry:JUD:P:book-introduction-jude-original-book-introduction-5a54aff",
+          "hash": "5a54aff8e7199bd3c5db5cd6f7d8b7a0fe9d0110aff599fcd5f2de863d56957a",
+          "sections": 3,
+          "length": 3917,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Luke · Original Book Introduction",
+          "section_id": "nav:matthew-henry:LUK:P:luke-original-book-introduction",
+          "hash": "f64ea04f72c0212a458f11561dcdd4fe097c7a62eed7c255e424c609994bcc26",
+          "sections": 3,
+          "length": 4632,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Mark · Original Book Introduction",
+          "section_id": "nav:matthew-henry:MRK:P:mark-original-book-introduction",
+          "hash": "b0f92c17de9542b0186e71bd024352e328f6bea333ee539dfd8ba3e0a49d9536",
+          "sections": 4,
+          "length": 5296,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Philemon · Original Book Introduction",
+          "section_id": "nav:matthew-henry:PHM:P:philemon-original-book-introduction",
+          "hash": "eb482aac63e871226211afe75f90b2fef07836aaf9e7979394a95bd4019950a5",
+          "sections": 4,
+          "length": 5090,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Romans · Original Book Introduction",
+          "section_id": "nav:matthew-henry:ROM:P:romans-original-book-introduction",
+          "hash": "c85576533d8fd6cab7c7cc6af20b4ae8ec65b4f2061a3a01614b28ce07c12468",
+          "sections": 5,
+          "length": 5297,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Philippians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:PHP:P:philippians-original-book-introduction",
+          "hash": "0354a055bf680334ebf8903f587f3f9e56e63d225a9271988129e2a8329aec09",
+          "length": 3090,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Revelation · Original Book Introduction",
+          "section_id": "nav:matthew-henry:REV:P:book-introduction-revelation-original-book-introduction-be25cbc",
+          "hash": "be25cbce4c9c80a08c3d861dd8dcb5553746c85f38da70f07838752324b7560c",
+          "length": 1963,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Titus · Original Book Introduction",
+          "section_id": "nav:matthew-henry:TIT:P:titus-original-book-introduction",
+          "hash": "a8a63951c1effb4e397a3104181b41150347f3c0b11be66680f614f327141e48",
+          "length": 3017,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_observations": [
+        "Jude credits John Billingsley; Philemon and Titus credit Jeremiah Smith; Romans credits John Evans. Original attributions retained."
       ]
     }
   ]

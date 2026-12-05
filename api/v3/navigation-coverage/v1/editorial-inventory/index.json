@@ -41948,7 +41948,8 @@
       "indexed_books": [
         "JHN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -43641,7 +43642,8 @@
       "indexed_books": [
         "JUD"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -43815,7 +43817,8 @@
       "indexed_books": [
         "LUK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -45335,7 +45338,8 @@
       "indexed_books": [
         "MRK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -46165,7 +46169,8 @@
       "indexed_books": [
         "PHM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -46189,7 +46194,14 @@
       "indexed_books": [
         "PHP"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 3090,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "0354a055bf680334ebf8903f587f3f9e56e63d225a9271988129e2a8329aec09"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -50206,7 +50218,14 @@
       "indexed_books": [
         "REV"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1963,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "be25cbce4c9c80a08c3d861dd8dcb5553746c85f38da70f07838752324b7560c"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -50734,7 +50753,8 @@
       "indexed_books": [
         "ROM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -51340,7 +51360,14 @@
       "indexed_books": [
         "TIT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 3017,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "a8a63951c1effb4e397a3104181b41150347f3c0b11be66680f614f327141e48"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -53117,6 +53144,93 @@
       "source_observations": [
         "3 John begins with the explicit John Reynolds completion credit; preserved intact.",
         "James content_plain begins 'ames'; apparent missing initial letter retained for separate source review."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "79f7eb8f2a6c944acf47981041cf3817f6840fbc",
+      "method": "Finish Matthew Henry collection book/group editorial dispositions. Preserve posthumous contributor credits and short works; no scope or source changes.",
+      "records": [
+        {
+          "title": "John · Original Book Introduction",
+          "section_id": "nav:matthew-henry:JHN:P:john-original-book-introduction",
+          "hash": "9486689a97d50fabcf7a31502991c7aea79470ba3c4e6fb8a0ad90c29941a15a",
+          "sections": 3,
+          "length": 3650,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Jude · Original Book Introduction",
+          "section_id": "nav:matthew-henry:JUD:P:book-introduction-jude-original-book-introduction-5a54aff",
+          "hash": "5a54aff8e7199bd3c5db5cd6f7d8b7a0fe9d0110aff599fcd5f2de863d56957a",
+          "sections": 3,
+          "length": 3917,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Luke · Original Book Introduction",
+          "section_id": "nav:matthew-henry:LUK:P:luke-original-book-introduction",
+          "hash": "f64ea04f72c0212a458f11561dcdd4fe097c7a62eed7c255e424c609994bcc26",
+          "sections": 3,
+          "length": 4632,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Mark · Original Book Introduction",
+          "section_id": "nav:matthew-henry:MRK:P:mark-original-book-introduction",
+          "hash": "b0f92c17de9542b0186e71bd024352e328f6bea333ee539dfd8ba3e0a49d9536",
+          "sections": 4,
+          "length": 5296,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Philemon · Original Book Introduction",
+          "section_id": "nav:matthew-henry:PHM:P:philemon-original-book-introduction",
+          "hash": "eb482aac63e871226211afe75f90b2fef07836aaf9e7979394a95bd4019950a5",
+          "sections": 4,
+          "length": 5090,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Romans · Original Book Introduction",
+          "section_id": "nav:matthew-henry:ROM:P:romans-original-book-introduction",
+          "hash": "c85576533d8fd6cab7c7cc6af20b4ae8ec65b4f2061a3a01614b28ce07c12468",
+          "sections": 5,
+          "length": 5297,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Philippians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:PHP:P:philippians-original-book-introduction",
+          "hash": "0354a055bf680334ebf8903f587f3f9e56e63d225a9271988129e2a8329aec09",
+          "length": 3090,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Revelation · Original Book Introduction",
+          "section_id": "nav:matthew-henry:REV:P:book-introduction-revelation-original-book-introduction-be25cbc",
+          "hash": "be25cbce4c9c80a08c3d861dd8dcb5553746c85f38da70f07838752324b7560c",
+          "length": 1963,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Titus · Original Book Introduction",
+          "section_id": "nav:matthew-henry:TIT:P:titus-original-book-introduction",
+          "hash": "a8a63951c1effb4e397a3104181b41150347f3c0b11be66680f614f327141e48",
+          "length": 3017,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_observations": [
+        "Jude credits John Billingsley; Philemon and Titus credit Jeremiah Smith; Romans credits John Evans. Original attributions retained."
       ]
     }
   ]
