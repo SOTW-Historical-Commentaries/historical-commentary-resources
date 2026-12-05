@@ -26513,7 +26513,14 @@
       "indexed_books": [
         "HAB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2224,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "19809e7db442144e5f3d4ebbf8aa475e96d4e104942390e16e7c0dc9e85cc7e9"
+      }
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26537,7 +26544,8 @@
       "indexed_books": [
         "HAG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26793,7 +26801,8 @@
       "indexed_books": [
         "JON"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26865,7 +26874,8 @@
       "indexed_books": [
         "MAL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26913,7 +26923,14 @@
       "indexed_books": [
         "MIC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2244,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "2c29171e919610cda2caff5180d56762b3a056a0ddf71d7167f205d6e64d927d"
+      }
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26961,7 +26978,8 @@
       "indexed_books": [
         "NAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -27016,7 +27034,14 @@
       "indexed_books": [
         "OBA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 3158,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "0fdb8d55f4a02494db57659de65a2c62ab82ac1f24d7a28c05c9c8d31172f24e"
+      }
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -27288,7 +27313,8 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -27312,7 +27338,14 @@
       "indexed_books": [
         "ZEP"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2973,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "ea22fc8b1b2df83b8a73c73cb46369b25f17a8d270df93329581f1eeca5798c7"
+      }
     },
     {
       "author_id": "john-calvin",
@@ -54253,6 +54286,88 @@
           "section_id": "nav:jamieson-fausset-brown:JOL:P:introduction",
           "hash": "73b5ec9458fd9f5aec5874ba5796e00dc9b4422b45fde4950e3335a7e35ba16f",
           "length": 2823,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "8b494f316a369cb2432d69fa05dcd6ef7d52c94c",
+      "method": "Editorial reading navigation, exact pinned source fragments.",
+      "records": [
+        {
+          "title": "Haggai · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:HAG:P:haggai-original-book-introduction",
+          "hash": "a34b93208c12f8618959f3a8d76d3dc3671b8aefa651336ce3f5d850531bb1e9",
+          "sections": 3,
+          "length": 4866,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Jonah · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:JON:P:jonah-original-book-introduction",
+          "hash": "4bd4c2e1cb754b6c2b407f0cbbd49efbd3d1602016cacb2f174c049c15534bd3",
+          "sections": 4,
+          "length": 7062,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Malachi · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:MAL:P:malachi-original-jfb-book-introduction",
+          "hash": "e0de7edca54db85996fdde68d80c645a1c4fca1d4b4eb98b608fefa195cf05ed",
+          "sections": 3,
+          "length": 4604,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Nahum · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:NAM:P:nahum-original-book-introduction",
+          "hash": "e2252eda6ee017d7ec01d8bce80c4cc28d75641b04f8674571e89434e6062cf4",
+          "sections": 3,
+          "length": 4835,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Zechariah · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:ZEC:P:zechariah-original-book-introduction",
+          "hash": "716dcf8d8bfaa21b0f98b336249673fbd367f9d7df306578487666ecdc15bb9f",
+          "sections": 3,
+          "length": 6673,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Habakkuk · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:HAB:P:habakkuk-original-book-introduction",
+          "hash": "19809e7db442144e5f3d4ebbf8aa475e96d4e104942390e16e7c0dc9e85cc7e9",
+          "length": 2224,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Micah · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:MIC:P:micah-original-book-introduction",
+          "hash": "2c29171e919610cda2caff5180d56762b3a056a0ddf71d7167f205d6e64d927d",
+          "length": 2244,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Obadiah · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:OBA:P:obadiah-original-book-introduction",
+          "hash": "0fdb8d55f4a02494db57659de65a2c62ab82ac1f24d7a28c05c9c8d31172f24e",
+          "length": 3158,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Zephaniah · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:ZEP:P:zephaniah-original-book-introduction",
+          "hash": "ea22fc8b1b2df83b8a73c73cb46369b25f17a8d270df93329581f1eeca5798c7",
+          "length": 2973,
           "reason": "short_introduction_preserve_complete_text"
         }
       ]

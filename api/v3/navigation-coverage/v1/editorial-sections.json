@@ -10806,6 +10806,233 @@
           "end": 10819
         }
       ]
+    },
+    "a34b93208c12f8618959f3a8d76d3dc3671b8aefa651336ce3f5d850531bb1e9": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:HAG:P:haggai-original-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-haggai-2026-11-11/authors/jamieson-fausset-brown/HAG/1.json",
+        "chapter_file_sha256": "358ce0c05c9e2516db678e15ea8fca7cb31e6c8a86066eb75059c465e4738309",
+        "section_id": "nav:jamieson-fausset-brown:HAG:P:haggai-original-book-introduction",
+        "source_entry_id": "sword:jfb:HAG.1.1-1:37:390:10727",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "a34b93208c12f8618959f3a8d76d3dc3671b8aefa651336ce3f5d850531bb1e9",
+        "character_span": [
+          60,
+          6611
+        ]
+      },
+      "text_length": 4866,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:HAG:P:haggai-original-book-introduction:reading:1",
+          "title": "Haggai and the return from exile",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1703
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:HAG:P:haggai-original-book-introduction:reading:2",
+          "title": "The four dated prophecies",
+          "heading_kind": "editorial",
+          "start": 1703,
+          "end": 3466
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:HAG:P:haggai-original-book-introduction:reading:3",
+          "title": "Character and testimony",
+          "heading_kind": "editorial",
+          "start": 3466,
+          "end": 4866
+        }
+      ]
+    },
+    "4bd4c2e1cb754b6c2b407f0cbbd49efbd3d1602016cacb2f174c049c15534bd3": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:JON:P:jonah-original-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jonah-2026-11-11/authors/jamieson-fausset-brown/JON/1.json",
+        "chapter_file_sha256": "0d9a5cedb649a8410c630080d1b33d64650c3b389970b801cd8301e25a0f3c76",
+        "section_id": "nav:jamieson-fausset-brown:JON:P:jonah-original-book-introduction",
+        "source_entry_id": "sword:jfb:JON.1.1-1:32:394:9121",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "4bd4c2e1cb754b6c2b407f0cbbd49efbd3d1602016cacb2f174c049c15534bd3",
+        "character_span": [
+          60,
+          8276
+        ]
+      },
+      "text_length": 7062,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:JON:P:jonah-original-book-introduction:reading:1",
+          "title": "Jonah's life and date",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1702
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JON:P:jonah-original-book-introduction:reading:2",
+          "title": "Date and historical character of the book",
+          "heading_kind": "editorial",
+          "start": 1702,
+          "end": 3456
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JON:P:jonah-original-book-introduction:reading:3",
+          "title": "Traditions and the narrative",
+          "heading_kind": "editorial",
+          "start": 3456,
+          "end": 5152
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JON:P:jonah-original-book-introduction:reading:4",
+          "title": "Repentance and the prophet's mission",
+          "heading_kind": "editorial",
+          "start": 5152,
+          "end": 7062
+        }
+      ]
+    },
+    "e0de7edca54db85996fdde68d80c645a1c4fca1d4b4eb98b608fefa195cf05ed": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:MAL:P:malachi-original-jfb-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-malachi-2026-11-11/authors/jamieson-fausset-brown/MAL/1.json",
+        "chapter_file_sha256": "33e3d7ade19a10483751cc3b06f5ba2b648fe1fb81db4de77f6ca5e6c8238015",
+        "section_id": "nav:jamieson-fausset-brown:MAL:P:malachi-original-jfb-book-introduction",
+        "source_entry_id": "sword:jfb:MAL.1.1-1:39:392:6950",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "e0de7edca54db85996fdde68d80c645a1c4fca1d4b4eb98b608fefa195cf05ed",
+        "character_span": [
+          60,
+          5676
+        ]
+      },
+      "text_length": 4604,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:MAL:P:malachi-original-jfb-book-introduction:reading:1",
+          "title": "Malachi and his prophetic office",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1850
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:MAL:P:malachi-original-jfb-book-introduction:reading:2",
+          "title": "Historical setting",
+          "heading_kind": "editorial",
+          "start": 1850,
+          "end": 3508
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:MAL:P:malachi-original-jfb-book-introduction:reading:3",
+          "title": "Date, style and canonicity",
+          "heading_kind": "editorial",
+          "start": 3508,
+          "end": 4604
+        }
+      ]
+    },
+    "e2252eda6ee017d7ec01d8bce80c4cc28d75641b04f8674571e89434e6062cf4": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:NAM:P:nahum-original-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-nahum-2026-11-11/authors/jamieson-fausset-brown/NAM/1.json",
+        "chapter_file_sha256": "c7b268d9a1f31d25fa8952436a0a2ad750e9a0b3dc12aa173de4c5800d169203",
+        "section_id": "nav:jamieson-fausset-brown:NAM:P:nahum-original-book-introduction",
+        "source_entry_id": "sword:jfb:NAM.1.1-1:34:388:7920",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "e2252eda6ee017d7ec01d8bce80c4cc28d75641b04f8674571e89434e6062cf4",
+        "character_span": [
+          60,
+          7326
+        ]
+      },
+      "text_length": 4835,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:NAM:P:nahum-original-book-introduction:reading:1",
+          "title": "Nahum's name and ministry",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2117
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:NAM:P:nahum-original-book-introduction:reading:2",
+          "title": "Historical data and date",
+          "heading_kind": "editorial",
+          "start": 2117,
+          "end": 3839
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:NAM:P:nahum-original-book-introduction:reading:3",
+          "title": "Canonical position and literary style",
+          "heading_kind": "editorial",
+          "start": 3839,
+          "end": 4835
+        }
+      ]
+    },
+    "716dcf8d8bfaa21b0f98b336249673fbd367f9d7df306578487666ecdc15bb9f": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:ZEC:P:zechariah-original-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/jamieson-fausset-brown/ZEC/1.json",
+        "chapter_file_sha256": "9f7a0f5f9a493cf9440fd126b583889287c565bd9fad962ea75070fbe2ed5a71",
+        "section_id": "nav:jamieson-fausset-brown:ZEC:P:zechariah-original-book-introduction",
+        "source_entry_id": "sword:jfb:ZEC.1.1-1:38:399:8302",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "716dcf8d8bfaa21b0f98b336249673fbd367f9d7df306578487666ecdc15bb9f",
+        "character_span": [
+          60,
+          7817
+        ]
+      },
+      "text_length": 6673,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:ZEC:P:zechariah-original-book-introduction:reading:1",
+          "title": "Name, family and ministry",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1710
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:ZEC:P:zechariah-original-book-introduction:reading:2",
+          "title": "Authorship of the later chapters",
+          "heading_kind": "editorial",
+          "start": 1710,
+          "end": 5136
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:ZEC:P:zechariah-original-book-introduction:reading:3",
+          "title": "Differences of style and subject",
+          "heading_kind": "editorial",
+          "start": 5136,
+          "end": 6673
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -12895,6 +13122,88 @@
           "section_id": "nav:jamieson-fausset-brown:JOL:P:introduction",
           "hash": "73b5ec9458fd9f5aec5874ba5796e00dc9b4422b45fde4950e3335a7e35ba16f",
           "length": 2823,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "8b494f316a369cb2432d69fa05dcd6ef7d52c94c",
+      "method": "Editorial reading navigation, exact pinned source fragments.",
+      "records": [
+        {
+          "title": "Haggai · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:HAG:P:haggai-original-book-introduction",
+          "hash": "a34b93208c12f8618959f3a8d76d3dc3671b8aefa651336ce3f5d850531bb1e9",
+          "sections": 3,
+          "length": 4866,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Jonah · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:JON:P:jonah-original-book-introduction",
+          "hash": "4bd4c2e1cb754b6c2b407f0cbbd49efbd3d1602016cacb2f174c049c15534bd3",
+          "sections": 4,
+          "length": 7062,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Malachi · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:MAL:P:malachi-original-jfb-book-introduction",
+          "hash": "e0de7edca54db85996fdde68d80c645a1c4fca1d4b4eb98b608fefa195cf05ed",
+          "sections": 3,
+          "length": 4604,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Nahum · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:NAM:P:nahum-original-book-introduction",
+          "hash": "e2252eda6ee017d7ec01d8bce80c4cc28d75641b04f8674571e89434e6062cf4",
+          "sections": 3,
+          "length": 4835,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Zechariah · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:ZEC:P:zechariah-original-book-introduction",
+          "hash": "716dcf8d8bfaa21b0f98b336249673fbd367f9d7df306578487666ecdc15bb9f",
+          "sections": 3,
+          "length": 6673,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Habakkuk · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:HAB:P:habakkuk-original-book-introduction",
+          "hash": "19809e7db442144e5f3d4ebbf8aa475e96d4e104942390e16e7c0dc9e85cc7e9",
+          "length": 2224,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Micah · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:MIC:P:micah-original-book-introduction",
+          "hash": "2c29171e919610cda2caff5180d56762b3a056a0ddf71d7167f205d6e64d927d",
+          "length": 2244,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Obadiah · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:OBA:P:obadiah-original-book-introduction",
+          "hash": "0fdb8d55f4a02494db57659de65a2c62ab82ac1f24d7a28c05c9c8d31172f24e",
+          "length": 3158,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Zephaniah · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:ZEP:P:zephaniah-original-book-introduction",
+          "hash": "ea22fc8b1b2df83b8a73c73cb46369b25f17a8d270df93329581f1eeca5798c7",
+          "length": 2973,
           "reason": "short_introduction_preserve_complete_text"
         }
       ]
