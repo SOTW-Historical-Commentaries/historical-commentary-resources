@@ -5471,7 +5471,8 @@
       "indexed_books": [
         "DEU"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -6221,7 +6222,8 @@
       "indexed_books": [
         "ECC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -6653,7 +6655,8 @@
       "indexed_books": [
         "EST"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -6891,7 +6894,8 @@
       "indexed_books": [
         "EXO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -8923,7 +8927,8 @@
       "indexed_books": [
         "EZR"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -15795,7 +15800,8 @@
       "indexed_books": [
         "LEV"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -18359,7 +18365,8 @@
       "indexed_books": [
         "NEH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -18669,7 +18676,8 @@
       "indexed_books": [
         "NUM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -53374,6 +53382,86 @@
         ],
         "reader_integration_note": "Present one shared original preface in author/group navigation and retain distinct chapter-opening tails in their source contexts. Do not concatenate or duplicate the common preface. Exact source fragments remain independently reconstructible."
       }
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "505d627e5a711fe9cc938fdc0b0b1711cc57466d",
+      "method": "Clarke Pentateuch, historical and wisdom openings. Practical thematic section anchors in flattened historical quotations, exact original text and attribution retained; no scope changes.",
+      "records": [
+        {
+          "title": "Preface · Deuteronomy",
+          "section_id": "nav:adam-clarke:DEU:P:book-preface",
+          "hash": "0017ca6c0ac376d1ff5784ddce9d96be78457c750ae59cdcb40709f3eb5c2e2d",
+          "sections": 7,
+          "length": 12654,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of Ecclesiastes",
+          "section_id": "nav:adam-clarke:ECC:P:introduction-to-the-book-of-ecclesiastes",
+          "hash": "a6b180065819915fd89748bbe7f170f9261ead03f47a82919fcd9007205c024c",
+          "sections": 8,
+          "length": 26632,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of Esther",
+          "section_id": "nav:adam-clarke:EST:P:introduction-to-the-book-of-esther",
+          "hash": "2a8f8756e450873ebb75ecbb1c0a53e3fb0bc4e2534215dae93ca141adcbe55f",
+          "sections": 8,
+          "length": 27131,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Preface · Exodus",
+          "section_id": "nav:adam-clarke:EXO:P:book-preface",
+          "hash": "36a9c227028fc0e35cf6c0b098f043c058c520c2aa112e438824990dbcaf17ce",
+          "sections": 5,
+          "length": 7454,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of Ezra",
+          "section_id": "nav:adam-clarke:EZR:P:introduction-to-the-book-of-ezra",
+          "hash": "28e7f7346e7b050725afa9cacd5d6a1ff865d14e29afddd252e9df3b97d5361c",
+          "sections": 17,
+          "length": 57871,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Preface · Leviticus",
+          "section_id": "nav:adam-clarke:LEV:P:book-preface",
+          "hash": "f492c4c80f29b884d79841bf8ead706bccfefd4ef1bbed4ffe17fca495cda86c",
+          "sections": 6,
+          "length": 8195,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of Nehemiah",
+          "section_id": "nav:adam-clarke:NEH:P:introduction-to-the-book-of-nehemiah",
+          "hash": "229f9e5739ab622d14d67e8fe7fb31c4ac257947389513ce17a53db8e902dd7a",
+          "sections": 11,
+          "length": 35167,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Preface · Numbers",
+          "section_id": "nav:adam-clarke:NUM:P:book-preface",
+          "hash": "f2b80c1946a0ba4549c70ccbc4cb30b1df05329520cd150274889ce34f903ad8",
+          "sections": 8,
+          "length": 11006,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": []
     }
   ]
 }
