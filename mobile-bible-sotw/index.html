@@ -547,6 +547,15 @@ body.mobile-beta #readerMoreModal .more-resource p,body.mobile-beta #readerMoreM
 body.mobile-beta #readerMoreModal .more-resource p>strong:only-child,body.mobile-beta #readerMoreModal .more-resource h2{font:700 21.6px/1.35 "M PLUS 1p",system-ui,-apple-system,"Segoe UI",sans-serif!important}
 body.mobile-beta #readerMoreModal .more-resource>summary,body.mobile-beta #readerMoreModal .more-item-title{font:700 16px/1.35 "M PLUS 1p",system-ui,-apple-system,"Segoe UI",sans-serif!important}
 body.mobile-beta #readerMoreModal .more-resource h3,body.mobile-beta #readerMoreModal .more-resource h4{font-family:"M PLUS 1p",system-ui,-apple-system,"Segoe UI",sans-serif!important;font-weight:700!important;line-height:1.35!important}
+
+body.mobile-beta #readerMoreModal .modal-head{position:sticky!important;top:-18px!important;z-index:10;background:#172229;padding:12px 0;margin:0 0 12px!important;border-bottom:1px solid #53666d}
+body.mobile-beta.beta-light #readerMoreModal .modal-head{background:#f9fbf8;border-bottom-color:#a8c2be}
+body.mobile-beta #readerMoreModal .reader-library-content{min-width:0;overflow-wrap:anywhere}
+body.mobile-beta #readerMoreModal .reader-library-content h2,body.mobile-beta #readerMoreModal .reader-library-content h3{margin:1.25rem 8px .75rem!important}
+body.mobile-beta #readerMoreModal .reader-library-content a,body.mobile-beta #readerMoreModal .reader-info-link{color:#b2e1ed;font:inherit;text-decoration:underline}
+body.mobile-beta #readerMoreModal .reader-info-link{display:inline;border:0;background:none;padding:0;cursor:pointer;text-align:left}
+body.mobile-beta.beta-light #readerMoreModal .reader-library-content a,body.mobile-beta.beta-light #readerMoreModal .reader-info-link{color:#176077}
+body.mobile-beta #readerMoreModal [hidden]{display:none!important}
 </style>
 </head>
 <body class="mobile-beta">
@@ -1085,18 +1094,99 @@ function historicalPrefaceDisclosure(author){
  }
  return wrap;
 }
+
+const readerLibraryTargets=new Map();
+const readerLibraryPages=new Map();
+function readerLibraryPath(url){
+ const u=new URL(url,historicalLibraryRoot);
+ const base=new URL(historicalLibraryRoot);
+ if(u.origin!==base.origin||!u.pathname.startsWith(base.pathname))return null;
+ return u.pathname.slice(base.pathname.length).replace(/index\.html$/,'').replace(/\/?$/,'/').replace(/^\/$/,'');
+}
+function openReaderInformation(path,origin){
+ const target=readerLibraryTargets.get(path);if(!target)return false;
+ for(let p=target;p&&p!==sourcesSection;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+ syncMoreAppearance();openModal(moreModal);
+ if(origin&&!moreModal.panel.contains(origin))readerInfoOrigin=origin;
+ requestAnimationFrame(()=>{const panel=moreModal.panel;const head=panel.querySelector('.modal-head');panel.scrollTop+=target.getBoundingClientRect().top-head.getBoundingClientRect().bottom-8;target.querySelector(':scope > summary')?.focus({preventScroll:true});});
+ return true;
+}
+let readerInfoOrigin=null;
+new MutationObserver(()=>{if(!moreModal.veil.classList.contains('is-open')&&readerInfoOrigin){readerInfoOrigin.focus({preventScroll:true});readerInfoOrigin=null;}}).observe(moreModal.veil,{attributes:true,attributeFilter:['class']});
+function readerLibraryCopy(node){
+ if(node.nodeType===3)return document.createTextNode(node.textContent);
+ if(node.nodeType!==1||node.matches('.eyebrow,.cta,script,style,h1,iframe,object,embed'))return null;
+ const tag=node.tagName.toLowerCase();
+ if(!['p','h2','h3','h4','ul','ol','li','div','article','section','strong','b','em','i','cite','blockquote','span','a','br','code','dl','dt','dd','table','thead','tbody','tr','td','th'].includes(tag))return document.createTextNode(node.textContent);
+ const out=document.createElement(tag==='a'?'span':tag);
+ if(tag==='a'){
+  const u=new URL(node.getAttribute('href')||'',historicalLibraryRoot);
+  const path=readerLibraryPath(u.href);
+  if(path!==null&&readerLibraryTargets.has(path)){
+   const a=document.createElement('button');a.type='button';a.className='reader-info-link';a.textContent=node.textContent;a.addEventListener('click',()=>openReaderInformation(path,a));return a;
+  }
+  if(/^https?:$/.test(u.protocol)&&!u.pathname.includes('/mobile-bible-')&&path===null){
+   const a=document.createElement('a');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';a.textContent=node.textContent;return a;
+  }
+ }
+ for(const child of node.childNodes){const copy=readerLibraryCopy(child);if(copy)out.append(copy);}
+ return out;
+}
+async function readerLibraryContent(path){
+ if(!readerLibraryPages.has(path)){
+  const promise=(async()=>{const url=new URL('../library/'+path,location.href);const response=await fetch(url);if(!response.ok)throw Error('Library page unavailable');const doc=new DOMParser().parseFromString(await response.text(),'text/html');const main=doc.querySelector('main');if(!main)throw Error('Library content missing');return main;})();
+  readerLibraryPages.set(path,promise);promise.catch(()=>readerLibraryPages.delete(path));
+ }
+ const main=await readerLibraryPages.get(path);const fragment=document.createDocumentFragment();for(const child of main.childNodes){const copy=readerLibraryCopy(child);if(copy)fragment.append(copy);}return fragment;
+}
+let readerOriginalIndex=null;
+function readerOriginalRecords(){
+ if(!readerOriginalIndex)readerOriginalIndex=(async()=>{
+  const rows=new Map();const manifest=await getJson('../api/v3/navigation-coverage/v1/manifest.json');
+  for(let i=0;i<manifest.books.length;i+=6){
+   const batch=await Promise.all(manifest.books.slice(i,i+6).map(async book=>{const data=await getJson('../api/v3/navigation-coverage/v1/books/'+book+'.json');if(data.book_id!==book||data.snapshot_id!==BOOKS.find(b=>b.code===book)?.snapshot)throw Error('Coverage identity mismatch');return data;}));
+   for(const data of batch)for(const records of Object.values(data.author_sections||{}))for(const row of records){
+    if(row.status!=='active'||row.content_preserved_in_original_json!==true||!row.source?.section_id||!row.eligible_books?.includes(data.book_id))continue;
+    if(!['book','book_group','work'].includes(row.scope))continue;
+    const key=row.author_id+'|'+row.source.section_id;const existing=rows.get(key);
+    if(existing)existing.eligible_books=[...new Set([...existing.eligible_books,...row.eligible_books])];else rows.set(key,{...row,eligible_books:[...row.eligible_books]});
+   }
+  }return [...rows.values()];
+ })().catch(e=>{readerOriginalIndex=null;throw e;});
+ return readerOriginalIndex;
+}
+function readerOriginalFolder(author,title,filter){
+ const folder=document.createElement('details');folder.className='more-resource historical-preface';const summary=document.createElement('summary');summary.textContent=title;const body=document.createElement('div');folder.append(summary,body);
+ let loaded=false,busy=false;folder.addEventListener('toggle',async()=>{if(!folder.open||loaded||busy)return;busy=true;body.textContent='Loading source index…';try{
+  const records=(await readerOriginalRecords()).filter(r=>r.author_id===author&&filter(r));body.replaceChildren();
+  if(!records.length){const p=document.createElement('p');p.textContent='No verified original sections of this type are currently published.';body.append(p);}
+  for(const record of records){const entry=document.createElement('details');entry.className='more-resource';const label=document.createElement('summary');label.textContent=record.title;const box=document.createElement('div');entry.append(label,box);body.append(entry);
+   let done=false,loading=false;entry.addEventListener('toggle',async()=>{if(!entry.open||done||loading)return;loading=true;box.textContent='Loading original text…';try{const item=await historicalReadSection(record);box.replaceChildren();const p=document.createElement('p');p.textContent='Applicable books: '+record.eligible_books.join(', ');box.append(p);historicalSectionContent(box,item);done=true;}catch{box.textContent='Original text unavailable. Close and reopen to retry.';}finally{loading=false;}});
+  }loaded=true;
+ }catch{body.textContent='Source index unavailable. Close and reopen to retry.';}finally{busy=false;}});
+ return folder;
+}
 function historicalEnhanceMenu(){
- const entry=document.createElement('div');entry.className='more-resource-links historical-library-entry';entry.append(historicalLibraryLink('Explore the Scripture Study Library',''));sourcesHeading.after(entry);
- for(const item of sourcesSection.querySelectorAll('details.more-resource')){
+ sourcesHeading.hidden=true;sourcesSection.removeAttribute('aria-labelledby');sourcesSection.setAttribute('aria-label','Reader resources');
+ const items=[...sourcesSection.querySelectorAll('details.more-resource')];
+ for(const item of items){
   const title=item.querySelector(':scope > summary')?.textContent;const links=historicalMenuLinks[title];if(!links)continue;
-  const section=document.createElement('div');section.className='more-resource-links';
-  for(const [label,path] of links)section.append(historicalLibraryLink(label,path));
-  if(title==='Bible Translations'){const p=document.createElement('p');p.textContent='Our word-to-thought study approach uses complementary editions to compare wording, grammar and meaning without treating their translation methods as identical.';section.prepend(p);}
-  if(['Bible Topics','Bible Questions & Answers','Webster’s Dictionary (1828)'].includes(title)){const p=document.createElement('p');p.textContent=title==='Bible Topics'?'Orville J. Nave and R. A. Torrey; digital-source notices remain in Licenses & Source Information.':title==='Bible Questions & Answers'?'Published unfoldingWord Translation Questions (CC BY-SA 4.0); see Licenses & Source Information.':'Noah Webster, American Dictionary of the English Language (1828); see Licenses & Source Information for the digital edition.';section.prepend(p);}
-  item.append(section);const author=title==='Matthew Henry (1662–1714)'?'matthew-henry':title==='John Calvin (1509–1564)'?'john-calvin':null;const preface=author&&historicalPrefaceDisclosure(author);if(preface)item.querySelector(':scope > summary').after(preface);
+  for(const [label,path] of links){if(!readerLibraryTargets.has(path))readerLibraryTargets.set(path,item);}
+ }
+ for(const item of items){
+  const title=item.querySelector(':scope > summary')?.textContent;const links=historicalMenuLinks[title];if(!links)continue;
+  const paths=links.filter(([label,path])=>readerLibraryTargets.get(path)===item).map(([label,path])=>path);
+  const author=paths.find(p=>/^commentators\/[^/]+\/$/.test(p))?.split('/')[1];
+  if(author){const summary=item.querySelector(':scope > summary');summary.after(readerOriginalFolder(author,'Original Prefaces',r=>/preface/.test(r.role)),readerOriginalFolder(author,'General Introductions',r=>r.role==='group_introduction'||r.role==='book_or_collection_introduction'||r.role==='book_introduction'),readerOriginalFolder(author,'Original Editions & Other Front Matter',r=>['editorial_edition_notes','title_page','author_dedication','historical_dedication'].includes(r.role)));}
+  if(!paths.length)continue;
+  const fallback=[...item.querySelectorAll(':scope > p')];const content=document.createElement('div');content.className='reader-library-content';const firstNested=item.querySelector(':scope > details:not(.historical-preface)');if(firstNested)firstNested.before(content);else item.append(content);
+  let loaded=false,busy=false;item.addEventListener('toggle',async()=>{if(!item.open||loaded||busy)return;busy=true;content.textContent='Loading library information…';try{
+   const fragments=await Promise.all(paths.map(readerLibraryContent));content.replaceChildren(...fragments);for(const p of fallback)p.hidden=true;loaded=true;
+  }catch{content.textContent='Full library information temporarily unavailable. Close and reopen to retry.';}finally{busy=false;}});
  }
 }
 historicalEnhanceMenu();
+
 
 const licenseSummary=licenseFolder.querySelector('summary');licenseSummary.textContent='Licenses & Source Information';
 shareVerseAction.textContent='Share Scripture';
