@@ -36182,7 +36182,8 @@
       "indexed_books": [
         "DEU"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -36206,7 +36207,8 @@
       "indexed_books": [
         "ECC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -36877,7 +36879,8 @@
       "indexed_books": [
         "EXO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -39007,7 +39010,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -40614,7 +40618,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -43517,7 +43522,8 @@
       "indexed_books": [
         "LAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -43635,7 +43641,14 @@
       "indexed_books": [
         "LEV"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2302,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "14df71b9e091a4b2d0535fc25153708d85fe11cb9b3cc19b08786fb04a1f948d"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -45938,7 +45951,8 @@
       "indexed_books": [
         "NUM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -46106,7 +46120,8 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -46130,7 +46145,14 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 27,
+        "offset_unit": "utf16_code_unit",
+        "reason": "original_heading_only_no_standalone_subdivision",
+        "source_fragment_sha256": "398213b05a0940233ece1e889136b6d58be1be2935407b491718c48df4cd600e"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -46418,7 +46440,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -50959,7 +50982,8 @@
       "indexed_books": [
         "SNG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -52491,6 +52515,119 @@
           "hash": "d45482ac2a9545d5e669fe560d862e8000bc98daacb44020cf669efbcedaec41",
           "length": 2574,
           "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "6cc1f089cd2208ee8da175685f7dc3b7a2cd90ab",
+      "method": "Matthew Henry Pentateuch, wisdom and prophetic openings. Original group work retained whole, with editorial topic sections and complete reading; short or heading-only fragments preserved intact.",
+      "records": [
+        {
+          "title": "Introduction · Deuteronomy",
+          "section_id": "nav:matthew-henry:DEU:P:book-introduction",
+          "hash": "87d433e5469b779c84188b6277d588820208b25b38c90b389511e97b586160ea",
+          "sections": 4,
+          "length": 5480,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Ecclesiastes",
+          "section_id": "nav:matthew-henry:ECC:P:ecclesiastes",
+          "hash": "316a959483389973616f97dca8139f7dbf2bfee228e79dbb2334aa076ec10c24",
+          "sections": 5,
+          "length": 6877,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Exodus",
+          "section_id": "nav:matthew-henry:EXO:P:book-introduction",
+          "hash": "cc6fe7ac436c7ab824b300e6e72bc61b1e2388a69d26cad9fab8739c06b4d077",
+          "sections": 3,
+          "length": 2868,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Isaiah to Malachi",
+          "section_id": "nav:matthew-henry:ISA:P:isaiah-to-malachi",
+          "hash": "1eed830957fcc9354a45376e147758ed5cb040bbdc11b42c70c2e67ece8cd7a7",
+          "sections": 17,
+          "length": 57230,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Jeremiah",
+          "section_id": "nav:matthew-henry:JER:P:jeremiah",
+          "hash": "f56ec61293b0e0620d91156b05fed0a7a8c62aae31bd7d013225aa978a484721",
+          "sections": 5,
+          "length": 6176,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Lamentations",
+          "section_id": "nav:matthew-henry:LAM:P:lamentations",
+          "hash": "6e0896f2d9c6a6c63387b1b2262ea80beb8ba9e25fb40c8dc0cc9704449d612e",
+          "sections": 5,
+          "length": 6124,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Numbers",
+          "section_id": "nav:matthew-henry:NUM:P:book-introduction",
+          "hash": "a6c7c385877852e5ab6ec14178bf86586af8387bb9f34f4fa4ace8b089792dff",
+          "sections": 3,
+          "length": 3390,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Proverbs",
+          "section_id": "nav:matthew-henry:PRO:P:proverbs",
+          "hash": "bfb9b8784ecafca25b81dc596468c804f77ca43216c902897dff3b36e00b3a47",
+          "sections": 5,
+          "length": 8935,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Psalms",
+          "section_id": "nav:matthew-henry:PSA:P:psalms",
+          "hash": "ffb1aa7c5b804b96968fdb6b231e3ed2e181d7e3aeda3a7ee8001e599b79d5b2",
+          "sections": 7,
+          "length": 14127,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Song of Solomon",
+          "section_id": "nav:matthew-henry:SNG:P:song-of-solomon",
+          "hash": "acd2950d800db13ff59df02879f498dc044a3d6a1e34349c0167d1d27cebe571",
+          "sections": 4,
+          "length": 6738,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction · Leviticus",
+          "section_id": "nav:matthew-henry:LEV:P:book-introduction",
+          "hash": "14df71b9e091a4b2d0535fc25153708d85fe11cb9b3cc19b08786fb04a1f948d",
+          "length": 2302,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "The Design of the Proverbs.",
+          "section_id": "nav:matthew-henry:PRO:P:the-design-of-the-proverbs",
+          "hash": "398213b05a0940233ece1e889136b6d58be1be2935407b491718c48df4cd600e",
+          "length": 27,
+          "reason": "original_heading_only_no_standalone_subdivision"
         }
       ]
     }
