@@ -741,6 +741,83 @@
           "end": 43230
         }
       ]
+    },
+    "109ce38540ba4849e8beced6b9338ae38fe847437c5ebed0c31a4523b92872fc": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:GROUP:POETICAL:P:poetical",
+      "role": "group_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-genesis-2026-11-03/authors/jamieson-fausset-brown/GEN/1.json",
+        "chapter_file_sha256": "e6ee6f2a7ac203401b1a2389d08f3a85970a445dd79b3450acd9926559b18217",
+        "section_id": "nav:jamieson-fausset-brown:GROUP:POETICAL:P:poetical",
+        "source_entry_id": "sword:jfb:GEN.1.1-1:1:345:107688",
+        "fragment_sha256": "109ce38540ba4849e8beced6b9338ae38fe847437c5ebed0c31a4523b92872fc",
+        "character_span": [
+          30473,
+          48568
+        ]
+      },
+      "text_length": 14405,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:GROUP:POETICAL:P:poetical:reading:1",
+          "title": "Hebrew poetry and its early examples",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1812
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:GROUP:POETICAL:P:poetical:reading:2",
+          "title": "Devotion, worship and Psalmody",
+          "heading_kind": "editorial",
+          "start": 1812,
+          "end": 3419
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:GROUP:POETICAL:P:poetical:reading:3",
+          "title": "The spirit of revenge in the Psalms",
+          "heading_kind": "editorial",
+          "start": 3419,
+          "end": 4512
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:GROUP:POETICAL:P:poetical:reading:4",
+          "title": "Acrostics and parallelism",
+          "heading_kind": "editorial",
+          "start": 4512,
+          "end": 6644
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:GROUP:POETICAL:P:poetical:reading:5",
+          "title": "Characteristics and forms of Hebrew poetry",
+          "heading_kind": "editorial",
+          "start": 6644,
+          "end": 8208
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:GROUP:POETICAL:P:poetical:reading:6",
+          "title": "Psalms and epic poetry",
+          "heading_kind": "editorial",
+          "start": 8208,
+          "end": 9612
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:GROUP:POETICAL:P:poetical:reading:7",
+          "title": "Drama and alternate recitation",
+          "heading_kind": "editorial",
+          "start": 9612,
+          "end": 12453
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:GROUP:POETICAL:P:poetical:reading:8",
+          "title": "Concluding characteristics and arrangement",
+          "heading_kind": "editorial",
+          "start": 12453,
+          "end": 14405
+        }
+      ]
     }
   }
 }
