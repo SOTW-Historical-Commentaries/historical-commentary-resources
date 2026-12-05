@@ -616,6 +616,15 @@ body.mobile-beta #readerMoreModal .reader-commentary-reference.reader-info-branc
 body.mobile-beta .commentary-reference-actions{margin-top:16px;padding-top:8px;border-top:1px solid #45616d}
 body.mobile-beta .commentary-reference-actions .available-author{width:100%}
 body.mobile-beta.beta-light .commentary-reference-actions{border-top-color:#a4b8bf}
+
+body.mobile-beta #readerMoreModal .historical-preface-mode{display:flex;gap:8px;margin:12px 8px;flex-wrap:wrap}
+body.mobile-beta #readerMoreModal .historical-preface-mode button{flex:1;min-height:44px;border:1px solid #668b99;border-radius:7px;background:transparent;color:inherit;font:500 14px/1.4 "M PLUS 1p",system-ui,sans-serif;padding:6px 8px;cursor:pointer}
+body.mobile-beta #readerMoreModal .historical-preface-mode button[aria-pressed=true]{background:#294954;color:#ecf7f8}
+body.mobile-beta.beta-light #readerMoreModal .historical-preface-mode button[aria-pressed=true]{background:#dcebed;color:#224d5b}
+body.mobile-beta #readerMoreModal .historical-preface-note{font-size:13px!important;opacity:.85}
+body.mobile-beta #readerMoreModal .historical-preface-label{display:block;font-size:11px;font-weight:400;opacity:.75;margin-top:3px}
+body.mobile-beta #readerMoreModal .historical-preface-part{margin:0!important}
+body.mobile-beta #readerMoreModal .historical-original-copy{white-space:pre-wrap;overflow-wrap:anywhere}
 </style>
 </head>
 <body class="mobile-beta">
@@ -1133,10 +1142,81 @@ async function historicalReadSection(route){
  if(!section||section.role!==route.role||typeof section.content_plain!=='string'||!section.content_plain.trim())throw Error('Original section unavailable');
  return {section,source:data.source,edition:route.role==='translator_preface'?data.navigation_sections?.find(s=>s.role==='title_page')?.content_plain:''};
 }
+
+/* Reader-only navigation: published original text remains the authority. */
+const historicalPrefacePlans={"eccee10bd47b77e5533e79bc5b2041036c960139c47fbfee4e310f03efb64a0b":[19,[[0,"Purpose of the undertaking"],[4,"I. Religion and humanity’s duty"],[5,"II. The necessity of divine revelation"],[6,"III. Revelation in the Scriptures"],[7,"IV. Scripture for our learning"],[8,"V. Scripture as the rule of faith and practice"],[9,"VI. Searching Scripture and the minister’s role"],[10,"The value of helping readers study Scripture"],[11,"Earlier expositors and resources"],[12,"Henry’s method of exposition"],[13,"The honour of God’s Word"],[14,"Closing prayer and appeal"],[15,"The Bible as a whole"],[16,"The Old Testament"],[17,"The Pentateuch"],[18,"The book of Genesis"]]],"55aae99795c47ab5311a1a96180d3328e0842e93191b799ea2479594c35fb49a":[12,[[0,"Purpose of the second volume"],[4,"I. The value of history"],[5,"II. True history"],[6,"III. Ancient history"],[7,"IV. Church history"],[8,"V. Inspired history"],[9,"The intended readers and purpose"],[10,"The historical books of the Jewish nation"],[11,"Connection with the five books of Moses"]]],"010add452a627537054de9e9c46b9a35e90af9f511b56e657bed540a34858b13":[32,[[0,"General introduction"],[1,null],[8,"The divisions of the Old Testament canon"],[10,null],[13,null],[17,"Internal evidence and historical setting"],[22,"Testimony to Mosaic authorship"],[25,"Objections to Mosaic authorship"],[28,null],[30,"Historical contents of Genesis"]]],"89fc25bb7d24aeced2f1d9d890a6b59c14e7305937b1040be5f2b1009b1b187a":[51,[[0,"Purpose of the translator’s preface"],[4,"Erasmus and the Reformation"],[6,"Luther and Calvin"],[12,"Calvin’s doctrine and approach to Scripture"],[14,"Expository method and literary style"],[17,"Piety in the commentaries"],[18,"The translator’s method and earlier English edition"],[21,"Calvin’s Bible translation and editorial notes"],[23,"Investigation of Calvin’s Latin version"],[24,"Genesis 1:1–6: comparison of Latin versions"],[39,"French and Geneva Bible versions"],[44,"Chronology of Calvin’s commentaries"],[48,"Facsimiles, medals and closing date"]]],"c99179d04c6ff7489fa7df3c25f4ff177fb9617ddadea8724702e3594fa34795":[7,[[0,"Mosaic authorship"],[2,"Possible later additions"],[3,"Name and contents of Genesis"],[4,"Transmission of the historical record"],[6,"The days of creation"]]],"539074c824eb6cf2cfb472df08f2ce3a36cbd9765367eae3efaac4d907513015":[19,[[0,"The Pentateuch"],[3,"Mosaic origin"],[4,"Inspiration and authority"],[5,"Genesis"],[6,"Exodus"],[7,"Leviticus"],[8,"Numbers"],[9,"Deuteronomy"],[10,"Joshua"],[11,"Judges"],[12,"Ruth"],[13,"Samuel"],[14,"Kings"],[15,"Chronicles"],[16,"Ezra"],[17,"Nehemiah"],[18,"Esther"]]],"109ce38540ba4849e8beced6b9338ae38fe847437c5ebed0c31a4523b92872fc":[18,[[0,"Hebrew poetry and its early examples"],[4,"Devotion, worship and Psalmody"],[6,"The spirit of revenge in the Psalms"],[7,"Acrostics and parallelism"],[9,"Characteristics and forms of Hebrew poetry"],[11,"Psalms and epic poetry"],[13,"Drama and alternate recitation"],[15,"Concluding characteristics and arrangement"]]],"4bc153805ba7ea77c4e066e74acfa02f0d20e2efc48e4ca7ea1282fafc5cef0e":[9,[[0,"The prophetical books"],[3,"Forms of inspiration"],[4,"Symbolic actions and marks of a true prophet"],[6,"Promulgation and arrangement"],[8,"The Messiah in prophecy"]]],"81ccb285690eb5b671914ec0b59c1c9e9a23a33fd1baeacf4aa4130ed587ec58":[18,[[0,"The prophetic gift and its source"],[4,"The patriarchal age"],[5,"Periods of the prophetic office"],[8,"Historical setting and restoration"],[10,"Ezra and Nehemiah"],[12,"From Malachi to the Messiah"],[13,"Parables"],[15,"Miracles"],[16,"Chronology of Acts"]]]};
+const historicalFlattenedPlan={"hash":"4d459178d023356511a6e3bc1342213946979b75cddd4b46d12174a656eab03e","length":43230,"anchors":[[null,"Purpose of the New Testament exposition"],["Now that these writings","Divine origin and harmony of the Testaments"],["Thus evident it is","The law and prophets as witnesses"],["The learned find much satisfaction","Christian apologetics and free inquiry"],["1. I cannot but think that the God","Reason, divine government and human happiness"],["5. I cannot but think that, without some special discovery","Revelation and reconciliation"],["7. I cannot but think that what I find in myself","Natural religion and the gospel"],["8. I cannot but think that the proofs","Evidence for the gospel"],["But while we are thus maintaining the divine origin","The New Testament canon and spurious writings"],["And the propositions are such as these","Controversy over Scripture and grace"],["I am willing to hope that those to whom","The purpose of the exposition and closing appeal"],["We have now before us, I. The New Testament","I. The New Testament"],["II. We have before us The Four Gospels","II. The Four Gospels"],["III. We have before us the Gospel according to St. Matthew","III. The Gospel according to Matthew"]]};
+const historicalPrefacePosition=new Map();
+function historicalPrefaceParts(section){
+ const text=section.content_plain;
+ if(typeof text!=='string'||text.length<4500||!/(preface|introduction)/.test(section.role))return [];
+ const paragraphs=[0];for(const m of text.matchAll(/(?:\r?\n[ \t]*){2,}/g))if(m.index+m[0].length<text.length)paragraphs.push(m.index+m[0].length);
+ let boundaries=[];
+ const plan=historicalPrefacePlans[section.source_fragment_sha256];
+ if(plan&&plan[0]===paragraphs.length){
+  boundaries=plan[1].map(([index,label])=>({start:paragraphs[index],label:label||text.slice(paragraphs[index],paragraphs[index+1]??text.length).trim(),original:label===null}));
+ }else if(section.source_fragment_sha256===historicalFlattenedPlan.hash&&text.length===historicalFlattenedPlan.length){
+  const anchors=historicalFlattenedPlan.anchors;
+  if(anchors.every(([a])=>a===null||(text.indexOf(a)>=0&&text.indexOf(a)===text.lastIndexOf(a))))boundaries=anchors.map(([a,label])=>({start:a===null?0:text.indexOf(a),label,original:false}));
+ }
+ if(!boundaries.length){
+  // Preserve genuine paragraph/heading boundaries. Use source incipits as navigation,
+  // not machine-generated thematic summaries or arbitrary character-length cuts.
+  for(let i=0;i<paragraphs.length;i++){
+   const start=paragraphs[i],part=text.slice(start,paragraphs[i+1]??text.length).trim();
+   const explicit=/^(?:§\s*\d+[.:]|[IVXLCDM]{1,7}\.\s+|(?:PART|SECTION|CHAPTER)\s+[IVXLCDM\d]+\b)/.test(part);
+   const words=part.split(/\s+/);
+   if(i!==0&&!explicit&&words.length<28)continue;
+   if(i===0&&words.length<12&&paragraphs.length>1){boundaries.push({start:0,label:'Opening',original:false});continue;}
+   const label=words.slice(0,14).join(' ')+(words.length>14?'…':'');
+   if(boundaries.length===1&&boundaries[0].label==='Opening'&&!explicit){boundaries[0]={start:0,label,original:false};continue;}
+   boundaries.push({start,label:label||'Opening',original:explicit&&words.length<=14});
+  }
+ }
+ if(boundaries.length<2||boundaries[0].start!==0||boundaries.some((b,i)=>!Number.isInteger(b.start)||b.start<0||b.start>=text.length||(i&&b.start<=boundaries[i-1].start)))return [];
+ const parts=boundaries.map((b,i)=>({...b,text:text.slice(b.start,boundaries[i+1]?.start??text.length)}));
+ return parts.map(p=>p.text).join('')===text?parts:[];
+}
+function historicalPrefaceDisplay(parent,section){
+ const original=section.content_plain;
+ const parts=historicalPrefaceParts(section);
+ const makeText=value=>{const p=document.createElement('p');p.className='copy historical-original-copy';p.textContent=value;return p;};
+ if(!parts.length){parent.append(makeText(original));return;}
+ const root=document.createElement('div');root.className='historical-preface-reader';
+ const toolbar=document.createElement('div');toolbar.className='historical-preface-mode';
+ const sectionButton=document.createElement('button');sectionButton.type='button';sectionButton.textContent='Read by section';
+ const allButton=document.createElement('button');allButton.type='button';allButton.textContent='Read complete text';
+ toolbar.append(sectionButton,allButton);root.append(toolbar);
+ const note=document.createElement('p');note.className='historical-preface-note';root.append(note);
+ const content=document.createElement('div');content.className='historical-preface-sections';root.append(content);
+ const key=section.section_id+'|'+section.source_fragment_sha256;
+ const saved=historicalPrefacePosition.get(key)||{mode:'sections',index:null};
+ const state={...saved};let generation=0;
+ function render(){
+  const current=++generation;const continuous=state.mode==='full';
+  sectionButton.setAttribute('aria-pressed',String(!continuous));allButton.setAttribute('aria-pressed',String(continuous));
+  note.textContent=continuous?'Complete original text in its published order.':parts.length+' reading sections. Editorial navigation labels are identified; original text is unchanged.';
+  content.replaceChildren();
+  if(continuous){content.append(makeText(original));return;}
+  const entries=[];
+  for(const [i,part] of parts.entries()){
+   const details=document.createElement('details');details.className='more-resource historical-preface-part';
+   const summary=document.createElement('summary');summary.textContent=part.label;
+   const badge=document.createElement('span');badge.className='historical-preface-label';badge.textContent=part.original?'Original heading':'Editorial navigation';
+   summary.append(badge);details.append(summary,makeText(part.text));entries.push(details);content.append(details);
+   details.addEventListener('toggle',()=>{if(current!==generation||!details.open)return;for(const other of entries)if(other!==details)other.open=false;state.index=i;historicalPrefacePosition.set(key,{...state});});
+  }
+  if(Number.isInteger(state.index)&&entries[state.index])entries[state.index].open=true;
+ }
+ sectionButton.addEventListener('click',()=>{if(state.mode==='sections')return;state.mode='sections';historicalPrefacePosition.set(key,{...state});render();});
+ allButton.addEventListener('click',()=>{if(state.mode==='full')return;state.mode='full';historicalPrefacePosition.set(key,{...state});render();});
+ parent.append(root);render();
+}
+
 function historicalSectionContent(parent,item){
  const h=document.createElement('h4');h.textContent=item.section.title;parent.append(h);
  if(item.edition){const p=document.createElement('p');p.className='historical-original-credit';p.textContent=item.edition;parent.append(p);}
- const p=document.createElement('p');p.className='copy historical-original-copy';p.textContent=item.section.content_plain;parent.append(p);
+ historicalPrefaceDisplay(parent,item.section);
  const credit=document.createElement('p');credit.className='historical-original-credit';credit.textContent='Original source edition: '+(item.source?.module_title||item.source?.title||item.source?.system||'Published historical commentary')+(item.source?.module_version?' · digital edition '+item.source.module_version:'');parent.append(credit);
 }
 
