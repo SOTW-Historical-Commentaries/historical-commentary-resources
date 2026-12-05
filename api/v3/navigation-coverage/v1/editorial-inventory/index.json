@@ -35584,7 +35584,14 @@
       "indexed_books": [
         "AMO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2614,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "74dea4fe1a44b4ff78616ffa314b90dae83474e4dcf708f4e1447e6ccad4f10c"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -35896,7 +35903,8 @@
       "indexed_books": [
         "DAN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -36904,7 +36912,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -38242,7 +38251,8 @@
       "indexed_books": [
         "HAB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -38314,7 +38324,14 @@
       "indexed_books": [
         "HAG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2980,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "dc428ae87d2785ad85ce359c73868b4a38c17a82cdaa51d78228d61beee79a13"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -38674,7 +38691,8 @@
       "indexed_books": [
         "HOS"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -43307,7 +43325,14 @@
       "indexed_books": [
         "JOL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2072,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "a7465d4cbee57ed1057305a4385fea823d774d113870fd419c951e7167ae0c70"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43379,7 +43404,14 @@
       "indexed_books": [
         "JON"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2367,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "2f361db74a5b39a6a0f7309a20cfac150eb5fce49cf9fe129456c402084ca9d3"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -52628,6 +52660,79 @@
           "hash": "398213b05a0940233ece1e889136b6d58be1be2935407b491718c48df4cd600e",
           "length": 27,
           "reason": "original_heading_only_no_standalone_subdivision"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "0942655d83fa8d82e4c1b804ddcd1b0ef4ee642d",
+      "method": "Matthew Henry prophetic openings; topic divisions in longer works, complete text retained for shorter works. No scope or source changes.",
+      "records": [
+        {
+          "title": "Daniel",
+          "section_id": "nav:matthew-henry:DAN:P:daniel",
+          "hash": "9100e0c07633f6b1adc4848d173f3d44baae3dda4e6d20d24c17b0ad9bfbee75",
+          "sections": 4,
+          "length": 6643,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Ezekiel",
+          "section_id": "nav:matthew-henry:EZK:P:ezekiel",
+          "hash": "6cf1ee5819669839e549f0c6ff545696be95d1f69e980c1d2c1892cd456c37df",
+          "sections": 5,
+          "length": 6887,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Habakkuk · Original Book Introduction",
+          "section_id": "nav:matthew-henry:HAB:P:habakkuk-original-book-introduction",
+          "hash": "0e30595c0ddb910da49c60579207ffc31ae84d4cf6c2a7a61a0980c50ec03b50",
+          "sections": 3,
+          "length": 3116,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Hosea · Original Book Introduction",
+          "section_id": "nav:matthew-henry:HOS:P:hosea-original-book-introduction",
+          "hash": "74a3cb9fed3a7fb5997515d5d0819add183101dfae4faefa92d0c029fd05d0b6",
+          "sections": 3,
+          "length": 4775,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Amos · Original Book Introduction",
+          "section_id": "nav:matthew-henry:AMO:P:amos-original-book-introduction",
+          "hash": "74dea4fe1a44b4ff78616ffa314b90dae83474e4dcf708f4e1447e6ccad4f10c",
+          "length": 2614,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Haggai · Original Book Introduction",
+          "section_id": "nav:matthew-henry:HAG:P:haggai-original-book-introduction",
+          "hash": "dc428ae87d2785ad85ce359c73868b4a38c17a82cdaa51d78228d61beee79a13",
+          "length": 2980,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Joel · Original Book Introduction",
+          "section_id": "nav:matthew-henry:JOL:P:joel-original-book-introduction",
+          "hash": "a7465d4cbee57ed1057305a4385fea823d774d113870fd419c951e7167ae0c70",
+          "length": 2072,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Jonah · Original Book Introduction",
+          "section_id": "nav:matthew-henry:JON:P:jonah-original-book-introduction",
+          "hash": "2f361db74a5b39a6a0f7309a20cfac150eb5fce49cf9fe129456c402084ca9d3",
+          "length": 2367,
+          "reason": "short_introduction_preserve_complete_text"
         }
       ]
     }
