@@ -11949,6 +11949,568 @@
           "end": 4851
         }
       ]
+    },
+    "956d5619866d038a0535afc00e4e8c4f6058568b8a0b5e65e527fedde698ae34": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:1JN:P:book-introduction-1-john-original-book-introduction-956d561",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-john-2026-11-15/authors/jamieson-fausset-brown/1JN/1.json",
+        "chapter_file_sha256": "e90090d030429492ddec9704b36f495ca11af961f804aed37b56d5e9f95721b6",
+        "section_id": "nav:jamieson-fausset-brown:1JN:P:book-introduction-1-john-original-book-introduction-956d561",
+        "source_entry_id": "sword:jfb:1JN.1.1-1:23:426:22764",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "956d5619866d038a0535afc00e4e8c4f6058568b8a0b5e65e527fedde698ae34",
+        "character_span": [
+          0,
+          19056
+        ]
+      },
+      "text_length": 16367,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:1JN:P:book-introduction-1-john-original-book-introduction-956d561:reading:1",
+          "title": "Authorship",
+          "heading_kind": "original",
+          "start": 0,
+          "end": 3261
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1JN:P:book-introduction-1-john-original-book-introduction-956d561:reading:2",
+          "title": "To whom addressed",
+          "heading_kind": "original",
+          "start": 3261,
+          "end": 5252
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1JN:P:book-introduction-1-john-original-book-introduction-956d561:reading:3",
+          "title": "Time and place of writing",
+          "heading_kind": "original",
+          "start": 5252,
+          "end": 6576
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1JN:P:book-introduction-1-john-original-book-introduction-956d561:reading:4",
+          "title": "Contents",
+          "heading_kind": "original",
+          "start": 6576,
+          "end": 11029
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1JN:P:book-introduction-1-john-original-book-introduction-956d561:reading:5",
+          "title": "Style",
+          "heading_kind": "original",
+          "start": 11029,
+          "end": 12637
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1JN:P:book-introduction-1-john-original-book-introduction-956d561:reading:6",
+          "title": "John's character and ministry",
+          "heading_kind": "editorial",
+          "start": 12637,
+          "end": 16367
+        }
+      ]
+    },
+    "778069c1295531e29190dca5b7612f9f2a5dee764dc85adf742b4f55b7cd93ab": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:1PE:P:book-introduction-book-1-peter-original-book-introduction-778069c",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/jamieson-fausset-brown/1PE/1.json",
+        "chapter_file_sha256": "739f1dd7f9529e4e9c727ef515e415ce640c057e339279efaaa3eb6d7ace414a",
+        "section_id": "nav:jamieson-fausset-brown:1PE:P:book-introduction-book-1-peter-original-book-introduction-778069c",
+        "source_entry_id": "sword:jfb:1PE.1.1-1:21:425:38975",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "778069c1295531e29190dca5b7612f9f2a5dee764dc85adf742b4f55b7cd93ab",
+        "character_span": [
+          0,
+          34550
+        ]
+      },
+      "text_length": 25731,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:1PE:P:book-introduction-book-1-peter-original-book-introduction-778069c:reading:1",
+          "title": "Genuineness",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1675
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1PE:P:book-introduction-book-1-peter-original-book-introduction-778069c:reading:2",
+          "title": "Peter's personal history",
+          "heading_kind": "original",
+          "start": 1675,
+          "end": 3629
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1PE:P:book-introduction-book-1-peter-original-book-introduction-778069c:reading:3",
+          "title": "Peter's character and calling",
+          "heading_kind": "editorial",
+          "start": 3629,
+          "end": 7733
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1PE:P:book-introduction-book-1-peter-original-book-introduction-778069c:reading:4",
+          "title": "Apostolic ministry",
+          "heading_kind": "editorial",
+          "start": 7733,
+          "end": 11795
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1PE:P:book-introduction-book-1-peter-original-book-introduction-778069c:reading:5",
+          "title": "To whom he addresses this epistle",
+          "heading_kind": "original",
+          "start": 11795,
+          "end": 14422
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1PE:P:book-introduction-book-1-peter-original-book-introduction-778069c:reading:6",
+          "title": "The audience and its circumstances",
+          "heading_kind": "editorial",
+          "start": 14422,
+          "end": 17817
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1PE:P:book-introduction-book-1-peter-original-book-introduction-778069c:reading:7",
+          "title": "Time and place of writing",
+          "heading_kind": "original",
+          "start": 17817,
+          "end": 19932
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1PE:P:book-introduction-book-1-peter-original-book-introduction-778069c:reading:8",
+          "title": "Possible place of writing",
+          "heading_kind": "editorial",
+          "start": 19932,
+          "end": 22341
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1PE:P:book-introduction-book-1-peter-original-book-introduction-778069c:reading:9",
+          "title": "Style",
+          "heading_kind": "original",
+          "start": 22341,
+          "end": 25731
+        }
+      ]
+    },
+    "8afae3778bae45a7a365a6aee214bd479a278202a7a96478d4664d30dbf360fc": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:2JN:P:book-introduction-2-john-original-book-introduction-8afae37",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-john-2026-11-15/authors/jamieson-fausset-brown/2JN/1.json",
+        "chapter_file_sha256": "be62f491bf404a49657a88f17017d5f9a927735c44ac00f74ea7cfcc1d1241dc",
+        "section_id": "nav:jamieson-fausset-brown:2JN:P:book-introduction-2-john-original-book-introduction-8afae37",
+        "source_entry_id": "sword:jfb:2JN.1.1-1:24:589:8360",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "8afae3778bae45a7a365a6aee214bd479a278202a7a96478d4664d30dbf360fc",
+        "character_span": [
+          0,
+          6953
+        ]
+      },
+      "text_length": 6016,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:2JN:P:book-introduction-2-john-original-book-introduction-8afae37:reading:1",
+          "title": "Authenticity",
+          "heading_kind": "original",
+          "start": 0,
+          "end": 3885
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:2JN:P:book-introduction-2-john-original-book-introduction-8afae37:reading:2",
+          "title": "To whom addressed",
+          "heading_kind": "original",
+          "start": 3885,
+          "end": 5236
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:2JN:P:book-introduction-2-john-original-book-introduction-8afae37:reading:3",
+          "title": "Date and place of writing",
+          "heading_kind": "original",
+          "start": 5236,
+          "end": 6016
+        }
+      ]
+    },
+    "89a0f3666ad8f705ed3609222ca5bb1fdd7ffe22afccb37b7b54971946c0f468": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:2PE:P:book-introduction-2-peter-original-book-introduction-89a0f36",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/jamieson-fausset-brown/2PE/1.json",
+        "chapter_file_sha256": "4f949c109716d91dcc90b32f06c7961ff05b9c10f45dc7b819e4f4cc5210a815",
+        "section_id": "nav:jamieson-fausset-brown:2PE:P:book-introduction-2-peter-original-book-introduction-89a0f36",
+        "source_entry_id": "sword:jfb:2PE.1.1-1:22:427:23619",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "89a0f3666ad8f705ed3609222ca5bb1fdd7ffe22afccb37b7b54971946c0f468",
+        "character_span": [
+          0,
+          20023
+        ]
+      },
+      "text_length": 14340,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:2PE:P:book-introduction-2-peter-original-book-introduction-89a0f36:reading:1",
+          "title": "Authenticity and genuineness",
+          "heading_kind": "original",
+          "start": 0,
+          "end": 3635
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:2PE:P:book-introduction-2-peter-original-book-introduction-89a0f36:reading:2",
+          "title": "Ancient testimony",
+          "heading_kind": "editorial",
+          "start": 3635,
+          "end": 5742
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:2PE:P:book-introduction-2-peter-original-book-introduction-89a0f36:reading:3",
+          "title": "Style and internal parallels",
+          "heading_kind": "editorial",
+          "start": 5742,
+          "end": 9130
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:2PE:P:book-introduction-2-peter-original-book-introduction-89a0f36:reading:4",
+          "title": "Relationship to Jude",
+          "heading_kind": "editorial",
+          "start": 9130,
+          "end": 11059
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:2PE:P:book-introduction-2-peter-original-book-introduction-89a0f36:reading:5",
+          "title": "Object",
+          "heading_kind": "original",
+          "start": 11059,
+          "end": 14340
+        }
+      ]
+    },
+    "0662f54db6008f7fda02ae85d6c95e5dd611e0ac9ccd0f2db2127acbb0ed7528": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:HEB:P:hebrews-original-jfb-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/jamieson-fausset-brown/HEB/1.json",
+        "chapter_file_sha256": "3cd248a99c77ab5dacf817bb0ec8538db57b67ef1ae98a3ae828516e0832e7a8",
+        "section_id": "nav:jamieson-fausset-brown:HEB:P:hebrews-original-jfb-book-introduction",
+        "source_entry_id": "sword:jfb:HEB.1.1-1:19:446:28737",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "0662f54db6008f7fda02ae85d6c95e5dd611e0ac9ccd0f2db2127acbb0ed7528",
+        "character_span": [
+          0,
+          24124
+        ]
+      },
+      "text_length": 18854,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:HEB:P:hebrews-original-jfb-book-introduction:reading:1",
+          "title": "Canonicity and authorship",
+          "heading_kind": "original",
+          "start": 0,
+          "end": 1916
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:HEB:P:hebrews-original-jfb-book-introduction:reading:2",
+          "title": "Ancient testimony",
+          "heading_kind": "editorial",
+          "start": 1916,
+          "end": 3637
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:HEB:P:hebrews-original-jfb-book-introduction:reading:3",
+          "title": "Language and authorship",
+          "heading_kind": "editorial",
+          "start": 3637,
+          "end": 5659
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:HEB:P:hebrews-original-jfb-book-introduction:reading:4",
+          "title": "Doctrinal and literary parallels",
+          "heading_kind": "editorial",
+          "start": 5659,
+          "end": 9038
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:HEB:P:hebrews-original-jfb-book-introduction:reading:5",
+          "title": "Evidence for Pauline origin",
+          "heading_kind": "editorial",
+          "start": 9038,
+          "end": 10078
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:HEB:P:hebrews-original-jfb-book-introduction:reading:6",
+          "title": "Design",
+          "heading_kind": "original",
+          "start": 10078,
+          "end": 12737
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:HEB:P:hebrews-original-jfb-book-introduction:reading:7",
+          "title": "Audience and apostolic evidence",
+          "heading_kind": "editorial",
+          "start": 12737,
+          "end": 16313
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:HEB:P:hebrews-original-jfb-book-introduction:reading:8",
+          "title": "Date and canonical relationship",
+          "heading_kind": "editorial",
+          "start": 16313,
+          "end": 18854
+        }
+      ]
+    },
+    "248f84ad6c52442669319994437784409c5f6e7d3fa4c7d24ca71fef510539a0": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:JAS:P:book-introduction-book-james-original-book-introduction-248f84a",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-james-2026-11-15/authors/jamieson-fausset-brown/JAS/1.json",
+        "chapter_file_sha256": "89e569985e65abd7a8b9800bb7b0efd2e98a29bca2603d0418c7d4a852b19cc8",
+        "section_id": "nav:jamieson-fausset-brown:JAS:P:book-introduction-book-james-original-book-introduction-248f84a",
+        "source_entry_id": "sword:jfb:JAS.1.1-1:20:410:20200",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "248f84ad6c52442669319994437784409c5f6e7d3fa4c7d24ca71fef510539a0",
+        "character_span": [
+          0,
+          17479
+        ]
+      },
+      "text_length": 12058,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:JAS:P:book-introduction-book-james-original-book-introduction-248f84a:reading:1",
+          "title": "The Catholic Epistles and their reception",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1870
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JAS:P:book-introduction-book-james-original-book-introduction-248f84a:reading:2",
+          "title": "Authorship and acceptance",
+          "heading_kind": "editorial",
+          "start": 1870,
+          "end": 3638
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JAS:P:book-introduction-book-james-original-book-introduction-248f84a:reading:3",
+          "title": "James and the other apostles",
+          "heading_kind": "editorial",
+          "start": 3638,
+          "end": 5757
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JAS:P:book-introduction-book-james-original-book-introduction-248f84a:reading:4",
+          "title": "Sphere of ministry",
+          "heading_kind": "editorial",
+          "start": 5757,
+          "end": 7352
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JAS:P:book-introduction-book-james-original-book-introduction-248f84a:reading:5",
+          "title": "Practical obedience",
+          "heading_kind": "editorial",
+          "start": 7352,
+          "end": 10902
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JAS:P:book-introduction-book-james-original-book-introduction-248f84a:reading:6",
+          "title": "Style and theme",
+          "heading_kind": "editorial",
+          "start": 10902,
+          "end": 12058
+        }
+      ]
+    },
+    "7c0d51ead80808a5844f57a5ebaf1bd36957682fd6993247f498ef091d13fef2": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:JUD:P:book-introduction-jude-original-book-introduction-7c0d51e",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jude-2026-11-15/authors/jamieson-fausset-brown/JUD/1.json",
+        "chapter_file_sha256": "b583a85939c58feb65318cacc9c488a7c8f4a4dde1338f3a5b49c89907a0f4b1",
+        "section_id": "nav:jamieson-fausset-brown:JUD:P:book-introduction-jude-original-book-introduction-7c0d51e",
+        "source_entry_id": "sword:jfb:JUD.1.1-1:26:547:17054",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "7c0d51ead80808a5844f57a5ebaf1bd36957682fd6993247f498ef091d13fef2",
+        "character_span": [
+          0,
+          15070
+        ]
+      },
+      "text_length": 13695,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:JUD:P:book-introduction-jude-original-book-introduction-7c0d51e:reading:1",
+          "title": "Author",
+          "heading_kind": "original",
+          "start": 0,
+          "end": 3797
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JUD:P:book-introduction-jude-original-book-introduction-7c0d51e:reading:2",
+          "title": "Authenticity",
+          "heading_kind": "original",
+          "start": 3797,
+          "end": 5443
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JUD:P:book-introduction-jude-original-book-introduction-7c0d51e:reading:3",
+          "title": "The book of Enoch",
+          "heading_kind": "editorial",
+          "start": 5443,
+          "end": 9584
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JUD:P:book-introduction-jude-original-book-introduction-7c0d51e:reading:4",
+          "title": "To whom addressed",
+          "heading_kind": "original",
+          "start": 9584,
+          "end": 12427
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JUD:P:book-introduction-jude-original-book-introduction-7c0d51e:reading:5",
+          "title": "Time and place of writing",
+          "heading_kind": "original",
+          "start": 12427,
+          "end": 13695
+        }
+      ]
+    },
+    "a623a77f4cd265eb583b62be1d35b382c71a2f241ae80df658ee1a85cd89d879": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-revelation-2026-11-15/authors/jamieson-fausset-brown/REV/1.json",
+        "chapter_file_sha256": "9760519743f94932f3a75d102d76ff28bdb38e106b25225ca31346e634f8af7f",
+        "section_id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77",
+        "source_entry_id": "sword:jfb:REV.1.1-1:27:428:48948",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "a623a77f4cd265eb583b62be1d35b382c71a2f241ae80df658ee1a85cd89d879",
+        "character_span": [
+          0,
+          42075
+        ]
+      },
+      "text_length": 31790,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77:reading:1",
+          "title": "Authenticity",
+          "heading_kind": "original",
+          "start": 0,
+          "end": 2206
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77:reading:2",
+          "title": "Ancient testimony and canonical reception",
+          "heading_kind": "editorial",
+          "start": 2206,
+          "end": 5510
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77:reading:3",
+          "title": "Objections and ancient critics",
+          "heading_kind": "editorial",
+          "start": 5510,
+          "end": 9305
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77:reading:4",
+          "title": "Internal evidence",
+          "heading_kind": "editorial",
+          "start": 9305,
+          "end": 12631
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77:reading:5",
+          "title": "Language and style",
+          "heading_kind": "editorial",
+          "start": 12631,
+          "end": 14697
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77:reading:6",
+          "title": "The closing book of Scripture",
+          "heading_kind": "editorial",
+          "start": 14697,
+          "end": 17073
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77:reading:7",
+          "title": "Place and time of writing",
+          "heading_kind": "original",
+          "start": 17073,
+          "end": 19738
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77:reading:8",
+          "title": "To what readers addressed",
+          "heading_kind": "original",
+          "start": 19738,
+          "end": 20761
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77:reading:9",
+          "title": "Object",
+          "heading_kind": "original",
+          "start": 20761,
+          "end": 25342
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77:reading:10",
+          "title": "Relationship to the Old Testament",
+          "heading_kind": "editorial",
+          "start": 25342,
+          "end": 27044
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77:reading:11",
+          "title": "Symbolic arrangement",
+          "heading_kind": "editorial",
+          "start": 27044,
+          "end": 28899
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77:reading:12",
+          "title": "Numerical symbolism and interpretation",
+          "heading_kind": "editorial",
+          "start": 28899,
+          "end": 31790
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -14294,6 +14856,89 @@
       "continuous_dispositions": [],
       "source_observations": [
         "Colossians ends with the original CHAPTER 1 marker; preserved in indexed text, scope boundary remains pending."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "6c59baf35fbbe8b924c4efc21f99ff6f4420d34d",
+      "method": "Editorial reading navigation, original subheadings distinguished where present, exact pinned source fragments.",
+      "records": [
+        {
+          "title": "1 John · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:1JN:P:book-introduction-1-john-original-book-introduction-956d561",
+          "hash": "956d5619866d038a0535afc00e4e8c4f6058568b8a0b5e65e527fedde698ae34",
+          "sections": 6,
+          "length": 16367,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "1 Peter · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:1PE:P:book-introduction-book-1-peter-original-book-introduction-778069c",
+          "hash": "778069c1295531e29190dca5b7612f9f2a5dee764dc85adf742b4f55b7cd93ab",
+          "sections": 9,
+          "length": 25731,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "2 John · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:2JN:P:book-introduction-2-john-original-book-introduction-8afae37",
+          "hash": "8afae3778bae45a7a365a6aee214bd479a278202a7a96478d4664d30dbf360fc",
+          "sections": 3,
+          "length": 6016,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "2 Peter · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:2PE:P:book-introduction-2-peter-original-book-introduction-89a0f36",
+          "hash": "89a0f3666ad8f705ed3609222ca5bb1fdd7ffe22afccb37b7b54971946c0f468",
+          "sections": 5,
+          "length": 14340,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Hebrews · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:HEB:P:hebrews-original-jfb-book-introduction",
+          "hash": "0662f54db6008f7fda02ae85d6c95e5dd611e0ac9ccd0f2db2127acbb0ed7528",
+          "sections": 8,
+          "length": 18854,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "James · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:JAS:P:book-introduction-book-james-original-book-introduction-248f84a",
+          "hash": "248f84ad6c52442669319994437784409c5f6e7d3fa4c7d24ca71fef510539a0",
+          "sections": 6,
+          "length": 12058,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Jude · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:JUD:P:book-introduction-jude-original-book-introduction-7c0d51e",
+          "hash": "7c0d51ead80808a5844f57a5ebaf1bd36957682fd6993247f498ef091d13fef2",
+          "sections": 5,
+          "length": 13695,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Revelation · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77",
+          "hash": "a623a77f4cd265eb583b62be1d35b382c71a2f241ae80df658ee1a85cd89d879",
+          "sections": 12,
+          "length": 31790,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_observations": [
+        "Second John introduction explicitly covers both Second and Third John; indexed_books already includes both. Retained single shared original fragment."
       ]
     }
   ]

@@ -25827,7 +25827,8 @@
       "indexed_books": [
         "1JN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -25880,7 +25881,8 @@
       "indexed_books": [
         "1PE"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -25984,7 +25986,8 @@
         "2JN",
         "3JN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26037,7 +26040,8 @@
       "indexed_books": [
         "2PE"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26578,7 +26582,8 @@
       "indexed_books": [
         "HEB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26652,7 +26657,8 @@
       "indexed_books": [
         "JAS"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26836,7 +26842,8 @@
       "indexed_books": [
         "JUD"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -27202,7 +27209,8 @@
       "indexed_books": [
         "REV"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -54559,6 +54567,89 @@
       "continuous_dispositions": [],
       "source_observations": [
         "Colossians ends with the original CHAPTER 1 marker; preserved in indexed text, scope boundary remains pending."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "6c59baf35fbbe8b924c4efc21f99ff6f4420d34d",
+      "method": "Editorial reading navigation, original subheadings distinguished where present, exact pinned source fragments.",
+      "records": [
+        {
+          "title": "1 John · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:1JN:P:book-introduction-1-john-original-book-introduction-956d561",
+          "hash": "956d5619866d038a0535afc00e4e8c4f6058568b8a0b5e65e527fedde698ae34",
+          "sections": 6,
+          "length": 16367,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "1 Peter · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:1PE:P:book-introduction-book-1-peter-original-book-introduction-778069c",
+          "hash": "778069c1295531e29190dca5b7612f9f2a5dee764dc85adf742b4f55b7cd93ab",
+          "sections": 9,
+          "length": 25731,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "2 John · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:2JN:P:book-introduction-2-john-original-book-introduction-8afae37",
+          "hash": "8afae3778bae45a7a365a6aee214bd479a278202a7a96478d4664d30dbf360fc",
+          "sections": 3,
+          "length": 6016,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "2 Peter · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:2PE:P:book-introduction-2-peter-original-book-introduction-89a0f36",
+          "hash": "89a0f3666ad8f705ed3609222ca5bb1fdd7ffe22afccb37b7b54971946c0f468",
+          "sections": 5,
+          "length": 14340,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Hebrews · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:HEB:P:hebrews-original-jfb-book-introduction",
+          "hash": "0662f54db6008f7fda02ae85d6c95e5dd611e0ac9ccd0f2db2127acbb0ed7528",
+          "sections": 8,
+          "length": 18854,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "James · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:JAS:P:book-introduction-book-james-original-book-introduction-248f84a",
+          "hash": "248f84ad6c52442669319994437784409c5f6e7d3fa4c7d24ca71fef510539a0",
+          "sections": 6,
+          "length": 12058,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Jude · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:JUD:P:book-introduction-jude-original-book-introduction-7c0d51e",
+          "hash": "7c0d51ead80808a5844f57a5ebaf1bd36957682fd6993247f498ef091d13fef2",
+          "sections": 5,
+          "length": 13695,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Revelation · Original Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:REV:P:book-introduction-revelation-original-book-introduction-a623a77",
+          "hash": "a623a77f4cd265eb583b62be1d35b382c71a2f241ae80df658ee1a85cd89d879",
+          "sections": 12,
+          "length": 31790,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_observations": [
+        "Second John introduction explicitly covers both Second and Third John; indexed_books already includes both. Retained single shared original fragment."
       ]
     }
   ]
