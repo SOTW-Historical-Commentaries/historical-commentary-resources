@@ -1270,7 +1270,8 @@
       "indexed_books": [
         "1JN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -3353,7 +3354,8 @@
       "indexed_books": [
         "2JN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -3406,7 +3408,8 @@
       "indexed_books": [
         "2PE"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -4183,7 +4186,14 @@
       "indexed_books": [
         "3JN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1706,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "f2c209ac063f09212dbf1184f1d5683da39090f7c17c1e74f9af81d58de1890f"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -10421,7 +10431,8 @@
       "indexed_books": [
         "HEB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -12631,7 +12642,8 @@
       "indexed_books": [
         "JAS"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -15692,7 +15704,8 @@
       "indexed_books": [
         "JUD"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -19542,7 +19555,8 @@
       "indexed_books": [
         "PHM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -24081,7 +24095,8 @@
       "indexed_books": [
         "REV"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -53882,6 +53897,94 @@
         }
       ],
       "continuous_dispositions": []
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "f6ffa0ae6d1b09154c3569b014bc6cb4091bf26b",
+      "method": "Editorial reading navigation, exact pinned source fragments; short introduction retained continuously.",
+      "records": [
+        {
+          "title": "1 John · Original Book Preface",
+          "section_id": "nav:adam-clarke:1JN:P:book-preface-1-john-original-book-preface-cb88435",
+          "hash": "cb88435cc2ed4fc94539139695762036176591199a021714143a7c6c43c1c68e",
+          "sections": 14,
+          "length": 35635,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "2 John · Original Book Preface",
+          "section_id": "nav:adam-clarke:2JN:P:book-preface-2-john-original-book-preface-0dab1bf",
+          "hash": "0dab1bfd7a831043c00d5110448dac67221a82f3a75a1da4c54fa9e013b8efa9",
+          "sections": 5,
+          "length": 8692,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "2 Peter · Original Book Preface",
+          "section_id": "nav:adam-clarke:2PE:P:book-preface-2-peter-original-book-preface-b6e7c3d",
+          "hash": "b6e7c3d9b833517f1b931168c7aa534391fc3a821b8c6f89372dfce26a098ffa",
+          "sections": 8,
+          "length": 20888,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Hebrews · Original Book Preface",
+          "section_id": "nav:adam-clarke:HEB:P:hebrews-original-book-preface",
+          "hash": "f7d69c23a67c20b33c1c459edb3c5acc5e896e7b1833a1a2d81bfffc02abdedd",
+          "sections": 5,
+          "length": 11592,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "James · Original Book Preface",
+          "section_id": "nav:adam-clarke:JAS:P:book-preface-book-james-original-book-preface-c89d2c3",
+          "hash": "c89d2c3729c33645dd50c9d31e8134dce104a1ec9bd6623d4b1c5b6d989c51e4",
+          "sections": 9,
+          "length": 22792,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Jude · Original Book Preface",
+          "section_id": "nav:adam-clarke:JUD:P:book-preface-jude-original-book-preface-3f2f7e3",
+          "hash": "3f2f7e3fffed6bb8084f72838799af40a3f0b0e4dc15ba51668b446534eb3de7",
+          "sections": 10,
+          "length": 28429,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Philemon · Original Book Preface",
+          "section_id": "nav:adam-clarke:PHM:P:philemon-original-book-preface",
+          "hash": "c360b37fcb0fd8b7ad22447ef97a9e5df94a5b822b98e3dd4878357880a8d962",
+          "sections": 3,
+          "length": 7529,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Revelation · Original Book Preface",
+          "section_id": "nav:adam-clarke:REV:P:book-preface-revelation-original-book-preface-27972ca",
+          "hash": "27972caae5c4452f5026f9afebd5c257dd517d10c1bf2a643327516388767b94",
+          "sections": 12,
+          "length": 31369,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "3 John · Original Book Preface",
+          "section_id": "nav:adam-clarke:3JN:P:book-preface-3-john-original-book-preface-f2c209a",
+          "hash": "f2c209ac063f09212dbf1184f1d5683da39090f7c17c1e74f9af81d58de1890f",
+          "length": 1706,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
     }
   ]
 }
