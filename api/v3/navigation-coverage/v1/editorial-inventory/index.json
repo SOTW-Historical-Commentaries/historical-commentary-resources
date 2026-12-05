@@ -34813,7 +34813,14 @@
       "indexed_books": [
         "2TH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1042,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "6b9a4a6544a64cc0f8c371ed2fa1385709bb44fe8ea5150bbcadc9364ab83ac9"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -34837,7 +34844,14 @@
       "indexed_books": [
         "2TI"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1059,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "f9ddf1d215f19a0e66cbcabee48d11b291314dd73eaba1f267dda3f5a74a2ddf"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -34933,7 +34947,14 @@
       "indexed_books": [
         "3JN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 957,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "081c2916246e85288d6ad8c29a515d053ecc25c6b1597595ce6df94d4eb56b5a"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -34957,7 +34978,8 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -36577,7 +36599,14 @@
       "indexed_books": [
         "EPH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2697,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "5f1c6e32b321846127f7935d345a528f6cb42fb6b95629388cd833572799dad1"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -38095,7 +38124,8 @@
       "indexed_books": [
         "GAL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -38452,7 +38482,8 @@
       "indexed_books": [
         "HEB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -40662,7 +40693,14 @@
       "indexed_books": [
         "JAS"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 3054,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "59b9d7bfa9e225766854e03f096ee7d8f3fd63f074f92fd4d8a7e64b33d882fd"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -53004,6 +53042,81 @@
           "length": 0,
           "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending"
         }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "583923a4c5b20806a94b3b1b4d4fe5bbbe8440f6",
+      "method": "Matthew Henry collection New Testament openings; posthumous preface preserved whole and contributor attribution retained. Short works continuous; no scope or source changes.",
+      "records": [
+        {
+          "title": "Acts to Revelation · Original Volume Preface and Acts Introduction",
+          "section_id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction",
+          "hash": "3eced5741de9a76da15b2c7e742de7d75210549be953094bb052f6eeede53f48",
+          "sections": 14,
+          "length": 31483,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Galatians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:GAL:P:galatians-original-book-introduction",
+          "hash": "e83d44b4273e6af111279657dbacdf3f34f9d235f8dfe9a28f25a60a7cad0bc4",
+          "sections": 3,
+          "length": 3459,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Hebrews · Original Book Introduction",
+          "section_id": "nav:matthew-henry:HEB:P:hebrews-original-book-introduction",
+          "hash": "61e141a7ea3eb8387bf065b9946f2a185dc94019b5f4eda07ce4d0700a837b95",
+          "sections": 4,
+          "length": 4109,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "2 Thessalonians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:2TH:P:2-thessalonians-original-book-introduction-original",
+          "hash": "6b9a4a6544a64cc0f8c371ed2fa1385709bb44fe8ea5150bbcadc9364ab83ac9",
+          "length": 1042,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Timothy · Original Book Introduction",
+          "section_id": "nav:matthew-henry:2TI:P:2-timothy-original-book-introduction",
+          "hash": "f9ddf1d215f19a0e66cbcabee48d11b291314dd73eaba1f267dda3f5a74a2ddf",
+          "length": 1059,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "3 John · Original Book Introduction",
+          "section_id": "nav:matthew-henry:3JN:P:book-introduction-3-john-original-book-introduction-081c291",
+          "hash": "081c2916246e85288d6ad8c29a515d053ecc25c6b1597595ce6df94d4eb56b5a",
+          "length": 957,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Ephesians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:EPH:P:ephesians-original-book-introduction",
+          "hash": "5f1c6e32b321846127f7935d345a528f6cb42fb6b95629388cd833572799dad1",
+          "length": 2697,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "James · Original Book Introduction",
+          "section_id": "nav:matthew-henry:JAS:P:book-introduction-book-james-original-book-introduction-59b9d7b",
+          "hash": "59b9d7bfa9e225766854e03f096ee7d8f3fd63f074f92fd4d8a7e64b33d882fd",
+          "length": 3054,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_observations": [
+        "3 John begins with the explicit John Reynolds completion credit; preserved intact.",
+        "James content_plain begins 'ames'; apparent missing initial letter retained for separate source review."
       ]
     }
   ]

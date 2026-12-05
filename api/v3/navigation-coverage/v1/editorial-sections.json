@@ -5805,6 +5805,222 @@
           "end": 4082
         }
       ]
+    },
+    "3eced5741de9a76da15b2c7e742de7d75210549be953094bb052f6eeede53f48": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction",
+      "role": "book_or_collection_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/1.json",
+        "chapter_file_sha256": "0ca5be7491f09baea17c6f01185de3eb43395b0e9d2b645f4c17fc42d802b0e7",
+        "section_id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction",
+        "source_entry_id": "sword:mhc:ACT.1.1-5:5:226:56357",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "3eced5741de9a76da15b2c7e742de7d75210549be953094bb052f6eeede53f48",
+        "character_span": [
+          58,
+          35999
+        ]
+      },
+      "text_length": 31483,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction:reading:1",
+          "title": "The posthumous volume and epistolary writings",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 3313
+        },
+        {
+          "id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction:reading:2",
+          "title": "Inspiration and authority of the Epistles",
+          "heading_kind": "editorial",
+          "start": 3313,
+          "end": 6085
+        },
+        {
+          "id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction:reading:3",
+          "title": "Christ’s commission and apostolic teaching",
+          "heading_kind": "editorial",
+          "start": 6085,
+          "end": 8904
+        },
+        {
+          "id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction:reading:4",
+          "title": "The writers’ testimony and inspiration",
+          "heading_kind": "editorial",
+          "start": 8904,
+          "end": 11230
+        },
+        {
+          "id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction:reading:5",
+          "title": "Distinct styles and divine authority",
+          "heading_kind": "editorial",
+          "start": 11230,
+          "end": 13649
+        },
+        {
+          "id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction:reading:6",
+          "title": "Doctrine, practice and the occasions of the letters",
+          "heading_kind": "editorial",
+          "start": 13649,
+          "end": 16036
+        },
+        {
+          "id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction:reading:7",
+          "title": "Continuing relevance and the completed exposition",
+          "heading_kind": "editorial",
+          "start": 16036,
+          "end": 18105
+        },
+        {
+          "id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction:reading:8",
+          "title": "Reception and practical use of the exposition",
+          "heading_kind": "editorial",
+          "start": 18105,
+          "end": 19534
+        },
+        {
+          "id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction:reading:9",
+          "title": "Plain exposition and the completing ministers",
+          "heading_kind": "editorial",
+          "start": 19534,
+          "end": 21048
+        },
+        {
+          "id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction:reading:10",
+          "title": "Acts as the continuation of the Gospels",
+          "heading_kind": "editorial",
+          "start": 21048,
+          "end": 24123
+        },
+        {
+          "id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction:reading:11",
+          "title": "The growth of the church",
+          "heading_kind": "editorial",
+          "start": 24123,
+          "end": 25653
+        },
+        {
+          "id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction:reading:12",
+          "title": "Acts and the following Epistles",
+          "heading_kind": "editorial",
+          "start": 25653,
+          "end": 27483
+        },
+        {
+          "id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction:reading:13",
+          "title": "Luke and the history of the apostles",
+          "heading_kind": "editorial",
+          "start": 27483,
+          "end": 30604
+        },
+        {
+          "id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction:reading:14",
+          "title": "The opening chapter of Acts",
+          "heading_kind": "editorial",
+          "start": 30604,
+          "end": 31483
+        }
+      ]
+    },
+    "e83d44b4273e6af111279657dbacdf3f34f9d235f8dfe9a28f25a60a7cad0bc4": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:GAL:P:galatians-original-book-introduction",
+      "role": "book_or_collection_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-galatians-2026-11-12/authors/matthew-henry/GAL/1.json",
+        "chapter_file_sha256": "8d417f8d4395d3b13b5e813623970561b2d6651b5ec2a7ba8b607c91f1f3ddc1",
+        "section_id": "nav:matthew-henry:GAL:P:galatians-original-book-introduction",
+        "source_entry_id": "sword:mhc:GAL.1.1-5:9:228:13609",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "e83d44b4273e6af111279657dbacdf3f34f9d235f8dfe9a28f25a60a7cad0bc4",
+        "character_span": [
+          58,
+          4356
+        ]
+      },
+      "text_length": 3459,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:GAL:P:galatians-original-book-introduction:reading:1",
+          "title": "The Galatian churches and false teaching",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1622
+        },
+        {
+          "id": "nav:matthew-henry:GAL:P:galatians-original-book-introduction:reading:2",
+          "title": "Paul’s purpose and the doctrine of justification",
+          "heading_kind": "editorial",
+          "start": 1622,
+          "end": 2860
+        },
+        {
+          "id": "nav:matthew-henry:GAL:P:galatians-original-book-introduction:reading:3",
+          "title": "The opening defence of the gospel",
+          "heading_kind": "editorial",
+          "start": 2860,
+          "end": 3459
+        }
+      ]
+    },
+    "61e141a7ea3eb8387bf065b9946f2a185dc94019b5f4eda07ce4d0700a837b95": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:HEB:P:hebrews-original-book-introduction",
+      "role": "book_or_collection_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/matthew-henry/HEB/1.json",
+        "chapter_file_sha256": "b464592129e076d5e63340cd6c4039f4cf07168dd83e61a9d9a17a50ed2f1e34",
+        "section_id": "nav:matthew-henry:HEB:P:hebrews-original-book-introduction",
+        "source_entry_id": "sword:mhc:HEB.1.1-3:19:226:15236",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "61e141a7ea3eb8387bf065b9946f2a185dc94019b5f4eda07ce4d0700a837b95",
+        "character_span": [
+          0,
+          4705
+        ]
+      },
+      "text_length": 4109,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:HEB:P:hebrews-original-book-introduction:reading:1",
+          "title": "Divine authority of Hebrews",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 799
+        },
+        {
+          "id": "nav:matthew-henry:HEB:P:hebrews-original-book-introduction:reading:2",
+          "title": "The disputed human authorship",
+          "heading_kind": "editorial",
+          "start": 799,
+          "end": 2395
+        },
+        {
+          "id": "nav:matthew-henry:HEB:P:hebrews-original-book-introduction:reading:3",
+          "title": "The purpose and excellence of the gospel",
+          "heading_kind": "editorial",
+          "start": 2395,
+          "end": 3710
+        },
+        {
+          "id": "nav:matthew-henry:HEB:P:hebrews-original-book-introduction:reading:4",
+          "title": "The opening comparison of Christ and angels",
+          "heading_kind": "editorial",
+          "start": 3710,
+          "end": 4109
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -6895,6 +7111,81 @@
           "length": 0,
           "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending"
         }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "583923a4c5b20806a94b3b1b4d4fe5bbbe8440f6",
+      "method": "Matthew Henry collection New Testament openings; posthumous preface preserved whole and contributor attribution retained. Short works continuous; no scope or source changes.",
+      "records": [
+        {
+          "title": "Acts to Revelation · Original Volume Preface and Acts Introduction",
+          "section_id": "nav:matthew-henry:ACT:P:acts-to-revelation-original-volume-preface-and-acts-introduction",
+          "hash": "3eced5741de9a76da15b2c7e742de7d75210549be953094bb052f6eeede53f48",
+          "sections": 14,
+          "length": 31483,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Galatians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:GAL:P:galatians-original-book-introduction",
+          "hash": "e83d44b4273e6af111279657dbacdf3f34f9d235f8dfe9a28f25a60a7cad0bc4",
+          "sections": 3,
+          "length": 3459,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Hebrews · Original Book Introduction",
+          "section_id": "nav:matthew-henry:HEB:P:hebrews-original-book-introduction",
+          "hash": "61e141a7ea3eb8387bf065b9946f2a185dc94019b5f4eda07ce4d0700a837b95",
+          "sections": 4,
+          "length": 4109,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "2 Thessalonians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:2TH:P:2-thessalonians-original-book-introduction-original",
+          "hash": "6b9a4a6544a64cc0f8c371ed2fa1385709bb44fe8ea5150bbcadc9364ab83ac9",
+          "length": 1042,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Timothy · Original Book Introduction",
+          "section_id": "nav:matthew-henry:2TI:P:2-timothy-original-book-introduction",
+          "hash": "f9ddf1d215f19a0e66cbcabee48d11b291314dd73eaba1f267dda3f5a74a2ddf",
+          "length": 1059,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "3 John · Original Book Introduction",
+          "section_id": "nav:matthew-henry:3JN:P:book-introduction-3-john-original-book-introduction-081c291",
+          "hash": "081c2916246e85288d6ad8c29a515d053ecc25c6b1597595ce6df94d4eb56b5a",
+          "length": 957,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Ephesians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:EPH:P:ephesians-original-book-introduction",
+          "hash": "5f1c6e32b321846127f7935d345a528f6cb42fb6b95629388cd833572799dad1",
+          "length": 2697,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "James · Original Book Introduction",
+          "section_id": "nav:matthew-henry:JAS:P:book-introduction-book-james-original-book-introduction-59b9d7b",
+          "hash": "59b9d7bfa9e225766854e03f096ee7d8f3fd63f074f92fd4d8a7e64b33d882fd",
+          "length": 3054,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_observations": [
+        "3 John begins with the explicit John Reynolds completion credit; preserved intact.",
+        "James content_plain begins 'ames'; apparent missing initial letter retained for separate source review."
       ]
     }
   ]
