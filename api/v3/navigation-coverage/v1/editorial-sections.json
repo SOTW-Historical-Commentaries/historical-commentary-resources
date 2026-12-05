@@ -5645,6 +5645,166 @@
           "end": 3914
         }
       ]
+    },
+    "48cb63745878df369d56e70a2968e3211ac151785f038f4bf947b9254eabad43": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:1CO:P:1-corinthians-original-book-introduction",
+      "role": "book_or_collection_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/matthew-henry/1CO/1.json",
+        "chapter_file_sha256": "d98cd5a82a4ed48a0863cbcbe638c7280003d8f370bc1bd7738195f96cdb7504",
+        "section_id": "nav:matthew-henry:1CO:P:1-corinthians-original-book-introduction",
+        "source_entry_id": "sword:mhc:1CO.1.1-9:7:226:22849",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "48cb63745878df369d56e70a2968e3211ac151785f038f4bf947b9254eabad43",
+        "character_span": [
+          58,
+          12207
+        ]
+      },
+      "text_length": 9964,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:1CO:P:1-corinthians-original-book-introduction:reading:1",
+          "title": "Corinth and the founding of the church",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1909
+        },
+        {
+          "id": "nav:matthew-henry:1CO:P:1-corinthians-original-book-introduction:reading:2",
+          "title": "The occasion of the letter and disorders",
+          "heading_kind": "editorial",
+          "start": 1909,
+          "end": 2709
+        },
+        {
+          "id": "nav:matthew-henry:1CO:P:1-corinthians-original-book-introduction:reading:3",
+          "title": "Pride, immorality and the resurrection controversy",
+          "heading_kind": "editorial",
+          "start": 2709,
+          "end": 5249
+        },
+        {
+          "id": "nav:matthew-henry:1CO:P:1-corinthians-original-book-introduction:reading:4",
+          "title": "Paul’s remedies for divisions and misconduct",
+          "heading_kind": "editorial",
+          "start": 5249,
+          "end": 6538
+        },
+        {
+          "id": "nav:matthew-henry:1CO:P:1-corinthians-original-book-introduction:reading:5",
+          "title": "Marriage, liberty and idolatry",
+          "heading_kind": "editorial",
+          "start": 6538,
+          "end": 8081
+        },
+        {
+          "id": "nav:matthew-henry:1CO:P:1-corinthians-original-book-introduction:reading:6",
+          "title": "Worship, spiritual gifts and resurrection",
+          "heading_kind": "editorial",
+          "start": 8081,
+          "end": 9452
+        },
+        {
+          "id": "nav:matthew-henry:1CO:P:1-corinthians-original-book-introduction:reading:7",
+          "title": "The opening chapter",
+          "heading_kind": "editorial",
+          "start": 9452,
+          "end": 9964
+        }
+      ]
+    },
+    "be9b0516e8027a89d6dc5fba09ed7cb9463cac4ceafd4afeea2977727245e3ca": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:1JN:P:book-introduction-1-john-original-book-introduction-be9b051",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-john-2026-11-15/authors/matthew-henry/1JN/1.json",
+        "chapter_file_sha256": "d972a8e1f0e0404e5cc2cc8fd6ac096daad09cb62d8e7fe429625720e301ac1c",
+        "section_id": "nav:matthew-henry:1JN:P:book-introduction-1-john-original-book-introduction-be9b051",
+        "source_entry_id": "sword:mhc:1JN.1.1-4:23:235:21149",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "be9b0516e8027a89d6dc5fba09ed7cb9463cac4ceafd4afeea2977727245e3ca",
+        "character_span": [
+          0,
+          5481
+        ]
+      },
+      "text_length": 3750,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:1JN:P:book-introduction-1-john-original-book-introduction-be9b051:reading:1",
+          "title": "Evidence of apostolic authorship",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 894
+        },
+        {
+          "id": "nav:matthew-henry:1JN:P:book-introduction-1-john-original-book-introduction-be9b051:reading:2",
+          "title": "The common witness of the Gospel and Epistle",
+          "heading_kind": "editorial",
+          "start": 894,
+          "end": 2878
+        },
+        {
+          "id": "nav:matthew-henry:1JN:P:book-introduction-1-john-original-book-introduction-be9b051:reading:3",
+          "title": "The letter’s audience and purpose",
+          "heading_kind": "editorial",
+          "start": 2878,
+          "end": 3750
+        }
+      ]
+    },
+    "19028a36b98955980f4fea660da5be380b70c77dde56eca25eef4e62e15d5b59": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:1PE:P:book-introduction-book-1-peter-original-book-introduction-19028a3",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/matthew-henry/1PE/1.json",
+        "chapter_file_sha256": "d6488430bc49ec7749fcd90b26b266349ea9a7e4d49cd490948a9cda0cdb0085",
+        "section_id": "nav:matthew-henry:1PE:P:book-introduction-book-1-peter-original-book-introduction-19028a3",
+        "source_entry_id": "sword:mhc:1PE.1.1-2:21:233:19116",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "19028a36b98955980f4fea660da5be380b70c77dde56eca25eef4e62e15d5b59",
+        "character_span": [
+          0,
+          5177
+        ]
+      },
+      "text_length": 4082,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:1PE:P:book-introduction-book-1-peter-original-book-introduction-19028a3:reading:1",
+          "title": "Peter’s apostolic character",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1012
+        },
+        {
+          "id": "nav:matthew-henry:1PE:P:book-introduction-book-1-peter-original-book-introduction-19028a3:reading:2",
+          "title": "Henry’s discussion of claims to supremacy",
+          "heading_kind": "editorial",
+          "start": 1012,
+          "end": 2436
+        },
+        {
+          "id": "nav:matthew-henry:1PE:P:book-introduction-book-1-peter-original-book-introduction-19028a3:reading:3",
+          "title": "The epistle’s design and opening chapter",
+          "heading_kind": "editorial",
+          "start": 2436,
+          "end": 4082
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -6626,6 +6786,114 @@
           "hash": "342c94ba9a06b13e2f85ec5d70fbd74cd1e1967ff78d6d83fb49a85c5de90e15",
           "length": 1608,
           "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "076a3fa3065737707c5d98fb0944f325ede1c9fa",
+      "method": "Matthew Henry epistle openings. Empty repeated indexed fragments recorded separately; no parent equivalence inferred from empty content. Source and routes unchanged.",
+      "records": [
+        {
+          "title": "1 Corinthians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:1CO:P:1-corinthians-original-book-introduction",
+          "hash": "48cb63745878df369d56e70a2968e3211ac151785f038f4bf947b9254eabad43",
+          "sections": 7,
+          "length": 9964,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "1 John · Original Book Introduction",
+          "section_id": "nav:matthew-henry:1JN:P:book-introduction-1-john-original-book-introduction-be9b051",
+          "hash": "be9b0516e8027a89d6dc5fba09ed7cb9463cac4ceafd4afeea2977727245e3ca",
+          "sections": 3,
+          "length": 3750,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "1 Peter · Original Book Introduction",
+          "section_id": "nav:matthew-henry:1PE:P:book-introduction-book-1-peter-original-book-introduction-19028a3",
+          "hash": "19028a36b98955980f4fea660da5be380b70c77dde56eca25eef4e62e15d5b59",
+          "sections": 3,
+          "length": 4082,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "1 Thessalonians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:1TH:P:1-thessalonians-original-book-introduction-original",
+          "hash": "d67adc5899bfb80502205290afeb182b810f9a04d79aa5b8433bd6fe7bb4613e",
+          "length": 2422,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "1 Timothy · Original Book Introduction",
+          "section_id": "nav:matthew-henry:1TI:P:1-timothy-original-book-introduction-original",
+          "hash": "08be3399597e0f24d492ad57a45f84cf7654e60fffd35b0896d3ec13eefd9fea",
+          "length": 1532,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Corinthians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:2CO:P:2-corinthians-original-book-introduction",
+          "hash": "01d2dfe529b748b9be2258cbed7bdd8f157cec624a163dbfe5c08e646403cbe1",
+          "length": 1948,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Peter · Original Book Introduction",
+          "section_id": "nav:matthew-henry:2PE:P:book-introduction-2-peter-original-book-introduction-9e012b2",
+          "hash": "9e012b2df74d25f8a459e9fc6da621871489d0526a92f7ae07d93fba175993c9",
+          "length": 1693,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Colossians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:COL:P:colossians-original-book-introduction-original",
+          "hash": "683738f00ece17d86d4ab5c0684a857f87ed3624df17f050b40b7d367e7048b0",
+          "length": 2900,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "empty_source_exceptions": [
+        {
+          "title": "1 Thessalonians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:1TH:P:1-thessalonians-original-book-introduction-original-dup2",
+          "hash": "6226e468c1c80917adc34c6c60512cdfcd748c62b29fe91f6550bf53cd9e10be",
+          "length": 0,
+          "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending"
+        },
+        {
+          "title": "1 Thessalonians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:1TH:P:1-thessalonians-original-book-introduction-original-dup4",
+          "hash": "12efabf57dc261080e92625eec49e6b76bd5c57b10c669e57d69c6f8c744aa9b",
+          "length": 0,
+          "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending"
+        },
+        {
+          "title": "Colossians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:COL:P:colossians-original-book-introduction-original-dup2",
+          "hash": "13d6d798de66956ae98159263f162ba25a5898cab69343ee4e80d2877362bad5",
+          "length": 0,
+          "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending"
+        },
+        {
+          "title": "Colossians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:COL:P:colossians-original-book-introduction-original-dup4",
+          "hash": "156c774fe2512d6d22c5971667525ce0028280b70b5c0f62c14bb023bbb502cd",
+          "length": 0,
+          "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending"
+        },
+        {
+          "title": "Colossians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:COL:P:colossians-original-book-introduction-original-dup6",
+          "hash": "89cc9d84de6373786b51093252462c88c16f1cfb71776a8cd1c5c24b391cf154",
+          "length": 0,
+          "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending"
         }
       ]
     }

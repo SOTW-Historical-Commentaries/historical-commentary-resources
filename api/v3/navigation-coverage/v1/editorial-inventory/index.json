@@ -33897,7 +33897,8 @@
       "indexed_books": [
         "1CO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -34281,7 +34282,8 @@
       "indexed_books": [
         "1JN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -34424,7 +34426,8 @@
       "indexed_books": [
         "1PE"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -34471,7 +34474,14 @@
       "indexed_books": [
         "1TH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2422,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "d67adc5899bfb80502205290afeb182b810f9a04d79aa5b8433bd6fe7bb4613e"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -34495,7 +34505,14 @@
       "indexed_books": [
         "1TH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_empty_source_fragment",
+      "editorial_disposition": {
+        "text_length": 0,
+        "offset_unit": "utf16_code_unit",
+        "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending",
+        "source_fragment_sha256": "6226e468c1c80917adc34c6c60512cdfcd748c62b29fe91f6550bf53cd9e10be"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -34519,7 +34536,14 @@
       "indexed_books": [
         "1TH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_empty_source_fragment",
+      "editorial_disposition": {
+        "text_length": 0,
+        "offset_unit": "utf16_code_unit",
+        "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending",
+        "source_fragment_sha256": "12efabf57dc261080e92625eec49e6b76bd5c57b10c669e57d69c6f8c744aa9b"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -34543,7 +34567,14 @@
       "indexed_books": [
         "1TI"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1532,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "08be3399597e0f24d492ad57a45f84cf7654e60fffd35b0896d3ec13eefd9fea"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -34590,7 +34621,14 @@
       "indexed_books": [
         "2CO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1948,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "01d2dfe529b748b9be2258cbed7bdd8f157cec624a163dbfe5c08e646403cbe1"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -34667,7 +34705,14 @@
       "indexed_books": [
         "2PE"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1693,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "9e012b2df74d25f8a459e9fc6da621871489d0526a92f7ae07d93fba175993c9"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -35807,7 +35852,14 @@
       "indexed_books": [
         "COL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2900,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "683738f00ece17d86d4ab5c0684a857f87ed3624df17f050b40b7d367e7048b0"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -35831,7 +35883,14 @@
       "indexed_books": [
         "COL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_empty_source_fragment",
+      "editorial_disposition": {
+        "text_length": 0,
+        "offset_unit": "utf16_code_unit",
+        "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending",
+        "source_fragment_sha256": "13d6d798de66956ae98159263f162ba25a5898cab69343ee4e80d2877362bad5"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -35855,7 +35914,14 @@
       "indexed_books": [
         "COL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_empty_source_fragment",
+      "editorial_disposition": {
+        "text_length": 0,
+        "offset_unit": "utf16_code_unit",
+        "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending",
+        "source_fragment_sha256": "156c774fe2512d6d22c5971667525ce0028280b70b5c0f62c14bb023bbb502cd"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -35879,7 +35945,14 @@
       "indexed_books": [
         "COL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_empty_source_fragment",
+      "editorial_disposition": {
+        "text_length": 0,
+        "offset_unit": "utf16_code_unit",
+        "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending",
+        "source_fragment_sha256": "89cc9d84de6373786b51093252462c88c16f1cfb71776a8cd1c5c24b391cf154"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -52822,6 +52895,114 @@
           "hash": "342c94ba9a06b13e2f85ec5d70fbd74cd1e1967ff78d6d83fb49a85c5de90e15",
           "length": 1608,
           "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "076a3fa3065737707c5d98fb0944f325ede1c9fa",
+      "method": "Matthew Henry epistle openings. Empty repeated indexed fragments recorded separately; no parent equivalence inferred from empty content. Source and routes unchanged.",
+      "records": [
+        {
+          "title": "1 Corinthians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:1CO:P:1-corinthians-original-book-introduction",
+          "hash": "48cb63745878df369d56e70a2968e3211ac151785f038f4bf947b9254eabad43",
+          "sections": 7,
+          "length": 9964,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "1 John · Original Book Introduction",
+          "section_id": "nav:matthew-henry:1JN:P:book-introduction-1-john-original-book-introduction-be9b051",
+          "hash": "be9b0516e8027a89d6dc5fba09ed7cb9463cac4ceafd4afeea2977727245e3ca",
+          "sections": 3,
+          "length": 3750,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "1 Peter · Original Book Introduction",
+          "section_id": "nav:matthew-henry:1PE:P:book-introduction-book-1-peter-original-book-introduction-19028a3",
+          "hash": "19028a36b98955980f4fea660da5be380b70c77dde56eca25eef4e62e15d5b59",
+          "sections": 3,
+          "length": 4082,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "1 Thessalonians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:1TH:P:1-thessalonians-original-book-introduction-original",
+          "hash": "d67adc5899bfb80502205290afeb182b810f9a04d79aa5b8433bd6fe7bb4613e",
+          "length": 2422,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "1 Timothy · Original Book Introduction",
+          "section_id": "nav:matthew-henry:1TI:P:1-timothy-original-book-introduction-original",
+          "hash": "08be3399597e0f24d492ad57a45f84cf7654e60fffd35b0896d3ec13eefd9fea",
+          "length": 1532,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Corinthians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:2CO:P:2-corinthians-original-book-introduction",
+          "hash": "01d2dfe529b748b9be2258cbed7bdd8f157cec624a163dbfe5c08e646403cbe1",
+          "length": 1948,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Peter · Original Book Introduction",
+          "section_id": "nav:matthew-henry:2PE:P:book-introduction-2-peter-original-book-introduction-9e012b2",
+          "hash": "9e012b2df74d25f8a459e9fc6da621871489d0526a92f7ae07d93fba175993c9",
+          "length": 1693,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Colossians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:COL:P:colossians-original-book-introduction-original",
+          "hash": "683738f00ece17d86d4ab5c0684a857f87ed3624df17f050b40b7d367e7048b0",
+          "length": 2900,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "empty_source_exceptions": [
+        {
+          "title": "1 Thessalonians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:1TH:P:1-thessalonians-original-book-introduction-original-dup2",
+          "hash": "6226e468c1c80917adc34c6c60512cdfcd748c62b29fe91f6550bf53cd9e10be",
+          "length": 0,
+          "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending"
+        },
+        {
+          "title": "1 Thessalonians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:1TH:P:1-thessalonians-original-book-introduction-original-dup4",
+          "hash": "12efabf57dc261080e92625eec49e6b76bd5c57b10c669e57d69c6f8c744aa9b",
+          "length": 0,
+          "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending"
+        },
+        {
+          "title": "Colossians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:COL:P:colossians-original-book-introduction-original-dup2",
+          "hash": "13d6d798de66956ae98159263f162ba25a5898cab69343ee4e80d2877362bad5",
+          "length": 0,
+          "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending"
+        },
+        {
+          "title": "Colossians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:COL:P:colossians-original-book-introduction-original-dup4",
+          "hash": "156c774fe2512d6d22c5971667525ce0028280b70b5c0f62c14bb023bbb502cd",
+          "length": 0,
+          "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending"
+        },
+        {
+          "title": "Colossians · Original Book Introduction",
+          "section_id": "nav:matthew-henry:COL:P:colossians-original-book-introduction-original-dup6",
+          "hash": "89cc9d84de6373786b51093252462c88c16f1cfb71776a8cd1c5c24b391cf154",
+          "length": 0,
+          "reason": "empty_indexed_source_fragment_no_readable_text_scope_review_pending"
         }
       ]
     }
