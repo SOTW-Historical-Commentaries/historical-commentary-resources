@@ -10305,6 +10305,507 @@
           "end": 13925
         }
       ]
+    },
+    "3e4517ec9311a69c90be159539628e7aae1a6454861d2e3e28656c20f7c914c8": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:AMO:P:introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-amos-2026-11-11/authors/jamieson-fausset-brown/AMO/1.json",
+        "chapter_file_sha256": "207326b31a60a31f1c6f0f9e09a33db11f9a4158ee439a7be1e4a05f9ed60d31",
+        "section_id": "nav:jamieson-fausset-brown:AMO:P:introduction",
+        "source_entry_id": "sword:jfb:AMO.1.1-1:30:389:7284",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "3e4517ec9311a69c90be159539628e7aae1a6454861d2e3e28656c20f7c914c8",
+        "character_span": [
+          60,
+          5608
+        ]
+      },
+      "text_length": 3649,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:AMO:P:introduction:reading:1",
+          "title": "Amos and his calling",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2066
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:AMO:P:introduction:reading:2",
+          "title": "Prophetic opposition and testimony",
+          "heading_kind": "editorial",
+          "start": 2066,
+          "end": 3649
+        }
+      ]
+    },
+    "4a31b36429514fb6d085a88ef232e841ce421f7a2ca5dc0b9a18d06efcc9cbd2": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:DAN:P:introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-daniel-2026-11-11/authors/jamieson-fausset-brown/DAN/1.json",
+        "chapter_file_sha256": "82bc9c81c4088926a5a4b0933fc20eebb18548ad7fdb07903b122315f8688b9e",
+        "section_id": "nav:jamieson-fausset-brown:DAN:P:introduction",
+        "source_entry_id": "sword:jfb:DAN.1.1-1:27:392:25540",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "4a31b36429514fb6d085a88ef232e841ce421f7a2ca5dc0b9a18d06efcc9cbd2",
+        "character_span": [
+          60,
+          23414
+        ]
+      },
+      "text_length": 20112,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:DAN:P:introduction:reading:1",
+          "title": "Daniel's life and captivity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2173
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:DAN:P:introduction:reading:2",
+          "title": "Historical evidence and chronology",
+          "heading_kind": "editorial",
+          "start": 2173,
+          "end": 4013
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:DAN:P:introduction:reading:3",
+          "title": "Place in the canon",
+          "heading_kind": "editorial",
+          "start": 4013,
+          "end": 6039
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:DAN:P:introduction:reading:4",
+          "title": "Inspiration and date",
+          "heading_kind": "editorial",
+          "start": 6039,
+          "end": 8108
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:DAN:P:introduction:reading:5",
+          "title": "Ancient testimony and language",
+          "heading_kind": "editorial",
+          "start": 8108,
+          "end": 10341
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:DAN:P:introduction:reading:6",
+          "title": "Languages and world empires",
+          "heading_kind": "editorial",
+          "start": 10341,
+          "end": 12045
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:DAN:P:introduction:reading:7",
+          "title": "The prophet's historical perspective",
+          "heading_kind": "editorial",
+          "start": 12045,
+          "end": 14337
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:DAN:P:introduction:reading:8",
+          "title": "World powers and the theocracy",
+          "heading_kind": "editorial",
+          "start": 14337,
+          "end": 16250
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:DAN:P:introduction:reading:9",
+          "title": "Design and arrangement",
+          "heading_kind": "editorial",
+          "start": 16250,
+          "end": 20112
+        }
+      ]
+    },
+    "dd08ca3edf406ab8703871ed43fb976d41c6f19cdc6b1db3e529f79ab6672dce": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:EZK:P:introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/jamieson-fausset-brown/EZK/1.json",
+        "chapter_file_sha256": "841c9394d8ac3b4596f581ec5ebbd82fc7798a8e0acb70db484494c6898a545f",
+        "section_id": "nav:jamieson-fausset-brown:EZK:P:introduction",
+        "source_entry_id": "sword:jfb:EZK.1.1-1:26:419:14272",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "dd08ca3edf406ab8703871ed43fb976d41c6f19cdc6b1db3e529f79ab6672dce",
+        "character_span": [
+          60,
+          10195
+        ]
+      },
+      "text_length": 8895,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:EZK:P:introduction:reading:1",
+          "title": "Ezekiel's name and calling",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2096
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:EZK:P:introduction:reading:2",
+          "title": "Historical setting and contemporaries",
+          "heading_kind": "editorial",
+          "start": 2096,
+          "end": 4110
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:EZK:P:introduction:reading:3",
+          "title": "Literary character",
+          "heading_kind": "editorial",
+          "start": 4110,
+          "end": 6043
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:EZK:P:introduction:reading:4",
+          "title": "Prophetic divisions and restoration",
+          "heading_kind": "editorial",
+          "start": 6043,
+          "end": 8895
+        }
+      ]
+    },
+    "dc62650486997fb5c40130e69945f2c1da96369fae482ff3c35814d9ccbdc8e6": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:HOS:P:introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-hosea-2026-11-11/authors/jamieson-fausset-brown/HOS/1.json",
+        "chapter_file_sha256": "628ec250d905a3664771f449a65aa59b26e90a4b67a5634c231bd7cc7f363c80",
+        "section_id": "nav:jamieson-fausset-brown:HOS:P:introduction",
+        "source_entry_id": "sword:jfb:HOS.1.1-1:28:388:7170",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "dc62650486997fb5c40130e69945f2c1da96369fae482ff3c35814d9ccbdc8e6",
+        "character_span": [
+          60,
+          5474
+        ]
+      },
+      "text_length": 4237,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:HOS:P:introduction:reading:1",
+          "title": "The twelve minor prophets",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2087
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:HOS:P:introduction:reading:2",
+          "title": "Hosea's life and message",
+          "heading_kind": "editorial",
+          "start": 2087,
+          "end": 4237
+        }
+      ]
+    },
+    "cdb702e65e9cc72f117f5a3d5a6292f88e84b0bc1ef81b1229f3ee1d683ce252": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:ISA:P:introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/jamieson-fausset-brown/ISA/1.json",
+        "chapter_file_sha256": "641dc55769f604e6c1d01742ab313aecd07b81a45c2aab5f792a6de3c21daa8f",
+        "section_id": "nav:jamieson-fausset-brown:ISA:P:introduction",
+        "source_entry_id": "sword:jfb:ISA.1.1-1:23:416:19548",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "cdb702e65e9cc72f117f5a3d5a6292f88e84b0bc1ef81b1229f3ee1d683ce252",
+        "character_span": [
+          59,
+          17259
+        ]
+      },
+      "text_length": 14112,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:ISA:P:introduction:reading:1",
+          "title": "Isaiah's life and ministry",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 3165
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:ISA:P:introduction:reading:2",
+          "title": "His Historical Works",
+          "heading_kind": "original",
+          "start": 3165,
+          "end": 6011
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:ISA:P:introduction:reading:3",
+          "title": "Definiteness of prophecy",
+          "heading_kind": "editorial",
+          "start": 6011,
+          "end": 8165
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:ISA:P:introduction:reading:4",
+          "title": "The prophet's message and authorship",
+          "heading_kind": "editorial",
+          "start": 8165,
+          "end": 10126
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:ISA:P:introduction:reading:5",
+          "title": "Language and genuineness",
+          "heading_kind": "editorial",
+          "start": 10126,
+          "end": 12016
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:ISA:P:introduction:reading:6",
+          "title": "Chronological Arrangement",
+          "heading_kind": "editorial",
+          "start": 12016,
+          "end": 14112
+        }
+      ]
+    },
+    "f93b530c9c0ed33a94aa1728b69aa4f223b52f71c80094b6303750a65134f758": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:JER:P:introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/jamieson-fausset-brown/JER/1.json",
+        "chapter_file_sha256": "4fdecc2f16dfd2cc4a54ee6c6a767067180cbeb2bdb63493bd44ac37cbbed1bf",
+        "section_id": "nav:jamieson-fausset-brown:JER:P:introduction",
+        "source_entry_id": "sword:jfb:JER.1.1-1:24:418:16079",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "f93b530c9c0ed33a94aa1728b69aa4f223b52f71c80094b6303750a65134f758",
+        "character_span": [
+          59,
+          14849
+        ]
+      },
+      "text_length": 11056,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:JER:P:introduction:reading:1",
+          "title": "Jeremiah's background and calling",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2045
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JER:P:introduction:reading:2",
+          "title": "Historical circumstances of his ministry",
+          "heading_kind": "editorial",
+          "start": 2045,
+          "end": 4145
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JER:P:introduction:reading:3",
+          "title": "Jeremiah's later life",
+          "heading_kind": "editorial",
+          "start": 4145,
+          "end": 6377
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JER:P:introduction:reading:4",
+          "title": "Language and literary structure",
+          "heading_kind": "editorial",
+          "start": 6377,
+          "end": 8072
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JER:P:introduction:reading:5",
+          "title": "Arrangement and textual witnesses",
+          "heading_kind": "editorial",
+          "start": 8072,
+          "end": 11056
+        }
+      ]
+    },
+    "eddc532ecbc48e749ca057a90d1dbc5229b5e43a468d1319c3150f8c1c7e67ab": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:PRO:P:introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/jamieson-fausset-brown/PRO/1.json",
+        "chapter_file_sha256": "f85f07b6880b3d7f83cc03606eb5b9123f5f768c620ab5a4f8dde523a4639e35",
+        "section_id": "nav:jamieson-fausset-brown:PRO:P:introduction",
+        "source_entry_id": "sword:jfb:PRO.1.1-4:20:399:12858",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "eddc532ecbc48e749ca057a90d1dbc5229b5e43a468d1319c3150f8c1c7e67ab",
+        "character_span": [
+          59,
+          12137
+        ]
+      },
+      "text_length": 9356,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:PRO:P:introduction:reading:1",
+          "title": "The Nature and Use of Proverbs",
+          "heading_kind": "original",
+          "start": 0,
+          "end": 4663
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:PRO:P:introduction:reading:2",
+          "title": "Inspiration and Authorship",
+          "heading_kind": "original",
+          "start": 4663,
+          "end": 7383
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:PRO:P:introduction:reading:3",
+          "title": "Divisions of the Book",
+          "heading_kind": "original",
+          "start": 7383,
+          "end": 9356
+        }
+      ]
+    },
+    "cdc7a497bafb4b8f5d389fc4a020f2d5fc4ce63c0e830172d2dad30855b8e583": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:PSA:P:introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/jamieson-fausset-brown/PSA/1.json",
+        "chapter_file_sha256": "0615cf7d2d4de1b197fdcfd0b3e49abf33c9cc31536b99d8bfb1631e33cd1394",
+        "section_id": "nav:jamieson-fausset-brown:PSA:P:introduction",
+        "source_entry_id": "sword:jfb:PSA.1.1-1:19:383:17270",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "cdc7a497bafb4b8f5d389fc4a020f2d5fc4ce63c0e830172d2dad30855b8e583",
+        "character_span": [
+          59,
+          15916
+        ]
+      },
+      "text_length": 13918,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:PSA:P:introduction:reading:1",
+          "title": "Names, titles and inscriptions",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2782
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:PSA:P:introduction:reading:2",
+          "title": "Authors",
+          "heading_kind": "original",
+          "start": 2782,
+          "end": 4185
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:PSA:P:introduction:reading:3",
+          "title": "Contents",
+          "heading_kind": "original",
+          "start": 4185,
+          "end": 6304
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:PSA:P:introduction:reading:4",
+          "title": "Personal history and prophetic promises",
+          "heading_kind": "editorial",
+          "start": 6304,
+          "end": 10339
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:PSA:P:introduction:reading:5",
+          "title": "The Psalms and the church",
+          "heading_kind": "editorial",
+          "start": 10339,
+          "end": 13307
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:PSA:P:introduction:reading:6",
+          "title": "Note",
+          "heading_kind": "original",
+          "start": 13307,
+          "end": 13918
+        }
+      ]
+    },
+    "0d979d9568c60e420bb13b4ee2d99d85ce3f18043979b5ec8a16cb47bd43100d": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:SNG:P:introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/jamieson-fausset-brown/SNG/1.json",
+        "chapter_file_sha256": "faf44b3c28c212efb58dc846ecd72cb627a15fe2f31de3e187edef7c5b4581f2",
+        "section_id": "nav:jamieson-fausset-brown:SNG:P:introduction",
+        "source_entry_id": "sword:jfb:SNG.1.1-1:22:397:15379",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "0d979d9568c60e420bb13b4ee2d99d85ce3f18043979b5ec8a16cb47bd43100d",
+        "character_span": [
+          59,
+          13613
+        ]
+      },
+      "text_length": 10819,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:SNG:P:introduction:reading:1",
+          "title": "Title and place in Scripture",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2009
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:SNG:P:introduction:reading:2",
+          "title": "Interpretations of the bride and bridegroom",
+          "heading_kind": "editorial",
+          "start": 2009,
+          "end": 4539
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:SNG:P:introduction:reading:3",
+          "title": "Relationship to other biblical writings",
+          "heading_kind": "editorial",
+          "start": 4539,
+          "end": 6007
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:SNG:P:introduction:reading:4",
+          "title": "Typology and spiritual interpretation",
+          "heading_kind": "editorial",
+          "start": 6007,
+          "end": 8435
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:SNG:P:introduction:reading:5",
+          "title": "The church and the Song's arrangement",
+          "heading_kind": "editorial",
+          "start": 8435,
+          "end": 10819
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -12299,6 +12800,103 @@
       ],
       "source_observations": [
         "Nine historical book openings contain a title and Robert Jamieson byline only; preserve as supplied, do not treat as substantive introduction, and retain scope review."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "891797cdecd789885d8bec206bd4d53a566c7d96",
+      "method": "Editorial reading navigation, original subheadings retained where present, exact pinned source fragments.",
+      "records": [
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:AMO:P:introduction",
+          "hash": "3e4517ec9311a69c90be159539628e7aae1a6454861d2e3e28656c20f7c914c8",
+          "sections": 2,
+          "length": 3649,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:DAN:P:introduction",
+          "hash": "4a31b36429514fb6d085a88ef232e841ce421f7a2ca5dc0b9a18d06efcc9cbd2",
+          "sections": 9,
+          "length": 20112,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:EZK:P:introduction",
+          "hash": "dd08ca3edf406ab8703871ed43fb976d41c6f19cdc6b1db3e529f79ab6672dce",
+          "sections": 4,
+          "length": 8895,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:HOS:P:introduction",
+          "hash": "dc62650486997fb5c40130e69945f2c1da96369fae482ff3c35814d9ccbdc8e6",
+          "sections": 2,
+          "length": 4237,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:ISA:P:introduction",
+          "hash": "cdb702e65e9cc72f117f5a3d5a6292f88e84b0bc1ef81b1229f3ee1d683ce252",
+          "sections": 6,
+          "length": 14112,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:JER:P:introduction",
+          "hash": "f93b530c9c0ed33a94aa1728b69aa4f223b52f71c80094b6303750a65134f758",
+          "sections": 5,
+          "length": 11056,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:PRO:P:introduction",
+          "hash": "eddc532ecbc48e749ca057a90d1dbc5229b5e43a468d1319c3150f8c1c7e67ab",
+          "sections": 3,
+          "length": 9356,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:PSA:P:introduction",
+          "hash": "cdc7a497bafb4b8f5d389fc4a020f2d5fc4ce63c0e830172d2dad30855b8e583",
+          "sections": 6,
+          "length": 13918,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:SNG:P:introduction",
+          "hash": "0d979d9568c60e420bb13b4ee2d99d85ce3f18043979b5ec8a16cb47bd43100d",
+          "sections": 5,
+          "length": 10819,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:JOL:P:introduction",
+          "hash": "73b5ec9458fd9f5aec5874ba5796e00dc9b4422b45fde4950e3335a7e35ba16f",
+          "length": 2823,
+          "reason": "short_introduction_preserve_complete_text"
+        }
       ]
     }
   ]

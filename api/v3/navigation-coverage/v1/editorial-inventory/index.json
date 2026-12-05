@@ -26176,7 +26176,8 @@
       "indexed_books": [
         "AMO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26224,7 +26225,8 @@
       "indexed_books": [
         "DAN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26328,7 +26330,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26582,7 +26585,8 @@
       "indexed_books": [
         "HOS"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26606,7 +26610,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26683,7 +26688,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26756,7 +26762,14 @@
       "indexed_books": [
         "JOL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2823,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "73b5ec9458fd9f5aec5874ba5796e00dc9b4422b45fde4950e3335a7e35ba16f"
+      }
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -27099,7 +27112,8 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -27123,7 +27137,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -27224,7 +27239,8 @@
       "indexed_books": [
         "SNG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -54142,6 +54158,103 @@
       ],
       "source_observations": [
         "Nine historical book openings contain a title and Robert Jamieson byline only; preserve as supplied, do not treat as substantive introduction, and retain scope review."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "891797cdecd789885d8bec206bd4d53a566c7d96",
+      "method": "Editorial reading navigation, original subheadings retained where present, exact pinned source fragments.",
+      "records": [
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:AMO:P:introduction",
+          "hash": "3e4517ec9311a69c90be159539628e7aae1a6454861d2e3e28656c20f7c914c8",
+          "sections": 2,
+          "length": 3649,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:DAN:P:introduction",
+          "hash": "4a31b36429514fb6d085a88ef232e841ce421f7a2ca5dc0b9a18d06efcc9cbd2",
+          "sections": 9,
+          "length": 20112,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:EZK:P:introduction",
+          "hash": "dd08ca3edf406ab8703871ed43fb976d41c6f19cdc6b1db3e529f79ab6672dce",
+          "sections": 4,
+          "length": 8895,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:HOS:P:introduction",
+          "hash": "dc62650486997fb5c40130e69945f2c1da96369fae482ff3c35814d9ccbdc8e6",
+          "sections": 2,
+          "length": 4237,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:ISA:P:introduction",
+          "hash": "cdb702e65e9cc72f117f5a3d5a6292f88e84b0bc1ef81b1229f3ee1d683ce252",
+          "sections": 6,
+          "length": 14112,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:JER:P:introduction",
+          "hash": "f93b530c9c0ed33a94aa1728b69aa4f223b52f71c80094b6303750a65134f758",
+          "sections": 5,
+          "length": 11056,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:PRO:P:introduction",
+          "hash": "eddc532ecbc48e749ca057a90d1dbc5229b5e43a468d1319c3150f8c1c7e67ab",
+          "sections": 3,
+          "length": 9356,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:PSA:P:introduction",
+          "hash": "cdc7a497bafb4b8f5d389fc4a020f2d5fc4ce63c0e830172d2dad30855b8e583",
+          "sections": 6,
+          "length": 13918,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:SNG:P:introduction",
+          "hash": "0d979d9568c60e420bb13b4ee2d99d85ce3f18043979b5ec8a16cb47bd43100d",
+          "sections": 5,
+          "length": 10819,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:JOL:P:introduction",
+          "hash": "73b5ec9458fd9f5aec5874ba5796e00dc9b4422b45fde4950e3335a7e35ba16f",
+          "length": 2823,
+          "reason": "short_introduction_preserve_complete_text"
+        }
       ]
     }
   ]
