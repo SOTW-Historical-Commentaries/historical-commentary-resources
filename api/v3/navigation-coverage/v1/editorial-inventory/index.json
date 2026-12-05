@@ -2269,7 +2269,8 @@
       "indexed_books": [
         "1TH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -2389,7 +2390,8 @@
       "indexed_books": [
         "1TI"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -4011,7 +4013,8 @@
       "indexed_books": [
         "2TH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -4083,7 +4086,8 @@
       "indexed_books": [
         "2TI"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -5093,7 +5097,8 @@
       "indexed_books": [
         "COL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -6516,7 +6521,8 @@
       "indexed_books": [
         "EPH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -9156,7 +9162,8 @@
       "indexed_books": [
         "GAL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -19559,7 +19566,8 @@
       "indexed_books": [
         "PHP"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -25268,7 +25276,8 @@
       "indexed_books": [
         "TIT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -53779,6 +53788,95 @@
           "hash": "85fff5308e8fb7f5cdf05959a545704455b0fe516e1e94ba2b696140d1f39f75",
           "sections": 10,
           "length": 24562,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": []
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "02793701334d70956289c87a10cc878497d6f759",
+      "method": "Editorial reading navigation, exact pinned source fragments.",
+      "records": [
+        {
+          "title": "1 Thessalonians · Original Book Preface",
+          "section_id": "nav:adam-clarke:1TH:P:1-thessalonians-original-book-preface",
+          "hash": "fe719466dab45da31477b3a48df3e72ba63175582ef5d7beddd386cf0d86c2b6",
+          "sections": 5,
+          "length": 7250,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "1 Timothy · Original Book Preface",
+          "section_id": "nav:adam-clarke:1TI:P:1-timothy-original-book-preface",
+          "hash": "73bd71abb309c0bbd92ab64252d737cf0c39629f29e11adff4eda3412981d0ad",
+          "sections": 10,
+          "length": 22079,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "2 Thessalonians · Original Book Preface",
+          "section_id": "nav:adam-clarke:2TH:P:2-thessalonians-original-book-preface",
+          "hash": "b5ea324db2ef8344ca3dcc5722d2eeb1bfd55c44bb2930d128dba057304f562a",
+          "sections": 9,
+          "length": 21504,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "2 Timothy · Original Book Preface",
+          "section_id": "nav:adam-clarke:2TI:P:2-timothy-original-book-preface",
+          "hash": "d3a367f0b5b4b0ae44e547e0be4b8260501ce95ee5527ae82cfc89ddd1617e8b",
+          "sections": 6,
+          "length": 12482,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Colossians · Original Book Preface",
+          "section_id": "nav:adam-clarke:COL:P:colossians-original-book-preface",
+          "hash": "1882ed3abcede5e6974ce2281ccdc2a0046af1c7a4fb7c513f43f223f02418f2",
+          "sections": 4,
+          "length": 7356,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Ephesians · Original Book Preface",
+          "section_id": "nav:adam-clarke:EPH:P:ephesians-original-book-preface",
+          "hash": "5d80d4d96b6ec0f4a6ca843ba36a8677a113663a735559b2f4935b3cd65f18c7",
+          "sections": 6,
+          "length": 14034,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Galatians · Original Book Preface",
+          "section_id": "nav:adam-clarke:GAL:P:galatians-original-book-preface",
+          "hash": "13c28b0a4d848267ff100c9b2def395d47a453a9711ad6525a3965486c82b8c7",
+          "sections": 5,
+          "length": 13753,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Philippians · Original Book Preface",
+          "section_id": "nav:adam-clarke:PHP:P:philippians-original-book-preface",
+          "hash": "bf4d9e403378c1e53e4e7bfd270fdb782f308d681a5abadc2460444471e5aca9",
+          "sections": 4,
+          "length": 6243,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Titus · Original Book Preface",
+          "section_id": "nav:adam-clarke:TIT:P:titus-original-book-preface",
+          "hash": "93d711edec6657fef4c0e5d983b616493f469d4ace18331428950038c5e7d425",
+          "sections": 8,
+          "length": 18632,
           "scope_status": "pending_source_review",
           "full_text_preserved": true
         }
