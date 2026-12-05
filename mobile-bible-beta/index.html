@@ -1195,7 +1195,7 @@ function historicalPrefaceDisplay(parent,section){
  function render(){
   const current=++generation;const continuous=state.mode==='full';
   sectionButton.setAttribute('aria-pressed',String(!continuous));allButton.setAttribute('aria-pressed',String(continuous));
-  note.textContent=continuous?'Complete original text in its published order.':parts.length+' reading sections. Editorial navigation labels are identified; original text is unchanged.';
+  note.textContent='Editorial navigation';note.hidden=continuous;
   content.replaceChildren();
   if(continuous){content.append(makeText(original));return;}
   const entries=[];
@@ -1203,7 +1203,7 @@ function historicalPrefaceDisplay(parent,section){
    const details=document.createElement('details');details.className='more-resource historical-preface-part';
    const summary=document.createElement('summary');summary.textContent=part.label;
    const badge=document.createElement('span');badge.className='historical-preface-label';badge.textContent=part.original?'Original heading':'Editorial navigation';
-   summary.append(badge);details.append(summary,makeText(part.text));entries.push(details);content.append(details);
+   if(part.original)summary.append(badge);details.append(summary,makeText(part.text));entries.push(details);content.append(details);
    details.addEventListener('toggle',()=>{if(current!==generation||!details.open)return;for(const other of entries)if(other!==details)other.open=false;state.index=i;historicalPrefacePosition.set(key,{...state});});
   }
   if(Number.isInteger(state.index)&&entries[state.index])entries[state.index].open=true;
