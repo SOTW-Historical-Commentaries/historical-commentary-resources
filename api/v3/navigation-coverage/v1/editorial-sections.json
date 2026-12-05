@@ -7398,6 +7398,322 @@
           "end": 11006
         }
       ]
+    },
+    "a7d415624c90217a46ebbb369778d89ace19b7c68953ab293dfeb4af79567717": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JOB:P:preface-to-the-book-of-job",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/adam-clarke/JOB/1.json",
+        "chapter_file_sha256": "c9329e6ce45b01955512827a3e5dc8d044a8865e668c733ea0e6a8802b4f33ea",
+        "section_id": "nav:adam-clarke:JOB:P:preface-to-the-book-of-job",
+        "source_entry_id": "sword:clarke:JOB.1.1-1:18:252:25039",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "a7d415624c90217a46ebbb369778d89ace19b7c68953ab293dfeb4af79567717",
+        "character_span": [
+          33,
+          25029
+        ]
+      },
+      "text_length": 19686,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JOB:P:preface-to-the-book-of-job:reading:1",
+          "title": "Literary character and design",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 3721
+        },
+        {
+          "id": "nav:adam-clarke:JOB:P:preface-to-the-book-of-job:reading:2",
+          "title": "Questions concerning Job",
+          "heading_kind": "editorial",
+          "start": 3721,
+          "end": 4857
+        },
+        {
+          "id": "nav:adam-clarke:JOB:P:preface-to-the-book-of-job:reading:3",
+          "title": "Historical setting and dates",
+          "heading_kind": "editorial",
+          "start": 4857,
+          "end": 5892
+        },
+        {
+          "id": "nav:adam-clarke:JOB:P:preface-to-the-book-of-job:reading:4",
+          "title": "Authorship",
+          "heading_kind": "editorial",
+          "start": 5892,
+          "end": 7043
+        },
+        {
+          "id": "nav:adam-clarke:JOB:P:preface-to-the-book-of-job:reading:5",
+          "title": "Occasion and purpose",
+          "heading_kind": "editorial",
+          "start": 7043,
+          "end": 10604
+        },
+        {
+          "id": "nav:adam-clarke:JOB:P:preface-to-the-book-of-job:reading:6",
+          "title": "The land of Uz and Idumea",
+          "heading_kind": "editorial",
+          "start": 10604,
+          "end": 14567
+        },
+        {
+          "id": "nav:adam-clarke:JOB:P:preface-to-the-book-of-job:reading:7",
+          "title": "Moses and literary parallels",
+          "heading_kind": "editorial",
+          "start": 14567,
+          "end": 18066
+        },
+        {
+          "id": "nav:adam-clarke:JOB:P:preface-to-the-book-of-job:reading:8",
+          "title": "Further textual comparisons",
+          "heading_kind": "editorial",
+          "start": 18066,
+          "end": 19686
+        }
+      ]
+    },
+    "9de31bfa57af3bd0287dd0633ce2f44c513cabc55ffb13a1970b81da710e9bd3": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:PRO:P:introduction-to-the-proverbs-of-solomon-the-son-of-david-king-of-israel",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/adam-clarke/PRO/1.json",
+        "chapter_file_sha256": "26b2a73fb4292110d4c292961245cde39076f37fc5c3e451243f0050950beff2",
+        "section_id": "nav:adam-clarke:PRO:P:introduction-to-the-proverbs-of-solomon-the-son-of-david-king-of-israel",
+        "source_entry_id": "sword:clarke:PRO.1.1-1:20:255:15336",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "9de31bfa57af3bd0287dd0633ce2f44c513cabc55ffb13a1970b81da710e9bd3",
+        "character_span": [
+          33,
+          14976
+        ]
+      },
+      "text_length": 12930,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:PRO:P:introduction-to-the-proverbs-of-solomon-the-son-of-david-king-of-israel:reading:1",
+          "title": "The book and its author",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 3527
+        },
+        {
+          "id": "nav:adam-clarke:PRO:P:introduction-to-the-proverbs-of-solomon-the-son-of-david-king-of-israel:reading:2",
+          "title": "Collections of proverbs",
+          "heading_kind": "editorial",
+          "start": 3527,
+          "end": 6910
+        },
+        {
+          "id": "nav:adam-clarke:PRO:P:introduction-to-the-proverbs-of-solomon-the-son-of-david-king-of-israel:reading:3",
+          "title": "Divisions of the book",
+          "heading_kind": "editorial",
+          "start": 6910,
+          "end": 10692
+        },
+        {
+          "id": "nav:adam-clarke:PRO:P:introduction-to-the-proverbs-of-solomon-the-son-of-david-king-of-israel:reading:4",
+          "title": "Practical instruction for the young",
+          "heading_kind": "editorial",
+          "start": 10692,
+          "end": 12485
+        },
+        {
+          "id": "nav:adam-clarke:PRO:P:introduction-to-the-proverbs-of-solomon-the-son-of-david-king-of-israel:reading:5",
+          "title": "Opening of Proverbs 1",
+          "heading_kind": "editorial",
+          "start": 12485,
+          "end": 12930
+        }
+      ]
+    },
+    "63fe4b49bb28c856e70911794d71809901a58c5eed55eb46ddaea8a8f1fd3a03": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:PSA:P:introduction-to-the-book-of-psalms",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/adam-clarke/PSA/1.json",
+        "chapter_file_sha256": "11562d010d2a181c1ca4ba2ca80ab49e3760ba2c976dffd04ee8e988d65b6888",
+        "section_id": "nav:adam-clarke:PSA:P:introduction-to-the-book-of-psalms",
+        "source_entry_id": "sword:clarke:PSA.1.1-1:19:249:22938",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "63fe4b49bb28c856e70911794d71809901a58c5eed55eb46ddaea8a8f1fd3a03",
+        "character_span": [
+          33,
+          14668
+        ]
+      },
+      "text_length": 11378,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:PSA:P:introduction-to-the-book-of-psalms:reading:1",
+          "title": "Names of the book",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1760
+        },
+        {
+          "id": "nav:adam-clarke:PSA:P:introduction-to-the-book-of-psalms:reading:2",
+          "title": "General Division of the Book",
+          "heading_kind": "original",
+          "start": 1760,
+          "end": 3391
+        },
+        {
+          "id": "nav:adam-clarke:PSA:P:introduction-to-the-book-of-psalms:reading:3",
+          "title": "Differences between the Hebrew text and ancient versions",
+          "heading_kind": "editorial",
+          "start": 3391,
+          "end": 4562
+        },
+        {
+          "id": "nav:adam-clarke:PSA:P:introduction-to-the-book-of-psalms:reading:4",
+          "title": "On the Compilation of the Book, and the Authors to whom the Psalms Have Been Attributed",
+          "heading_kind": "original",
+          "start": 4562,
+          "end": 7435
+        },
+        {
+          "id": "nav:adam-clarke:PSA:P:introduction-to-the-book-of-psalms:reading:5",
+          "title": "Ancient testimony and tables of authorship",
+          "heading_kind": "editorial",
+          "start": 7435,
+          "end": 9301
+        },
+        {
+          "id": "nav:adam-clarke:PSA:P:introduction-to-the-book-of-psalms:reading:6",
+          "title": "Collation and numbering",
+          "heading_kind": "editorial",
+          "start": 9301,
+          "end": 10934
+        },
+        {
+          "id": "nav:adam-clarke:PSA:P:introduction-to-the-book-of-psalms:reading:7",
+          "title": "Opening of Psalm 1",
+          "heading_kind": "editorial",
+          "start": 10934,
+          "end": 11378
+        }
+      ]
+    },
+    "7b1c4b4ca89c8a68ca4a0d0258baf8f8f9afbd1e7cf00b9f41b9aa65f3181e90": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/adam-clarke/SNG/1.json",
+        "chapter_file_sha256": "b08b48407f49805cb1e3ee99d8480f51f359c059b8d2c6fc86a21665d967873b",
+        "section_id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon",
+        "source_entry_id": "sword:clarke:SNG.1.1-1:22:255:48676",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "7b1c4b4ca89c8a68ca4a0d0258baf8f8f9afbd1e7cf00b9f41b9aa65f3181e90",
+        "character_span": [
+          33,
+          46966
+        ]
+      },
+      "text_length": 36875,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon:reading:1",
+          "title": "Title and character of the book",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 3689
+        },
+        {
+          "id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon:reading:2",
+          "title": "The persons concerned",
+          "heading_kind": "editorial",
+          "start": 3689,
+          "end": 5553
+        },
+        {
+          "id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon:reading:3",
+          "title": "Survey of interpretations",
+          "heading_kind": "editorial",
+          "start": 5553,
+          "end": 7108
+        },
+        {
+          "id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon:reading:4",
+          "title": "New Testament evidence",
+          "heading_kind": "editorial",
+          "start": 7108,
+          "end": 10624
+        },
+        {
+          "id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon:reading:5",
+          "title": "Cautions in interpretation",
+          "heading_kind": "editorial",
+          "start": 10624,
+          "end": 15175
+        },
+        {
+          "id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon:reading:6",
+          "title": "Mystery and apostolic testimony",
+          "heading_kind": "editorial",
+          "start": 15175,
+          "end": 17509
+        },
+        {
+          "id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon:reading:7",
+          "title": "Examination of the argument",
+          "heading_kind": "editorial",
+          "start": 17509,
+          "end": 19818
+        },
+        {
+          "id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon:reading:8",
+          "title": "Dramatic arrangement",
+          "heading_kind": "editorial",
+          "start": 19818,
+          "end": 24671
+        },
+        {
+          "id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon:reading:9",
+          "title": "Comparative poetry",
+          "heading_kind": "editorial",
+          "start": 24671,
+          "end": 28111
+        },
+        {
+          "id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon:reading:10",
+          "title": "Jewish paraphrase and interpretation",
+          "heading_kind": "editorial",
+          "start": 28111,
+          "end": 31856
+        },
+        {
+          "id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon:reading:11",
+          "title": "Dr. Good's interpretation",
+          "heading_kind": "editorial",
+          "start": 31856,
+          "end": 35095
+        },
+        {
+          "id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon:reading:12",
+          "title": "Further testimony and manuscripts",
+          "heading_kind": "editorial",
+          "start": 35095,
+          "end": 36875
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -8846,6 +9162,53 @@
         }
       ],
       "continuous_dispositions": []
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "30667420fcc8e70eb6f321f79d6b73e3235997ff",
+      "method": "Editorial reading navigation, exact pinned source fragments, no source alteration.",
+      "records": [
+        {
+          "title": "Preface to the Book of Job",
+          "section_id": "nav:adam-clarke:JOB:P:preface-to-the-book-of-job",
+          "hash": "a7d415624c90217a46ebbb369778d89ace19b7c68953ab293dfeb4af79567717",
+          "sections": 8,
+          "length": 19686,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Proverbs of Solomon The Son of David, King of Israel",
+          "section_id": "nav:adam-clarke:PRO:P:introduction-to-the-proverbs-of-solomon-the-son-of-david-king-of-israel",
+          "hash": "9de31bfa57af3bd0287dd0633ce2f44c513cabc55ffb13a1970b81da710e9bd3",
+          "sections": 5,
+          "length": 12930,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of Psalms",
+          "section_id": "nav:adam-clarke:PSA:P:introduction-to-the-book-of-psalms",
+          "hash": "63fe4b49bb28c856e70911794d71809901a58c5eed55eb46ddaea8a8f1fd3a03",
+          "sections": 7,
+          "length": 11378,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Canticles,or Song of Solomon",
+          "section_id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon",
+          "hash": "7b1c4b4ca89c8a68ca4a0d0258baf8f8f9afbd1e7cf00b9f41b9aa65f3181e90",
+          "sections": 12,
+          "length": 36875,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_observations": [
+        "Clarke Job indexed source ends mid-word 'even without a gl'; preserve as supplied and flag source completeness for separate review."
+      ]
     }
   ]
 }

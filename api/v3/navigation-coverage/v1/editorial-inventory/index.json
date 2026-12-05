@@ -14937,7 +14937,8 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -19591,7 +19592,8 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -20335,7 +20337,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -25032,7 +25035,8 @@
       "indexed_books": [
         "SNG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -53462,6 +53466,53 @@
         }
       ],
       "continuous_dispositions": []
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "30667420fcc8e70eb6f321f79d6b73e3235997ff",
+      "method": "Editorial reading navigation, exact pinned source fragments, no source alteration.",
+      "records": [
+        {
+          "title": "Preface to the Book of Job",
+          "section_id": "nav:adam-clarke:JOB:P:preface-to-the-book-of-job",
+          "hash": "a7d415624c90217a46ebbb369778d89ace19b7c68953ab293dfeb4af79567717",
+          "sections": 8,
+          "length": 19686,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Proverbs of Solomon The Son of David, King of Israel",
+          "section_id": "nav:adam-clarke:PRO:P:introduction-to-the-proverbs-of-solomon-the-son-of-david-king-of-israel",
+          "hash": "9de31bfa57af3bd0287dd0633ce2f44c513cabc55ffb13a1970b81da710e9bd3",
+          "sections": 5,
+          "length": 12930,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of Psalms",
+          "section_id": "nav:adam-clarke:PSA:P:introduction-to-the-book-of-psalms",
+          "hash": "63fe4b49bb28c856e70911794d71809901a58c5eed55eb46ddaea8a8f1fd3a03",
+          "sections": 7,
+          "length": 11378,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Canticles,or Song of Solomon",
+          "section_id": "nav:adam-clarke:SNG:P:introduction-to-the-canticles-or-song-of-solomon",
+          "hash": "7b1c4b4ca89c8a68ca4a0d0258baf8f8f9afbd1e7cf00b9f41b9aa65f3181e90",
+          "sections": 12,
+          "length": 36875,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_observations": [
+        "Clarke Job indexed source ends mid-word 'even without a gl'; preserve as supplied and flag source completeness for separate review."
+      ]
     }
   ]
 }
