@@ -36,6 +36,22 @@
 .mobile-beta.beta-light .reader-brandmark .sotw-header-art.light{display:block!important}
 .mobile-beta #modernReaderHeader .header-actions{flex:none}
 @media(max-width:430px){.mobile-beta .reader-brandmark{max-width:min(70vw,290px)}}
+
+/* Compact original introduction row, both reader identities. */
+.historical-intro-actions{display:flex;flex-wrap:nowrap;align-items:stretch;gap:5px;padding:0 0 10px;margin:0 0 12px;border-bottom:1px solid #45616d;min-width:0}
+.historical-intro-actions>button,.historical-intro-actions>a{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;min-height:44px;padding:5px 3px;border:1px solid #668b99;border-radius:7px;background:transparent;color:#b9dbe5;text-decoration:none;font:600 clamp(10px,2.8vw,13px)/1.2 system-ui,sans-serif;white-space:nowrap;cursor:pointer}
+.historical-intro-actions>button[aria-expanded="true"]{background:#294954}
+.historical-intro-panel{border:1px solid #45616d;border-radius:8px;padding:10px;margin-bottom:14px;min-width:0}
+.historical-intro-panel[hidden]{display:none!important}
+.historical-intro-close{display:block;margin:0 0 10px auto;min-height:44px}
+.historical-original-copy,.historical-original-credit{white-space:pre-wrap;overflow-wrap:anywhere}
+.historical-original-credit{font-size:12px;line-height:1.5;opacity:.85}
+.historical-library-entry{margin:0 0 10px}
+.historical-library-entry>a{display:inline-block;font-weight:650;padding:10px 0}
+.beta-light .historical-intro-actions,.beta-light .historical-intro-panel{border-color:#a4b8bf}
+.beta-light .historical-intro-actions>button,.beta-light .historical-intro-actions>a{border-color:#72949d;color:#224d5b}
+.beta-light .historical-intro-actions>button[aria-expanded="true"]{background:#dcebed}
+
 </style>
 
 <style id="mobileBetaStyles">
@@ -989,14 +1005,64 @@ addMoreResource('Pastoral Commentary','Jacob Lannom became senior pastor of Ceda
 addMoreResource('Original Language Resources','The Old Testament was written chiefly in Hebrew, with portions in Aramaic; the New Testament was written in Greek. Our resources help readers explore attested source forms, grammatical information, Strong’s identifiers and lexicon entries. Where verified word alignment is available, English words can be connected to original-language evidence. Together these resources open a window into the vocabulary, structure and richness of the biblical languages.');
 addMoreResource('Historical Bible Archive','The ASV 1901 archive preserves original printed pages alongside the digital Scripture text. Facsimiles allow readers to examine historical typography, supplied-word italics and the printed arrangement of a passage, and to compare transcription against the source. The archive is distinct from the text-only KJV, Webster and BSB editions.');
 addMoreResource('Bible Study Tools','Use these resources to investigate a passage, compare Scripture and develop familiarity with biblical language.');
-appendGuideEntries(sourcesSection.lastElementChild,[["Webster’s Dictionary (1828)","Noah Webster’s historical dictionary helps explain older English words encountered in the KJV, ASV and historical commentary. His dictionary is a remarkable record of early American English, enriched with biblical and literary examples."],["Bible Topics","The historical Nave and Torrey topical indexes group Scripture references by subject. Follow a subject through the Scriptures and discover related passages across the Old and New Testaments."],["Word-by-Word Study","Select a verse and explore available original-language links. Strong’s numbers identify dictionary entries, morphology describes grammatical forms, and lexicons explain possible meanings. These resources bring detailed language study within reach of the everyday reader."],["Bible Questions & Answers","Explore available published question-and-answer material connected to Scripture. Discover questions connected to the passage you are reading and explore their answers. Expanded Q&A integration is in development."],["Bible Quizzes","Planned interactive review to reinforce Scripture knowledge. Not yet linked from this menu."]]);
+appendGuideEntries(sourcesSection.lastElementChild,[["Webster’s Dictionary (1828)","Noah Webster’s historical dictionary helps explain older English words encountered in the KJV, ASV and historical commentary. His dictionary is a remarkable record of early American English, enriched with biblical and literary examples."],["Bible Topics","The historical Nave and Torrey topical indexes group Scripture references by subject. Follow a subject through the Scriptures and discover related passages across the Old and New Testaments."],["Word-by-Word Study","Select a verse and explore available original-language links. Strong’s numbers identify dictionary entries, morphology describes grammatical forms, and lexicons explain possible meanings. These resources bring detailed language study within reach of the everyday reader."],["Bible Questions & Answers","Explore available published question-and-answer material connected to Scripture. Discover questions connected to the passage you are reading and explore their answers. "],["Bible Quizzes","Planned interactive review to reinforce Scripture knowledge. Not yet linked from this menu."]]);
 const infoHeading=document.createElement('h3');infoHeading.textContent='Reader Information';sourcesSection.append(infoHeading);
 addMoreResource('Using the Bible Reader','Choose a book and chapter using the location selector, choose a translation, or use search. Select a verse to open its available study resources. Use Appearance to switch reading modes.');
 addMoreResource('About Servants of the Way','Servants of the Way is passionate about preserving the historical work of those who have dedicated their lives to the faith and to helping others understand the depth of God’s Word. Their labor forms the foundation of many respected Bible study collections, whether commercial or freely available. Our desire is to preserve this rich heritage, bring it together with Scripture and original-language study resources, and make it freely accessible without advertisements, so that future generations may continue to benefit from their work. We believe that the opportunity to study the Scriptures deeply should be available to everyone.');
 addMoreResource('Licenses & Source Information','Source repositories, publisher credits and available coverage. Rights and attribution vary by resource.',[{"title":"KJV source","url":"https://github.com/SOTW-KJV-1769/kjv-1769-resources"},{"title":"ASV source","url":"https://github.com/SOTW-ASV-1901/asv-1901-resources"},{"title":"BSB source","url":"https://github.com/SOTW-BSB/-bsb-resources"},{"title":"Berean Bible official website","url":"https://www.berean.bible/index.html"},{"title":"Berean translation committee","url":"https://berean.bible/committee.htm"},{"title":"Berean public-domain terms","url":"https://berean.bible/terms.htm"},{"title":"Berean translation tables and downloads","url":"https://berean.bible/downloads.htm"},{"title":"Webster 1833 source","url":"https://github.com/SOTW-WEBSTER-1833/webster-1833-resources"},{"title":"Author and source catalog","url":"../api/v3/authors.json"},{"title":"Original-language resource catalog","url":"https://github.com/SOTW-Original-Languages/original-language-resources"},{"title":"Webster 1828 source license","url":"https://github.com/SOTW-Original-Languages/original-language-resources/blob/main/LICENSE_WEBSTER_SOURCE.txt"},{"title":"Jacob commentary coverage","url":"../api/jacob-lannom/v1/coverage.json"},{"title":"Available commentary coverage","url":"../api/v3/navigation-coverage/v1/manifest.json"}]);
 const licenseFolder=sourcesSection.lastElementChild;licenseFolder.id='readerLicenseFolder';
+
+/* Published historical resource links and source-backed preface access. */
+
+const historicalLibraryRoot='https://sotw-historical-commentaries.github.io/historical-commentary-resources/library/';
+function historicalLibraryLink(label,path){const a=document.createElement('a');a.textContent=label;a.href=historicalLibraryRoot+path;a.target='_blank';a.rel='noopener noreferrer';return a;}
+function historicalOpeningRoutes(data,author,book,chapter){
+ if(data?.book_id!==book||data?.snapshot_id!==BOOKS.find(b=>b.code===book)?.snapshot)return {book:[],chapter:[]};
+ const rows=(data.author_sections?.[author]||[]).filter(r=>r.author_id===author&&r.status==='active'&&r.content_preserved_in_original_json===true&&r.eligible_books?.includes(book)&&r.source?.chapter_file&&r.source?.section_id);
+ return {book:chapter===1?rows.filter(r=>r.scope==='book'&&(['book_introduction','book_preface'].includes(r.role)||(r.role==='book_or_collection_introduction'&&/book introduction/i.test(r.title)))&&!/collection introduction/i.test(r.title)):[],chapter:rows.filter(r=>r.scope==='chapter'&&r.role==='chapter_introduction'&&r.source.chapter_file.endsWith('/'+book+'/'+chapter+'.json')&&(!r.passage_start||r.passage_start===book+'.'+chapter+'.1'))};
+}
+async function historicalReadSection(route){
+ const path=String(route.source?.chapter_file||'');
+ const m=/^api\/v3\/snapshots\/([^/]+)\/authors\/([^/]+)\/([A-Z0-9]+)\/(\d+)\.json$/.exec(path);
+ if(!m||m[2]!==route.author_id||!HIST.some(([id])=>id===m[2])||BOOKS.find(b=>b.code===m[3])?.snapshot!==m[1])throw Error('Unrecognized historical source route');
+ const data=await getJson('../'+path);
+ if(data?.author_id!==route.author_id||data?.canonical_chapter!==m[3]+'.'+Number(m[4]))throw Error('Original source identity mismatch');
+ const section=data.navigation_sections?.find(s=>s.section_id===route.source.section_id);
+ if(!section||section.role!==route.role||typeof section.content_plain!=='string'||!section.content_plain.trim())throw Error('Original section unavailable');
+ return {section,source:data.source,edition:route.role==='translator_preface'?data.navigation_sections?.find(s=>s.role==='title_page')?.content_plain:''};
+}
+function historicalSectionContent(parent,item){
+ const h=document.createElement('h4');h.textContent=item.section.title;parent.append(h);
+ if(item.edition){const p=document.createElement('p');p.className='historical-original-credit';p.textContent=item.edition;parent.append(p);}
+ const p=document.createElement('p');p.className='copy historical-original-copy';p.textContent=item.section.content_plain;parent.append(p);
+ const credit=document.createElement('p');credit.className='historical-original-credit';credit.textContent='Original source edition: '+(item.source?.module_title||item.source?.title||item.source?.system||'Published historical commentary')+(item.source?.module_version?' · digital edition '+item.source.module_version:'');parent.append(credit);
+}
+
+const historicalMenuLinks={"Bible Translations":[["Translation histories and study methodology","translations/"]],"King James Version (KJV 1769)":[["KJV history and translation","translations/kjv-1769/"]],"American Standard Version (ASV 1901)":[["ASV history and translation heritage","translations/asv-1901/"],["Original 1901 printed Bible archive","asv-archive/"]],"Webster’s Bible (1833)":[["Noah Webster’s Bible","translations/webster-1833/"]],"Berean Standard Bible (BSB)":[["Berean translation history","translations/berean-standard-bible/"]],"Historical Commentaries & Bibliographies":[["Historical commentary library","commentators/"]],"Matthew Henry (1662–1714)":[["About Matthew Henry","commentators/matthew-henry/"]],"John Calvin (1509–1564)":[["About John Calvin","commentators/john-calvin/"]],"Adam Clarke (1762–1832)":[["About Adam Clarke","commentators/adam-clarke/"]],"Jamieson, Fausset & Brown":[["About Jamieson, Fausset and Brown","commentators/jamieson-fausset-brown/"]],"Carl Friedrich Keil & Franz Delitzsch":[["About Keil and Delitzsch","commentators/keil-delitzsch/"]],"John Gill (1697–1771)":[["About John Gill","commentators/john-gill/"]],"Pastoral Commentary":[["About Jacob Lannom and his pastoral commentary","jacob-lannom/"]],"Original Language Resources":[["Original-language study methodology","original-languages/"],["Strong’s references and lexicons","original-languages/strongs/"],["Hebrew, Aramaic and Greek morphology","original-languages/morphology/"]],"Historical Bible Archive":[["The ASV 1901 historical archive","asv-archive/"]],"Bible Study Tools":[["Integrated Scripture study tools","study-tools/"]],"Webster’s Dictionary (1828)":[["About Webster’s 1828 dictionary","study-tools/websters-dictionary/"]],"Bible Topics":[["Nave and Torrey historical topical study","study-tools/bible-topics/"]],"Word-by-Word Study":[["Strong’s references and lexicons","original-languages/strongs/"],["Original-language morphology","original-languages/morphology/"]],"Bible Questions & Answers":[["About Scripture Questions & Answers","study-tools/questions-and-answers/"]],"About Servants of the Way":[["Scripture Study Library",""]]};
+const historicalPrefaces=[{"author_id":"matthew-henry","role":"volume_preface","title":"Preface · Genesis to Deuteronomy","source":{"chapter_file":"api/v3/snapshots/structured-genesis-2026-11-03/authors/matthew-henry/GEN/1.json","section_id":"nav:matthew-henry:GROUP:GEN-DEU:P:pentateuch-volume"}},{"author_id":"matthew-henry","role":"volume_preface","title":"Preface · Joshua to Esther","source":{"chapter_file":"api/v3/snapshots/structured-joshua-2026-11-04/authors/matthew-henry/JOS/1.json","section_id":"nav:matthew-henry:GROUP:JOS-HISTORICAL:P:joshua-to-esther"}},{"author_id":"john-calvin","role":"translator_preface","title":"Translator’s Preface","source":{"chapter_file":"api/v3/snapshots/structured-genesis-2026-11-03/authors/john-calvin/GEN/1.json","section_id":"nav:john-calvin:GEN:P:translator-preface"}}];
+function historicalPrefaceDisclosure(author){
+ const records=historicalPrefaces.filter(r=>r.author_id===author);if(!records.length)return null;
+ const wrap=document.createElement('details');wrap.className='more-resource historical-preface';const summary=document.createElement('summary');summary.textContent=author==='john-calvin'?'Translator’s Preface':'Original Preface';wrap.append(summary);
+ for(const record of records){
+  const entry=document.createElement('details');entry.className='more-resource';const label=document.createElement('summary');label.textContent=author==='john-calvin'?'Genesis · Translator’s Preface':record.title;const box=document.createElement('div');entry.append(label,box);wrap.append(entry);
+  let loaded=false,busy=false;entry.addEventListener('toggle',async()=>{if(!entry.open||loaded||busy)return;busy=true;box.textContent='Loading original text…';try{const item=await historicalReadSection(record);box.replaceChildren();historicalSectionContent(box,item);loaded=true;}catch{box.textContent='Original text is temporarily unavailable. Close and reopen to retry.';}finally{busy=false;}});
+ }
+ return wrap;
+}
+function historicalEnhanceMenu(){
+ const entry=document.createElement('div');entry.className='more-resource-links historical-library-entry';entry.append(historicalLibraryLink('Explore the Scripture Study Library',''));sourcesHeading.after(entry);
+ for(const item of sourcesSection.querySelectorAll('details.more-resource')){
+  const title=item.querySelector(':scope > summary')?.textContent;const links=historicalMenuLinks[title];if(!links)continue;
+  const section=document.createElement('div');section.className='more-resource-links';
+  for(const [label,path] of links)section.append(historicalLibraryLink(label,path));
+  if(title==='Bible Translations'){const p=document.createElement('p');p.textContent='Our word-to-thought study approach uses complementary editions to compare wording, grammar and meaning without treating their translation methods as identical.';section.prepend(p);}
+  if(['Bible Topics','Bible Questions & Answers','Webster’s Dictionary (1828)'].includes(title)){const p=document.createElement('p');p.textContent=title==='Bible Topics'?'Orville J. Nave and R. A. Torrey; digital-source notices remain in Licenses & Source Information.':title==='Bible Questions & Answers'?'Published unfoldingWord Translation Questions (CC BY-SA 4.0); see Licenses & Source Information.':'Noah Webster, American Dictionary of the English Language (1828); see Licenses & Source Information for the digital edition.';section.prepend(p);}
+  item.append(section);const author=title==='Matthew Henry (1662–1714)'?'matthew-henry':title==='John Calvin (1509–1564)'?'john-calvin':null;const preface=author&&historicalPrefaceDisclosure(author);if(preface)item.querySelector(':scope > summary').after(preface);
+ }
+}
+historicalEnhanceMenu();
+
 const licenseSummary=licenseFolder.querySelector('summary');licenseSummary.textContent='▸ Licenses & Source Information';
-moreModal.panel.append(shareVerseAction);
 shareVerseAction.textContent='Share Scripture';
 shareVerseAction.style.fontSize='0.85rem';
 const ministryFooter=document.createElement('p');ministryFooter.className='modern-panel-desc';ministryFooter.style.textAlign='center';ministryFooter.append(document.createTextNode('Resources and study tools provided freely, without advertisements, by:'),document.createElement('br'),document.createTextNode('Servants of the Way'));moreModal.panel.append(ministryFooter);
@@ -1348,10 +1414,29 @@ studyOverlayBack.addEventListener('click',()=>{
  if(studyView==='author'){displayCommentaryChooser();return;}
  hideStudyLayer();
 });
+
+let historicalOpeningSequence=0;
+function historicalLoadOpening(book,chapter){return getJson('../api/v3/navigation-coverage/v1/books/'+book+'.json').then(data=>HIST.map(([id,name])=>({id,name,kind:'Historical Commentary',routes:historicalOpeningRoutes(data,id,book,chapter)})));}
+function historicalAddOpeningAuthors(seq,book,chapter,launch,count){
+ historicalLoadOpening(book,chapter).then(list=>{if(seq!==historicalOpeningSequence||state.book!==book||state.chapter!==chapter||modernStudyVerse!==1)return;let changed=false;for(const a of list)if((a.routes.book.length||a.routes.chapter.length)&&!availableAuthors.some(x=>x.id===a.id)){availableAuthors.push({id:a.id,name:a.name,kind:a.kind});changed=true;}if(!changed)return;count.textContent=availableAuthors.length+' available  ›';if(!launch.isConnected)modernCommentaryMenu.append(launch);if(studyView==='choices')displayCommentaryChooser();}).catch(()=>{});
+}
+function historicalOpeningControls(body,author,book,chapter,gen){
+ const bar=document.createElement('div');bar.className='historical-intro-actions';const about=historicalLibraryLink('About Author','commentators/'+author.id+'/');about.setAttribute('aria-label','About '+author.name);bar.append(about);const panel=document.createElement('section');panel.className='historical-intro-panel';panel.hidden=true;body.prepend(bar,panel);
+ historicalLoadOpening(book,chapter).then(async list=>{
+  const route=list.find(x=>x.id===author.id)?.routes;if(!route)return;
+  const groups=await Promise.all(['book','chapter'].map(async key=>({key,items:(await Promise.allSettled(route[key].map(historicalReadSection))).filter(r=>r.status==='fulfilled').map(r=>r.value)})));
+  if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id||state.book!==book||state.chapter!==chapter||modernStudyVerse!==1||!bar.isConnected)return;
+  const buttons=[];let active=null;
+  function close(){panel.hidden=true;panel.replaceChildren();for(const b of buttons)b.setAttribute('aria-expanded','false');const prior=active;active=null;prior?.focus();}
+  for(const group of groups){if(!group.items.length)continue;const b=document.createElement('button');b.type='button';b.textContent=group.key==='book'?'Book Intro':'Chapter Intro';b.setAttribute('aria-expanded','false');b.setAttribute('aria-label',(group.key==='book'?'Book introduction':'Chapter introduction')+' by '+author.name);b.addEventListener('click',()=>{if(active===b){close();return;}active=b;for(const btn of buttons)btn.setAttribute('aria-expanded',String(btn===b));panel.replaceChildren();panel.hidden=false;const c=document.createElement('button');c.type='button';c.textContent='Close introduction';c.className='historical-intro-close';c.addEventListener('click',close);panel.append(c);for(const item of group.items)historicalSectionContent(panel,item);});buttons.push(b);bar.insertBefore(b,about);}
+ }).catch(()=>{});
+}
+
 /* Overwrite the beta's former full-scroll author cards with an availability-gated door */
 renderVoices=function(){
  const voices=$('voices');voices.replaceChildren();modernCommentaryMenu.replaceChildren();
  availableAuthors=[];modernOpenAuthor='';
+ const openingSequence=++historicalOpeningSequence;
  if(!modernStudyVerse||!state.index)return;
  const routes=state.index.verse_routes?.[String(modernStudyVerse)]||{};
  const hasDirect=(state.jacob||[]).some(e=>jacobDirectAt(e,modernStudyVerse)&&e.commentary?.trim());
@@ -1361,13 +1446,14 @@ renderVoices=function(){
   if(state.index.authors?.find(a=>a.author_id===id)?.source_unavailable)continue;
   if(Array.isArray(routes[id])&&routes[id].length)availableAuthors.push({id,name,kind:'Historical Commentary'});
  }
- if(!availableAuthors.length)return;
+ if(!availableAuthors.length&&modernStudyVerse!==1)return;
  const launch=document.createElement('button');launch.type='button';launch.className='study-launch';
  const name=document.createElement('strong');name.textContent='Commentary';
  const count=document.createElement('small');count.textContent=availableAuthors.length+' available  ›';
  launch.append(name,count);
  launch.addEventListener('click',()=>displayCommentaryChooser());
- modernCommentaryMenu.append(launch);
+ if(availableAuthors.length)modernCommentaryMenu.append(launch);
+ if(modernStudyVerse===1)historicalAddOpeningAuthors(openingSequence,state.book,state.chapter,launch,count);
 };
 function displayCommentaryChooser(){
  if(!availableAuthors.length){hideStudyLayer();return}
@@ -1454,8 +1540,10 @@ function openAuthorCommentary(author){
   return;
  }
  const inds=state.index?.verse_routes?.[String(modernStudyVerse)]?.[author.id]||[];
- if(!inds.length)return;
+ if(!inds.length&&modernStudyVerse!==1)return;
  const body=createVisibleAuthorCard(author.name,'Historical Commentary');
+ if(modernStudyVerse===1)historicalOpeningControls(body,author,state.book,state.chapter,gen);
+ if(!inds.length){const note=document.createElement('p');note.className='modern-panel-desc';note.textContent='No original verse commentary is indexed at this location. Available introductory material is above.';body.append(note);return;}
  const loading=document.createElement('p');loading.className='modern-panel-desc';loading.textContent='Loading commentary…';body.append(loading);
  const u=snapshotRoot()+'authors/'+author.id+'/'+state.book+'/'+state.chapter+'.json';
  getJson(u).then(data=>{
