@@ -354,7 +354,9 @@ assert(!script.includes('innerHTML=ref.raw')&&!script.includes('insertAdjacentHT
  script.includes("link.innerHTML='<svg"),
  'Source citations are text, and the sole HTML insertion is a fixed local icon');
 assert(!script.includes('eval('));
-assert(html.includes("const moreModal=modalLayer('readerMoreModal','About & Sources')"));
+assert(html.includes("const moreModal=modalLayer('readerMoreModal','Reader Menu')"), 'Approved Reader Menu title');
+assert(!html.includes("sourcesHeading.textContent='Explore Our Resources'"), 'No redundant resource heading');
+assert(html.includes("readerInfoBack.addEventListener"), 'Internal information navigation retains Back control');
 assert(html.includes('discovery-integrations.js?v=20261128-lexclear1'));
 assert(html.includes('reader-return.js?v=20261128-finalnav1'),'Reader must load return navigation');
 assert(html.includes('study-ux-repair.js?v=20261129-wordlinkparity1'),'Reader must load current Strong’s repair');

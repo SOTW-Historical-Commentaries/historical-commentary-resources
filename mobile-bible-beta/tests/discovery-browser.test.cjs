@@ -117,10 +117,12 @@ const {chromium}=require('playwright-core');
   await page.locator('#studyClose').click();
   await page.locator('#modernMoreButton').click();
   await page.locator('#readerMoreModal.is-open').waitFor({state:'visible'});
-  assert.match(await page.locator('#readerMoreModal .modal-head').innerText(),/About & Sources/i);
+  assert.match(await page.locator('#readerMoreModal .modal-head').innerText(),/Reader Menu/i);
+  assert.equal(await page.locator('#readerMoreModal').getByText('Explore Our Resources',{exact:true}).count(),0);
+  assert.equal(await page.locator('#readerMoreModal').getByText('Explore the Scripture Study Library',{exact:true}).count(),0);
   assert(!requests.some(u=>u.includes('/people-time-place/accepted/')),
    'Reader must never request the retired people/place directory');
   assert.deepEqual(errors,[],'No uncaught browser JavaScript errors');
-  console.log('PASS topic-only search, compact source sections, no people/place requests, BSB Word-by-Word, About & Sources');
+  console.log('PASS topic-only search, compact source sections, no people/place requests, BSB Word-by-Word, Reader Menu');
  }finally{await browser.close()}
 })().catch(error=>{console.error(error);process.exit(1)});

@@ -1034,11 +1034,8 @@ appearanceButton.append(appearanceTitle,appearanceState);moreModal.panel.append(
 const sourcesSection=document.createElement('section');
 sourcesSection.id='readerSourcesAttribution';
 sourcesSection.className='more-sources-section';
-sourcesSection.setAttribute('aria-labelledby','readerSourcesHeading');
-const sourcesHeading=document.createElement('h3');
-sourcesHeading.id='readerSourcesHeading';
-sourcesHeading.textContent='Explore Our Resources';
-sourcesSection.append(sourcesHeading);moreModal.panel.append(sourcesSection);
+sourcesSection.setAttribute('aria-label','Reader resources');
+moreModal.panel.append(sourcesSection);
 function syncMoreAppearance(){appearanceState.textContent=document.body.classList.contains('beta-light')?'Light mode · Switch to dark':'Dark mode · Switch to light';}
 function addMoreResource(title,description,links){
  const disclosure=document.createElement('details');disclosure.className='more-resource';
@@ -1222,7 +1219,7 @@ function readerOriginalFolder(author,title,filter){
  return folder;
 }
 function historicalEnhanceMenu(){
- sourcesHeading.hidden=true;sourcesSection.removeAttribute('aria-labelledby');sourcesSection.setAttribute('aria-label','Reader resources');
+
  const items=[...sourcesSection.querySelectorAll('details.more-resource')];
  for(const item of items){
   const title=item.querySelector(':scope > summary')?.textContent;const links=historicalMenuLinks[title];if(!links)continue;
