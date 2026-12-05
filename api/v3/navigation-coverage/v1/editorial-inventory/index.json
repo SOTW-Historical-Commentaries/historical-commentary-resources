@@ -25802,7 +25802,8 @@
       "indexed_books": [
         "1CO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -25956,7 +25957,8 @@
       "indexed_books": [
         "2CO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26152,7 +26154,8 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26721,7 +26724,8 @@
       "indexed_books": [
         "JHN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26850,7 +26854,8 @@
       "indexed_books": [
         "LUK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26899,7 +26904,8 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26954,7 +26960,8 @@
       "indexed_books": [
         "MRK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -27211,7 +27218,8 @@
       "indexed_books": [
         "ROM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -54371,6 +54379,86 @@
           "reason": "short_introduction_preserve_complete_text"
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "5ecde55a0828091bfd9f9dcb8fd08c3a2694555b",
+      "method": "Editorial reading navigation, exact pinned source fragments.",
+      "records": [
+        {
+          "title": "1 Corinthians · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:1CO:P:1-corinthians-original-jfb-book-introduction",
+          "hash": "b6b7187676dbae637d466aea08c38040f04d6454f91c2b9f3bcddafa1026957f",
+          "sections": 4,
+          "length": 7842,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "2 Corinthians · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:2CO:P:2-corinthians-original-jfb-book-introduction",
+          "hash": "13aff1c82ecff7de5144ad9d5094e372a1ce6566a958c9c7ca6b746349d8b61b",
+          "sections": 4,
+          "length": 7291,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Acts · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:ACT:P:acts-original-jfb-book-introduction",
+          "hash": "f7ac5ef1f222d0916aada82f2775e8a0fa0c4332d123b249e81e89cd759aff7a",
+          "sections": 4,
+          "length": 7565,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "John · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:JHN:P:john-original-jfb-book-introduction",
+          "hash": "67c54aa787163048f8f1c9113fa058e9d194c06501ad7dde88fa6f8a0a19f183",
+          "sections": 5,
+          "length": 10092,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Luke · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:LUK:P:luke-original-jfb-book-introduction",
+          "hash": "ac57277d618357775eb7646893edcc9a3e6d7913c25242bd6eda5a9a3ca36f18",
+          "sections": 3,
+          "length": 6897,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Matthew · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:MAT:P:matthew-original-jfb-book-introduction",
+          "hash": "f590379b7f9ab789669d0af19549e5c6a49f24c2488adb9ae3ef3960660e497a",
+          "sections": 6,
+          "length": 13910,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Mark · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:MRK:P:mark-original-jfb-book-introduction",
+          "hash": "11d030c51fdfded7e14575b075043b158aba2c6dd84434ea833f11a3dc207886",
+          "sections": 3,
+          "length": 6879,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Romans · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:ROM:P:romans-original-jfb-book-introduction",
+          "hash": "0ebaf28a98be237d2d4af0c43068c8a9b63801c951bafdd85c9402a318b96d0e",
+          "sections": 4,
+          "length": 7628,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": []
     }
   ]
 }
