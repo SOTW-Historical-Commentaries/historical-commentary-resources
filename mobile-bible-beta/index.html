@@ -85,6 +85,11 @@
 .beta-light .historical-intro-actions>button,.beta-light .historical-intro-actions>a{border-color:#72949d;color:#224d5b}
 .beta-light .historical-intro-actions>button[aria-expanded="true"]{background:#dcebed}
 
+
+/* Keep the expanded study guide aligned with reader resource typography. */
+#readerMoreModal .reader-how-to > p{margin-block:0!important;padding-block:0.45rem!important}
+#readerMoreModal .reader-how-to > p > strong{font-size:inherit;color:inherit}
+#readerMoreModal .reader-how-to > details.more-resource{margin:0 0.8rem!important;border-radius:0!important;border-inline:0!important;border-bottom:0!important;background:transparent!important}
 </style>
 
 <style id="mobileBetaStyles">
@@ -1043,7 +1048,7 @@ const infoHeading=document.createElement('h3');infoHeading.textContent='Reader I
 addMoreResource('Using the Bible Reader','Choose a book and chapter using the location selector, choose a translation, or use search. Select a verse to open its available study resources. Use Appearance to switch reading modes.');
 {
  const guide=sourcesSection.lastElementChild;
- const heading=document.createElement('h4');heading.textContent='A connected method of Bible study';guide.append(heading);
+ const heading=document.createElement('p');const headingText=document.createElement('strong');headingText.textContent='A connected method of Bible study';heading.append(headingText);guide.append(heading);
  const paragraphs=[
  'Scripture first. Study when you want to go deeper.',
  'Use these resources to investigate a passage, compare Scripture and develop familiarity with biblical language.',
@@ -1052,6 +1057,7 @@ addMoreResource('Using the Bible Reader','Choose a book and chapter using the lo
  'Begin with the passage, investigate its wording, and compare the available evidence. Commentary and language resources complement this process without merging authors, translations or source material into an anonymous authority.'
  ];
  for(const text of paragraphs){const p=document.createElement('p');p.textContent=text;guide.append(p);}
+ guide.classList.add('reader-how-to');
  appendGuideEntries(guide,[['Historical English','Webster’s scholarship and its connection to the 1833 Bible.'],['Topical Scripture study','Trace themes through the historical Nave and Torrey indexes.'],['Original-language evidence','Investigate available lexical and grammatical information.'],['Questions and answers','Explore source-attributed questions, returning to Scripture for context.']]);
 }
 
