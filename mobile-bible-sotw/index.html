@@ -532,6 +532,16 @@ body.mobile-beta{background:#10171c;color:#d4dce0;font-family:system-ui,-apple-s
 <link rel="stylesheet" href="../mobile-bible-beta/desktop-workspace.css?v=20261128-type1">
 <link rel="stylesheet" href="../mobile-bible-beta/chapter-navigation.css?v=20261129-footer4">
 <link rel="stylesheet" href="./asv-facsimile.css?v=20261129-desktop2">
+<style id="reader-menu-flat-style">
+body.mobile-beta #readerMoreModal .more-resource,body.mobile-beta #readerMoreModal .more-appearance{box-sizing:border-box!important;width:100%!important;max-width:100%!important;min-width:0!important;margin:0!important;border:0!important;border-top:1px solid #53666d!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+body.mobile-beta #readerMoreModal .more-resource .more-resource{width:auto!important;max-width:100%!important;margin:0 0 0 12px!important}
+body.mobile-beta #readerMoreModal .more-resource>summary,body.mobile-beta #readerMoreModal .more-appearance,body.mobile-beta #readerMoreModal .more-item-title{font-family:"M PLUS 1p",system-ui,sans-serif!important;font-size:1rem!important;line-height:1.45!important}
+body.mobile-beta #readerMoreModal .more-resource>summary{padding:13px 32px 13px 8px!important}
+body.mobile-beta #readerMoreModal .more-resource p,body.mobile-beta #readerMoreModal .reader-how-to>p{font-family:"M PLUS 1p",system-ui,sans-serif!important;font-size:.9rem!important;line-height:1.65!important;margin:0!important;padding:4px 8px 12px!important;overflow-wrap:anywhere}
+body.mobile-beta #readerMoreModal .more-resource-links{padding-inline:8px!important}
+body.mobile-beta #readerMoreModal .more-sources-section{min-width:0!important;max-width:100%!important}
+body.mobile-beta.beta-light #readerMoreModal .more-resource,body.mobile-beta.beta-light #readerMoreModal .more-appearance{border-top-color:#a8c2be!important}
+</style>
 </head>
 <body class="mobile-beta">
 <header><div class="head-inner"><div><div class="brand">Servants of the Way · Scripture Library</div><h1>Servants of the Way Bible</h1><p>Scripture first. Study when you want to go deeper.</p></div><nav class="head-links" aria-label="Related libraries"><a href="../review-jacob-coverage.html" target="_blank" rel="noopener">Jacob coverage archive</a><a href="../review-jake-scripture.html" target="_blank" rel="noopener">Jacob-only reader</a><a href="../index.html" target="_blank" rel="noopener">Historical library</a></nav></div></header>
@@ -1082,7 +1092,7 @@ function historicalEnhanceMenu(){
 }
 historicalEnhanceMenu();
 
-const licenseSummary=licenseFolder.querySelector('summary');licenseSummary.textContent='▸ Licenses & Source Information';
+const licenseSummary=licenseFolder.querySelector('summary');licenseSummary.textContent='Licenses & Source Information';
 shareVerseAction.textContent='Share Scripture';
 shareVerseAction.style.fontSize='0.85rem';
 const ministryFooter=document.createElement('p');ministryFooter.className='modern-panel-desc';ministryFooter.style.textAlign='center';ministryFooter.append(document.createTextNode('Resources and study tools provided freely, without advertisements, by:'),document.createElement('br'),document.createTextNode('Servants of the Way'));moreModal.panel.append(ministryFooter);
