@@ -244,7 +244,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -1387,7 +1388,14 @@
         "1KI",
         "2KI"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 83,
+        "offset_unit": "utf16_code_unit",
+        "reason": "original_heading_only_no_standalone_subdivision",
+        "source_fragment_sha256": "432fcde67f81be193a8862460d558f1a03b1acdad56244b3f7b218c11feb7239"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -1575,7 +1583,8 @@
       "indexed_books": [
         "1SA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -2521,7 +2530,8 @@
       "indexed_books": [
         "2CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -3361,7 +3371,14 @@
       "indexed_books": [
         "2KI"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2382,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "a0a08c61034895e44c528f54ee2cdba11572f363f33209709599a44b013c6d1e"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -3455,7 +3472,14 @@
       "indexed_books": [
         "2SA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1466,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "fb64b95b648c9c1a18663df60958ee0e00cbf72a824a0026bb463f564591b447"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -12691,7 +12715,8 @@
       "indexed_books": [
         "JDG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -15097,7 +15122,8 @@
       "indexed_books": [
         "JOS"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -24907,7 +24933,8 @@
       "indexed_books": [
         "RUT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -53232,6 +53259,121 @@
       "source_observations": [
         "Jude credits John Billingsley; Philemon and Titus credit Jeremiah Smith; Romans credits John Evans. Original attributions retained."
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "ec65e4eee745781cc1deedf55c2f57a9b652f38b",
+      "method": "Clarke historical openings, including two source-specific Chronicles fragments sharing one original preface. Record exact common prefix and distinct chapter tails for future reader deduplication; do not merge source identities or change routes.",
+      "records": [
+        {
+          "title": "Preface to the Two Books of Chronicles",
+          "section_id": "nav:adam-clarke:1CH.1:P:group-introduction-1-1-preface-to-the-two-books-of-chronicles",
+          "hash": "1f6bd5281b027bd6cdf7882806d3608a3e879babb04c83c0405387171b712bcc",
+          "sections": 9,
+          "length": 13762,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Preface · 1 Samuel",
+          "section_id": "nav:adam-clarke:1SA:P:book-preface",
+          "hash": "06cceaeeb43fcc21c1515209157f12c701418039d0d46ad202b8c0245b009fc1",
+          "sections": 6,
+          "length": 9303,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Preface to the Two Books of Chronicles",
+          "section_id": "nav:adam-clarke:2CH.1:P:group-introduction-1-1-preface-to-the-two-books-of-chronicles",
+          "hash": "943cbbaefd8e04cd6c445735b2df964b28ff2be4ff478d2bea58757d66064412",
+          "sections": 9,
+          "length": 14065,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Preface · Judges",
+          "section_id": "nav:adam-clarke:JDG:P:book-preface",
+          "hash": "255db32284f25a074057f188d08df6fc0595144dad773ceb318dbbfd22de38b6",
+          "sections": 5,
+          "length": 6506,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Preface · Joshua",
+          "section_id": "nav:adam-clarke:JOS:P:book-preface",
+          "hash": "2e30117f292a1f5659b19f7935185083479b71445f661a033a5190b3d904f13b",
+          "sections": 6,
+          "length": 12345,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Preface · Ruth",
+          "section_id": "nav:adam-clarke:RUT:P:book-preface",
+          "hash": "07186179a6bad01acca7787a00f2a4daa5a40cd838ddda8c30182b2a56dd3ea6",
+          "sections": 4,
+          "length": 4495,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Preface to the First Book of the Kings Otherwise Called the Third Book of the Kings",
+          "section_id": "nav:adam-clarke:1KI.1:P:book_introduction-1-33-preface-to-the-first-book-of-the-kings",
+          "hash": "432fcde67f81be193a8862460d558f1a03b1acdad56244b3f7b218c11feb7239",
+          "length": 83,
+          "reason": "original_heading_only_no_standalone_subdivision"
+        },
+        {
+          "title": "Preface to the Second Book of the Kings Otherwise Called the Fourth Book of the Kings",
+          "section_id": "nav:adam-clarke:2KI.1:P:book-introduction-1-33-preface-to-the-second-book-of-the-kings-otherwise-calle",
+          "hash": "a0a08c61034895e44c528f54ee2cdba11572f363f33209709599a44b013c6d1e",
+          "length": 2382,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction · 2 Samuel",
+          "section_id": "nav:adam-clarke:2SA:P:book-introduction",
+          "hash": "fb64b95b648c9c1a18663df60958ee0e00cbf72a824a0026bb463f564591b447",
+          "length": 1466,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_observations": [
+        "First Kings indexed preface is title only (83 UTF-16 units), although Second Kings expressly refers to a fuller common preface; source scope/completeness review required."
+      ],
+      "shared_original_work": {
+        "title": "Preface to the Two Books of Chronicles",
+        "author_id": "adam-clarke",
+        "common_prefix_utf16": {
+          "start": 0,
+          "end": 13470
+        },
+        "comparison": "exact content_plain prefix equality, different source entry IDs and chapter tails; not full parent-substring equivalence",
+        "members": [
+          {
+            "section_id": "nav:adam-clarke:1CH.1:P:group-introduction-1-1-preface-to-the-two-books-of-chronicles",
+            "fragment_sha256": "1f6bd5281b027bd6cdf7882806d3608a3e879babb04c83c0405387171b712bcc",
+            "chapter_tail": {
+              "start": 13470,
+              "end": 13762
+            }
+          },
+          {
+            "section_id": "nav:adam-clarke:2CH.1:P:group-introduction-1-1-preface-to-the-two-books-of-chronicles",
+            "fragment_sha256": "943cbbaefd8e04cd6c445735b2df964b28ff2be4ff478d2bea58757d66064412",
+            "chapter_tail": {
+              "start": 13470,
+              "end": 14065
+            }
+          }
+        ],
+        "reader_integration_note": "Present one shared original preface in author/group navigation and retain distinct chapter-opening tails in their source contexts. Do not concatenate or duplicate the common preface. Exact source fragments remain independently reconstructible."
+      }
     }
   ]
 }
