@@ -609,6 +609,13 @@ body.mobile-beta .historical-intro-actions>button:disabled{opacity:.38;cursor:de
 body.mobile-beta #readerMoreModal .reader-current-preface{display:none!important}
 body.mobile-beta #readerMoreModal .reader-current-preface.reader-info-target{display:block!important}
 body.mobile-beta #readerMoreModal .reader-current-preface .historical-original-copy{white-space:pre-wrap;overflow-wrap:anywhere}
+
+/* Commentary information is reachable from study controls, not the main menu. */
+body.mobile-beta #readerMoreModal .reader-commentary-reference{display:none!important}
+body.mobile-beta #readerMoreModal .reader-commentary-reference.reader-info-branch{display:block!important}
+body.mobile-beta .commentary-reference-actions{margin-top:16px;padding-top:8px;border-top:1px solid #45616d}
+body.mobile-beta .commentary-reference-actions .available-author{width:100%}
+body.mobile-beta.beta-light .commentary-reference-actions{border-top-color:#a4b8bf}
 </style>
 </head>
 <body class="mobile-beta">
@@ -1177,7 +1184,7 @@ function readerInfoShow(target){
  readerInfoBack.hidden=!readerInfoOrigin&&!readerInfoTrail.length;
 }
 function openReaderInformation(path,origin){
- const target=readerLibraryTargets.get(path);if(!target||!sourcesSection.contains(target))return false;
+ const target=readerLibraryTargets.get(path);if(!target||!moreModal.panel.contains(target))return false;
  const panel=moreModal.panel;
  if(moreModal.veil.classList.contains('is-open')){
   if(readerInfoTarget===target)return true;
@@ -1279,6 +1286,16 @@ function historicalEnhanceMenu(){
  }
 }
 historicalEnhanceMenu();
+// Commentary reference material is available through commentary study, not the root hamburger.
+const commentaryReferenceSection=document.createElement('section');
+commentaryReferenceSection.className='reader-commentary-reference';
+commentaryReferenceSection.setAttribute('aria-label','Commentary library information');
+for(const path of ['commentators/','jacob-lannom/']){
+ const item=readerLibraryTargets.get(path);
+ if(!item)throw Error('Missing commentary information route: '+path);
+ commentaryReferenceSection.append(item);
+}
+moreModal.panel.append(commentaryReferenceSection);
 for(const [path,id] of [['study-tools/bible-topics/','historicalTopicsAttribution'],['study-tools/questions-and-answers/','universalSearchAttribution']]){
  const target=readerLibraryTargets.get(path);if(!target)continue;
  const link=document.createElement('button');link.type='button';link.className='reader-info-link';link.textContent='Publisher credits & source license';link.addEventListener('click',()=>{const credits=document.getElementById(id);if(credits){readerLibraryTargets.set('credits/'+id,credits);openReaderInformation('credits/'+id,link);}});const row=document.createElement('p');row.append(link);target.append(row);
@@ -1715,6 +1732,14 @@ function displayCommentaryChooser(){
   b.append(left,right);b.addEventListener('click',()=>openAuthorCommentary(author));
   const row=document.createElement('div');row.className='commentary-author-row';row.append(b);studyOverlayBody.append(row);
  }
+ const library=document.createElement('div');library.className='commentary-reference-actions';
+ for(const [label,path] of [['All Historical Commentators','commentators/'],['About Jacob Lannom','jacob-lannom/']]){
+  const b=document.createElement('button');b.type='button';b.className='available-author';
+  const left=document.createElement('span');left.textContent=label;
+  const right=document.createElement('small');right.textContent='About ›';
+  b.append(left,right);b.addEventListener('click',()=>openReaderInformation(path,b));library.append(b);
+ }
+ studyOverlayBody.append(library);
 }
 function appendVisibleCommentary(container,text){
  const t=String(text||'').trim();if(!t)return;
@@ -1734,6 +1759,8 @@ function openAuthorCommentary(author){
     (!author.chapterOnly||e.scopeType==='CHAPTER_INTRODUCTION')&&
     typeof e.commentary==='string'&&e.commentary.trim());
   const body=createVisibleAuthorCard('Jacob Lannom','Pastoral Commentary');
+  const aboutBar=document.createElement('div');aboutBar.className='historical-intro-actions';
+  aboutBar.append(historicalLibraryLink('About Author','jacob-lannom/'));body.prepend(aboutBar);
   // Trim only a leading reference matching this entry's canonical scope.
   function jacobDisplayTitle(entry,fallback){
    const title=String(entry.title||fallback);
