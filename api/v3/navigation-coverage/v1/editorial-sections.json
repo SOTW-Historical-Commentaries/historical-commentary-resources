@@ -7714,6 +7714,257 @@
           "end": 36875
         }
       ]
+    },
+    "9b5d5bff2e51be0b49f06ddabcebac3c0522d38827e21a90e82bbf754f7401b3": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:AMO:P:introduction-to-the-book-of-the-prophet-amos",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-amos-2026-11-11/authors/adam-clarke/AMO/1.json",
+        "chapter_file_sha256": "51aed77253792bc6d62a305e00943920fd557b5fd12e27d50c20bdc1fe999d93",
+        "section_id": "nav:adam-clarke:AMO:P:introduction-to-the-book-of-the-prophet-amos",
+        "source_entry_id": "sword:clarke:AMO.1.1-1:30:255:11117",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "9b5d5bff2e51be0b49f06ddabcebac3c0522d38827e21a90e82bbf754f7401b3",
+        "character_span": [
+          33,
+          9953
+        ]
+      },
+      "text_length": 8261,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:AMO:P:introduction-to-the-book-of-the-prophet-amos:reading:1",
+          "title": "Amos and his prophetic mission",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 3334
+        },
+        {
+          "id": "nav:adam-clarke:AMO:P:introduction-to-the-book-of-the-prophet-amos:reading:2",
+          "title": "Warnings and judgments",
+          "heading_kind": "editorial",
+          "start": 3334,
+          "end": 4834
+        },
+        {
+          "id": "nav:adam-clarke:AMO:P:introduction-to-the-book-of-the-prophet-amos:reading:3",
+          "title": "The prophet's eloquence",
+          "heading_kind": "editorial",
+          "start": 4834,
+          "end": 6403
+        },
+        {
+          "id": "nav:adam-clarke:AMO:P:introduction-to-the-book-of-the-prophet-amos:reading:4",
+          "title": "Literary character and chapter opening",
+          "heading_kind": "editorial",
+          "start": 6403,
+          "end": 8261
+        }
+      ]
+    },
+    "191f06b10e2f19139af9e1abf3ae8b6fa9330fed4c115b4980a04695ad4e3350": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:DAN:P:introduction-to-the-book-of-the-prophet-daniel",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-daniel-2026-11-11/authors/adam-clarke/DAN/1.json",
+        "chapter_file_sha256": "2c23946c67e88f81fdcb9fc6278b3b469798325958609c668b2e2d3736f17dc9",
+        "section_id": "nav:adam-clarke:DAN:P:introduction-to-the-book-of-the-prophet-daniel",
+        "source_entry_id": "sword:clarke:DAN.1.1-1:27:252:19334",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "191f06b10e2f19139af9e1abf3ae8b6fa9330fed4c115b4980a04695ad4e3350",
+        "character_span": [
+          33,
+          16772
+        ]
+      },
+      "text_length": 13913,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:DAN:P:introduction-to-the-book-of-the-prophet-daniel:reading:1",
+          "title": "Daniel's early life and captivity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1763
+        },
+        {
+          "id": "nav:adam-clarke:DAN:P:introduction-to-the-book-of-the-prophet-daniel:reading:2",
+          "title": "History and character of the book",
+          "heading_kind": "editorial",
+          "start": 1763,
+          "end": 4813
+        },
+        {
+          "id": "nav:adam-clarke:DAN:P:introduction-to-the-book-of-the-prophet-daniel:reading:3",
+          "title": "Daniel and the restoration",
+          "heading_kind": "editorial",
+          "start": 4813,
+          "end": 7006
+        },
+        {
+          "id": "nav:adam-clarke:DAN:P:introduction-to-the-book-of-the-prophet-daniel:reading:4",
+          "title": "Traditions and testimony",
+          "heading_kind": "editorial",
+          "start": 7006,
+          "end": 8338
+        },
+        {
+          "id": "nav:adam-clarke:DAN:P:introduction-to-the-book-of-the-prophet-daniel:reading:5",
+          "title": "Examination of additional writings",
+          "heading_kind": "editorial",
+          "start": 8338,
+          "end": 9781
+        },
+        {
+          "id": "nav:adam-clarke:DAN:P:introduction-to-the-book-of-the-prophet-daniel:reading:6",
+          "title": "Chronology and arrangement",
+          "heading_kind": "editorial",
+          "start": 9781,
+          "end": 12847
+        },
+        {
+          "id": "nav:adam-clarke:DAN:P:introduction-to-the-book-of-the-prophet-daniel:reading:7",
+          "title": "Prophetical division and chapter opening",
+          "heading_kind": "editorial",
+          "start": 12847,
+          "end": 13913
+        }
+      ]
+    },
+    "0c646b81846030d621bd33fcab5046e4b0e75133d3950d15273602b9915d0769": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/adam-clarke/EZK/1.json",
+        "chapter_file_sha256": "5fdac6fde6c0f8d2cf8f9e508531908bd9947cecbb436d6a68ab97e88f29119e",
+        "section_id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel",
+        "source_entry_id": "sword:clarke:EZK.1.1-1:26:255:40069",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "0c646b81846030d621bd33fcab5046e4b0e75133d3950d15273602b9915d0769",
+        "character_span": [
+          33,
+          38188
+        ]
+      },
+      "text_length": 32478,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel:reading:1",
+          "title": "Ezekiel's life and calling",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1799
+        },
+        {
+          "id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel:reading:2",
+          "title": "Historical background",
+          "heading_kind": "editorial",
+          "start": 1799,
+          "end": 5170
+        },
+        {
+          "id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel:reading:3",
+          "title": "The prophet's hearers",
+          "heading_kind": "editorial",
+          "start": 5170,
+          "end": 6452
+        },
+        {
+          "id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel:reading:4",
+          "title": "The captivity and judgments",
+          "heading_kind": "editorial",
+          "start": 6452,
+          "end": 8541
+        },
+        {
+          "id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel:reading:5",
+          "title": "Tyre and the nations",
+          "heading_kind": "editorial",
+          "start": 8541,
+          "end": 11287
+        },
+        {
+          "id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel:reading:6",
+          "title": "Interpretive difficulties",
+          "heading_kind": "editorial",
+          "start": 11287,
+          "end": 13645
+        },
+        {
+          "id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel:reading:7",
+          "title": "Critical approaches",
+          "heading_kind": "editorial",
+          "start": 13645,
+          "end": 16150
+        },
+        {
+          "id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel:reading:8",
+          "title": "Language and style",
+          "heading_kind": "editorial",
+          "start": 16150,
+          "end": 17798
+        },
+        {
+          "id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel:reading:9",
+          "title": "Symbolic imagery",
+          "heading_kind": "editorial",
+          "start": 17798,
+          "end": 19337
+        },
+        {
+          "id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel:reading:10",
+          "title": "Prophetic description",
+          "heading_kind": "editorial",
+          "start": 19337,
+          "end": 20980
+        },
+        {
+          "id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel:reading:11",
+          "title": "Poetic imagination",
+          "heading_kind": "editorial",
+          "start": 20980,
+          "end": 24227
+        },
+        {
+          "id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel:reading:12",
+          "title": "Comparison with other prophets",
+          "heading_kind": "editorial",
+          "start": 24227,
+          "end": 27266
+        },
+        {
+          "id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel:reading:13",
+          "title": "Prophecies of remote events",
+          "heading_kind": "editorial",
+          "start": 27266,
+          "end": 28859
+        },
+        {
+          "id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel:reading:14",
+          "title": "Chronology",
+          "heading_kind": "editorial",
+          "start": 28859,
+          "end": 30548
+        },
+        {
+          "id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel:reading:15",
+          "title": "Chapter opening and visions",
+          "heading_kind": "editorial",
+          "start": 30548,
+          "end": 32478
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -9208,6 +9459,56 @@
       "continuous_dispositions": [],
       "source_observations": [
         "Clarke Job indexed source ends mid-word 'even without a gl'; preserve as supplied and flag source completeness for separate review."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "465be5bd9511a260f8542cf8dd95f9674249ca60",
+      "method": "Editorial reading navigation, exact pinned source fragments, short introductions retained continuously.",
+      "records": [
+        {
+          "title": "Introduction to the Book of the Prophet Amos",
+          "section_id": "nav:adam-clarke:AMO:P:introduction-to-the-book-of-the-prophet-amos",
+          "hash": "9b5d5bff2e51be0b49f06ddabcebac3c0522d38827e21a90e82bbf754f7401b3",
+          "sections": 4,
+          "length": 8261,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of the Prophet Daniel",
+          "section_id": "nav:adam-clarke:DAN:P:introduction-to-the-book-of-the-prophet-daniel",
+          "hash": "191f06b10e2f19139af9e1abf3ae8b6fa9330fed4c115b4980a04695ad4e3350",
+          "sections": 7,
+          "length": 13913,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of the Prophet Ezekiel",
+          "section_id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel",
+          "hash": "0c646b81846030d621bd33fcab5046e4b0e75133d3950d15273602b9915d0769",
+          "sections": 15,
+          "length": 32478,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Habakkuk · Original Book Introduction",
+          "section_id": "nav:adam-clarke:HAB:P:habakkuk-original-book-introduction",
+          "hash": "22889f3cd2bf52805ecfbc556ffc1ca424da473594f86f75f4306bd1e1c43bf6",
+          "length": 1530,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Haggai · Original Book Introduction",
+          "section_id": "nav:adam-clarke:HAG:P:haggai-original-book-introduction",
+          "hash": "033aa3fec810bf3b6952bf365a417dbfc307b2eb496b8d1e0f2b8c5c04516935",
+          "length": 1423,
+          "reason": "short_introduction_preserve_complete_text"
+        }
       ]
     }
   ]

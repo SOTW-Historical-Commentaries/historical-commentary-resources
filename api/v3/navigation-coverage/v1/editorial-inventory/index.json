@@ -4873,7 +4873,8 @@
       "indexed_books": [
         "AMO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -5185,7 +5186,8 @@
       "indexed_books": [
         "DAN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -7777,7 +7779,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -10274,7 +10277,14 @@
       "indexed_books": [
         "HAB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1530,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "22889f3cd2bf52805ecfbc556ffc1ca424da473594f86f75f4306bd1e1c43bf6"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -10346,7 +10356,14 @@
       "indexed_books": [
         "HAG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1423,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "033aa3fec810bf3b6952bf365a417dbfc307b2eb496b8d1e0f2b8c5c04516935"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -53512,6 +53529,56 @@
       "continuous_dispositions": [],
       "source_observations": [
         "Clarke Job indexed source ends mid-word 'even without a gl'; preserve as supplied and flag source completeness for separate review."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "465be5bd9511a260f8542cf8dd95f9674249ca60",
+      "method": "Editorial reading navigation, exact pinned source fragments, short introductions retained continuously.",
+      "records": [
+        {
+          "title": "Introduction to the Book of the Prophet Amos",
+          "section_id": "nav:adam-clarke:AMO:P:introduction-to-the-book-of-the-prophet-amos",
+          "hash": "9b5d5bff2e51be0b49f06ddabcebac3c0522d38827e21a90e82bbf754f7401b3",
+          "sections": 4,
+          "length": 8261,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of the Prophet Daniel",
+          "section_id": "nav:adam-clarke:DAN:P:introduction-to-the-book-of-the-prophet-daniel",
+          "hash": "191f06b10e2f19139af9e1abf3ae8b6fa9330fed4c115b4980a04695ad4e3350",
+          "sections": 7,
+          "length": 13913,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of the Prophet Ezekiel",
+          "section_id": "nav:adam-clarke:EZK:P:introduction-to-the-book-of-the-prophet-ezekiel",
+          "hash": "0c646b81846030d621bd33fcab5046e4b0e75133d3950d15273602b9915d0769",
+          "sections": 15,
+          "length": 32478,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Habakkuk · Original Book Introduction",
+          "section_id": "nav:adam-clarke:HAB:P:habakkuk-original-book-introduction",
+          "hash": "22889f3cd2bf52805ecfbc556ffc1ca424da473594f86f75f4306bd1e1c43bf6",
+          "length": 1530,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Haggai · Original Book Introduction",
+          "section_id": "nav:adam-clarke:HAG:P:haggai-original-book-introduction",
+          "hash": "033aa3fec810bf3b6952bf365a417dbfc307b2eb496b8d1e0f2b8c5c04516935",
+          "length": 1423,
+          "reason": "short_introduction_preserve_complete_text"
+        }
       ]
     }
   ]
