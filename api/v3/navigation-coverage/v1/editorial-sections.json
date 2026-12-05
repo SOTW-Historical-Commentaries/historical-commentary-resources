@@ -7965,6 +7965,472 @@
           "end": 32478
         }
       ]
+    },
+    "5b7eef0430177b6cae0b88ce647f1a4c379aa179f23c56baae78bcdd6806061b": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:HOS:P:introduction-to-the-book-of-the-prophet-hosea",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-hosea-2026-11-11/authors/adam-clarke/HOS/1.json",
+        "chapter_file_sha256": "26efdd762ed73d20da982103ed0c168d14e833deff25d57ae4a31e2573241618",
+        "section_id": "nav:adam-clarke:HOS:P:introduction-to-the-book-of-the-prophet-hosea",
+        "source_entry_id": "sword:clarke:HOS.1.1-1:28:252:15068",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "5b7eef0430177b6cae0b88ce647f1a4c379aa179f23c56baae78bcdd6806061b",
+        "character_span": [
+          33,
+          13762
+        ]
+      },
+      "text_length": 9706,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:HOS:P:introduction-to-the-book-of-the-prophet-hosea:reading:1",
+          "title": "Hosea and his prophetic chronology",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2203
+        },
+        {
+          "id": "nav:adam-clarke:HOS:P:introduction-to-the-book-of-the-prophet-hosea:reading:2",
+          "title": "Historical setting and Israel's corruption",
+          "heading_kind": "editorial",
+          "start": 2203,
+          "end": 4038
+        },
+        {
+          "id": "nav:adam-clarke:HOS:P:introduction-to-the-book-of-the-prophet-hosea:reading:3",
+          "title": "The prophet's marriage and symbolic names",
+          "heading_kind": "editorial",
+          "start": 4038,
+          "end": 6199
+        },
+        {
+          "id": "nav:adam-clarke:HOS:P:introduction-to-the-book-of-the-prophet-hosea:reading:4",
+          "title": "Literary qualities",
+          "heading_kind": "editorial",
+          "start": 6199,
+          "end": 8091
+        },
+        {
+          "id": "nav:adam-clarke:HOS:P:introduction-to-the-book-of-the-prophet-hosea:reading:5",
+          "title": "Chronological notes and chapter opening",
+          "heading_kind": "editorial",
+          "start": 8091,
+          "end": 9706
+        }
+      ]
+    },
+    "96f083d144118dcc0315554a8a5a13f2f94cd7b2121a2e4c0d853ef65dc1c59e": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA:P:introduction-to-the-book-of-the-prophet-isaiah",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/1.json",
+        "chapter_file_sha256": "d83350a413d7d7b9d001a0da88e7fe06b2aed937d94e9fc0a316a815738e1774",
+        "section_id": "nav:adam-clarke:ISA:P:introduction-to-the-book-of-the-prophet-isaiah",
+        "source_entry_id": "sword:clarke:ISA.1.1-1:23:252:18459",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "96f083d144118dcc0315554a8a5a13f2f94cd7b2121a2e4c0d853ef65dc1c59e",
+        "character_span": [
+          33,
+          18445
+        ]
+      },
+      "text_length": 12328,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA:P:introduction-to-the-book-of-the-prophet-isaiah:reading:1",
+          "title": "The meaning and office of a prophet",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2040
+        },
+        {
+          "id": "nav:adam-clarke:ISA:P:introduction-to-the-book-of-the-prophet-isaiah:reading:2",
+          "title": "Seers and prophetic testimony",
+          "heading_kind": "editorial",
+          "start": 2040,
+          "end": 3141
+        },
+        {
+          "id": "nav:adam-clarke:ISA:P:introduction-to-the-book-of-the-prophet-isaiah:reading:3",
+          "title": "Early prophets",
+          "heading_kind": "editorial",
+          "start": 3141,
+          "end": 6006
+        },
+        {
+          "id": "nav:adam-clarke:ISA:P:introduction-to-the-book-of-the-prophet-isaiah:reading:4",
+          "title": "Patriarchal and Mosaic prophecy",
+          "heading_kind": "editorial",
+          "start": 6006,
+          "end": 9246
+        },
+        {
+          "id": "nav:adam-clarke:ISA:P:introduction-to-the-book-of-the-prophet-isaiah:reading:5",
+          "title": "Prophets of the monarchy",
+          "heading_kind": "editorial",
+          "start": 9246,
+          "end": 11053
+        },
+        {
+          "id": "nav:adam-clarke:ISA:P:introduction-to-the-book-of-the-prophet-isaiah:reading:6",
+          "title": "Later prophets and the captivity",
+          "heading_kind": "editorial",
+          "start": 11053,
+          "end": 12328
+        }
+      ]
+    },
+    "b1297430c1d8caa2f549a1dedfd5dbe7179cd75c1b2631ac7d82905902295147": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER:P:introduction-to-the-book-of-the-prophet-jeremiah",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/1.json",
+        "chapter_file_sha256": "4f2fc3553a6f316f9206ade9a85445321a4a66a060f5ce0493fa6e2fa79302f2",
+        "section_id": "nav:adam-clarke:JER:P:introduction-to-the-book-of-the-prophet-jeremiah",
+        "source_entry_id": "sword:clarke:JER.1.1-1:24:252:19958",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "b1297430c1d8caa2f549a1dedfd5dbe7179cd75c1b2631ac7d82905902295147",
+        "character_span": [
+          33,
+          19197
+        ]
+      },
+      "text_length": 14687,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER:P:introduction-to-the-book-of-the-prophet-jeremiah:reading:1",
+          "title": "Jeremiah's life and calling",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2333
+        },
+        {
+          "id": "nav:adam-clarke:JER:P:introduction-to-the-book-of-the-prophet-jeremiah:reading:2",
+          "title": "Judah's condition and impending judgment",
+          "heading_kind": "editorial",
+          "start": 2333,
+          "end": 4223
+        },
+        {
+          "id": "nav:adam-clarke:JER:P:introduction-to-the-book-of-the-prophet-jeremiah:reading:3",
+          "title": "Literary character and arrangement",
+          "heading_kind": "editorial",
+          "start": 4223,
+          "end": 7466
+        },
+        {
+          "id": "nav:adam-clarke:JER:P:introduction-to-the-book-of-the-prophet-jeremiah:reading:4",
+          "title": "Chronological dislocations",
+          "heading_kind": "editorial",
+          "start": 7466,
+          "end": 9011
+        },
+        {
+          "id": "nav:adam-clarke:JER:P:introduction-to-the-book-of-the-prophet-jeremiah:reading:5",
+          "title": "Blayney's rearrangement",
+          "heading_kind": "editorial",
+          "start": 9011,
+          "end": 10303
+        },
+        {
+          "id": "nav:adam-clarke:JER:P:introduction-to-the-book-of-the-prophet-jeremiah:reading:6",
+          "title": "Inspiration and transmission",
+          "heading_kind": "editorial",
+          "start": 10303,
+          "end": 13272
+        },
+        {
+          "id": "nav:adam-clarke:JER:P:introduction-to-the-book-of-the-prophet-jeremiah:reading:7",
+          "title": "Commentary resources and chapter opening",
+          "heading_kind": "editorial",
+          "start": 13272,
+          "end": 14687
+        }
+      ]
+    },
+    "476b45bbe70cc3a6a2cb5fcaab98c571ec83de1fcb40ddd74b718325c9d0fb63": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JOL:P:introduction-to-the-book-of-the-prophet-joel",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-joel-2026-11-11/authors/adam-clarke/JOL/1.json",
+        "chapter_file_sha256": "8587bfd5f55de45401fddcf5a7fd9491315559c3c1295bf0d35324e7791b6271",
+        "section_id": "nav:adam-clarke:JOL:P:introduction-to-the-book-of-the-prophet-joel",
+        "source_entry_id": "sword:clarke:JOL.1.1-1:29:255:5486",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "476b45bbe70cc3a6a2cb5fcaab98c571ec83de1fcb40ddd74b718325c9d0fb63",
+        "character_span": [
+          33,
+          4526
+        ]
+      },
+      "text_length": 4087,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JOL:P:introduction-to-the-book-of-the-prophet-joel:reading:1",
+          "title": "Joel and his historical setting",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2388
+        },
+        {
+          "id": "nav:adam-clarke:JOL:P:introduction-to-the-book-of-the-prophet-joel:reading:2",
+          "title": "Messianic prophecy and chapter opening",
+          "heading_kind": "editorial",
+          "start": 2388,
+          "end": 4087
+        }
+      ]
+    },
+    "f16702d4e44f9de90260ba644aff824ebc68c70081414e9d0f8f6db30c7fbdb9": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JON:P:jonah-original-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jonah-2026-11-11/authors/adam-clarke/JON/1.json",
+        "chapter_file_sha256": "2bdb031efa3a890d1c0de1fb15e87ada17189389dc86c5cc338332249602d9cd",
+        "section_id": "nav:adam-clarke:JON:P:jonah-original-book-introduction",
+        "source_entry_id": "sword:clarke:JON.1.1-1:32:258:10213",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "f16702d4e44f9de90260ba644aff824ebc68c70081414e9d0f8f6db30c7fbdb9",
+        "character_span": [
+          33,
+          9446
+        ]
+      },
+      "text_length": 7796,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JON:P:jonah-original-book-introduction:reading:1",
+          "title": "Jonah and his mission",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2619
+        },
+        {
+          "id": "nav:adam-clarke:JON:P:jonah-original-book-introduction:reading:2",
+          "title": "Nineveh's repentance",
+          "heading_kind": "editorial",
+          "start": 2619,
+          "end": 4638
+        },
+        {
+          "id": "nav:adam-clarke:JON:P:jonah-original-book-introduction:reading:3",
+          "title": "Interpretations of the narrative",
+          "heading_kind": "editorial",
+          "start": 4638,
+          "end": 6935
+        },
+        {
+          "id": "nav:adam-clarke:JON:P:jonah-original-book-introduction:reading:4",
+          "title": "Christ's testimony and chapter opening",
+          "heading_kind": "editorial",
+          "start": 6935,
+          "end": 7796
+        }
+      ]
+    },
+    "4c23c0832f9c198cf6725e35a733c6deae950b5664beb5f65ea59a785726ee17": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:LAM:P:introduction-to-the-lamentations-of-jeremiah",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/adam-clarke/LAM/1.json",
+        "chapter_file_sha256": "a18ca2bf0ec7082d0d6b868440f4a527df8364b768fc902bf06333cff0025138",
+        "section_id": "nav:adam-clarke:LAM:P:introduction-to-the-lamentations-of-jeremiah",
+        "source_entry_id": "sword:clarke:LAM.1.1-1:25:252:10803",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "4c23c0832f9c198cf6725e35a733c6deae950b5664beb5f65ea59a785726ee17",
+        "character_span": [
+          33,
+          9032
+        ]
+      },
+      "text_length": 7769,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:LAM:P:introduction-to-the-lamentations-of-jeremiah:reading:1",
+          "title": "Title, authorship and form",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2545
+        },
+        {
+          "id": "nav:adam-clarke:LAM:P:introduction-to-the-lamentations-of-jeremiah:reading:2",
+          "title": "Poetical structure",
+          "heading_kind": "editorial",
+          "start": 2545,
+          "end": 4907
+        },
+        {
+          "id": "nav:adam-clarke:LAM:P:introduction-to-the-lamentations-of-jeremiah:reading:3",
+          "title": "Jeremiah's grief and literary character",
+          "heading_kind": "editorial",
+          "start": 4907,
+          "end": 7769
+        }
+      ]
+    },
+    "9074dec4362bb9e0b08902fe38b4c1084289b3e3f1c8448dd4879ee88db282e2": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:MIC:P:micah-original-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-micah-2026-11-11/authors/adam-clarke/MIC/1.json",
+        "chapter_file_sha256": "52bcb02429f49be78cb24a6e76010dab36dc940611f53b04663e0fc1f531cfae",
+        "section_id": "nav:adam-clarke:MIC:P:micah-original-book-introduction",
+        "source_entry_id": "sword:clarke:MIC.1.1-1:33:252:13783",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "9074dec4362bb9e0b08902fe38b4c1084289b3e3f1c8448dd4879ee88db282e2",
+        "character_span": [
+          33,
+          13007
+        ]
+      },
+      "text_length": 9639,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:MIC:P:micah-original-book-introduction:reading:1",
+          "title": "Micah and his prophetic ministry",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2367
+        },
+        {
+          "id": "nav:adam-clarke:MIC:P:micah-original-book-introduction:reading:2",
+          "title": "Prophetic themes",
+          "heading_kind": "editorial",
+          "start": 2367,
+          "end": 4722
+        },
+        {
+          "id": "nav:adam-clarke:MIC:P:micah-original-book-introduction:reading:3",
+          "title": "Examples of literary excellence",
+          "heading_kind": "editorial",
+          "start": 4722,
+          "end": 7338
+        },
+        {
+          "id": "nav:adam-clarke:MIC:P:micah-original-book-introduction:reading:4",
+          "title": "Further examples and chapter opening",
+          "heading_kind": "editorial",
+          "start": 7338,
+          "end": 9639
+        }
+      ]
+    },
+    "a8a2805a530201120117ffbe22eb0f6c341a47b58b0c27e1d3237ea33051ee18": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:NAM:P:nahum-original-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-nahum-2026-11-11/authors/adam-clarke/NAM/1.json",
+        "chapter_file_sha256": "e4cdb36fa131e94be490e55e1e791f9fd951ebc860d7b4c068c7704e036fc76d",
+        "section_id": "nav:adam-clarke:NAM:P:nahum-original-book-introduction",
+        "source_entry_id": "sword:clarke:NAM.1.1-1:34:252:11039",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "a8a2805a530201120117ffbe22eb0f6c341a47b58b0c27e1d3237ea33051ee18",
+        "character_span": [
+          33,
+          9751
+        ]
+      },
+      "text_length": 7324,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:NAM:P:nahum-original-book-introduction:reading:1",
+          "title": "Nahum and the fall of Nineveh",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2354
+        },
+        {
+          "id": "nav:adam-clarke:NAM:P:nahum-original-book-introduction:reading:2",
+          "title": "Historical details of the siege",
+          "heading_kind": "editorial",
+          "start": 2354,
+          "end": 4621
+        },
+        {
+          "id": "nav:adam-clarke:NAM:P:nahum-original-book-introduction:reading:3",
+          "title": "Prophetic imagery and chapter opening",
+          "heading_kind": "editorial",
+          "start": 4621,
+          "end": 7324
+        }
+      ]
+    },
+    "ed308364efa13218df7a5699766d05219ba36eb7c66a14a2dc0c5719fa877bed": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ZEC:P:zechariah-original-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/adam-clarke/ZEC/1.json",
+        "chapter_file_sha256": "64cc8a0278524ac2d67d2e43a7d07ea2d80aa2ae22ff77a2bbbecf966b518d88",
+        "section_id": "nav:adam-clarke:ZEC:P:zechariah-original-book-introduction",
+        "source_entry_id": "sword:clarke:ZEC.1.1-1:38:255:7281",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "ed308364efa13218df7a5699766d05219ba36eb7c66a14a2dc0c5719fa877bed",
+        "character_span": [
+          33,
+          6763
+        ]
+      },
+      "text_length": 5689,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ZEC:P:zechariah-original-book-introduction:reading:1",
+          "title": "Zechariah and the restored community",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1038
+        },
+        {
+          "id": "nav:adam-clarke:ZEC:P:zechariah-original-book-introduction:reading:2",
+          "title": "Identity and prophetic attribution",
+          "heading_kind": "editorial",
+          "start": 1038,
+          "end": 4231
+        },
+        {
+          "id": "nav:adam-clarke:ZEC:P:zechariah-original-book-introduction:reading:3",
+          "title": "Historical context and traditions",
+          "heading_kind": "editorial",
+          "start": 4231,
+          "end": 5689
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -9509,6 +9975,106 @@
           "length": 1423,
           "reason": "short_introduction_preserve_complete_text"
         }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "53450cd6fbe60c33869916b6e22e7f412003d822",
+      "method": "Editorial reading navigation, exact pinned source fragments, short introductions retained continuously.",
+      "records": [
+        {
+          "title": "Introduction to the Book of the Prophet Hosea",
+          "section_id": "nav:adam-clarke:HOS:P:introduction-to-the-book-of-the-prophet-hosea",
+          "hash": "5b7eef0430177b6cae0b88ce647f1a4c379aa179f23c56baae78bcdd6806061b",
+          "sections": 5,
+          "length": 9706,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of the Prophet Isaiah",
+          "section_id": "nav:adam-clarke:ISA:P:introduction-to-the-book-of-the-prophet-isaiah",
+          "hash": "96f083d144118dcc0315554a8a5a13f2f94cd7b2121a2e4c0d853ef65dc1c59e",
+          "sections": 6,
+          "length": 12328,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of the Prophet Jeremiah",
+          "section_id": "nav:adam-clarke:JER:P:introduction-to-the-book-of-the-prophet-jeremiah",
+          "hash": "b1297430c1d8caa2f549a1dedfd5dbe7179cd75c1b2631ac7d82905902295147",
+          "sections": 7,
+          "length": 14687,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of the Prophet Joel",
+          "section_id": "nav:adam-clarke:JOL:P:introduction-to-the-book-of-the-prophet-joel",
+          "hash": "476b45bbe70cc3a6a2cb5fcaab98c571ec83de1fcb40ddd74b718325c9d0fb63",
+          "sections": 2,
+          "length": 4087,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Jonah · Original Book Introduction",
+          "section_id": "nav:adam-clarke:JON:P:jonah-original-book-introduction",
+          "hash": "f16702d4e44f9de90260ba644aff824ebc68c70081414e9d0f8f6db30c7fbdb9",
+          "sections": 4,
+          "length": 7796,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Lamentations of Jeremiah",
+          "section_id": "nav:adam-clarke:LAM:P:introduction-to-the-lamentations-of-jeremiah",
+          "hash": "4c23c0832f9c198cf6725e35a733c6deae950b5664beb5f65ea59a785726ee17",
+          "sections": 3,
+          "length": 7769,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Micah · Original Book Introduction",
+          "section_id": "nav:adam-clarke:MIC:P:micah-original-book-introduction",
+          "hash": "9074dec4362bb9e0b08902fe38b4c1084289b3e3f1c8448dd4879ee88db282e2",
+          "sections": 4,
+          "length": 9639,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Nahum · Original Book Introduction",
+          "section_id": "nav:adam-clarke:NAM:P:nahum-original-book-introduction",
+          "hash": "a8a2805a530201120117ffbe22eb0f6c341a47b58b0c27e1d3237ea33051ee18",
+          "sections": 3,
+          "length": 7324,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Zechariah · Original Book Introduction",
+          "section_id": "nav:adam-clarke:ZEC:P:zechariah-original-book-introduction",
+          "hash": "ed308364efa13218df7a5699766d05219ba36eb7c66a14a2dc0c5719fa877bed",
+          "sections": 3,
+          "length": 5689,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Obadiah · Original Book Introduction",
+          "section_id": "nav:adam-clarke:OBA:P:obadiah-original-book-introduction",
+          "hash": "a37d3bcf9059d27a73f0461c1c4ddb56b5a84209aa71cb62462ac45f30205cca",
+          "length": 2641,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_observations": [
+        "Clarke Isaiah indexed introduction ends mid-sentence 'in the second year of Darius, a'; preserve as supplied and flag source completeness for separate review."
       ]
     }
   ]

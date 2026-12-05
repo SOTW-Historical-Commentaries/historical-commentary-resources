@@ -10699,7 +10699,8 @@
       "indexed_books": [
         "HOS"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -11035,7 +11036,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -13202,7 +13204,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -14979,7 +14982,8 @@
       "indexed_books": [
         "JOL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -15051,7 +15055,8 @@
       "indexed_books": [
         "JON"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -15700,7 +15705,8 @@
       "indexed_books": [
         "LAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -17759,7 +17765,8 @@
       "indexed_books": [
         "MIC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -18311,7 +18318,8 @@
       "indexed_books": [
         "NAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -19489,7 +19497,14 @@
       "indexed_books": [
         "OBA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2641,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "a37d3bcf9059d27a73f0461c1c4ddb56b5a84209aa71cb62462ac45f30205cca"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -25317,7 +25332,8 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -53579,6 +53595,106 @@
           "length": 1423,
           "reason": "short_introduction_preserve_complete_text"
         }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "53450cd6fbe60c33869916b6e22e7f412003d822",
+      "method": "Editorial reading navigation, exact pinned source fragments, short introductions retained continuously.",
+      "records": [
+        {
+          "title": "Introduction to the Book of the Prophet Hosea",
+          "section_id": "nav:adam-clarke:HOS:P:introduction-to-the-book-of-the-prophet-hosea",
+          "hash": "5b7eef0430177b6cae0b88ce647f1a4c379aa179f23c56baae78bcdd6806061b",
+          "sections": 5,
+          "length": 9706,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of the Prophet Isaiah",
+          "section_id": "nav:adam-clarke:ISA:P:introduction-to-the-book-of-the-prophet-isaiah",
+          "hash": "96f083d144118dcc0315554a8a5a13f2f94cd7b2121a2e4c0d853ef65dc1c59e",
+          "sections": 6,
+          "length": 12328,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of the Prophet Jeremiah",
+          "section_id": "nav:adam-clarke:JER:P:introduction-to-the-book-of-the-prophet-jeremiah",
+          "hash": "b1297430c1d8caa2f549a1dedfd5dbe7179cd75c1b2631ac7d82905902295147",
+          "sections": 7,
+          "length": 14687,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Book of the Prophet Joel",
+          "section_id": "nav:adam-clarke:JOL:P:introduction-to-the-book-of-the-prophet-joel",
+          "hash": "476b45bbe70cc3a6a2cb5fcaab98c571ec83de1fcb40ddd74b718325c9d0fb63",
+          "sections": 2,
+          "length": 4087,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Jonah · Original Book Introduction",
+          "section_id": "nav:adam-clarke:JON:P:jonah-original-book-introduction",
+          "hash": "f16702d4e44f9de90260ba644aff824ebc68c70081414e9d0f8f6db30c7fbdb9",
+          "sections": 4,
+          "length": 7796,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction to the Lamentations of Jeremiah",
+          "section_id": "nav:adam-clarke:LAM:P:introduction-to-the-lamentations-of-jeremiah",
+          "hash": "4c23c0832f9c198cf6725e35a733c6deae950b5664beb5f65ea59a785726ee17",
+          "sections": 3,
+          "length": 7769,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Micah · Original Book Introduction",
+          "section_id": "nav:adam-clarke:MIC:P:micah-original-book-introduction",
+          "hash": "9074dec4362bb9e0b08902fe38b4c1084289b3e3f1c8448dd4879ee88db282e2",
+          "sections": 4,
+          "length": 9639,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Nahum · Original Book Introduction",
+          "section_id": "nav:adam-clarke:NAM:P:nahum-original-book-introduction",
+          "hash": "a8a2805a530201120117ffbe22eb0f6c341a47b58b0c27e1d3237ea33051ee18",
+          "sections": 3,
+          "length": 7324,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Zechariah · Original Book Introduction",
+          "section_id": "nav:adam-clarke:ZEC:P:zechariah-original-book-introduction",
+          "hash": "ed308364efa13218df7a5699766d05219ba36eb7c66a14a2dc0c5719fa877bed",
+          "sections": 3,
+          "length": 5689,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Obadiah · Original Book Introduction",
+          "section_id": "nav:adam-clarke:OBA:P:obadiah-original-book-introduction",
+          "hash": "a37d3bcf9059d27a73f0461c1c4ddb56b5a84209aa71cb62462ac45f30205cca",
+          "length": 2641,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_observations": [
+        "Clarke Isaiah indexed introduction ends mid-sentence 'in the second year of Darius, a'; preserve as supplied and flag source completeness for separate review."
       ]
     }
   ]
