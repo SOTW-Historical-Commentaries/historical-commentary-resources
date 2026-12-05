@@ -44280,7 +44280,8 @@
       "indexed_books": [
         "MAL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -45048,7 +45049,14 @@
       "indexed_books": [
         "MIC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 3097,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "96b14391c03b127076418d89928221a9ac27739fdbfe5e5809c3df7b234ea13d"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -45600,7 +45608,14 @@
       "indexed_books": [
         "NAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2367,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "8b45e9c7c7e3758d22570999480c73b9fcaaaecdcafb8c75197ce7ed569aa34d"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -46008,7 +46023,14 @@
       "indexed_books": [
         "OBA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2576,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "88eab5a2abd4921ed802fe3a0d94065f57488221a6ca03440c8c15aa5d8980cc"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -51279,7 +51301,14 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1939,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "361636467001bd1a753c81ff25cc2aa503216641ec2da2b25c542d61329aa2a9"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -51615,7 +51644,14 @@
       "indexed_books": [
         "ZEP"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1608,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "342c94ba9a06b13e2f85ec5d70fbd74cd1e1967ff78d6d83fb49a85c5de90e15"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -52732,6 +52768,59 @@
           "section_id": "nav:matthew-henry:JON:P:jonah-original-book-introduction",
           "hash": "2f361db74a5b39a6a0f7309a20cfac150eb5fce49cf9fe129456c402084ca9d3",
           "length": 2367,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "48d809ff490d9fa7d54b0498f5765ddac152ea97",
+      "method": "Finish Matthew Henry prophetic book openings. Retain shorter works as continuous reading; original scope and text unchanged.",
+      "records": [
+        {
+          "title": "Malachi · Original Book Introduction",
+          "section_id": "nav:matthew-henry:MAL:P:malachi-original-book-introduction",
+          "hash": "574b82eda3c2f188f9e0b69bf1b226331640aa662dc0fdec91e1854b9aece969",
+          "sections": 4,
+          "length": 3914,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Micah · Original Book Introduction",
+          "section_id": "nav:matthew-henry:MIC:P:micah-original-book-introduction",
+          "hash": "96b14391c03b127076418d89928221a9ac27739fdbfe5e5809c3df7b234ea13d",
+          "length": 3097,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Nahum · Original Book Introduction",
+          "section_id": "nav:matthew-henry:NAM:P:nahum-original-book-introduction",
+          "hash": "8b45e9c7c7e3758d22570999480c73b9fcaaaecdcafb8c75197ce7ed569aa34d",
+          "length": 2367,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Obadiah · Original Book Introduction",
+          "section_id": "nav:matthew-henry:OBA:P:obadiah-original-book-introduction",
+          "hash": "88eab5a2abd4921ed802fe3a0d94065f57488221a6ca03440c8c15aa5d8980cc",
+          "length": 2576,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Zechariah · Original Book Introduction",
+          "section_id": "nav:matthew-henry:ZEC:P:zechariah-original-book-introduction",
+          "hash": "361636467001bd1a753c81ff25cc2aa503216641ec2da2b25c542d61329aa2a9",
+          "length": 1939,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Zephaniah · Original Book Introduction",
+          "section_id": "nav:matthew-henry:ZEP:P:zephaniah-original-book-introduction",
+          "hash": "342c94ba9a06b13e2f85ec5d70fbd74cd1e1967ff78d6d83fb49a85c5de90e15",
+          "length": 1608,
           "reason": "short_introduction_preserve_complete_text"
         }
       ]

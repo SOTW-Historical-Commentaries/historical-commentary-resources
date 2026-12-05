@@ -5594,6 +5594,57 @@
           "end": 4775
         }
       ]
+    },
+    "574b82eda3c2f188f9e0b69bf1b226331640aa662dc0fdec91e1854b9aece969": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:MAL:P:malachi-original-book-introduction",
+      "role": "book_or_collection_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-malachi-2026-11-11/authors/matthew-henry/MAL/1.json",
+        "chapter_file_sha256": "5ba2de283b00c32dbd7cb3c2c93562c3d543e82d19465cfd8df5f9021012b8ce",
+        "section_id": "nav:matthew-henry:MAL:P:malachi-original-book-introduction",
+        "source_entry_id": "sword:mhc:MAL.1.1-5:39:226:19449",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "574b82eda3c2f188f9e0b69bf1b226331640aa662dc0fdec91e1854b9aece969",
+        "character_span": [
+          58,
+          4725
+        ]
+      },
+      "text_length": 3914,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:MAL:P:malachi-original-book-introduction:reading:1",
+          "title": "The final prophetic witness",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1138
+        },
+        {
+          "id": "nav:matthew-henry:MAL:P:malachi-original-book-introduction:reading:2",
+          "title": "The person and name of Malachi",
+          "heading_kind": "editorial",
+          "start": 1138,
+          "end": 2156
+        },
+        {
+          "id": "nav:matthew-henry:MAL:P:malachi-original-book-introduction:reading:3",
+          "title": "The message and scope of Malachi",
+          "heading_kind": "editorial",
+          "start": 2156,
+          "end": 3222
+        },
+        {
+          "id": "nav:matthew-henry:MAL:P:malachi-original-book-introduction:reading:4",
+          "title": "The opening charges against Israel",
+          "heading_kind": "editorial",
+          "start": 3222,
+          "end": 3914
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -6521,6 +6572,59 @@
           "section_id": "nav:matthew-henry:JON:P:jonah-original-book-introduction",
           "hash": "2f361db74a5b39a6a0f7309a20cfac150eb5fce49cf9fe129456c402084ca9d3",
           "length": 2367,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "48d809ff490d9fa7d54b0498f5765ddac152ea97",
+      "method": "Finish Matthew Henry prophetic book openings. Retain shorter works as continuous reading; original scope and text unchanged.",
+      "records": [
+        {
+          "title": "Malachi · Original Book Introduction",
+          "section_id": "nav:matthew-henry:MAL:P:malachi-original-book-introduction",
+          "hash": "574b82eda3c2f188f9e0b69bf1b226331640aa662dc0fdec91e1854b9aece969",
+          "sections": 4,
+          "length": 3914,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Micah · Original Book Introduction",
+          "section_id": "nav:matthew-henry:MIC:P:micah-original-book-introduction",
+          "hash": "96b14391c03b127076418d89928221a9ac27739fdbfe5e5809c3df7b234ea13d",
+          "length": 3097,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Nahum · Original Book Introduction",
+          "section_id": "nav:matthew-henry:NAM:P:nahum-original-book-introduction",
+          "hash": "8b45e9c7c7e3758d22570999480c73b9fcaaaecdcafb8c75197ce7ed569aa34d",
+          "length": 2367,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Obadiah · Original Book Introduction",
+          "section_id": "nav:matthew-henry:OBA:P:obadiah-original-book-introduction",
+          "hash": "88eab5a2abd4921ed802fe3a0d94065f57488221a6ca03440c8c15aa5d8980cc",
+          "length": 2576,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Zechariah · Original Book Introduction",
+          "section_id": "nav:matthew-henry:ZEC:P:zechariah-original-book-introduction",
+          "hash": "361636467001bd1a753c81ff25cc2aa503216641ec2da2b25c542d61329aa2a9",
+          "length": 1939,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Zephaniah · Original Book Introduction",
+          "section_id": "nav:matthew-henry:ZEP:P:zephaniah-original-book-introduction",
+          "hash": "342c94ba9a06b13e2f85ec5d70fbd74cd1e1967ff78d6d83fb49a85c5de90e15",
+          "length": 1608,
           "reason": "short_introduction_preserve_complete_text"
         }
       ]
