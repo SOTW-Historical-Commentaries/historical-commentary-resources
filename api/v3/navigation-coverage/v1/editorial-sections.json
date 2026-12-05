@@ -10189,6 +10189,122 @@
           "end": 31369
         }
       ]
+    },
+    "7715a44a9cc07b86bbec560b97c92a30388f764f24dccaca3ee672f911159914": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:ECC:P:introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/jamieson-fausset-brown/ECC/1.json",
+        "chapter_file_sha256": "c7206ea683f33c6cd9a215e75ff381378f2fb7d6b1a2a2aeb37478c10390aab3",
+        "section_id": "nav:jamieson-fausset-brown:ECC:P:introduction",
+        "source_entry_id": "sword:jfb:ECC.1.1-1:21:510:9871",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "7715a44a9cc07b86bbec560b97c92a30388f764f24dccaca3ee672f911159914",
+        "character_span": [
+          59,
+          9080
+        ]
+      },
+      "text_length": 6398,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:ECC:P:introduction:reading:1",
+          "title": "The title and speaker",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2068
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:ECC:P:introduction:reading:2",
+          "title": "Solomon and the purpose of the book",
+          "heading_kind": "editorial",
+          "start": 2068,
+          "end": 3806
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:ECC:P:introduction:reading:3",
+          "title": "Objections and interpretation",
+          "heading_kind": "editorial",
+          "start": 3806,
+          "end": 5409
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:ECC:P:introduction:reading:4",
+          "title": "The chief good and literary form",
+          "heading_kind": "editorial",
+          "start": 5409,
+          "end": 6398
+        }
+      ]
+    },
+    "ba8bc957715e0471f135119ba9d9c14902b42cad369e4dc4f28d7f63b707c056": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:JOB:P:introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/jamieson-fausset-brown/JOB/1.json",
+        "chapter_file_sha256": "312752148f1d468018aa3adce5b506469b50e1fc1c72ecf9c06762586ce1db70",
+        "section_id": "nav:jamieson-fausset-brown:JOB:P:introduction",
+        "source_entry_id": "sword:jfb:JOB.1.1-1:18:380:19232",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "ba8bc957715e0471f135119ba9d9c14902b42cad369e4dc4f28d7f63b707c056",
+        "character_span": [
+          59,
+          16963
+        ]
+      },
+      "text_length": 13925,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:JOB:P:introduction:reading:1",
+          "title": "Job a Real Person",
+          "heading_kind": "original",
+          "start": 0,
+          "end": 2259
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JOB:P:introduction:reading:2",
+          "title": "Where Job Lived",
+          "heading_kind": "original",
+          "start": 2259,
+          "end": 3878
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JOB:P:introduction:reading:3",
+          "title": "The Age When Job Lived",
+          "heading_kind": "original",
+          "start": 3878,
+          "end": 5741
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JOB:P:introduction:reading:4",
+          "title": "The Writer",
+          "heading_kind": "original",
+          "start": 5741,
+          "end": 7321
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JOB:P:introduction:reading:5",
+          "title": "Design of the Book",
+          "heading_kind": "original",
+          "start": 7321,
+          "end": 11949
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:JOB:P:introduction:reading:6",
+          "title": "Poetry",
+          "heading_kind": "original",
+          "start": 11949,
+          "end": 13925
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -12090,6 +12206,99 @@
           "length": 1706,
           "reason": "short_introduction_preserve_complete_text"
         }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "0af20b5487b6c91b060f4c65dc199fd8ecd783e2",
+      "method": "Editorial reading navigation, exact pinned source fragments; title/byline-only records retained without invented introductions.",
+      "records": [
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:ECC:P:introduction",
+          "hash": "7715a44a9cc07b86bbec560b97c92a30388f764f24dccaca3ee672f911159914",
+          "sections": 4,
+          "length": 6398,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "INTRODUCTION",
+          "section_id": "nav:jamieson-fausset-brown:JOB:P:introduction",
+          "hash": "ba8bc957715e0471f135119ba9d9c14902b42cad369e4dc4f28d7f63b707c056",
+          "sections": 6,
+          "length": 13925,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "THE FIRST BOOK OF THE CHRONICLES.",
+          "section_id": "nav:jamieson-fausset-brown:1CH.1:P:book-introduction-1-1-the-first-book-of-the-chronicles",
+          "hash": "a2226a27defec36b26d5c1eadc6db2a05e128308fcee1b706f64c4d5494d2a7c",
+          "length": 65,
+          "reason": "original_heading_and_contributor_byline_only"
+        },
+        {
+          "title": "THE FIRST BOOK OF THE KINGS, COMMONLY CALLED THE THIRD BOOK OF THE KINGS.",
+          "section_id": "nav:jamieson-fausset-brown:1KI.1:P:book_introduction-1-59-the-first-book-of-the-kings-commonly-c",
+          "hash": "e276a7a34443b21a9ae88d9ee48ed85df06a497f2f967a4489a3bce4adca7974",
+          "length": 103,
+          "reason": "original_heading_and_contributor_byline_only"
+        },
+        {
+          "title": "THE SECOND BOOK OF THE CHRONICLES.",
+          "section_id": "nav:jamieson-fausset-brown:2CH.1:P:book-introduction-1-1-the-second-book-of-the-chronicles",
+          "hash": "c2a427745637c7d7e437b915d37901f97cb4d94e244a27f3132bc1acd5f6101d",
+          "length": 66,
+          "reason": "original_heading_and_contributor_byline_only"
+        },
+        {
+          "title": "THE SECOND BOOK OF THE KINGS, COMMONLY CALLED THE FOURTH BOOK OF THE KINGS.",
+          "section_id": "nav:jamieson-fausset-brown:2KI.1:P:book-introduction-1-59-the-second-book-of-the-kings-commonly-called-the-fourth",
+          "hash": "591b3877c4fc08e86dce45e4965017ba4e5454d99ece92b7ee472abafab99e82",
+          "length": 105,
+          "reason": "original_heading_and_contributor_byline_only"
+        },
+        {
+          "title": "THE BOOK OF ESTHER",
+          "section_id": "nav:jamieson-fausset-brown:EST:P:the-book-of-esther",
+          "hash": "8eb27e4418e3547b2f14a2570af986c64d3269e2b3b7e51f974cd6322d68f89f",
+          "length": 48,
+          "reason": "original_heading_and_contributor_byline_only"
+        },
+        {
+          "title": "THE BOOK OF EZRA",
+          "section_id": "nav:jamieson-fausset-brown:EZR:P:the-book-of-ezra",
+          "hash": "b976470404aa7eca460cf8641f9ba62631d3f4751c898484a323ab905e8f6d25",
+          "length": 46,
+          "reason": "original_heading_and_contributor_byline_only"
+        },
+        {
+          "title": "Introduction · Judges",
+          "section_id": "nav:jamieson-fausset-brown:JDG:P:book-introduction",
+          "hash": "afd5adc2203d517cce8246eb545c08f79d21a709a3f91a8698f459bfa96d9dbc",
+          "length": 49,
+          "reason": "original_heading_and_contributor_byline_only"
+        },
+        {
+          "title": "THE BOOK OF NEHEMIAH",
+          "section_id": "nav:jamieson-fausset-brown:NEH:P:the-book-of-nehemiah",
+          "hash": "1248df2f96727742292f89aa366c92d1d8df400bfe17c6cfbd1eb6f907b421af",
+          "length": 50,
+          "reason": "original_heading_and_contributor_byline_only"
+        },
+        {
+          "title": "Introduction · Ruth",
+          "section_id": "nav:jamieson-fausset-brown:RUT:P:book-introduction",
+          "hash": "d434d4b923999b308ab86bd0ee8f6d871fd0d916dd404f34a81669f001ef58c1",
+          "length": 47,
+          "reason": "original_heading_and_contributor_byline_only"
+        }
+      ],
+      "source_observations": [
+        "Nine historical book openings contain a title and Robert Jamieson byline only; preserve as supplied, do not treat as substantive introduction, and retain scope review."
       ]
     }
   ]
