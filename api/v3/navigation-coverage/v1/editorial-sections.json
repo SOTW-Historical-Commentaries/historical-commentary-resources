@@ -11448,6 +11448,507 @@
           "end": 7628
         }
       ]
+    },
+    "c6706bcd477a913a3d61022fde3388692f2f66c26e18ead13a179c19b999499f": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:1TI:P:1-timothy-original-jfb-book-introduction-original",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-timothy-2026-11-14/authors/jamieson-fausset-brown/1TI/1.json",
+        "chapter_file_sha256": "64fa3329805c53ed5977a806fe37eaf1f8cd2573c03a9eaac2156695f440595a",
+        "section_id": "nav:jamieson-fausset-brown:1TI:P:1-timothy-original-jfb-book-introduction-original",
+        "source_entry_id": "sword:jfb:1TI.1.1-1:15:481:36308",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "c6706bcd477a913a3d61022fde3388692f2f66c26e18ead13a179c19b999499f",
+        "character_span": [
+          0,
+          34579
+        ]
+      },
+      "text_length": 25082,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:1TI:P:1-timothy-original-jfb-book-introduction-original:reading:1",
+          "title": "Genuineness",
+          "heading_kind": "original",
+          "start": 0,
+          "end": 5847
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1TI:P:1-timothy-original-jfb-book-introduction-original:reading:2",
+          "title": "Time and place of writing",
+          "heading_kind": "original",
+          "start": 5847,
+          "end": 10939
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1TI:P:1-timothy-original-jfb-book-introduction-original:reading:3",
+          "title": "Arguments regarding the early date",
+          "heading_kind": "editorial",
+          "start": 10939,
+          "end": 14600
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1TI:P:1-timothy-original-jfb-book-introduction-original:reading:4",
+          "title": "Paul's release and later ministry",
+          "heading_kind": "editorial",
+          "start": 14600,
+          "end": 18101
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1TI:P:1-timothy-original-jfb-book-introduction-original:reading:5",
+          "title": "Paul's later journeys",
+          "heading_kind": "editorial",
+          "start": 18101,
+          "end": 20180
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1TI:P:1-timothy-original-jfb-book-introduction-original:reading:6",
+          "title": "Final imprisonment and Timothy",
+          "heading_kind": "editorial",
+          "start": 20180,
+          "end": 21770
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:1TI:P:1-timothy-original-jfb-book-introduction-original:reading:7",
+          "title": "Timothy's qualifications and the epistle's purpose",
+          "heading_kind": "editorial",
+          "start": 21770,
+          "end": 25082
+        }
+      ]
+    },
+    "8dd9811407f50d1d1f4aefe474cb2d83c0d69ad3de00681f05b83656e2d7c049": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:2TH:P:2-thessalonians-original-jfb-book-introduction-original",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-thessalonians-2026-11-14/authors/jamieson-fausset-brown/2TH/1.json",
+        "chapter_file_sha256": "4dde7dce8fe202c100dc61496da7b11a85fc93fdfa158efb2dd8aae258b437af",
+        "section_id": "nav:jamieson-fausset-brown:2TH:P:2-thessalonians-original-jfb-book-introduction-original",
+        "source_entry_id": "sword:jfb:2TH.1.1-1:14:481:8371",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "8dd9811407f50d1d1f4aefe474cb2d83c0d69ad3de00681f05b83656e2d7c049",
+        "character_span": [
+          0,
+          7659
+        ]
+      },
+      "text_length": 5121,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:2TH:P:2-thessalonians-original-jfb-book-introduction-original:reading:1",
+          "title": "Genuineness",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 437
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:2TH:P:2-thessalonians-original-jfb-book-introduction-original:reading:2",
+          "title": "Design",
+          "heading_kind": "original",
+          "start": 437,
+          "end": 2502
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:2TH:P:2-thessalonians-original-jfb-book-introduction-original:reading:3",
+          "title": "Date of writing",
+          "heading_kind": "original",
+          "start": 2502,
+          "end": 3132
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:2TH:P:2-thessalonians-original-jfb-book-introduction-original:reading:4",
+          "title": "Style",
+          "heading_kind": "original",
+          "start": 3132,
+          "end": 5121
+        }
+      ]
+    },
+    "a311a54bd4b4a10c5b15087f1fe6dff0c7e4b9bcbff675285d6b6684e9078c8d": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:2TI:P:2-timothy-original-jfb-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-timothy-2026-11-14/authors/jamieson-fausset-brown/2TI/1.json",
+        "chapter_file_sha256": "996bb38d76ca1d146b84be800ee96c635c72478c4a84fdf31cff7af1f6d1a3fe",
+        "section_id": "nav:jamieson-fausset-brown:2TI:P:2-timothy-original-jfb-book-introduction",
+        "source_entry_id": "sword:jfb:2TI.1.1-1:16:455:15468",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "a311a54bd4b4a10c5b15087f1fe6dff0c7e4b9bcbff675285d6b6684e9078c8d",
+        "character_span": [
+          0,
+          14495
+        ]
+      },
+      "text_length": 11614,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:2TI:P:2-timothy-original-jfb-book-introduction:reading:1",
+          "title": "Place of Writing",
+          "heading_kind": "original",
+          "start": 0,
+          "end": 2214
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:2TI:P:2-timothy-original-jfb-book-introduction:reading:2",
+          "title": "Time of Writing",
+          "heading_kind": "original",
+          "start": 2214,
+          "end": 5424
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:2TI:P:2-timothy-original-jfb-book-introduction:reading:3",
+          "title": "Paul's circumstances in prison",
+          "heading_kind": "editorial",
+          "start": 5424,
+          "end": 7954
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:2TI:P:2-timothy-original-jfb-book-introduction:reading:4",
+          "title": "Object of the epistle",
+          "heading_kind": "original",
+          "start": 7954,
+          "end": 8698
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:2TI:P:2-timothy-original-jfb-book-introduction:reading:5",
+          "title": "Paul's Death",
+          "heading_kind": "original",
+          "start": 8698,
+          "end": 11614
+        }
+      ]
+    },
+    "ead8bbeb20f2acefd0722054c4f46798d00cf3c069465e719615c875317f7e76": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:COL:P:colossians-original-jfb-book-introduction-original",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-colossians-2026-11-14/authors/jamieson-fausset-brown/COL/1.json",
+        "chapter_file_sha256": "073396083cc0fc716575e31a9b3a1f69b1706b1b429985b1e45bb0381d6682ba",
+        "section_id": "nav:jamieson-fausset-brown:COL:P:colossians-original-jfb-book-introduction-original",
+        "source_entry_id": "sword:jfb:COL.1.1-1:12:452:10132",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "ead8bbeb20f2acefd0722054c4f46798d00cf3c069465e719615c875317f7e76",
+        "character_span": [
+          0,
+          8829
+        ]
+      },
+      "text_length": 6499,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:COL:P:colossians-original-jfb-book-introduction-original:reading:1",
+          "title": "Genuineness and the Colossian church",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2115
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:COL:P:colossians-original-jfb-book-introduction-original:reading:2",
+          "title": "Paul and the community",
+          "heading_kind": "editorial",
+          "start": 2115,
+          "end": 3692
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:COL:P:colossians-original-jfb-book-introduction-original:reading:3",
+          "title": "Doctrinal background",
+          "heading_kind": "editorial",
+          "start": 3692,
+          "end": 5441
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:COL:P:colossians-original-jfb-book-introduction-original:reading:4",
+          "title": "Theme and style",
+          "heading_kind": "editorial",
+          "start": 5441,
+          "end": 6499
+        }
+      ]
+    },
+    "909f20d0d88de9a3b0ad4fe9935177722eb41dabbb0dc2cc627225b29da9c471": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:EPH:P:ephesians-original-jfb-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ephesians-2026-11-13/authors/jamieson-fausset-brown/EPH/1.json",
+        "chapter_file_sha256": "4b17b1f509ced91cc2e96dbbb82d3cbe0ad3ab4d4cbde1abfc825ef4d5093796",
+        "section_id": "nav:jamieson-fausset-brown:EPH:P:ephesians-original-jfb-book-introduction",
+        "source_entry_id": "sword:jfb:EPH.1.1-1:10:450:16347",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "909f20d0d88de9a3b0ad4fe9935177722eb41dabbb0dc2cc627225b29da9c471",
+        "character_span": [
+          0,
+          14789
+        ]
+      },
+      "text_length": 10459,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:EPH:P:ephesians-original-jfb-book-introduction:reading:1",
+          "title": "Authorship and destination",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1809
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:EPH:P:ephesians-original-jfb-book-introduction:reading:2",
+          "title": "The addressee question",
+          "heading_kind": "editorial",
+          "start": 1809,
+          "end": 3670
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:EPH:P:ephesians-original-jfb-book-introduction:reading:3",
+          "title": "Evidence concerning the destination",
+          "heading_kind": "editorial",
+          "start": 3670,
+          "end": 5519
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:EPH:P:ephesians-original-jfb-book-introduction:reading:4",
+          "title": "Paul's Ephesian ministry",
+          "heading_kind": "editorial",
+          "start": 5519,
+          "end": 7327
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:EPH:P:ephesians-original-jfb-book-introduction:reading:5",
+          "title": "Imprisonment and comparison with Colossians",
+          "heading_kind": "editorial",
+          "start": 7327,
+          "end": 10459
+        }
+      ]
+    },
+    "7e8fc81955522186ae59eb31fb2ad1d098c11e4c6a392b8e810d9cfefe8e00f2": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:GAL:P:galatians-original-jfb-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-galatians-2026-11-12/authors/jamieson-fausset-brown/GAL/1.json",
+        "chapter_file_sha256": "3211d0be0474f24b82655af1dd95b49de46e588f3682fc3749225798398e5a23",
+        "section_id": "nav:jamieson-fausset-brown:GAL:P:galatians-original-jfb-book-introduction",
+        "source_entry_id": "sword:jfb:GAL.1.1-1:9:450:15142",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "7e8fc81955522186ae59eb31fb2ad1d098c11e4c6a392b8e810d9cfefe8e00f2",
+        "character_span": [
+          60,
+          11023
+        ]
+      },
+      "text_length": 8493,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:GAL:P:galatians-original-jfb-book-introduction:reading:1",
+          "title": "Authorship and background",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2220
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:GAL:P:galatians-original-jfb-book-introduction:reading:2",
+          "title": "The Galatian churches",
+          "heading_kind": "editorial",
+          "start": 2220,
+          "end": 3720
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:GAL:P:galatians-original-jfb-book-introduction:reading:3",
+          "title": "Purpose of the epistle",
+          "heading_kind": "editorial",
+          "start": 3720,
+          "end": 5438
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:GAL:P:galatians-original-jfb-book-introduction:reading:4",
+          "title": "Style and date",
+          "heading_kind": "editorial",
+          "start": 5438,
+          "end": 8493
+        }
+      ]
+    },
+    "1532d7f30403f1dbbdf0905942524781b5a225696412ca5248b0a337c6bd9b74": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:PHM:P:philemon-original-jfb-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-philemon-2026-11-14/authors/jamieson-fausset-brown/PHM/1.json",
+        "chapter_file_sha256": "49e40f81196eb9f7831861a03b10815a72097bd071ff702594b8838ed4f3c100",
+        "section_id": "nav:jamieson-fausset-brown:PHM:P:philemon-original-jfb-book-introduction",
+        "source_entry_id": "sword:jfb:PHM.1.1-1:18:555:5657",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "1532d7f30403f1dbbdf0905942524781b5a225696412ca5248b0a337c6bd9b74",
+        "character_span": [
+          0,
+          5094
+        ]
+      },
+      "text_length": 4212,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:PHM:P:philemon-original-jfb-book-introduction:reading:1",
+          "title": "Authenticity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 964
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:PHM:P:philemon-original-jfb-book-introduction:reading:2",
+          "title": "Place and Time of Writing",
+          "heading_kind": "original",
+          "start": 964,
+          "end": 1666
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:PHM:P:philemon-original-jfb-book-introduction:reading:3",
+          "title": "Object",
+          "heading_kind": "original",
+          "start": 1666,
+          "end": 2721
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:PHM:P:philemon-original-jfb-book-introduction:reading:4",
+          "title": "Style",
+          "heading_kind": "original",
+          "start": 2721,
+          "end": 4212
+        }
+      ]
+    },
+    "d653817d5d5b660d7fe4c10292e8eb9e6a6b458296fbcd0fbba4deaefa423100": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:PHP:P:philippians-original-jfb-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-philippians-2026-11-13/authors/jamieson-fausset-brown/PHP/1.json",
+        "chapter_file_sha256": "42eba5fd3cda185540ca6fffe439df3f3eca4cba518901e2b4b6abc1ee3dcec9",
+        "section_id": "nav:jamieson-fausset-brown:PHP:P:philippians-original-jfb-book-introduction",
+        "source_entry_id": "sword:jfb:PHP.1.1-1:11:457:18556",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "d653817d5d5b660d7fe4c10292e8eb9e6a6b458296fbcd0fbba4deaefa423100",
+        "character_span": [
+          0,
+          14304
+        ]
+      },
+      "text_length": 10670,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:PHP:P:philippians-original-jfb-book-introduction:reading:1",
+          "title": "Authenticity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1880
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:PHP:P:philippians-original-jfb-book-introduction:reading:2",
+          "title": "Philippi and its church",
+          "heading_kind": "editorial",
+          "start": 1880,
+          "end": 3677
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:PHP:P:philippians-original-jfb-book-introduction:reading:3",
+          "title": "The church's circumstances",
+          "heading_kind": "editorial",
+          "start": 3677,
+          "end": 5435
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:PHP:P:philippians-original-jfb-book-introduction:reading:4",
+          "title": "Epaphroditus and the occasion",
+          "heading_kind": "editorial",
+          "start": 5435,
+          "end": 7597
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:PHP:P:philippians-original-jfb-book-introduction:reading:5",
+          "title": "Imprisonment and chronology",
+          "heading_kind": "editorial",
+          "start": 7597,
+          "end": 10670
+        }
+      ]
+    },
+    "4012ca0b4884802a68eb737032c773be28ea3c5dd0f467ae4b4f3c510c0ecee3": {
+      "author_id": "jamieson-fausset-brown",
+      "section_id": "nav:jamieson-fausset-brown:TIT:P:titus-original-jfb-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-titus-2026-11-14/authors/jamieson-fausset-brown/TIT/1.json",
+        "chapter_file_sha256": "fada38792086d926552f0a47edda2f47da1430ac8124b5ebaf109c1aef61b53c",
+        "section_id": "nav:jamieson-fausset-brown:TIT:P:titus-original-jfb-book-introduction",
+        "source_entry_id": "sword:jfb:TIT.1.1-1:17:416:9635",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "4012ca0b4884802a68eb737032c773be28ea3c5dd0f467ae4b4f3c510c0ecee3",
+        "character_span": [
+          0,
+          6129
+        ]
+      },
+      "text_length": 4851,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:jamieson-fausset-brown:TIT:P:titus-original-jfb-book-introduction:reading:1",
+          "title": "Genuineness",
+          "heading_kind": "original",
+          "start": 0,
+          "end": 322
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:TIT:P:titus-original-jfb-book-introduction:reading:2",
+          "title": "Time and Place of Writing",
+          "heading_kind": "original",
+          "start": 322,
+          "end": 1529
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:TIT:P:titus-original-jfb-book-introduction:reading:3",
+          "title": "Occasion of Writing",
+          "heading_kind": "original",
+          "start": 1529,
+          "end": 3604
+        },
+        {
+          "id": "nav:jamieson-fausset-brown:TIT:P:titus-original-jfb-book-introduction:reading:4",
+          "title": "Titus's ministry and later life",
+          "heading_kind": "editorial",
+          "start": 3604,
+          "end": 4851
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -13702,6 +14203,98 @@
         }
       ],
       "continuous_dispositions": []
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "adba6b160b75a6daf341924dd36171bcbcfed824",
+      "method": "Editorial reading navigation, original subheadings distinguished where present, exact pinned source fragments.",
+      "records": [
+        {
+          "title": "1 Timothy · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:1TI:P:1-timothy-original-jfb-book-introduction-original",
+          "hash": "c6706bcd477a913a3d61022fde3388692f2f66c26e18ead13a179c19b999499f",
+          "sections": 7,
+          "length": 25082,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "2 Thessalonians · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:2TH:P:2-thessalonians-original-jfb-book-introduction-original",
+          "hash": "8dd9811407f50d1d1f4aefe474cb2d83c0d69ad3de00681f05b83656e2d7c049",
+          "sections": 4,
+          "length": 5121,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "2 Timothy · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:2TI:P:2-timothy-original-jfb-book-introduction",
+          "hash": "a311a54bd4b4a10c5b15087f1fe6dff0c7e4b9bcbff675285d6b6684e9078c8d",
+          "sections": 5,
+          "length": 11614,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Colossians · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:COL:P:colossians-original-jfb-book-introduction-original",
+          "hash": "ead8bbeb20f2acefd0722054c4f46798d00cf3c069465e719615c875317f7e76",
+          "sections": 4,
+          "length": 6499,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Ephesians · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:EPH:P:ephesians-original-jfb-book-introduction",
+          "hash": "909f20d0d88de9a3b0ad4fe9935177722eb41dabbb0dc2cc627225b29da9c471",
+          "sections": 5,
+          "length": 10459,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Galatians · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:GAL:P:galatians-original-jfb-book-introduction",
+          "hash": "7e8fc81955522186ae59eb31fb2ad1d098c11e4c6a392b8e810d9cfefe8e00f2",
+          "sections": 4,
+          "length": 8493,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Philemon · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:PHM:P:philemon-original-jfb-book-introduction",
+          "hash": "1532d7f30403f1dbbdf0905942524781b5a225696412ca5248b0a337c6bd9b74",
+          "sections": 4,
+          "length": 4212,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Philippians · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:PHP:P:philippians-original-jfb-book-introduction",
+          "hash": "d653817d5d5b660d7fe4c10292e8eb9e6a6b458296fbcd0fbba4deaefa423100",
+          "sections": 5,
+          "length": 10670,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Titus · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:TIT:P:titus-original-jfb-book-introduction",
+          "hash": "4012ca0b4884802a68eb737032c773be28ea3c5dd0f467ae4b4f3c510c0ecee3",
+          "sections": 4,
+          "length": 4851,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_observations": [
+        "Colossians ends with the original CHAPTER 1 marker; preserved in indexed text, scope boundary remains pending."
+      ]
     }
   ]
 }

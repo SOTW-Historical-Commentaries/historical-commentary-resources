@@ -25904,7 +25904,8 @@
       "indexed_books": [
         "1TI"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26082,7 +26083,8 @@
       "indexed_books": [
         "2TH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26106,7 +26108,8 @@
       "indexed_books": [
         "2TI"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26204,7 +26207,8 @@
       "indexed_books": [
         "COL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26278,7 +26282,8 @@
       "indexed_books": [
         "EPH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26387,7 +26392,8 @@
       "indexed_books": [
         "GAL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -27096,7 +27102,8 @@
       "indexed_books": [
         "PHM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -27120,7 +27127,8 @@
       "indexed_books": [
         "PHP"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -27297,7 +27305,8 @@
       "indexed_books": [
         "TIT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -54459,6 +54468,98 @@
         }
       ],
       "continuous_dispositions": []
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "adba6b160b75a6daf341924dd36171bcbcfed824",
+      "method": "Editorial reading navigation, original subheadings distinguished where present, exact pinned source fragments.",
+      "records": [
+        {
+          "title": "1 Timothy · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:1TI:P:1-timothy-original-jfb-book-introduction-original",
+          "hash": "c6706bcd477a913a3d61022fde3388692f2f66c26e18ead13a179c19b999499f",
+          "sections": 7,
+          "length": 25082,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "2 Thessalonians · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:2TH:P:2-thessalonians-original-jfb-book-introduction-original",
+          "hash": "8dd9811407f50d1d1f4aefe474cb2d83c0d69ad3de00681f05b83656e2d7c049",
+          "sections": 4,
+          "length": 5121,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "2 Timothy · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:2TI:P:2-timothy-original-jfb-book-introduction",
+          "hash": "a311a54bd4b4a10c5b15087f1fe6dff0c7e4b9bcbff675285d6b6684e9078c8d",
+          "sections": 5,
+          "length": 11614,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Colossians · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:COL:P:colossians-original-jfb-book-introduction-original",
+          "hash": "ead8bbeb20f2acefd0722054c4f46798d00cf3c069465e719615c875317f7e76",
+          "sections": 4,
+          "length": 6499,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Ephesians · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:EPH:P:ephesians-original-jfb-book-introduction",
+          "hash": "909f20d0d88de9a3b0ad4fe9935177722eb41dabbb0dc2cc627225b29da9c471",
+          "sections": 5,
+          "length": 10459,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Galatians · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:GAL:P:galatians-original-jfb-book-introduction",
+          "hash": "7e8fc81955522186ae59eb31fb2ad1d098c11e4c6a392b8e810d9cfefe8e00f2",
+          "sections": 4,
+          "length": 8493,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Philemon · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:PHM:P:philemon-original-jfb-book-introduction",
+          "hash": "1532d7f30403f1dbbdf0905942524781b5a225696412ca5248b0a337c6bd9b74",
+          "sections": 4,
+          "length": 4212,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Philippians · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:PHP:P:philippians-original-jfb-book-introduction",
+          "hash": "d653817d5d5b660d7fe4c10292e8eb9e6a6b458296fbcd0fbba4deaefa423100",
+          "sections": 5,
+          "length": 10670,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Titus · Original JFB Book Introduction",
+          "section_id": "nav:jamieson-fausset-brown:TIT:P:titus-original-jfb-book-introduction",
+          "hash": "4012ca0b4884802a68eb737032c773be28ea3c5dd0f467ae4b4f3c510c0ecee3",
+          "sections": 4,
+          "length": 4851,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_observations": [
+        "Colossians ends with the original CHAPTER 1 marker; preserved in indexed text, scope boundary remains pending."
+      ]
     }
   ]
 }
