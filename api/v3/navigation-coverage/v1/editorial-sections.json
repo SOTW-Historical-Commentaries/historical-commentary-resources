@@ -20182,6 +20182,145 @@
           "end": 2029
         }
       ]
+    },
+    "a58a157b8fe4d8cce317c1ad9aa3b631762303be5b5ebd1d27e79fa6dbb1ccf4": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.26:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/26.json",
+        "chapter_file_sha256": "c36f5ee1323ac9e392ee0a2a2814f6727b27d1c7980c71b7bab57a70487f1936",
+        "section_id": "nav:matthew-henry:PSA.26:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 14798,
+        "fragment_sha256": "a58a157b8fe4d8cce317c1ad9aa3b631762303be5b5ebd1d27e79fa6dbb1ccf4",
+        "character_span": [
+          0,
+          1760
+        ]
+      },
+      "text_length": 1291,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.26:P:original-chapter-introduction:reading:1",
+          "title": "David’s appeal concerning integrity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 648
+        },
+        {
+          "id": "nav:matthew-henry:PSA.26:P:original-chapter-introduction:reading:2",
+          "title": "Devotional application and Amyraldus’s interpretation",
+          "heading_kind": "editorial",
+          "start": 648,
+          "end": 1291
+        }
+      ]
+    },
+    "128dd3a4fdbffb627ce47f0a298569b6382d88ef0b861ec5e855f37981d6f30a": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.35:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/35.json",
+        "chapter_file_sha256": "e1b8b9faa387f05b97e3fa933a23f6b9b31177ddc938a00fc5fb6065a0a47bfc",
+        "section_id": "nav:matthew-henry:PSA.35:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 14944,
+        "fragment_sha256": "128dd3a4fdbffb627ce47f0a298569b6382d88ef0b861ec5e855f37981d6f30a",
+        "character_span": [
+          0,
+          3697
+        ]
+      },
+      "text_length": 2328,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.35:P:original-chapter-introduction:reading:1",
+          "title": "Injuries and David’s plea of innocence",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 698
+        },
+        {
+          "id": "nav:matthew-henry:PSA.35:P:original-chapter-introduction:reading:2",
+          "title": "Petitions, prophecy and promised praise",
+          "heading_kind": "editorial",
+          "start": 698,
+          "end": 1328
+        },
+        {
+          "id": "nav:matthew-henry:PSA.35:P:original-chapter-introduction:reading:3",
+          "title": "Caution against personal revenge",
+          "heading_kind": "editorial",
+          "start": 1328,
+          "end": 1915
+        },
+        {
+          "id": "nav:matthew-henry:PSA.35:P:original-chapter-introduction:reading:4",
+          "title": "Application to the public enemies of Christ’s kingdom",
+          "heading_kind": "editorial",
+          "start": 1915,
+          "end": 2328
+        }
+      ]
+    },
+    "d82d5e826cf191276974fb59e88cbe81434c64b98a5f37fce6acbeafa209232a": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.37:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/37.json",
+        "chapter_file_sha256": "a9739e87e3c7fdc551416092f5d368a1a190622b612b1c724156f32d690f7574",
+        "section_id": "nav:matthew-henry:PSA.37:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 14986,
+        "fragment_sha256": "d82d5e826cf191276974fb59e88cbe81434c64b98a5f37fce6acbeafa209232a",
+        "character_span": [
+          0,
+          3379
+        ]
+      },
+      "text_length": 2315,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.37:P:original-chapter-introduction:reading:1",
+          "title": "A teaching psalm on providence",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 532
+        },
+        {
+          "id": "nav:matthew-henry:PSA.37:P:original-chapter-introduction:reading:2",
+          "title": "The law and the problem of individual prosperity",
+          "heading_kind": "editorial",
+          "start": 532,
+          "end": 1149
+        },
+        {
+          "id": "nav:matthew-henry:PSA.37:P:original-chapter-introduction:reading:3",
+          "title": "Reasons not to envy the wicked",
+          "heading_kind": "editorial",
+          "start": 1149,
+          "end": 1788
+        },
+        {
+          "id": "nav:matthew-henry:PSA.37:P:original-chapter-introduction:reading:4",
+          "title": "Remedies and patient trust in God",
+          "heading_kind": "editorial",
+          "start": 1788,
+          "end": 2315
+        }
+      ]
     }
   },
   "migration_audit": {
