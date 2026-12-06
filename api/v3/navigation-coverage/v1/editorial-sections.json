@@ -19230,6 +19230,191 @@
           "end": 1293
         }
       ]
+    },
+    "7149a9637f90228e4ea238a55b39ed59d2bf01fe4dff3479d3708ead62672135": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.13:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/13.json",
+        "chapter_file_sha256": "e8e50f1f131dfa618b8e76e45cfcc1e63af8d009acd1dc8d7c90bc2f19f86093",
+        "section_id": "nav:matthew-henry:JOB.13:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 13622,
+        "fragment_sha256": "7149a9637f90228e4ea238a55b39ed59d2bf01fe4dff3479d3708ead62672135",
+        "character_span": [
+          0,
+          1885
+        ]
+      },
+      "text_length": 1102,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.13:P:original-chapter-introduction:reading:1",
+          "title": "Job’s response to his friends",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 596
+        },
+        {
+          "id": "nav:matthew-henry:JOB.13:P:original-chapter-introduction:reading:2",
+          "title": "Job’s boldness before God",
+          "heading_kind": "editorial",
+          "start": 596,
+          "end": 1102
+        }
+      ]
+    },
+    "2873a9d4206fa69cb33c850aea809b46c564ae286fb63ed825f136ecec92606d": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.19:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/19.json",
+        "chapter_file_sha256": "8973e731e3bc2f3f6e3f3d9a493221e9f35ba14b44cb141dc86ca0bf7dfa5a36",
+        "section_id": "nav:matthew-henry:JOB.19:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 13772,
+        "fragment_sha256": "2873a9d4206fa69cb33c850aea809b46c564ae286fb63ed825f136ecec92606d",
+        "character_span": [
+          0,
+          1675
+        ]
+      },
+      "text_length": 1233,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.19:P:original-chapter-introduction:reading:1",
+          "title": "Job’s complaints of unkind treatment",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 614
+        },
+        {
+          "id": "nav:matthew-henry:JOB.19:P:original-chapter-introduction:reading:2",
+          "title": "Hope beyond affliction and a warning to his friends",
+          "heading_kind": "editorial",
+          "start": 614,
+          "end": 1233
+        }
+      ]
+    },
+    "20f8408e83257ba3ccf6f133e321b68fd4167d8aeb76803ffe0a94ce9ace5578": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.23:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/23.json",
+        "chapter_file_sha256": "627a8fb2c47f2210c929d1865eb7f9c790da2e4ab8794b63f07fef0b8b774803",
+        "section_id": "nav:matthew-henry:JOB.23:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 13898,
+        "fragment_sha256": "20f8408e83257ba3ccf6f133e321b68fd4167d8aeb76803ffe0a94ce9ace5578",
+        "character_span": [
+          0,
+          1755
+        ]
+      },
+      "text_length": 1215,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.23:P:original-chapter-introduction:reading:1",
+          "title": "Job’s appeal and distress",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 881
+        },
+        {
+          "id": "nav:matthew-henry:JOB.23:P:original-chapter-introduction:reading:2",
+          "title": "Confidence in God amid uncertainty",
+          "heading_kind": "editorial",
+          "start": 881,
+          "end": 1215
+        }
+      ]
+    },
+    "7586708c8c75c7e0a0e09d3ca5cc4755bc0b9f0d60e4193655a5843bbc7af119": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.27:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/27.json",
+        "chapter_file_sha256": "01a588dbf6d88ba8aaf25d3b14634392b5c36831a37444c132474e01e4043cd5",
+        "section_id": "nav:matthew-henry:JOB.27:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 13964,
+        "fragment_sha256": "7586708c8c75c7e0a0e09d3ca5cc4755bc0b9f0d60e4193655a5843bbc7af119",
+        "character_span": [
+          0,
+          1632
+        ]
+      },
+      "text_length": 1244,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.27:P:original-chapter-introduction:reading:1",
+          "title": "The friends cease their dispute",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 874
+        },
+        {
+          "id": "nav:matthew-henry:JOB.27:P:original-chapter-introduction:reading:2",
+          "title": "Job’s integrity and the end of wickedness",
+          "heading_kind": "editorial",
+          "start": 874,
+          "end": 1244
+        }
+      ]
+    },
+    "0d4ffd03c6c7fb51c42efbf293a1c49307c26c17697babc2c648b996422326ab": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.30:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/30.json",
+        "chapter_file_sha256": "91e9291e86dd1643dead73901ab135120d1cb17787c5a2492e5716f26116b74d",
+        "section_id": "nav:matthew-henry:JOB.30:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 14043,
+        "fragment_sha256": "0d4ffd03c6c7fb51c42efbf293a1c49307c26c17697babc2c648b996422326ab",
+        "character_span": [
+          0,
+          2009
+        ]
+      },
+      "text_length": 1356,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.30:P:original-chapter-introduction:reading:1",
+          "title": "From honour and inward comfort to distress",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 720
+        },
+        {
+          "id": "nav:matthew-henry:JOB.30:P:original-chapter-introduction:reading:2",
+          "title": "Physical suffering, prayer and remaining comforts",
+          "heading_kind": "editorial",
+          "start": 720,
+          "end": 1356
+        }
+      ]
     }
   },
   "migration_audit": {
