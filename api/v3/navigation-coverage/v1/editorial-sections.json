@@ -18014,6 +18014,328 @@
           "end": 1992
         }
       ]
+    },
+    "90ccb86df63fb35699de203760747f67ec712c1424b35d74ea077b0ac5b85261": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.105:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/105.json",
+        "chapter_file_sha256": "993443481e8c68d0e6c1735392a43dd7b2af49ec941fdad4a02c70db787ccb30",
+        "section_id": "nav:john-calvin:PSA.105:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.105.1-45:210:5808141:5481",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "90ccb86df63fb35699de203760747f67ec712c1424b35d74ea077b0ac5b85261",
+        "character_span": [
+          128,
+          1966
+        ]
+      },
+      "text_length": 1517,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.105:P:calvin-original-chapter-argument:reading:1",
+          "title": "Election, covenant and divine benefits",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 512
+        },
+        {
+          "id": "nav:john-calvin:PSA.105:P:calvin-original-chapter-argument:reading:2",
+          "title": "Psalm title and David’s thanksgiving",
+          "heading_kind": "editorial",
+          "start": 512,
+          "end": 907
+        },
+        {
+          "id": "nav:john-calvin:PSA.105:P:calvin-original-chapter-argument:reading:3",
+          "title": "Proposed expansion and comparison with Psalm 78",
+          "heading_kind": "editorial",
+          "start": 907,
+          "end": 1517
+        }
+      ]
+    },
+    "ca934eb2651520e40a891b22723ccc76fc8a7b5a007d469a5ff5a82fa13a4dbb": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.106:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/106.json",
+        "chapter_file_sha256": "e52e16e2d2739e1f6009d7af9d640092d93eaab559a63a649494bcd6d4e403fb",
+        "section_id": "nav:john-calvin:PSA.106:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.106.1-48:210:5914837:5757",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "ca934eb2651520e40a891b22723ccc76fc8a7b5a007d469a5ff5a82fa13a4dbb",
+        "character_span": [
+          128,
+          2248
+        ]
+      },
+      "text_length": 1775,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.106:P:calvin-original-chapter-argument:reading:1",
+          "title": "Israel’s ingratitude and confession",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 651
+        },
+        {
+          "id": "nav:john-calvin:PSA.106:P:calvin-original-chapter-argument:reading:2",
+          "title": "Praise, prayer and pardon",
+          "heading_kind": "editorial",
+          "start": 651,
+          "end": 1165
+        },
+        {
+          "id": "nav:john-calvin:PSA.106:P:calvin-original-chapter-argument:reading:3",
+          "title": "Davidic parallels and the captivity hypothesis",
+          "heading_kind": "editorial",
+          "start": 1165,
+          "end": 1775
+        }
+      ]
+    },
+    "a9510c5f896bc5ad1bef0e8512053b7da7f81ec5ffebcf1054c38a3fac0067a1": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.109:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/109.json",
+        "chapter_file_sha256": "74700b591dbe6bb66030fd77bd1c1e0afc32bff47b5df235fda2523270658688",
+        "section_id": "nav:john-calvin:PSA.109:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.109.1-31:210:6106369:6788",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "a9510c5f896bc5ad1bef0e8512053b7da7f81ec5ffebcf1054c38a3fac0067a1",
+        "character_span": [
+          128,
+          2219
+        ]
+      },
+      "text_length": 1748,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.109:P:calvin-original-chapter-argument:reading:1",
+          "title": "Structure, David and appeal to divine justice",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 577
+        },
+        {
+          "id": "nav:john-calvin:PSA.109:P:calvin-original-chapter-argument:reading:2",
+          "title": "Application to Judas and inherited national judgment interpretation",
+          "heading_kind": "editorial",
+          "start": 577,
+          "end": 978
+        },
+        {
+          "id": "nav:john-calvin:PSA.109:P:calvin-original-chapter-argument:reading:3",
+          "title": "Horsley’s interpretation and the Christological reading",
+          "heading_kind": "editorial",
+          "start": 978,
+          "end": 1336
+        },
+        {
+          "id": "nav:john-calvin:PSA.109:P:calvin-original-chapter-argument:reading:4",
+          "title": "David’s lament and the Christological application",
+          "heading_kind": "editorial",
+          "start": 1336,
+          "end": 1748
+        }
+      ]
+    },
+    "b09c1030e13f5672f9fa41b1f18fbbd68f9c236115e62730976a246d70ca6e76": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.122:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/122.json",
+        "chapter_file_sha256": "3b3102ba7515b01a688e848c594f27a7af16819f79fde500d0a3d26a8c611033",
+        "section_id": "nav:john-calvin:PSA.122:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.122.1-9:211:237201:7377",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "b09c1030e13f5672f9fa41b1f18fbbd68f9c236115e62730976a246d70ca6e76",
+        "character_span": [
+          128,
+          2602
+        ]
+      },
+      "text_length": 1781,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.122:P:calvin-original-chapter-argument:reading:1",
+          "title": "Jerusalem, worship and royal protection",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 574
+        },
+        {
+          "id": "nav:john-calvin:PSA.122:P:calvin-original-chapter-argument:reading:2",
+          "title": "Jebb’s observations on Hebrew wordplay",
+          "heading_kind": "editorial",
+          "start": 574,
+          "end": 979
+        },
+        {
+          "id": "nav:john-calvin:PSA.122:P:calvin-original-chapter-argument:reading:3",
+          "title": "Jebb’s argument for Davidic authorship",
+          "heading_kind": "editorial",
+          "start": 979,
+          "end": 1281
+        },
+        {
+          "id": "nav:john-calvin:PSA.122:P:calvin-original-chapter-argument:reading:4",
+          "title": "Internal evidence for David’s reign",
+          "heading_kind": "editorial",
+          "start": 1281,
+          "end": 1781
+        }
+      ]
+    },
+    "48801fd42e0acbf3201bb26444b1546d4c711773dc3e22bfc660618d714b49e3": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.132:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/132.json",
+        "chapter_file_sha256": "2c8e7c52f12a002f2a711d0ad6d1d52cac9cfac2aeab72eaaa7e6f4350ae3ba2",
+        "section_id": "nav:john-calvin:PSA.132:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.132.1-18:211:452879:8449",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "48801fd42e0acbf3201bb26444b1546d4c711773dc3e22bfc660618d714b49e3",
+        "character_span": [
+          128,
+          2223
+        ]
+      },
+      "text_length": 1633,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.132:P:calvin-original-chapter-argument:reading:1",
+          "title": "Proposed authorship and removal of the ark",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 538
+        },
+        {
+          "id": "nav:john-calvin:PSA.132:P:calvin-original-chapter-argument:reading:2",
+          "title": "Solomon’s dedication prayer and Jebb’s argument",
+          "heading_kind": "editorial",
+          "start": 538,
+          "end": 1184
+        },
+        {
+          "id": "nav:john-calvin:PSA.132:P:calvin-original-chapter-argument:reading:3",
+          "title": "Second Temple hypothesis and the covenant promise",
+          "heading_kind": "editorial",
+          "start": 1184,
+          "end": 1633
+        }
+      ]
+    },
+    "6fba69051e3cc4f7812c4176d853f93efb5d977450d70c948cfd069807ba1ef5": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.144:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/144.json",
+        "chapter_file_sha256": "26345c14d254bbf666c12f67877b9b241ae8eec03cb9dc4062795cd266908128",
+        "section_id": "nav:john-calvin:PSA.144:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.144.1-15:211:815811:4566",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "6fba69051e3cc4f7812c4176d853f93efb5d977450d70c948cfd069807ba1ef5",
+        "character_span": [
+          128,
+          2102
+        ]
+      },
+      "text_length": 1493,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.144:P:calvin-original-chapter-argument:reading:1",
+          "title": "Praise, prayer and comparison with Psalm 18",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 685
+        },
+        {
+          "id": "nav:john-calvin:PSA.144:P:calvin-original-chapter-argument:reading:2",
+          "title": "Remaining enemies and proposed historical setting",
+          "heading_kind": "editorial",
+          "start": 685,
+          "end": 1153
+        },
+        {
+          "id": "nav:john-calvin:PSA.144:P:calvin-original-chapter-argument:reading:3",
+          "title": "Internal evidence and David’s later wars",
+          "heading_kind": "editorial",
+          "start": 1153,
+          "end": 1493
+        }
+      ]
+    },
+    "c23b62bdbb7a9c8e3ff28ab202260de501af7e276ca3e9c2e0532ad24c03fb2d": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.145:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/145.json",
+        "chapter_file_sha256": "ffa1f2e55fa26403e69f9e54571d08176d4c0ceb1e36e75b8fba994545a82dbd",
+        "section_id": "nav:john-calvin:PSA.145:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.145.1-21:211:855070:6396",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "c23b62bdbb7a9c8e3ff28ab202260de501af7e276ca3e9c2e0532ad24c03fb2d",
+        "character_span": [
+          128,
+          2423
+        ]
+      },
+      "text_length": 1625,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.145:P:calvin-original-chapter-argument:reading:1",
+          "title": "Divine providence and praise",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 664
+        },
+        {
+          "id": "nav:john-calvin:PSA.145:P:calvin-original-chapter-argument:reading:2",
+          "title": "Inherited Jewish tradition and proposed occasion",
+          "heading_kind": "editorial",
+          "start": 664,
+          "end": 1246
+        },
+        {
+          "id": "nav:john-calvin:PSA.145:P:calvin-original-chapter-argument:reading:3",
+          "title": "Alphabetical structure and the missing line",
+          "heading_kind": "editorial",
+          "start": 1246,
+          "end": 1625
+        }
+      ]
     }
   },
   "migration_audit": {
