@@ -31477,7 +31477,8 @@
       "indexed_books": [
         "ECC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -31864,7 +31865,8 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32273,7 +32275,8 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32294,7 +32297,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32389,7 +32393,8 @@
       "indexed_books": [
         "SNG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -54913,6 +54918,59 @@
           "reason": "short_introduction_preserve_complete_text"
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "ec52077e40f01ccc91ea6473b150be73885c6186",
+      "method": "John Gill wisdom books; editorial thematic divisions and exact full-text preservation.",
+      "records": [
+        {
+          "title": "Introduction · Ecclesiastes",
+          "section_id": "nav:john-gill:ECC:P:john-gill-book-introduction",
+          "hash": "f1c4f129d5587d6921c89e3aec9d40b86e175e7078f044970ff987b68bb785ee",
+          "sections": 5,
+          "length": 6530,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Job",
+          "section_id": "nav:john-gill:JOB:P:john-gill-book-introduction",
+          "hash": "46c1c4f2af27cc3f08a6fc502daa390b6e5bc857c3af1220bdf110db0ede62ec",
+          "sections": 6,
+          "length": 10031,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Proverbs",
+          "section_id": "nav:john-gill:PRO:P:john-gill-book-introduction",
+          "hash": "42f1e72263f62818dc18fbba81a3cda5ee400256dfdfda7edfa93cc3d5ddadcb",
+          "sections": 3,
+          "length": 3275,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Psalms",
+          "section_id": "nav:john-gill:PSA:P:john-gill-book-introduction",
+          "hash": "a44fabfaf7495094946111454d31167ee0c57eb79aa238379e9c824acc96e15b",
+          "sections": 4,
+          "length": 4077,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Song of Solomon",
+          "section_id": "nav:john-gill:SNG:P:john-gill-book-introduction",
+          "hash": "26220bbe2cc9862cefa17fdae546787fc228f0db13633fe764041b3afd1d658d",
+          "sections": 7,
+          "length": 9707,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": []
     }
   ]
 }

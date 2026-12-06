@@ -12741,6 +12741,281 @@
           "end": 3841
         }
       ]
+    },
+    "f1c4f129d5587d6921c89e3aec9d40b86e175e7078f044970ff987b68bb785ee": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:ECC:P:john-gill-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/john-gill/ECC/1.json",
+        "chapter_file_sha256": "827e8b9a7216975380d08a9dd2b813ff0464f1fe05126c750d21d39a18ffa3b4",
+        "section_id": "nav:john-gill:ECC:P:john-gill-book-introduction",
+        "source_entry_id": null,
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "f1c4f129d5587d6921c89e3aec9d40b86e175e7078f044970ff987b68bb785ee",
+        "character_span": null
+      },
+      "text_length": 6530,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:ECC:P:john-gill-book-introduction:reading:1",
+          "title": "Canonical reception and divine instruction",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1429
+        },
+        {
+          "id": "nav:john-gill:ECC:P:john-gill-book-introduction:reading:2",
+          "title": "Authorship: Solomon and alternative proposals",
+          "heading_kind": "editorial",
+          "start": 1429,
+          "end": 2840
+        },
+        {
+          "id": "nav:john-gill:ECC:P:john-gill-book-introduction:reading:3",
+          "title": "Grotius’s proposal and linguistic objections",
+          "heading_kind": "editorial",
+          "start": 2840,
+          "end": 4434
+        },
+        {
+          "id": "nav:john-gill:ECC:P:john-gill-book-introduction:reading:4",
+          "title": "Date and Solomon’s repentance",
+          "heading_kind": "editorial",
+          "start": 4434,
+          "end": 5301
+        },
+        {
+          "id": "nav:john-gill:ECC:P:john-gill-book-introduction:reading:5",
+          "title": "Purpose and practical instruction",
+          "heading_kind": "editorial",
+          "start": 5301,
+          "end": 6530
+        }
+      ]
+    },
+    "46c1c4f2af27cc3f08a6fc502daa390b6e5bc857c3af1220bdf110db0ede62ec": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:JOB:P:john-gill-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/john-gill/JOB/1.json",
+        "chapter_file_sha256": "7525cab5cfa9c9526dbccdfa1a2adafdfcaadd90e139c02b467948480fd382b6",
+        "section_id": "nav:john-gill:JOB:P:john-gill-book-introduction",
+        "source_entry_id": null,
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "46c1c4f2af27cc3f08a6fc502daa390b6e5bc857c3af1220bdf110db0ede62ec",
+        "character_span": null
+      },
+      "text_length": 10031,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:JOB:P:john-gill-book-introduction:reading:1",
+          "title": "Title and historical character",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1605
+        },
+        {
+          "id": "nav:john-gill:JOB:P:john-gill-book-introduction:reading:2",
+          "title": "Job’s name and identity",
+          "heading_kind": "editorial",
+          "start": 1605,
+          "end": 3225
+        },
+        {
+          "id": "nav:john-gill:JOB:P:john-gill-book-introduction:reading:3",
+          "title": "The age in which Job lived",
+          "heading_kind": "editorial",
+          "start": 3225,
+          "end": 5334
+        },
+        {
+          "id": "nav:john-gill:JOB:P:john-gill-book-introduction:reading:4",
+          "title": "Authorship and divine authority",
+          "heading_kind": "editorial",
+          "start": 5334,
+          "end": 6923
+        },
+        {
+          "id": "nav:john-gill:JOB:P:john-gill-book-introduction:reading:5",
+          "title": "Providence, affliction and patience",
+          "heading_kind": "editorial",
+          "start": 6923,
+          "end": 7529
+        },
+        {
+          "id": "nav:john-gill:JOB:P:john-gill-book-introduction:reading:6",
+          "title": "The book’s literary form and theological themes",
+          "heading_kind": "editorial",
+          "start": 7529,
+          "end": 10031
+        }
+      ]
+    },
+    "42f1e72263f62818dc18fbba81a3cda5ee400256dfdfda7edfa93cc3d5ddadcb": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:PRO:P:john-gill-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/john-gill/PRO/1.json",
+        "chapter_file_sha256": "b7f3cbd830392c9855a49148c8b129fc1c57f8f6cc49f6f61a03f3fa36226e83",
+        "section_id": "nav:john-gill:PRO:P:john-gill-book-introduction",
+        "source_entry_id": null,
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "42f1e72263f62818dc18fbba81a3cda5ee400256dfdfda7edfa93cc3d5ddadcb",
+        "character_span": null
+      },
+      "text_length": 3275,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:PRO:P:john-gill-book-introduction:reading:1",
+          "title": "Titles and wisdom literature",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 773
+        },
+        {
+          "id": "nav:john-gill:PRO:P:john-gill-book-introduction:reading:2",
+          "title": "Solomonic authorship and date",
+          "heading_kind": "editorial",
+          "start": 773,
+          "end": 1825
+        },
+        {
+          "id": "nav:john-gill:PRO:P:john-gill-book-introduction:reading:3",
+          "title": "Canonical authority and five-part structure",
+          "heading_kind": "editorial",
+          "start": 1825,
+          "end": 3275
+        }
+      ]
+    },
+    "a44fabfaf7495094946111454d31167ee0c57eb79aa238379e9c824acc96e15b": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:PSA:P:john-gill-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-gill/PSA/1.json",
+        "chapter_file_sha256": "8a350a6360c3f867bbf89f8267e8895e45d6ffc69139d6de825602c0885317a6",
+        "section_id": "nav:john-gill:PSA:P:john-gill-book-introduction",
+        "source_entry_id": null,
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "a44fabfaf7495094946111454d31167ee0c57eb79aa238379e9c824acc96e15b",
+        "character_span": null
+      },
+      "text_length": 4077,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:PSA:P:john-gill-book-introduction:reading:1",
+          "title": "Titles and canonical placement",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1006
+        },
+        {
+          "id": "nav:john-gill:PSA:P:john-gill-book-introduction:reading:2",
+          "title": "Inspiration and authorship",
+          "heading_kind": "editorial",
+          "start": 1006,
+          "end": 2302
+        },
+        {
+          "id": "nav:john-gill:PSA:P:john-gill-book-introduction:reading:3",
+          "title": "Poetry and musical form",
+          "heading_kind": "editorial",
+          "start": 2302,
+          "end": 3222
+        },
+        {
+          "id": "nav:john-gill:PSA:P:john-gill-book-introduction:reading:4",
+          "title": "Christ and spiritual experience in the Psalms",
+          "heading_kind": "editorial",
+          "start": 3222,
+          "end": 4077
+        }
+      ]
+    },
+    "26220bbe2cc9862cefa17fdae546787fc228f0db13633fe764041b3afd1d658d": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:SNG:P:john-gill-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/john-gill/SNG/1.json",
+        "chapter_file_sha256": "874b6253855ec160b6b1004aa1b4c100d7e56b9e8c482ccec3ad65d608315fa3",
+        "section_id": "nav:john-gill:SNG:P:john-gill-book-introduction",
+        "source_entry_id": null,
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "26220bbe2cc9862cefa17fdae546787fc228f0db13633fe764041b3afd1d658d",
+        "character_span": null
+      },
+      "text_length": 9707,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:SNG:P:john-gill-book-introduction:reading:1",
+          "title": "Titles and canonical reception",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1379
+        },
+        {
+          "id": "nav:john-gill:SNG:P:john-gill-book-introduction:reading:2",
+          "title": "The spelling of David and the antiquity of the Song",
+          "heading_kind": "editorial",
+          "start": 1379,
+          "end": 2188
+        },
+        {
+          "id": "nav:john-gill:SNG:P:john-gill-book-introduction:reading:3",
+          "title": "The argument from the Hebrew copies",
+          "heading_kind": "editorial",
+          "start": 2188,
+          "end": 4179
+        },
+        {
+          "id": "nav:john-gill:SNG:P:john-gill-book-introduction:reading:4",
+          "title": "Inspiration and scriptural parallels",
+          "heading_kind": "editorial",
+          "start": 4179,
+          "end": 5170
+        },
+        {
+          "id": "nav:john-gill:SNG:P:john-gill-book-introduction:reading:5",
+          "title": "Date and proposed historical setting",
+          "heading_kind": "editorial",
+          "start": 5170,
+          "end": 6647
+        },
+        {
+          "id": "nav:john-gill:SNG:P:john-gill-book-introduction:reading:6",
+          "title": "Historical and prophetic interpretations",
+          "heading_kind": "editorial",
+          "start": 6647,
+          "end": 7928
+        },
+        {
+          "id": "nav:john-gill:SNG:P:john-gill-book-introduction:reading:7",
+          "title": "Gill’s spiritual reading and alternative arrangements",
+          "heading_kind": "editorial",
+          "start": 7928,
+          "end": 9707
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -15325,6 +15600,59 @@
           "reason": "short_introduction_preserve_complete_text"
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "ec52077e40f01ccc91ea6473b150be73885c6186",
+      "method": "John Gill wisdom books; editorial thematic divisions and exact full-text preservation.",
+      "records": [
+        {
+          "title": "Introduction · Ecclesiastes",
+          "section_id": "nav:john-gill:ECC:P:john-gill-book-introduction",
+          "hash": "f1c4f129d5587d6921c89e3aec9d40b86e175e7078f044970ff987b68bb785ee",
+          "sections": 5,
+          "length": 6530,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Job",
+          "section_id": "nav:john-gill:JOB:P:john-gill-book-introduction",
+          "hash": "46c1c4f2af27cc3f08a6fc502daa390b6e5bc857c3af1220bdf110db0ede62ec",
+          "sections": 6,
+          "length": 10031,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Proverbs",
+          "section_id": "nav:john-gill:PRO:P:john-gill-book-introduction",
+          "hash": "42f1e72263f62818dc18fbba81a3cda5ee400256dfdfda7edfa93cc3d5ddadcb",
+          "sections": 3,
+          "length": 3275,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Psalms",
+          "section_id": "nav:john-gill:PSA:P:john-gill-book-introduction",
+          "hash": "a44fabfaf7495094946111454d31167ee0c57eb79aa238379e9c824acc96e15b",
+          "sections": 4,
+          "length": 4077,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Song of Solomon",
+          "section_id": "nav:john-gill:SNG:P:john-gill-book-introduction",
+          "hash": "26220bbe2cc9862cefa17fdae546787fc228f0db13633fe764041b3afd1d658d",
+          "sections": 7,
+          "length": 9707,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": []
     }
   ]
 }
