@@ -20050,6 +20050,138 @@
           "end": 1586
         }
       ]
+    },
+    "2a28a8775d89b921da11b9d038b9587ddd7e90ebf3ff4d6db5509a67cc0fb679": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.14:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/14.json",
+        "chapter_file_sha256": "b386017746930414087e645e0d2fced4b1c2eb69bcd45fd0e61bda347c6216c1",
+        "section_id": "nav:matthew-henry:PSA.14:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 14593,
+        "fragment_sha256": "2a28a8775d89b921da11b9d038b9587ddd7e90ebf3ff4d6db5509a67cc0fb679",
+        "character_span": [
+          0,
+          2500
+        ]
+      },
+      "text_length": 1826,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.14:P:original-chapter-introduction:reading:1",
+          "title": "Uncertain occasion and universal depravity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 748
+        },
+        {
+          "id": "nav:matthew-henry:PSA.14:P:original-chapter-introduction:reading:2",
+          "title": "David’s persecutors and the corruption of human nature",
+          "heading_kind": "editorial",
+          "start": 748,
+          "end": 1538
+        },
+        {
+          "id": "nav:matthew-henry:PSA.14:P:original-chapter-introduction:reading:3",
+          "title": "Henry’s four-part outline",
+          "heading_kind": "editorial",
+          "start": 1538,
+          "end": 1826
+        }
+      ]
+    },
+    "7e63c3686a76dc8ebbf05b785e9d15af06db76bc2130359133de0e329719107d": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.16:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/16.json",
+        "chapter_file_sha256": "3b0abcc6210fe932e603686818fdee8ea788ee5da79c298b9bbf0317b0e26124",
+        "section_id": "nav:matthew-henry:PSA.16:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 14607,
+        "fragment_sha256": "7e63c3686a76dc8ebbf05b785e9d15af06db76bc2130359133de0e329719107d",
+        "character_span": [
+          0,
+          2099
+        ]
+      },
+      "text_length": 1419,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.16:P:original-chapter-introduction:reading:1",
+          "title": "David’s devotion and the resurrection of Christ",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 814
+        },
+        {
+          "id": "nav:matthew-henry:PSA.16:P:original-chapter-introduction:reading:2",
+          "title": "David as a type of Christ",
+          "heading_kind": "editorial",
+          "start": 814,
+          "end": 1419
+        }
+      ]
+    },
+    "0ed8de73ca93657dac34242d73fcb1782c8f179fb2abef72d446b428ad1498d1": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.22:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/22.json",
+        "chapter_file_sha256": "14eb937b2cde6323141f164099d1aeaafbdb8e06b07dc3eef347f20a71f3a1b9",
+        "section_id": "nav:matthew-henry:PSA.22:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 14725,
+        "fragment_sha256": "0ed8de73ca93657dac34242d73fcb1782c8f179fb2abef72d446b428ad1498d1",
+        "character_span": [
+          0,
+          2995
+        ]
+      },
+      "text_length": 2029,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.22:P:original-chapter-introduction:reading:1",
+          "title": "Christ’s sufferings and David as a figure of the Messiah",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 914
+        },
+        {
+          "id": "nav:matthew-henry:PSA.22:P:original-chapter-introduction:reading:2",
+          "title": "Christ’s humiliation: complaints and comforts",
+          "heading_kind": "editorial",
+          "start": 914,
+          "end": 1284
+        },
+        {
+          "id": "nav:matthew-henry:PSA.22:P:original-chapter-introduction:reading:3",
+          "title": "Complaints and prayers for deliverance",
+          "heading_kind": "editorial",
+          "start": 1284,
+          "end": 1588
+        },
+        {
+          "id": "nav:matthew-henry:PSA.22:P:original-chapter-introduction:reading:4",
+          "title": "Christ’s exaltation and devotional application",
+          "heading_kind": "editorial",
+          "start": 1588,
+          "end": 2029
+        }
+      ]
     }
   },
   "migration_audit": {
