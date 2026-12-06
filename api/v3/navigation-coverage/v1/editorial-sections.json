@@ -23455,6 +23455,117 @@
           "end": 1308
         }
       ]
+    },
+    "becba0c11149fdb5ee8fac9274175f641068a9c49848cdf8e9d3d6bf6c9ca3b4": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JER.39:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/39.json",
+        "chapter_file_sha256": "1f2621257c0003d1a10fb3d87d58ca9acd022f9313691ad51c917ef6be919931",
+        "section_id": "nav:matthew-henry:JER.39:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 20733,
+        "fragment_sha256": "becba0c11149fdb5ee8fac9274175f641068a9c49848cdf8e9d3d6bf6c9ca3b4",
+        "character_span": [
+          0,
+          1579
+        ]
+      },
+      "text_length": 1135,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JER.39:P:original-chapter-introduction:reading:1",
+          "title": "The fulfillment of Jeremiah's warnings",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 571
+        },
+        {
+          "id": "nav:matthew-henry:JER.39:P:original-chapter-introduction:reading:2",
+          "title": "The fall of Jerusalem and protection of the faithful",
+          "heading_kind": "editorial",
+          "start": 571,
+          "end": 1135
+        }
+      ]
+    },
+    "cf7af14fc23b4b901dc441fb615ad67365db675cf6bb9ca531f0b33d47f7b71c": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JER.40:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/40.json",
+        "chapter_file_sha256": "379f4bca18f5f7c95ef20304b72f6f1ccbf5306a99f3b614be3aa71a7dbc4119",
+        "section_id": "nav:matthew-henry:JER.40:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 20752,
+        "fragment_sha256": "cf7af14fc23b4b901dc441fb615ad67365db675cf6bb9ca531f0b33d47f7b71c",
+        "character_span": [
+          0,
+          1690
+        ]
+      },
+      "text_length": 1250,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JER.40:P:original-chapter-introduction:reading:1",
+          "title": "The remnant after Jerusalem's fall",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 778
+        },
+        {
+          "id": "nav:matthew-henry:JER.40:P:original-chapter-introduction:reading:2",
+          "title": "Jeremiah, Gedaliah and the threatened peace",
+          "heading_kind": "editorial",
+          "start": 778,
+          "end": 1250
+        }
+      ]
+    },
+    "e148a37baec3d1397c3a8aa664240fdb441aaa1558404d5ccbe9f9d960732200": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JER.41:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/41.json",
+        "chapter_file_sha256": "e98ff14045d0b32a52fc5efe84e4479d2614dccfb0905d7364eaf30852700b22",
+        "section_id": "nav:matthew-henry:JER.41:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 20769,
+        "fragment_sha256": "e148a37baec3d1397c3a8aa664240fdb441aaa1558404d5ccbe9f9d960732200",
+        "character_span": [
+          0,
+          1853
+        ]
+      },
+      "text_length": 1296,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JER.41:P:original-chapter-introduction:reading:1",
+          "title": "Gedaliah's death and the ensuing tragedy",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 866
+        },
+        {
+          "id": "nav:matthew-henry:JER.41:P:original-chapter-introduction:reading:2",
+          "title": "The captives recovered and the plan to leave for Egypt",
+          "heading_kind": "editorial",
+          "start": 866,
+          "end": 1296
+        }
+      ]
     }
   },
   "migration_audit": {

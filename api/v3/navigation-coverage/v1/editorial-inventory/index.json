@@ -43179,7 +43179,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 885,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "01abcfeaa03e6532df9977297b9ef36af503307fe275ecbda0739612bdb8633e"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43203,7 +43210,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 763,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "399b592caae80238ce9468b5096d70177facdfceca61f7df3d666efbc47b035f"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43227,7 +43241,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 654,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "d16fee7b1170f628e659b36e8687090cede19314334e2c6ad97370378ca551e6"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43251,7 +43272,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -43306,7 +43328,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -43330,7 +43353,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -43354,7 +43378,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 942,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "48e7d98dff5e934a67b62b85d14af89e70b4101a453f37cface21017cc93d636"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43378,7 +43409,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 580,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "0508424bb93d0768f0142bc4b78a2db9ab1b032fe6c991b6f95d05bbda07db6a"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43402,7 +43440,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 779,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "fa67dacc10f3c13304e7f24d566db12a0e329f43fc3b5569fb799f858ed7183a"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43426,7 +43471,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 996,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "e598fb54df7a0519157bd2f9794ecf17ce7b2d77b34b69d2c6959e4264ba3336"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43450,7 +43502,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 914,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "5175e16fd4ec097016890f588c625783c5860e261dc77aa7317008eb96de33eb"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43474,7 +43533,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 509,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "8b768d1056fe8662ff48477c3ee11521159591d8a84027f888b5e27ccf551161"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -65761,6 +65827,114 @@
       ],
       "source_scope_observations": [
         "Jeremiah 25 and 27 Henry's chronology and interpretation of seventy years; Jeremiah 28 possible transcription 'how here'; Jeremiah 29 typological conclusion; Jeremiah 30–31 and 33 messianic/church interpretations retained as Henry's views, not independently certified. Scope review pending."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "53b0c47fdca452c7b838fa791e8c5b428c50159d",
+      "method": "Checkpoint 107: individually reviewed Henry Jeremiah 36–47; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Jeremiah 39 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.39:P:original-chapter-introduction",
+          "hash": "becba0c11149fdb5ee8fac9274175f641068a9c49848cdf8e9d3d6bf6c9ca3b4",
+          "length": 1135,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 571,
+          "prior_sections": 0
+        },
+        {
+          "title": "Jeremiah 40 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.40:P:original-chapter-introduction",
+          "hash": "cf7af14fc23b4b901dc441fb615ad67365db675cf6bb9ca531f0b33d47f7b71c",
+          "length": 1250,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 778,
+          "prior_sections": 0
+        },
+        {
+          "title": "Jeremiah 41 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.41:P:original-chapter-introduction",
+          "hash": "e148a37baec3d1397c3a8aa664240fdb441aaa1558404d5ccbe9f9d960732200",
+          "length": 1296,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 866,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Jeremiah 36 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.36:P:original-chapter-introduction",
+          "hash": "01abcfeaa03e6532df9977297b9ef36af503307fe275ecbda0739612bdb8633e",
+          "length": 885,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 37 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.37:P:original-chapter-introduction",
+          "hash": "399b592caae80238ce9468b5096d70177facdfceca61f7df3d666efbc47b035f",
+          "length": 763,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 38 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.38:P:original-chapter-introduction",
+          "hash": "d16fee7b1170f628e659b36e8687090cede19314334e2c6ad97370378ca551e6",
+          "length": 654,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 42 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.42:P:original-chapter-introduction",
+          "hash": "48e7d98dff5e934a67b62b85d14af89e70b4101a453f37cface21017cc93d636",
+          "length": 942,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 43 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.43:P:original-chapter-introduction",
+          "hash": "0508424bb93d0768f0142bc4b78a2db9ab1b032fe6c991b6f95d05bbda07db6a",
+          "length": 580,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 44 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.44:P:original-chapter-introduction",
+          "hash": "fa67dacc10f3c13304e7f24d566db12a0e329f43fc3b5569fb799f858ed7183a",
+          "length": 779,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 45 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.45:P:original-chapter-introduction",
+          "hash": "e598fb54df7a0519157bd2f9794ecf17ce7b2d77b34b69d2c6959e4264ba3336",
+          "length": 996,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 46 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.46:P:original-chapter-introduction",
+          "hash": "5175e16fd4ec097016890f588c625783c5860e261dc77aa7317008eb96de33eb",
+          "length": 914,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 47 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.47:P:original-chapter-introduction",
+          "hash": "8b768d1056fe8662ff48477c3ee11521159591d8a84027f888b5e27ccf551161",
+          "length": 509,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Jeremiah 39 eighteen-month siege chronology; Jeremiah 40 comparison with Deuteronomy 28; Jeremiah 41 authorial moral interpretation; Jeremiah 45 probable dating of subsequent prophecies; Jeremiah 46 chronology of the Egyptian campaign retained as Henry's views, not independently certified. Scope review pending."
       ]
     }
   ]
