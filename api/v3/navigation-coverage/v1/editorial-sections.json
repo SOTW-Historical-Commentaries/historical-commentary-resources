@@ -22166,6 +22166,87 @@
           "end": 1601
         }
       ]
+    },
+    "2f96688f129a86ad364a8fde8ac2638306db5bcf01d124b3aa7c9de4f663fe43": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ECC.10:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/10.json",
+        "chapter_file_sha256": "377b0f03029affa639b08e1741b8de9db5e80b726be4291f7689b1c1316904f8",
+        "section_id": "nav:matthew-henry:ECC.10:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 18185,
+        "fragment_sha256": "2f96688f129a86ad364a8fde8ac2638306db5bcf01d124b3aa7c9de4f663fe43",
+        "character_span": [
+          0,
+          2204
+        ]
+      },
+      "text_length": 1609,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ECC.10:P:original-chapter-introduction:reading:1",
+          "title": "Wisdom and the character of the sayings",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 456
+        },
+        {
+          "id": "nav:matthew-henry:ECC.10:P:original-chapter-introduction:reading:2",
+          "title": "Wisdom in private and public conduct",
+          "heading_kind": "editorial",
+          "start": 456,
+          "end": 1158
+        },
+        {
+          "id": "nav:matthew-henry:ECC.10:P:original-chapter-introduction:reading:3",
+          "title": "Wisdom and responsibility of rulers",
+          "heading_kind": "editorial",
+          "start": 1158,
+          "end": 1609
+        }
+      ]
+    },
+    "cbc0123844bb34b06d53e75820548a89307ae99dcd93546eb15daec057d6b2c2": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.3:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/3.json",
+        "chapter_file_sha256": "e9a88f88401bed982cd412f66e499c85c66b7c9bb81000e15e00f096a648f304",
+        "section_id": "nav:matthew-henry:ISA.3:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 18414,
+        "fragment_sha256": "cbc0123844bb34b06d53e75820548a89307ae99dcd93546eb15daec057d6b2c2",
+        "character_span": [
+          0,
+          2010
+        ]
+      },
+      "text_length": 1286,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.3:P:original-chapter-introduction:reading:1",
+          "title": "Judgments threatened against Judah and Jerusalem",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 621
+        },
+        {
+          "id": "nav:matthew-henry:ISA.3:P:original-chapter-introduction:reading:2",
+          "title": "Causes of judgment and assurances to individuals",
+          "heading_kind": "editorial",
+          "start": 621,
+          "end": 1286
+        }
+      ]
     }
   },
   "migration_audit": {

@@ -37489,7 +37489,8 @@
       "indexed_books": [
         "ECC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -37513,7 +37514,14 @@
       "indexed_books": [
         "ECC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 379,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "76017f45e67e8e1e19a9c3e1e3531b66184decd1a53d2a97039491cfa2292932"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -37537,7 +37545,14 @@
       "indexed_books": [
         "ECC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 919,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "c82073ccc98dc530f9e6fd0c7023f8c916d8b9a97bc2dcf18bfec39dc23ac094"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -40653,7 +40668,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1072,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "c5197889c9e5391de33ae733d0744f801a415c07cc5095bd98bbc81e6c80d460"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -40917,7 +40939,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -53519,7 +53542,14 @@
       "indexed_books": [
         "SNG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 875,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "c9c314e2dd9b3c8965b2efb445a558a710910bf2b1d19129d367bcddc75c6391"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -53543,7 +53573,14 @@
       "indexed_books": [
         "SNG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 752,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "8bc30b8e4da9e3009d70094f7efcc1a889744df76e94a033298cc34b2eb793ad"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -53567,7 +53604,14 @@
       "indexed_books": [
         "SNG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 584,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "c4fc725914c9b3aee675f69dd72c0616b620a32160009d1697fe313580170135"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -53591,7 +53635,14 @@
       "indexed_books": [
         "SNG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 531,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "e3da10ae0a327c5e123319cff460c234de8e5a360d45fab14dd0255f3cde6f6e"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -53615,7 +53666,14 @@
       "indexed_books": [
         "SNG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 610,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "6cd06e647001e83a0c505ff999060226c598c06a1e95ea8c9221276de82e6870"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -53639,7 +53697,14 @@
       "indexed_books": [
         "SNG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 529,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "cdb3a16043282aec104dcec658961f04bdd1e5a7898f2437f1e5586b1b7affa7"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -53663,7 +53728,14 @@
       "indexed_books": [
         "SNG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1095,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "776e8c40f728b1e890d4242e2b74515b4bee68b22716be89dda84057a29ee6d6"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -64205,6 +64277,110 @@
       ],
       "source_scope_observations": [
         "Proverbs 9 Christ/Wisdom typology and Proverbs 31 Lemuel authorship and household interpretation retained as Henry's views. Ecclesiastes 4 repeated 'case' possibly transcription; Ecclesiastes 6 'and good for something' appears grammatically anomalous; Ecclesiastes 7 Solomon's wives as interpretive application. Preserve original wording; source scope review pending."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "f2349c926ec62797a4f29469628f20c7a0ddf78f",
+      "method": "Checkpoint 98: individually reviewed Henry Ecclesiastes 10–12, Song of Solomon 2–8 and Isaiah 2–3; natural editorial boundaries, coherent author outlines retained",
+      "records": [
+        {
+          "title": "Ecclesiastes 10 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ECC.10:P:original-chapter-introduction",
+          "hash": "2f96688f129a86ad364a8fde8ac2638306db5bcf01d124b3aa7c9de4f663fe43",
+          "length": 1609,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 702,
+          "prior_sections": 0
+        },
+        {
+          "title": "Isaiah 3 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.3:P:original-chapter-introduction",
+          "hash": "cbc0123844bb34b06d53e75820548a89307ae99dcd93546eb15daec057d6b2c2",
+          "length": 1286,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 665,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Ecclesiastes 11 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ECC.11:P:original-chapter-introduction",
+          "hash": "76017f45e67e8e1e19a9c3e1e3531b66184decd1a53d2a97039491cfa2292932",
+          "length": 379,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Ecclesiastes 12 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ECC.12:P:original-chapter-introduction",
+          "hash": "c82073ccc98dc530f9e6fd0c7023f8c916d8b9a97bc2dcf18bfec39dc23ac094",
+          "length": 919,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Song of Solomon 2 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:SNG.2:P:original-chapter-introduction",
+          "hash": "c9c314e2dd9b3c8965b2efb445a558a710910bf2b1d19129d367bcddc75c6391",
+          "length": 875,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Song of Solomon 3 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:SNG.3:P:original-chapter-introduction",
+          "hash": "8bc30b8e4da9e3009d70094f7efcc1a889744df76e94a033298cc34b2eb793ad",
+          "length": 752,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Song of Solomon 4 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:SNG.4:P:original-chapter-introduction",
+          "hash": "c4fc725914c9b3aee675f69dd72c0616b620a32160009d1697fe313580170135",
+          "length": 584,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Song of Solomon 5 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:SNG.5:P:original-chapter-introduction",
+          "hash": "e3da10ae0a327c5e123319cff460c234de8e5a360d45fab14dd0255f3cde6f6e",
+          "length": 531,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Song of Solomon 6 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:SNG.6:P:original-chapter-introduction",
+          "hash": "6cd06e647001e83a0c505ff999060226c598c06a1e95ea8c9221276de82e6870",
+          "length": 610,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Song of Solomon 7 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:SNG.7:P:original-chapter-introduction",
+          "hash": "cdb3a16043282aec104dcec658961f04bdd1e5a7898f2437f1e5586b1b7affa7",
+          "length": 529,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Song of Solomon 8 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:SNG.8:P:original-chapter-introduction",
+          "hash": "776e8c40f728b1e890d4242e2b74515b4bee68b22716be89dda84057a29ee6d6",
+          "length": 1095,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 2 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.2:P:original-chapter-introduction",
+          "hash": "c5197889c9e5391de33ae733d0744f801a415c07cc5095bd98bbc81e6c80d460",
+          "length": 1072,
+          "reason": "existing_author_outline_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Ecclesiastes 12 possible transcription 'lie a good orator'; Song 8 unmatched closing parenthesis. Song of Solomon Christ/church allegorical reading, Isaiah 2 historical polemic concerning Jews and gospel rejection, Isaiah 3 Babylonian and Roman judgment interpretation retained as Henry's views, not independent findings. Ecclesiastes 10 historical political applications preserved. Original wording unchanged; source scope review pending."
       ]
     }
   ]
