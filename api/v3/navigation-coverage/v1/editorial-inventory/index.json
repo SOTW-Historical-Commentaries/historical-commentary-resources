@@ -30109,13 +30109,7 @@
         "PSA"
       ],
       "editorial_status": "pending_source_review",
-      "editorial_plan_status": "reviewed_continuous",
-      "editorial_disposition": {
-        "text_length": 1424,
-        "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
-        "source_fragment_sha256": "131e7bfb1bc37f0794a5f01a1cb1a7abc6e8068365a2ad539b432f6bc24b1522"
-      }
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-calvin",
@@ -30140,13 +30134,7 @@
         "PSA"
       ],
       "editorial_status": "pending_source_review",
-      "editorial_plan_status": "reviewed_continuous",
-      "editorial_disposition": {
-        "text_length": 2304,
-        "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
-        "source_fragment_sha256": "2ac074200f298b37b207836871e9f1a6db1971467b7b710ebaf862f86ef518f1"
-      }
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-calvin",
@@ -58906,6 +58894,90 @@
         {
           "section_id": "nav:john-calvin:PSA.38:P:calvin-original-chapter-argument",
           "observation": "Inherited Galileo historical note retained and labeled as such; original author attribution and source scope remain pending."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "12205156b5a4fda7e86073214c67adcd80f6dbc3",
+      "method": "Retrospective 800-character target; meaningful subject boundaries. Preserve all text and existing IDs at unchanged starts.",
+      "records": [
+        {
+          "title": "Psalm 30 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.30:P:calvin-original-chapter-argument",
+          "hash": "457bb581c83b250ac491311ff2ea1e44068645a136bc67b626128fc38fe40234",
+          "sections": 10,
+          "length": 4146,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 604,
+          "prior_sections": 4
+        },
+        {
+          "title": "Psalm 34 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument",
+          "hash": "ad5c820e18ae98aa02a23f1593aa8de1e3459b8a749eb71443629c3856730022",
+          "sections": 12,
+          "length": 5556,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 657,
+          "prior_sections": 5
+        },
+        {
+          "title": "Psalm 42 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument",
+          "hash": "ec3ad365344446cb9512203cd53f79b146890f3a56eec05c8cb063ae0a587051",
+          "sections": 8,
+          "length": 4002,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 697,
+          "prior_sections": 4
+        },
+        {
+          "title": "Psalm 44 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument",
+          "hash": "971dd6fe81b68ff647341b45a361a35d7883799eb000f8f7fe1025ac6df0f7d7",
+          "sections": 7,
+          "length": 3678,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 676,
+          "prior_sections": 4
+        },
+        {
+          "title": "Psalm 47 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.47:P:calvin-original-chapter-argument",
+          "hash": "131e7bfb1bc37f0794a5f01a1cb1a7abc6e8068365a2ad539b432f6bc24b1522",
+          "sections": 3,
+          "length": 1424,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 674,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 48 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.48:P:calvin-original-chapter-argument",
+          "hash": "2ac074200f298b37b207836871e9f1a6db1971467b7b710ebaf862f86ef518f1",
+          "sections": 5,
+          "length": 2304,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 719,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_scope_observations": [
+        {
+          "section_id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument",
+          "observation": "Inherited lexical and historical annotations retained in source order; source attribution/scope review remains pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument",
+          "observation": "Historical setting presented as Calvin's proposed interpretation, including inherited editorial note; no independent historical verification asserted."
         }
       ]
     }

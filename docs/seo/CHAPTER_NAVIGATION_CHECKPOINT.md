@@ -5,18 +5,18 @@ Date: 2026-12-06. Active work: retrospective review of already evaluated chapter
 ## Owner rule (current)
 Meaningful navigation first. Under 1,000 UTF-16 characters generally continuous unless logical navigation helps; 1,000–1,400 evaluate; over 1,400 requires subdivision. Where subdivision is necessary, aim for roughly 800 characters or fewer per section; use shorter sections where logical. Do not split sentences mechanically or create generic numbered headings. Preserve the full exact source text, author sequence, notes, quotations, source IDs and source scope. Editorial headings are navigation metadata, not original author text. Existing source scope/attribution issues remain pending separately.
 
-## Current checkpoint — retrospective batch 3
-Parent baseline: 2014dad9a7c556e99f2e0dab9b41c8ac00596a2b. Prior batch 2 at that commit corrected Calvin Psalms 3, 4, 5, 10, 16, 22, 32, 35, 36 (41 sections). Batch 3 corrected Calvin Psalms 6, 7, 18, 37, 38, 39 (39 sections). Both batches verified exact content_plain reconstruction with contiguous UTF-16 offsets, every section at most 800 characters; source entry IDs, fragment hash fields and spans matched. Original bytes and source scope unchanged. Independent SHA-256 recomputation and browser/deployment testing not performed. Existing reading IDs preserved at unchanged starts; new IDs allocated for new starts. Psalm 9 already meets the target. Original prefaces/book intros and all runtime code untouched. Recovery: use the parent commit's two affected metadata paths and this checkpoint, preserve unrelated newer work.
+## Current checkpoint — retrospective batch 4
+Parent baseline: 12205156b5a4fda7e86073214c67adcd80f6dbc3. Batch 2 corrected Calvin Psalms 3, 4, 5, 10, 16, 22, 32, 35, 36 (41 sections; commit 2014dad9a7c556e99f2e0dab9b41c8ac00596a2b). Batch 3 corrected Calvin Psalms 6, 7, 18, 37, 38, 39 (39 sections; commit 12205156b5a4fda7e86073214c67adcd80f6dbc3). Batch 4 corrected Calvin Psalms 30, 34, 42, 44, 47, 48 (45 sections). All batches verified exact content_plain reconstruction with contiguous UTF-16 offsets, every section at most 800 characters; source entry IDs, fragment hash fields and spans matched. Original bytes and source scope unchanged. Independent SHA-256 recomputation and browser/deployment testing not performed. Existing reading IDs preserved at unchanged starts; new IDs allocated for new starts. Psalm 9 already meets the target. Original prefaces/book intros and all runtime code untouched. Recovery: use the parent commit's two affected metadata paths and this checkpoint, preserve unrelated newer work.
 
 ## Inventory remaining
 {
   "unreviewed": 1634,
-  "continuous": 167,
-  "curated": 47,
-  "continuousOver1400": 30,
+  "continuous": 165,
+  "curated": 49,
+  "continuousOver1400": 28,
   "continuous1000to1400": 26,
-  "curatedOver800": 31,
-  "curatedSectionsOver800": 91
+  "curatedOver800": 27,
+  "curatedSectionsOver800": 80
 }
 
-Next: Calvin Psalm 30 and 34 existing overlong sections, then Psalm 42, 44, 47, 48 and onward; include all remaining flagged Henry and Keil & Delitzsch records. Evaluate every 1,000–1,400 continuous introduction for useful navigation. Keep new chapter processing paused until retrospective clearance. Resume Henry Job 33 onward afterward. Re-read current main and checkpoint, retain prior editorial_batches, update both JSON metadata files and checkpoint atomically per batch. Do not restart previously corrected chapters or claim source-scope approval from navigation QA.
+Next: Calvin Psalm 51, 52, 53, 57, 59, 60 and onward; include all remaining flagged Henry and Keil & Delitzsch records. Evaluate every 1,000–1,400 continuous introduction for useful navigation. Keep new chapter processing paused until retrospective clearance. Resume Henry Job 33 onward afterward. Re-read current main and checkpoint, retain prior editorial_batches, update both JSON metadata files and checkpoint atomically per batch. Do not restart previously corrected chapters or claim source-scope approval from navigation QA.

@@ -14860,7 +14860,7 @@
       "sections": [
         {
           "id": "nav:john-calvin:PSA.30:P:calvin-original-chapter-argument:reading:1",
-          "title": "Calvin’s argument: chastisement and thanksgiving",
+          "title": "Thanksgiving and correction of false security",
           "heading_kind": "editorial",
           "start": 0,
           "end": 410
@@ -14870,20 +14870,62 @@
           "title": "The dedication of David’s house",
           "heading_kind": "editorial",
           "start": 410,
+          "end": 782
+        },
+        {
+          "id": "nav:john-calvin:PSA.30:P:calvin-original-chapter-argument:reading:5",
+          "title": "Why the occasion is not necessarily sickness",
+          "heading_kind": "editorial",
+          "start": 782,
           "end": 1386
         },
         {
           "id": "nav:john-calvin:PSA.30:P:calvin-original-chapter-argument:reading:3",
-          "title": "David’s restoration after Absalom’s rebellion",
+          "title": "Restoration after Absalom’s rebellion",
           "heading_kind": "editorial",
           "start": 1386,
+          "end": 1843
+        },
+        {
+          "id": "nav:john-calvin:PSA.30:P:calvin-original-chapter-argument:reading:6",
+          "title": "Prosperity, human frailty and divine chastisement",
+          "heading_kind": "editorial",
+          "start": 1843,
+          "end": 2332
+        },
+        {
+          "id": "nav:john-calvin:PSA.30:P:calvin-original-chapter-argument:reading:7",
+          "title": "Rededicating the royal house",
+          "heading_kind": "editorial",
+          "start": 2332,
           "end": 2744
         },
         {
           "id": "nav:john-calvin:PSA.30:P:calvin-original-chapter-argument:reading:4",
-          "title": "The dedication ceremony and thanksgiving",
+          "title": "Dedication as an expression of thanksgiving",
           "heading_kind": "editorial",
           "start": 2744,
+          "end": 3036
+        },
+        {
+          "id": "nav:john-calvin:PSA.30:P:calvin-original-chapter-argument:reading:8",
+          "title": "Acknowledging God’s ownership and provision",
+          "heading_kind": "editorial",
+          "start": 3036,
+          "end": 3470
+        },
+        {
+          "id": "nav:john-calvin:PSA.30:P:calvin-original-chapter-argument:reading:9",
+          "title": "Military exemption for an undedicated house",
+          "heading_kind": "editorial",
+          "start": 3470,
+          "end": 3683
+        },
+        {
+          "id": "nav:john-calvin:PSA.30:P:calvin-original-chapter-argument:reading:10",
+          "title": "The household as a place of worship",
+          "heading_kind": "editorial",
+          "start": 3683,
           "end": 4146
         }
       ]
@@ -14911,7 +14953,7 @@
       "sections": [
         {
           "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:1",
-          "title": "Calvin’s argument: thanksgiving for deliverance",
+          "title": "Deliverance, thanksgiving and godliness",
           "heading_kind": "editorial",
           "start": 0,
           "end": 486
@@ -14921,27 +14963,76 @@
           "title": "David’s escape from Achish",
           "heading_kind": "editorial",
           "start": 486,
+          "end": 987
+        },
+        {
+          "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:6",
+          "title": "Achish’s hostility and God’s favor",
+          "heading_kind": "editorial",
+          "start": 987,
           "end": 1528
         },
         {
           "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:3",
-          "title": "The name Abimelech and the meaning of countenance",
+          "title": "Achish and the royal title Abimelech",
           "heading_kind": "editorial",
           "start": 1528,
+          "end": 2033
+        },
+        {
+          "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:7",
+          "title": "Earlier use of the name Abimelech",
+          "heading_kind": "editorial",
+          "start": 2033,
+          "end": 2331
+        },
+        {
+          "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:8",
+          "title": "The meaning of the Hebrew word taäm",
+          "heading_kind": "editorial",
+          "start": 2331,
+          "end": 2921
+        },
+        {
+          "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:9",
+          "title": "Taste, reason and David’s feigned madness",
+          "heading_kind": "editorial",
+          "start": 2921,
           "end": 3156
         },
         {
           "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:4",
-          "title": "God’s deliverance and David’s device",
+          "title": "God’s hand in David’s escape",
           "heading_kind": "editorial",
           "start": 3156,
           "end": 3740
         },
         {
           "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:5",
-          "title": "The moral question of feigned madness",
+          "title": "Was the stratagem directed by the Holy Spirit?",
           "heading_kind": "editorial",
           "start": 3740,
+          "end": 4184
+        },
+        {
+          "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:10",
+          "title": "Divine deliverance despite human error",
+          "heading_kind": "editorial",
+          "start": 4184,
+          "end": 4525
+        },
+        {
+          "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:11",
+          "title": "Jacob’s blessing and human instruments",
+          "heading_kind": "editorial",
+          "start": 4525,
+          "end": 4899
+        },
+        {
+          "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:12",
+          "title": "David’s infirmity and the grace of God",
+          "heading_kind": "editorial",
+          "start": 4899,
           "end": 5556
         }
       ]
@@ -14969,30 +15060,58 @@
       "sections": [
         {
           "id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument:reading:1",
-          "title": "Exile, longing and hope",
+          "title": "Exile, longing for worship and inward struggle",
           "heading_kind": "editorial",
           "start": 0,
           "end": 637
         },
         {
           "id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument:reading:2",
-          "title": "The inscription and authorship question",
+          "title": "The sons of Korah and the question of authorship",
           "heading_kind": "editorial",
           "start": 637,
-          "end": 1987
+          "end": 1182
         },
         {
-          "id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument:reading:3",
-          "title": "The meaning of maskil",
+          "id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument:reading:5",
+          "title": "The sons of Korah as keepers of the psalms",
           "heading_kind": "editorial",
-          "start": 1987,
+          "start": 1182,
+          "end": 1753
+        },
+        {
+          "id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument:reading:6",
+          "title": "David’s omitted name and the meaning of Maskil",
+          "heading_kind": "editorial",
+          "start": 1753,
           "end": 2450
         },
         {
           "id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument:reading:4",
-          "title": "The occasion of composition",
+          "title": "The occasion: Saul’s persecution or Absalom’s rebellion",
           "heading_kind": "editorial",
           "start": 2450,
+          "end": 2887
+        },
+        {
+          "id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument:reading:7",
+          "title": "Evidence for a prolonged exile",
+          "heading_kind": "editorial",
+          "start": 2887,
+          "end": 3271
+        },
+        {
+          "id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument:reading:8",
+          "title": "Worship during Saul’s reign",
+          "heading_kind": "editorial",
+          "start": 3271,
+          "end": 3710
+        },
+        {
+          "id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument:reading:9",
+          "title": "David’s attendance at the holy assemblies",
+          "heading_kind": "editorial",
+          "start": 3710,
           "end": 4002
         }
       ]
@@ -15023,27 +15142,48 @@
           "title": "The psalm’s three principal parts",
           "heading_kind": "editorial",
           "start": 0,
+          "end": 563
+        },
+        {
+          "id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument:reading:5",
+          "title": "Persecution for faithfulness and the closing prayer",
+          "heading_kind": "editorial",
+          "start": 563,
           "end": 879
         },
         {
           "id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument:reading:2",
-          "title": "Authorship and possible historical settings",
+          "title": "Authorship and the proposed Antiochus setting",
           "heading_kind": "editorial",
           "start": 879,
+          "end": 1501
+        },
+        {
+          "id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument:reading:6",
+          "title": "Historical evidence for the Antiochus setting",
+          "heading_kind": "editorial",
+          "start": 1501,
+          "end": 1952
+        },
+        {
+          "id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument:reading:7",
+          "title": "Other possible historical settings",
+          "heading_kind": "editorial",
+          "start": 1952,
           "end": 2391
         },
         {
           "id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument:reading:3",
-          "title": "The afflicted church and the cross",
+          "title": "Application to the Church in Romans 8",
           "heading_kind": "editorial",
           "start": 2391,
-          "end": 3283
+          "end": 3002
         },
         {
-          "id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument:reading:4",
-          "title": "The meaning of maskil",
+          "id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument:reading:8",
+          "title": "Christ’s redemption and the meaning of Maskil",
           "heading_kind": "editorial",
-          "start": 3283,
+          "start": 3002,
           "end": 3678
         }
       ]
@@ -16990,6 +17130,108 @@
           "heading_kind": "editorial",
           "start": 1591,
           "end": 1985
+        }
+      ]
+    },
+    "131e7bfb1bc37f0794a5f01a1cb1a7abc6e8068365a2ad539b432f6bc24b1522": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.47:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/47.json",
+        "chapter_file_sha256": "a4b98e6a0afa60a695459b028b88e77a571b5d5ae107ef48cd766dea200b49ce",
+        "section_id": "nav:john-calvin:PSA.47:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.47.1-9:210:2531567:4472",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "131e7bfb1bc37f0794a5f01a1cb1a7abc6e8068365a2ad539b432f6bc24b1522",
+        "character_span": [
+          126,
+          1765
+        ]
+      },
+      "text_length": 1424,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.47:P:calvin-original-chapter-argument:reading:1",
+          "title": "The uncertain occasion and public worship",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 674
+        },
+        {
+          "id": "nav:john-calvin:PSA.47:P:calvin-original-chapter-argument:reading:2",
+          "title": "All nations called to worship God",
+          "heading_kind": "editorial",
+          "start": 674,
+          "end": 1000
+        },
+        {
+          "id": "nav:john-calvin:PSA.47:P:calvin-original-chapter-argument:reading:3",
+          "title": "The future kingdom of Christ",
+          "heading_kind": "editorial",
+          "start": 1000,
+          "end": 1424
+        }
+      ]
+    },
+    "2ac074200f298b37b207836871e9f1a6db1971467b7b710ebaf862f86ef518f1": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.48:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/48.json",
+        "chapter_file_sha256": "9c9dde67274940d8bbbe059ce8253bb7928a85bbe6d68cdd2bfbed163707df80",
+        "section_id": "nav:john-calvin:PSA.48:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.48.1-14:210:2562551:5822",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "2ac074200f298b37b207836871e9f1a6db1971467b7b710ebaf862f86ef518f1",
+        "character_span": [
+          126,
+          2755
+        ]
+      },
+      "text_length": 2304,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.48:P:calvin-original-chapter-argument:reading:1",
+          "title": "Jerusalem’s deliverance and God’s continuing protection",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 719
+        },
+        {
+          "id": "nav:john-calvin:PSA.48:P:calvin-original-chapter-argument:reading:2",
+          "title": "The sanctuary on Mount Zion",
+          "heading_kind": "editorial",
+          "start": 719,
+          "end": 986
+        },
+        {
+          "id": "nav:john-calvin:PSA.48:P:calvin-original-chapter-argument:reading:3",
+          "title": "Why Calvin dates the psalm after David",
+          "heading_kind": "editorial",
+          "start": 986,
+          "end": 1490
+        },
+        {
+          "id": "nav:john-calvin:PSA.48:P:calvin-original-chapter-argument:reading:4",
+          "title": "Possible historical settings under Judah’s kings",
+          "heading_kind": "editorial",
+          "start": 1490,
+          "end": 1923
+        },
+        {
+          "id": "nav:john-calvin:PSA.48:P:calvin-original-chapter-argument:reading:5",
+          "title": "Assurance of God’s favor and protection",
+          "heading_kind": "editorial",
+          "start": 1923,
+          "end": 2304
         }
       ]
     }
@@ -21404,6 +21646,90 @@
         {
           "section_id": "nav:john-calvin:PSA.38:P:calvin-original-chapter-argument",
           "observation": "Inherited Galileo historical note retained and labeled as such; original author attribution and source scope remain pending."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "12205156b5a4fda7e86073214c67adcd80f6dbc3",
+      "method": "Retrospective 800-character target; meaningful subject boundaries. Preserve all text and existing IDs at unchanged starts.",
+      "records": [
+        {
+          "title": "Psalm 30 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.30:P:calvin-original-chapter-argument",
+          "hash": "457bb581c83b250ac491311ff2ea1e44068645a136bc67b626128fc38fe40234",
+          "sections": 10,
+          "length": 4146,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 604,
+          "prior_sections": 4
+        },
+        {
+          "title": "Psalm 34 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument",
+          "hash": "ad5c820e18ae98aa02a23f1593aa8de1e3459b8a749eb71443629c3856730022",
+          "sections": 12,
+          "length": 5556,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 657,
+          "prior_sections": 5
+        },
+        {
+          "title": "Psalm 42 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument",
+          "hash": "ec3ad365344446cb9512203cd53f79b146890f3a56eec05c8cb063ae0a587051",
+          "sections": 8,
+          "length": 4002,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 697,
+          "prior_sections": 4
+        },
+        {
+          "title": "Psalm 44 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument",
+          "hash": "971dd6fe81b68ff647341b45a361a35d7883799eb000f8f7fe1025ac6df0f7d7",
+          "sections": 7,
+          "length": 3678,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 676,
+          "prior_sections": 4
+        },
+        {
+          "title": "Psalm 47 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.47:P:calvin-original-chapter-argument",
+          "hash": "131e7bfb1bc37f0794a5f01a1cb1a7abc6e8068365a2ad539b432f6bc24b1522",
+          "sections": 3,
+          "length": 1424,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 674,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 48 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.48:P:calvin-original-chapter-argument",
+          "hash": "2ac074200f298b37b207836871e9f1a6db1971467b7b710ebaf862f86ef518f1",
+          "sections": 5,
+          "length": 2304,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 719,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_scope_observations": [
+        {
+          "section_id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument",
+          "observation": "Inherited lexical and historical annotations retained in source order; source attribution/scope review remains pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument",
+          "observation": "Historical setting presented as Calvin's proposed interpretation, including inherited editorial note; no independent historical verification asserted."
         }
       ]
     }
