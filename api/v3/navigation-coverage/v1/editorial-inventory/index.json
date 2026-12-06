@@ -60567,6 +60567,148 @@
         }
       ],
       "source_scope_observations": []
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "a80cba4eca7cc61cffb4e31c8d2a28a1436e9848",
+      "method": "Retrospective R21: independent pre-R10 plan audit, eight original Calvin chapter arguments. Validate source identity, serialized exact coverage, natural navigation and preserved IDs. Refine only long sections at plausible thematic boundaries; 800 is not a hard cap.",
+      "records": [
+        {
+          "title": "Psalm 10 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.10:P:calvin-original-chapter-argument",
+          "hash": "d11bef363f4ea278f463a2665f5623cf7cf487a7f3081408d2e0724dd245c288",
+          "length": 1538,
+          "sections": 4,
+          "prior_sections": 4,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 601,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 102 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.102:P:calvin-original-chapter-argument",
+          "hash": "7bd3d5f9d64e320e6aa84e15da17cfca9df504e64d06b94cb38856922264b1ef",
+          "length": 4549,
+          "sections": 6,
+          "prior_sections": 4,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 920,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "refined_natural_boundaries"
+        },
+        {
+          "title": "Psalm 105 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.105:P:calvin-original-chapter-argument",
+          "hash": "90ccb86df63fb35699de203760747f67ec712c1424b35d74ea077b0ac5b85261",
+          "length": 1517,
+          "sections": 3,
+          "prior_sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 610,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 106 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.106:P:calvin-original-chapter-argument",
+          "hash": "ca934eb2651520e40a891b22723ccc76fc8a7b5a007d469a5ff5a82fa13a4dbb",
+          "length": 1775,
+          "sections": 3,
+          "prior_sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 651,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 107 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.107:P:calvin-original-chapter-argument",
+          "hash": "a7c9b29c1aa33cc4a727dfa45a7b540e7948ab1edb35dcccc367e64eb968bcd5",
+          "length": 3569,
+          "sections": 4,
+          "prior_sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1159,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "refined_natural_boundaries"
+        },
+        {
+          "title": "Psalm 109 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.109:P:calvin-original-chapter-argument",
+          "hash": "a9510c5f896bc5ad1bef0e8512053b7da7f81ec5ffebcf1054c38a3fac0067a1",
+          "length": 1748,
+          "sections": 4,
+          "prior_sections": 4,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 577,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 110 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.110:P:calvin-original-chapter-argument",
+          "hash": "0a602b1c7c09d163345ae3ab8f7f533384f19cf68d1cc89512fbe8bea7d391b8",
+          "length": 3780,
+          "sections": 5,
+          "prior_sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 878,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "refined_natural_boundaries"
+        },
+        {
+          "title": "Psalm 111 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.111:P:calvin-original-chapter-argument",
+          "hash": "7d54a236bfb2f244edf61d14b8c58cda63cb9335ae90fac34c63ecb0e2c17e66",
+          "length": 3382,
+          "sections": 5,
+          "prior_sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 971,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "refined_natural_boundaries"
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_scope_observations": [
+        {
+          "section_id": "nav:john-calvin:PSA.102:P:calvin-original-chapter-argument",
+          "observation": "Inherited historical notes, quotations or interpretive claims retained as source; attribution/scope review pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.105:P:calvin-original-chapter-argument",
+          "observation": "Inherited historical notes, quotations or interpretive claims retained as source; attribution/scope review pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.106:P:calvin-original-chapter-argument",
+          "observation": "Inherited historical notes, quotations or interpretive claims retained as source; attribution/scope review pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.107:P:calvin-original-chapter-argument",
+          "observation": "Inherited historical notes, quotations or interpretive claims retained as source; attribution/scope review pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.109:P:calvin-original-chapter-argument",
+          "observation": "Inherited historical notes, quotations or interpretive claims retained as source; attribution/scope review pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.110:P:calvin-original-chapter-argument",
+          "observation": "Inherited historical notes, quotations or interpretive claims retained as source; attribution/scope review pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.111:P:calvin-original-chapter-argument",
+          "observation": "Inherited historical notes, quotations or interpretive claims retained as source; attribution/scope review pending."
+        }
+      ]
     }
   ]
 }

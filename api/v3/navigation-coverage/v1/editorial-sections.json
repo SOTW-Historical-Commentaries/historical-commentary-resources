@@ -16342,6 +16342,13 @@
           "title": "The occasion and purpose of the prayer",
           "heading_kind": "editorial",
           "start": 883,
+          "end": 1661
+        },
+        {
+          "id": "nav:john-calvin:PSA.102:P:calvin-original-chapter-argument:reading:5",
+          "title": "Inherited interpretations of the occasion and authorship",
+          "heading_kind": "editorial",
+          "start": 1661,
           "end": 2581
         },
         {
@@ -16356,6 +16363,13 @@
           "title": "The language of distress and meditation",
           "heading_kind": "editorial",
           "start": 3256,
+          "end": 4077
+        },
+        {
+          "id": "nav:john-calvin:PSA.102:P:calvin-original-chapter-argument:reading:6",
+          "title": "Meditation and the disposition of the worshipper",
+          "heading_kind": "editorial",
+          "start": 4077,
           "end": 4549
         }
       ]
@@ -16400,6 +16414,13 @@
           "title": "The poetic structure and themes of deliverance",
           "heading_kind": "editorial",
           "start": 2060,
+          "end": 2410
+        },
+        {
+          "id": "nav:john-calvin:PSA.107:P:calvin-original-chapter-argument:reading:4",
+          "title": "Lowth and Clarke on the poem’s literary beauty",
+          "heading_kind": "editorial",
+          "start": 2410,
           "end": 3569
         }
       ]
@@ -16437,6 +16458,20 @@
           "title": "The testimony of Christ and the apostles",
           "heading_kind": "editorial",
           "start": 770,
+          "end": 1612
+        },
+        {
+          "id": "nav:john-calvin:PSA.110:P:calvin-original-chapter-argument:reading:4",
+          "title": "The apostolic testimony",
+          "heading_kind": "editorial",
+          "start": 1612,
+          "end": 2107
+        },
+        {
+          "id": "nav:john-calvin:PSA.110:P:calvin-original-chapter-argument:reading:5",
+          "title": "The historical author’s conclusion and interpretive dispute",
+          "heading_kind": "editorial",
+          "start": 2107,
           "end": 2902
         },
         {
@@ -16474,6 +16509,20 @@
           "title": "The Passover Hallel and its historical interpretation",
           "heading_kind": "editorial",
           "start": 0,
+          "end": 971
+        },
+        {
+          "id": "nav:john-calvin:PSA.111:P:calvin-original-chapter-argument:reading:4",
+          "title": "Jebb’s argument from the Hallelujah headings",
+          "heading_kind": "editorial",
+          "start": 971,
+          "end": 1652
+        },
+        {
+          "id": "nav:john-calvin:PSA.111:P:calvin-original-chapter-argument:reading:5",
+          "title": "The feast’s order and the Hallel",
+          "heading_kind": "editorial",
+          "start": 1652,
           "end": 2135
         },
         {
