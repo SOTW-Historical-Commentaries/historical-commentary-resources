@@ -31416,7 +31416,17 @@
       "indexed_books": [
         "DEU"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_content_sha256": "968cd6f8012441a9a9f501fd060ee5d160fc263589930e4b16cff82835121114",
+      "editorial_hash_basis": "utf8_content_plain",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2837,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": null,
+        "content_plain_sha256": "968cd6f8012441a9a9f501fd060ee5d160fc263589930e4b16cff82835121114"
+      }
     },
     {
       "author_id": "john-gill",
@@ -31498,7 +31508,17 @@
       "indexed_books": [
         "EXO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_content_sha256": "dc4518d5ca96efcc21761fe66731026caada57338f50780e9a368f1ddc841707",
+      "editorial_hash_basis": "utf8_content_plain",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2762,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": null,
+        "content_plain_sha256": "dc4518d5ca96efcc21761fe66731026caada57338f50780e9a368f1ddc841707"
+      }
     },
     {
       "author_id": "john-gill",
@@ -31578,7 +31598,11 @@
       "indexed_books": [
         "GEN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_content_sha256": "5e138c084c6d528397b0dbdea1e6c20457417ccf1c8c551892075ece07619e9e",
+      "editorial_hash_basis": "utf8_content_plain",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass",
+      "editorial_plan_key": "5e138c084c6d528397b0dbdea1e6c20457417ccf1c8c551892075ece07619e9e"
     },
     {
       "author_id": "john-gill",
@@ -31732,7 +31756,14 @@
       "indexed_books": [
         "JDG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2903,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "a0e1615cc4ea298543ef18a6e4090edfe1f05fedea35e7c369931e80bcbc10ae"
+      }
     },
     {
       "author_id": "john-gill",
@@ -31856,7 +31887,11 @@
       "indexed_books": [
         "JOS"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_content_sha256": "2805683af6bede8904770793ef5e1a187b25ec802c69a0c10ed4da5b4ffdf353",
+      "editorial_hash_basis": "utf8_content_plain",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass",
+      "editorial_plan_key": "2805683af6bede8904770793ef5e1a187b25ec802c69a0c10ed4da5b4ffdf353"
     },
     {
       "author_id": "john-gill",
@@ -31920,7 +31955,17 @@
       "indexed_books": [
         "LEV"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_content_sha256": "269a6bfd8187eebd6e76d78e21867c2fe43548082cbdb376a2af36c5b4327947",
+      "editorial_hash_basis": "utf8_content_plain",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2682,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": null,
+        "content_plain_sha256": "269a6bfd8187eebd6e76d78e21867c2fe43548082cbdb376a2af36c5b4327947"
+      }
     },
     {
       "author_id": "john-gill",
@@ -32086,7 +32131,17 @@
       "indexed_books": [
         "NUM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_content_sha256": "4624d1d8629bd25bdcfc418f75b07a1ba6fb2d30de3b10c373af7a07349e2161",
+      "editorial_hash_basis": "utf8_content_plain",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1383,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": null,
+        "content_plain_sha256": "4624d1d8629bd25bdcfc418f75b07a1ba6fb2d30de3b10c373af7a07349e2161"
+      }
     },
     {
       "author_id": "john-gill",
@@ -32261,7 +32316,14 @@
       "indexed_books": [
         "RUT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2121,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "21f210658f2eff2cf8a3bbbb6158b48cdf29df6f1b1b3b342dddcb9c9f5d2dcb"
+      }
     },
     {
       "author_id": "john-gill",
@@ -54650,6 +54712,83 @@
       "continuous_dispositions": [],
       "source_observations": [
         "Second John introduction explicitly covers both Second and Third John; indexed_books already includes both. Retained single shared original fragment."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "8e4058b6c103a12fa5c5a5c895637613ad86b14d",
+      "method": "John Gill opening records: preserve short introductions and original complete text. For missing source fragment hashes, compute separate SHA-256 of UTF-8 content_plain for editorial identity; do not replace source provenance. Reader must resolve these by source route and section ID or editorial plan key.",
+      "records": [
+        {
+          "title": "Introduction · GEN",
+          "section_id": "nav:john-gill:GEN:P",
+          "hash": null,
+          "sections": 3,
+          "length": 4636,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "editorial_plan_key": "5e138c084c6d528397b0dbdea1e6c20457417ccf1c8c551892075ece07619e9e",
+          "content_plain_sha256": "5e138c084c6d528397b0dbdea1e6c20457417ccf1c8c551892075ece07619e9e"
+        },
+        {
+          "title": "Introduction · Joshua",
+          "section_id": "nav:john-gill:JOS:P:book-introduction",
+          "hash": null,
+          "sections": 4,
+          "length": 6931,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "editorial_plan_key": "2805683af6bede8904770793ef5e1a187b25ec802c69a0c10ed4da5b4ffdf353",
+          "content_plain_sha256": "2805683af6bede8904770793ef5e1a187b25ec802c69a0c10ed4da5b4ffdf353"
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction · Deuteronomy",
+          "section_id": "nav:john-gill:DEU:P:book-introduction",
+          "hash": null,
+          "length": 2837,
+          "reason": "short_introduction_preserve_complete_text",
+          "content_plain_sha256": "968cd6f8012441a9a9f501fd060ee5d160fc263589930e4b16cff82835121114"
+        },
+        {
+          "title": "Introduction · Exodus",
+          "section_id": "nav:john-gill:EXO:P",
+          "hash": null,
+          "length": 2762,
+          "reason": "short_introduction_preserve_complete_text",
+          "content_plain_sha256": "dc4518d5ca96efcc21761fe66731026caada57338f50780e9a368f1ddc841707"
+        },
+        {
+          "title": "Introduction · Judges",
+          "section_id": "nav:john-gill:JDG:P:book-introduction",
+          "hash": "a0e1615cc4ea298543ef18a6e4090edfe1f05fedea35e7c369931e80bcbc10ae",
+          "length": 2903,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction · Leviticus",
+          "section_id": "nav:john-gill:LEV:P",
+          "hash": null,
+          "length": 2682,
+          "reason": "short_introduction_preserve_complete_text",
+          "content_plain_sha256": "269a6bfd8187eebd6e76d78e21867c2fe43548082cbdb376a2af36c5b4327947"
+        },
+        {
+          "title": "Introduction · Numbers",
+          "section_id": "nav:john-gill:NUM:P",
+          "hash": null,
+          "length": 1383,
+          "reason": "short_introduction_preserve_complete_text",
+          "content_plain_sha256": "4624d1d8629bd25bdcfc418f75b07a1ba6fb2d30de3b10c373af7a07349e2161"
+        },
+        {
+          "title": "Introduction · Ruth",
+          "section_id": "nav:john-gill:RUT:P:book-introduction",
+          "hash": "21f210658f2eff2cf8a3bbbb6158b48cdf29df6f1b1b3b342dddcb9c9f5d2dcb",
+          "length": 2121,
+          "reason": "short_introduction_preserve_complete_text"
+        }
       ]
     }
   ]

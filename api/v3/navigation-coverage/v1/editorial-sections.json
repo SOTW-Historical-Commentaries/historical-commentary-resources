@@ -12511,6 +12511,99 @@
           "end": 31790
         }
       ]
+    },
+    "5e138c084c6d528397b0dbdea1e6c20457417ccf1c8c551892075ece07619e9e": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:GEN:P",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-genesis-2026-11-03/authors/john-gill/GEN/1.json",
+        "chapter_file_sha256": "9282d5b5fc3399b1ccd02f5e41f558e568d4e73349b72cfc2fa41fdd9585f792",
+        "section_id": "nav:john-gill:GEN:P",
+        "source_entry_id": null,
+        "fragment_sha256": null,
+        "character_span": null,
+        "source_record_kind": null,
+        "source_marker_index": null
+      },
+      "editorial_content_sha256": "5e138c084c6d528397b0dbdea1e6c20457417ccf1c8c551892075ece07619e9e",
+      "editorial_hash_basis": "utf8_content_plain",
+      "text_length": 4636,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:GEN:P:reading:1",
+          "title": "The book’s name and subject",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1160
+        },
+        {
+          "id": "nav:john-gill:GEN:P:reading:2",
+          "title": "Mosaic authorship and objections",
+          "heading_kind": "editorial",
+          "start": 1160,
+          "end": 2486
+        },
+        {
+          "id": "nav:john-gill:GEN:P:reading:3",
+          "title": "Inspiration, the Messiah and the purpose of Genesis",
+          "heading_kind": "editorial",
+          "start": 2486,
+          "end": 4636
+        }
+      ]
+    },
+    "2805683af6bede8904770793ef5e1a187b25ec802c69a0c10ed4da5b4ffdf353": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:JOS:P:book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-joshua-2026-11-04/authors/john-gill/JOS/1.json",
+        "chapter_file_sha256": "5507e3a4cadd624eebfbd11686fbd1fa607305398952f022b180fcc2aab4b8c4",
+        "section_id": "nav:john-gill:JOS:P:book-introduction",
+        "source_entry_id": null,
+        "fragment_sha256": null,
+        "character_span": null,
+        "source_record_kind": null,
+        "source_marker_index": null
+      },
+      "editorial_content_sha256": "2805683af6bede8904770793ef5e1a187b25ec802c69a0c10ed4da5b4ffdf353",
+      "editorial_hash_basis": "utf8_content_plain",
+      "text_length": 6931,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:JOS:P:book-introduction:reading:1",
+          "title": "Title and authorship",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2246
+        },
+        {
+          "id": "nav:john-gill:JOS:P:book-introduction:reading:2",
+          "title": "Authenticity, subject and historical purpose",
+          "heading_kind": "editorial",
+          "start": 2246,
+          "end": 3256
+        },
+        {
+          "id": "nav:john-gill:JOS:P:book-introduction:reading:3",
+          "title": "Joshua as a type of Christ",
+          "heading_kind": "editorial",
+          "start": 3256,
+          "end": 5050
+        },
+        {
+          "id": "nav:john-gill:JOS:P:book-introduction:reading:4",
+          "title": "Chronology and sources",
+          "heading_kind": "editorial",
+          "start": 5050,
+          "end": 6931
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -14939,6 +15032,83 @@
       "continuous_dispositions": [],
       "source_observations": [
         "Second John introduction explicitly covers both Second and Third John; indexed_books already includes both. Retained single shared original fragment."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "8e4058b6c103a12fa5c5a5c895637613ad86b14d",
+      "method": "John Gill opening records: preserve short introductions and original complete text. For missing source fragment hashes, compute separate SHA-256 of UTF-8 content_plain for editorial identity; do not replace source provenance. Reader must resolve these by source route and section ID or editorial plan key.",
+      "records": [
+        {
+          "title": "Introduction · GEN",
+          "section_id": "nav:john-gill:GEN:P",
+          "hash": null,
+          "sections": 3,
+          "length": 4636,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "editorial_plan_key": "5e138c084c6d528397b0dbdea1e6c20457417ccf1c8c551892075ece07619e9e",
+          "content_plain_sha256": "5e138c084c6d528397b0dbdea1e6c20457417ccf1c8c551892075ece07619e9e"
+        },
+        {
+          "title": "Introduction · Joshua",
+          "section_id": "nav:john-gill:JOS:P:book-introduction",
+          "hash": null,
+          "sections": 4,
+          "length": 6931,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "editorial_plan_key": "2805683af6bede8904770793ef5e1a187b25ec802c69a0c10ed4da5b4ffdf353",
+          "content_plain_sha256": "2805683af6bede8904770793ef5e1a187b25ec802c69a0c10ed4da5b4ffdf353"
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction · Deuteronomy",
+          "section_id": "nav:john-gill:DEU:P:book-introduction",
+          "hash": null,
+          "length": 2837,
+          "reason": "short_introduction_preserve_complete_text",
+          "content_plain_sha256": "968cd6f8012441a9a9f501fd060ee5d160fc263589930e4b16cff82835121114"
+        },
+        {
+          "title": "Introduction · Exodus",
+          "section_id": "nav:john-gill:EXO:P",
+          "hash": null,
+          "length": 2762,
+          "reason": "short_introduction_preserve_complete_text",
+          "content_plain_sha256": "dc4518d5ca96efcc21761fe66731026caada57338f50780e9a368f1ddc841707"
+        },
+        {
+          "title": "Introduction · Judges",
+          "section_id": "nav:john-gill:JDG:P:book-introduction",
+          "hash": "a0e1615cc4ea298543ef18a6e4090edfe1f05fedea35e7c369931e80bcbc10ae",
+          "length": 2903,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction · Leviticus",
+          "section_id": "nav:john-gill:LEV:P",
+          "hash": null,
+          "length": 2682,
+          "reason": "short_introduction_preserve_complete_text",
+          "content_plain_sha256": "269a6bfd8187eebd6e76d78e21867c2fe43548082cbdb376a2af36c5b4327947"
+        },
+        {
+          "title": "Introduction · Numbers",
+          "section_id": "nav:john-gill:NUM:P",
+          "hash": null,
+          "length": 1383,
+          "reason": "short_introduction_preserve_complete_text",
+          "content_plain_sha256": "4624d1d8629bd25bdcfc418f75b07a1ba6fb2d30de3b10c373af7a07349e2161"
+        },
+        {
+          "title": "Introduction · Ruth",
+          "section_id": "nav:john-gill:RUT:P:book-introduction",
+          "hash": "21f210658f2eff2cf8a3bbbb6158b48cdf29df6f1b1b3b342dddcb9c9f5d2dcb",
+          "length": 2121,
+          "reason": "short_introduction_preserve_complete_text"
+        }
       ]
     }
   ]
