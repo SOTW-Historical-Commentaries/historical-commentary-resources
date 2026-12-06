@@ -31385,7 +31385,8 @@
       "indexed_books": [
         "AMO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -31664,7 +31665,8 @@
       "indexed_books": [
         "HAB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -31685,7 +31687,8 @@
       "indexed_books": [
         "HAG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -31920,7 +31923,8 @@
       "indexed_books": [
         "JON"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32060,7 +32064,8 @@
       "indexed_books": [
         "MAL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32102,7 +32107,8 @@
       "indexed_books": [
         "MIC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32144,7 +32150,8 @@
       "indexed_books": [
         "NAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32222,7 +32229,8 @@
       "indexed_books": [
         "OBA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32452,7 +32460,8 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32473,7 +32482,8 @@
       "indexed_books": [
         "ZEP"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "keil-delitzsch",
@@ -55054,6 +55064,104 @@
           "reason": "short_introduction_preserve_complete_text"
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "3d85dd7aec9857901caae774a1ae8c9e0d49a9af",
+      "method": "John Gill remaining minor prophets; preserve whole source fragments, including embedded Zephaniah 1 opening, with editorial topic divisions.",
+      "records": [
+        {
+          "title": "Introduction · Amos",
+          "section_id": "nav:john-gill:AMO:P:john-gill-book-introduction",
+          "hash": "b23d5c9dee9d1bb14663d859d63436cccbceec47298e4d9c035a6e36fb73d8d1",
+          "sections": 3,
+          "length": 3472,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Habakkuk · Original Book Introduction",
+          "section_id": "nav:john-gill:HAB:P:john-gill-book-introduction",
+          "hash": "fc81f7426eec01e0d0ba22e045f51e208cba1977e8b79eb21baa27ac88cfb3f8",
+          "sections": 4,
+          "length": 4973,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Haggai · Original Book Introduction",
+          "section_id": "nav:john-gill:HAG:P:john-gill-book-introduction",
+          "hash": "49e7b51002cb7c412a3bd2b62c7c01be149eabf9cfe15a89a2a194cf6879e654",
+          "sections": 3,
+          "length": 3113,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Jonah · Original Book Introduction",
+          "section_id": "nav:john-gill:JON:P:john-gill-book-introduction",
+          "hash": "cc1e881043874fd83f7fa2965a3415081e8dc248e8386057098ba125e4c3a44d",
+          "sections": 3,
+          "length": 4433,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Malachi · Original Book Introduction",
+          "section_id": "nav:john-gill:MAL:P:john-gill-book-introduction",
+          "hash": "d5243828f3a3a3fa17059ca310a51c0b0fc44dc3e81ed8c688f511d67e8a2880",
+          "sections": 4,
+          "length": 4203,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Micah · Original Book Introduction",
+          "section_id": "nav:john-gill:MIC:P:john-gill-book-introduction",
+          "hash": "c1bc7bee1feeb8e78b70f12bf57f378f575fc24ed818ddf6442efe302fd6defd",
+          "sections": 4,
+          "length": 4064,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Nahum · Original Book Introduction",
+          "section_id": "nav:john-gill:NAM:P:john-gill-book-introduction",
+          "hash": "27577226e7155cc894406215c59626d633cb7faa75587f4db6306960e97b3c29",
+          "sections": 3,
+          "length": 3569,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Obadiah",
+          "section_id": "nav:john-gill:OBA:P:john-gill-book-introduction",
+          "hash": "1af9c037beb08ba35d2bfaa4cffeda88bbf1b1086baa3f339a971ee1a269354a",
+          "sections": 3,
+          "length": 4045,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Zechariah · Original Book Introduction",
+          "section_id": "nav:john-gill:ZEC:P:john-gill-book-introduction",
+          "hash": "6c967712790eea2cbbfd3457b84d64521a60389b3afd1e1ff1f7aa115f70933c",
+          "sections": 3,
+          "length": 3746,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Zephaniah · Original Book Introduction",
+          "section_id": "nav:john-gill:ZEP:P:john-gill-book-introduction",
+          "hash": "24723a5a9655516fd8b2e2e9f56907a42382448e50143b1334731775688b8afb",
+          "sections": 4,
+          "length": 3965,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": []
     }
   ]
 }
