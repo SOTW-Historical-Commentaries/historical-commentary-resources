@@ -14585,6 +14585,94 @@
           "end": 6805
         }
       ]
+    },
+    "d122c1b5f19cb99c0d648364459ca28daf66364cd42113101685d31666c97290": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.6:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/6.json",
+        "chapter_file_sha256": "38ce13fb97c08f08b51169ec9ed8dd0711e065dd4fdf96b64be89d5414f10382",
+        "section_id": "nav:john-calvin:PSA.6:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.6.1-10:210:179612:9509",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "d122c1b5f19cb99c0d648364459ca28daf66364cd42113101685d31666c97290",
+        "character_span": [
+          124,
+          3873
+        ]
+      },
+      "text_length": 3012,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.6:P:calvin-original-chapter-argument:reading:1",
+          "title": "Calvin’s argument of the psalm",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 452
+        },
+        {
+          "id": "nav:john-calvin:PSA.6:P:calvin-original-chapter-argument:reading:2",
+          "title": "The inscription and the nature of David’s chastisement",
+          "heading_kind": "editorial",
+          "start": 452,
+          "end": 2227
+        },
+        {
+          "id": "nav:john-calvin:PSA.6:P:calvin-original-chapter-argument:reading:3",
+          "title": "The meaning of the eighth in the musical title",
+          "heading_kind": "editorial",
+          "start": 2227,
+          "end": 3012
+        }
+      ]
+    },
+    "71ecbcecc1a13e4acc5e7179f7544aedd770eea000c8523826998bf877badfe2": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.7:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/7.json",
+        "chapter_file_sha256": "ab19961e0b026200ac3ca81b431fed1f590a87c86d03c00c6bd528903dc76feb",
+        "section_id": "nav:john-calvin:PSA.7:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.7.1-17:210:210383:8930",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "71ecbcecc1a13e4acc5e7179f7544aedd770eea000c8523826998bf877badfe2",
+        "character_span": [
+          124,
+          4437
+        ]
+      },
+      "text_length": 3543,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.7:P:calvin-original-chapter-argument:reading:1",
+          "title": "Calvin’s argument of the psalm",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 767
+        },
+        {
+          "id": "nav:john-calvin:PSA.7:P:calvin-original-chapter-argument:reading:2",
+          "title": "Shiggaion and the musical title",
+          "heading_kind": "editorial",
+          "start": 767,
+          "end": 1793
+        },
+        {
+          "id": "nav:john-calvin:PSA.7:P:calvin-original-chapter-argument:reading:3",
+          "title": "The identity and accusation of Cush",
+          "heading_kind": "editorial",
+          "start": 1793,
+          "end": 3543
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -17780,6 +17868,90 @@
           "observation": "Available original navigation fragment ends with an open parenthesis; possible truncated extraction. Retained verbatim; source completeness review required."
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "4cbe54e832d9c01f935105e8f5688140adb1de3e",
+      "method": "Calvin Psalms 1–10 chapter arguments; keep short readings continuous and separate longer original arguments from inscription discussion at exact source boundaries.",
+      "records": [
+        {
+          "title": "Psalm 6 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.6:P:calvin-original-chapter-argument",
+          "hash": "d122c1b5f19cb99c0d648364459ca28daf66364cd42113101685d31666c97290",
+          "sections": 3,
+          "length": 3012,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Psalm 7 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.7:P:calvin-original-chapter-argument",
+          "hash": "71ecbcecc1a13e4acc5e7179f7544aedd770eea000c8523826998bf877badfe2",
+          "sections": 3,
+          "length": 3543,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Psalm 1 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.1:P:calvin-original-chapter-argument",
+          "hash": "c7d9cb429d6f27963013b7fc202a1e163c8a0fef1ba250c5fb61c77c5193f6ca",
+          "length": 499,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 2 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.2:P:calvin-original-chapter-argument",
+          "hash": "60ed8450b3a0ea32c230609ff5adf0328490a59ecf4a1d5809e17c433f794b80",
+          "length": 573,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 3 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument",
+          "hash": "012ec62233c05c00ffb425b83b44d20b2c18c8ef82744645a1a15944111ac2b3",
+          "length": 2887,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 4 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument",
+          "hash": "bb0ee91448ece5645b99cdb48c6197d199a8839693bbe8685649c8e752ef7dc8",
+          "length": 2983,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 5 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.5:P:calvin-original-chapter-argument",
+          "hash": "ed5ba82d0c94d8f106f3f27c033122e7f9aa5984fc672e18fbe7f5df45a8f12b",
+          "length": 1615,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 8 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.8:P:calvin-original-chapter-argument",
+          "hash": "5227806fab187971d7ddd717434f31ff2ad0d1798e02b5e6f02c54dd3c8917c5",
+          "length": 225,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 9 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.9:P:calvin-original-chapter-argument",
+          "hash": "61e39cbce0251e84cd27c7b05cb4970d28ebcdb7d5f504b48809a3589cf09682",
+          "length": 1830,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 10 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.10:P:calvin-original-chapter-argument",
+          "hash": "d11bef363f4ea278f463a2665f5623cf7cf487a7f3081408d2e0724dd245c288",
+          "length": 1538,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": []
     }
   ]
 }
