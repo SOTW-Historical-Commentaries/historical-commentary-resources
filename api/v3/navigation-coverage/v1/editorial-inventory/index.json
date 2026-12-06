@@ -30290,13 +30290,7 @@
         "PSA"
       ],
       "editorial_status": "pending_source_review",
-      "editorial_plan_status": "reviewed_continuous",
-      "editorial_disposition": {
-        "text_length": 1424,
-        "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
-        "source_fragment_sha256": "dffb6081401d77e7272e276c49ff7824e28cf03e0984662ea2f97f59dbdfa238"
-      }
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-calvin",
@@ -30377,13 +30371,7 @@
         "PSA"
       ],
       "editorial_status": "pending_source_review",
-      "editorial_plan_status": "reviewed_continuous",
-      "editorial_disposition": {
-        "text_length": 1701,
-        "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
-        "source_fragment_sha256": "42e7a83c40716e780433340b4bd13bc79702fcac3b2c48d36bbb8b7090d2cbca"
-      }
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-calvin",
@@ -30439,13 +30427,7 @@
         "PSA"
       ],
       "editorial_status": "pending_source_review",
-      "editorial_plan_status": "reviewed_continuous",
-      "editorial_disposition": {
-        "text_length": 1632,
-        "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
-        "source_fragment_sha256": "214a44280c09dc3579ba3c3b834ed6f468f095d1053cfaedd414aebf4b970f88"
-      }
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-calvin",
@@ -58978,6 +58960,90 @@
         {
           "section_id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument",
           "observation": "Historical setting presented as Calvin's proposed interpretation, including inherited editorial note; no independent historical verification asserted."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "2d9510ead3f5f93b2a48b0e813c33d59622e715c",
+      "method": "Retrospective 800-character target; meaningful subject boundaries. Preserve all text and existing IDs at unchanged starts.",
+      "records": [
+        {
+          "title": "Psalm 51 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.51:P:calvin-original-chapter-argument",
+          "hash": "5cf4e72c12f84c9139d5cf0232c2bbd05e25a85081b477d118edf51729a8dd02",
+          "sections": 9,
+          "length": 4104,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 784,
+          "prior_sections": 3
+        },
+        {
+          "title": "Psalm 52 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.52:P:calvin-original-chapter-argument",
+          "hash": "d69fcc6dd6a207ca7ca9dc26474d065860db0a5750fc61bf1cd9ac35e9fa0d0f",
+          "sections": 7,
+          "length": 4052,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 785,
+          "prior_sections": 4
+        },
+        {
+          "title": "Psalm 53 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.53:P:calvin-original-chapter-argument",
+          "hash": "dffb6081401d77e7272e276c49ff7824e28cf03e0984662ea2f97f59dbdfa238",
+          "sections": 3,
+          "length": 1424,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 581,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 57 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.57:P:calvin-original-chapter-argument",
+          "hash": "42e7a83c40716e780433340b4bd13bc79702fcac3b2c48d36bbb8b7090d2cbca",
+          "sections": 4,
+          "length": 1701,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 639,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 59 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.59:P:calvin-original-chapter-argument",
+          "hash": "214a44280c09dc3579ba3c3b834ed6f468f095d1053cfaedd414aebf4b970f88",
+          "sections": 3,
+          "length": 1632,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 598,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 60 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument",
+          "hash": "e64745d94e6a596011a916ee038c8fafaabda99c1b2ad57ff13e3b2d2cb869dc",
+          "sections": 12,
+          "length": 6146,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 772,
+          "prior_sections": 5
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_scope_observations": [
+        {
+          "section_id": "nav:john-calvin:PSA.53:P:calvin-original-chapter-argument",
+          "observation": "Inherited editorial cross-reference and Hammond note retained; author attribution/scope review remains pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument",
+          "observation": "Inherited French translation note, numerical correction and Street note retained; Calvin's proposed reconciliation distinguished by heading, not independently verified."
         }
       ]
     }

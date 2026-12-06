@@ -15350,23 +15350,65 @@
       "sections": [
         {
           "id": "nav:john-calvin:PSA.51:P:calvin-original-chapter-argument:reading:1",
-          "title": "David’s repentance and prayer for restoration",
+          "title": "Nathan’s rebuke and David’s repentance",
           "heading_kind": "editorial",
           "start": 0,
-          "end": 1558
+          "end": 502
         },
         {
-          "id": "nav:john-calvin:PSA.51:P:calvin-original-chapter-argument:reading:2",
-          "title": "Nathan’s reproof and divine mercy",
+          "id": "nav:john-calvin:PSA.51:P:calvin-original-chapter-argument:reading:4",
+          "title": "Hope for pardon in God’s mercy",
           "heading_kind": "editorial",
-          "start": 1558,
+          "start": 502,
+          "end": 800
+        },
+        {
+          "id": "nav:john-calvin:PSA.51:P:calvin-original-chapter-argument:reading:5",
+          "title": "Restoration to God’s favor",
+          "heading_kind": "editorial",
+          "start": 800,
+          "end": 1090
+        },
+        {
+          "id": "nav:john-calvin:PSA.51:P:calvin-original-chapter-argument:reading:6",
+          "title": "The significance of restoration for the Church",
+          "heading_kind": "editorial",
+          "start": 1090,
+          "end": 1445
+        },
+        {
+          "id": "nav:john-calvin:PSA.51:P:calvin-original-chapter-argument:reading:7",
+          "title": "The inscription and David’s spiritual lethargy",
+          "heading_kind": "editorial",
+          "start": 1445,
+          "end": 2229
+        },
+        {
+          "id": "nav:john-calvin:PSA.51:P:calvin-original-chapter-argument:reading:8",
+          "title": "The mercy of God in sending Nathan",
+          "heading_kind": "editorial",
+          "start": 2229,
           "end": 2649
         },
         {
           "id": "nav:john-calvin:PSA.51:P:calvin-original-chapter-argument:reading:3",
-          "title": "Spiritual insensibility and the call to repentance",
+          "title": "Religious practice and insensibility to sin",
           "heading_kind": "editorial",
           "start": 2649,
+          "end": 3286
+        },
+        {
+          "id": "nav:john-calvin:PSA.51:P:calvin-original-chapter-argument:reading:9",
+          "title": "David’s response to reproof",
+          "heading_kind": "editorial",
+          "start": 3286,
+          "end": 3813
+        },
+        {
+          "id": "nav:john-calvin:PSA.51:P:calvin-original-chapter-argument:reading:10",
+          "title": "An example of humble repentance",
+          "heading_kind": "editorial",
+          "start": 3813,
           "end": 4104
         }
       ]
@@ -15394,28 +15436,49 @@
       "sections": [
         {
           "id": "nav:john-calvin:PSA.52:P:calvin-original-chapter-argument:reading:1",
-          "title": "Doeg’s treachery and David’s confidence",
+          "title": "Doeg’s treachery and David’s confidence in God",
           "heading_kind": "editorial",
           "start": 0,
-          "end": 757
+          "end": 592
         },
         {
-          "id": "nav:john-calvin:PSA.52:P:calvin-original-chapter-argument:reading:2",
-          "title": "Instruction through affliction",
+          "id": "nav:john-calvin:PSA.52:P:calvin-original-chapter-argument:reading:5",
+          "title": "Maskil: instruction through chastisement",
           "heading_kind": "editorial",
-          "start": 757,
+          "start": 592,
+          "end": 1091
+        },
+        {
+          "id": "nav:john-calvin:PSA.52:P:calvin-original-chapter-argument:reading:6",
+          "title": "The special sense of Maskil in these psalms",
+          "heading_kind": "editorial",
+          "start": 1091,
           "end": 1695
         },
         {
           "id": "nav:john-calvin:PSA.52:P:calvin-original-chapter-argument:reading:3",
-          "title": "The historical occasion and Saul’s persecution",
+          "title": "David’s flight to Nob and Doeg’s report",
           "heading_kind": "editorial",
           "start": 1695,
+          "end": 2329
+        },
+        {
+          "id": "nav:john-calvin:PSA.52:P:calvin-original-chapter-argument:reading:7",
+          "title": "Saul’s cruelty and Doeg’s responsibility",
+          "heading_kind": "editorial",
+          "start": 2329,
+          "end": 2791
+        },
+        {
+          "id": "nav:john-calvin:PSA.52:P:calvin-original-chapter-argument:reading:8",
+          "title": "Walford’s inherited commentary",
+          "heading_kind": "editorial",
+          "start": 2791,
           "end": 3576
         },
         {
           "id": "nav:john-calvin:PSA.52:P:calvin-original-chapter-argument:reading:4",
-          "title": "Faith in the face of isolation",
+          "title": "David’s isolation and divine consolation",
           "heading_kind": "editorial",
           "start": 3576,
           "end": 4052
@@ -15496,37 +15559,86 @@
       "sections": [
         {
           "id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument:reading:1",
-          "title": "David’s kingship, victories and gratitude",
+          "title": "Victories and the reunification of the kingdom",
           "heading_kind": "editorial",
           "start": 0,
+          "end": 356
+        },
+        {
+          "id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument:reading:6",
+          "title": "The divine choice of David as king",
+          "heading_kind": "editorial",
+          "start": 356,
           "end": 813
         },
         {
           "id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument:reading:2",
-          "title": "The inscription and its particular instruction",
+          "title": "The inscription and Shushan-eduth",
           "heading_kind": "editorial",
           "start": 813,
+          "end": 1585
+        },
+        {
+          "id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument:reading:7",
+          "title": "The meaning of ‘to teach’",
+          "heading_kind": "editorial",
+          "start": 1585,
           "end": 2005
         },
         {
           "id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument:reading:3",
-          "title": "The duty of acknowledging David’s kingship",
+          "title": "The lesson for David’s opponents",
           "heading_kind": "editorial",
           "start": 2005,
           "end": 2599
         },
         {
           "id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument:reading:4",
-          "title": "The Syrian territories and victory accounts",
+          "title": "Aram and Mesopotamia",
           "heading_kind": "editorial",
           "start": 2599,
+          "end": 3141
+        },
+        {
+          "id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument:reading:8",
+          "title": "The inherited French translation note",
+          "heading_kind": "editorial",
+          "start": 3141,
+          "end": 3391
+        },
+        {
+          "id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument:reading:9",
+          "title": "Syria Soba and Damascus",
+          "heading_kind": "editorial",
+          "start": 3391,
+          "end": 3947
+        },
+        {
+          "id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument:reading:10",
+          "title": "Why the distant nations are named",
+          "heading_kind": "editorial",
+          "start": 3947,
           "end": 4579
         },
         {
           "id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument:reading:5",
-          "title": "The different recorded numbers and commanders",
+          "title": "Reconciling the historical record with the title",
           "heading_kind": "editorial",
           "start": 4579,
+          "end": 5350
+        },
+        {
+          "id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument:reading:11",
+          "title": "Calvin’s explanation of the difference in numbers",
+          "heading_kind": "editorial",
+          "start": 5350,
+          "end": 5544
+        },
+        {
+          "id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument:reading:12",
+          "title": "Street’s inherited textual explanation",
+          "heading_kind": "editorial",
+          "start": 5544,
           "end": 6146
         }
       ]
@@ -17232,6 +17344,145 @@
           "heading_kind": "editorial",
           "start": 1923,
           "end": 2304
+        }
+      ]
+    },
+    "dffb6081401d77e7272e276c49ff7824e28cf03e0984662ea2f97f59dbdfa238": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.53:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/53.json",
+        "chapter_file_sha256": "2e5e7e8491fb0eed29187f0894ed668977b2e5e0a6afe0c9c91a9f0c7e5d47af",
+        "section_id": "nav:john-calvin:PSA.53:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.53.1-6:210:2883364:4347",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "dffb6081401d77e7272e276c49ff7824e28cf03e0984662ea2f97f59dbdfa238",
+        "character_span": [
+          126,
+          2284
+        ]
+      },
+      "text_length": 1424,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.53:P:calvin-original-chapter-argument:reading:1",
+          "title": "Psalm 53 and its relation to Psalm 14",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 327
+        },
+        {
+          "id": "nav:john-calvin:PSA.53:P:calvin-original-chapter-argument:reading:2",
+          "title": "Possible origins of the textual differences",
+          "heading_kind": "editorial",
+          "start": 327,
+          "end": 908
+        },
+        {
+          "id": "nav:john-calvin:PSA.53:P:calvin-original-chapter-argument:reading:3",
+          "title": "Mahalath and the inherited musical explanation",
+          "heading_kind": "editorial",
+          "start": 908,
+          "end": 1424
+        }
+      ]
+    },
+    "42e7a83c40716e780433340b4bd13bc79702fcac3b2c48d36bbb8b7090d2cbca": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.57:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/57.json",
+        "chapter_file_sha256": "90fc14308c245642de59d3c7aea7cfe0802f1b5176e3088907d7b264ccd80ec3",
+        "section_id": "nav:john-calvin:PSA.57:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.57.1-11:210:3008769:9693",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "42e7a83c40716e780433340b4bd13bc79702fcac3b2c48d36bbb8b7090d2cbca",
+        "character_span": [
+          126,
+          2393
+        ]
+      },
+      "text_length": 1701,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.57:P:calvin-original-chapter-argument:reading:1",
+          "title": "Prayer for assistance and confidence in deliverance",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 297
+        },
+        {
+          "id": "nav:john-calvin:PSA.57:P:calvin-original-chapter-argument:reading:2",
+          "title": "The inscription and proposed meanings",
+          "heading_kind": "editorial",
+          "start": 297,
+          "end": 936
+        },
+        {
+          "id": "nav:john-calvin:PSA.57:P:calvin-original-chapter-argument:reading:3",
+          "title": "Calvin’s assessment of the proposed occasions",
+          "heading_kind": "editorial",
+          "start": 936,
+          "end": 1246
+        },
+        {
+          "id": "nav:john-calvin:PSA.57:P:calvin-original-chapter-argument:reading:4",
+          "title": "The two remaining interpretations",
+          "heading_kind": "editorial",
+          "start": 1246,
+          "end": 1701
+        }
+      ]
+    },
+    "214a44280c09dc3579ba3c3b834ed6f468f095d1053cfaedd414aebf4b970f88": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.59:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/59.json",
+        "chapter_file_sha256": "65f3c4e078992737dcc758f0df25adfd85280cbf931839944d16a1e9c0d5b0b0",
+        "section_id": "nav:john-calvin:PSA.59:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.59.1-17:210:3076325:5738",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "214a44280c09dc3579ba3c3b834ed6f468f095d1053cfaedd414aebf4b970f88",
+        "character_span": [
+          126,
+          2085
+        ]
+      },
+      "text_length": 1632,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.59:P:calvin-original-chapter-argument:reading:1",
+          "title": "Unjust hostility, prayer and thanksgiving",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 598
+        },
+        {
+          "id": "nav:john-calvin:PSA.59:P:calvin-original-chapter-argument:reading:2",
+          "title": "The inscription and danger to David",
+          "heading_kind": "editorial",
+          "start": 598,
+          "end": 1054
+        },
+        {
+          "id": "nav:john-calvin:PSA.59:P:calvin-original-chapter-argument:reading:3",
+          "title": "Michal’s assistance and God’s preservation",
+          "heading_kind": "editorial",
+          "start": 1054,
+          "end": 1632
         }
       ]
     }
@@ -21730,6 +21981,90 @@
         {
           "section_id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument",
           "observation": "Historical setting presented as Calvin's proposed interpretation, including inherited editorial note; no independent historical verification asserted."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "2d9510ead3f5f93b2a48b0e813c33d59622e715c",
+      "method": "Retrospective 800-character target; meaningful subject boundaries. Preserve all text and existing IDs at unchanged starts.",
+      "records": [
+        {
+          "title": "Psalm 51 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.51:P:calvin-original-chapter-argument",
+          "hash": "5cf4e72c12f84c9139d5cf0232c2bbd05e25a85081b477d118edf51729a8dd02",
+          "sections": 9,
+          "length": 4104,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 784,
+          "prior_sections": 3
+        },
+        {
+          "title": "Psalm 52 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.52:P:calvin-original-chapter-argument",
+          "hash": "d69fcc6dd6a207ca7ca9dc26474d065860db0a5750fc61bf1cd9ac35e9fa0d0f",
+          "sections": 7,
+          "length": 4052,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 785,
+          "prior_sections": 4
+        },
+        {
+          "title": "Psalm 53 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.53:P:calvin-original-chapter-argument",
+          "hash": "dffb6081401d77e7272e276c49ff7824e28cf03e0984662ea2f97f59dbdfa238",
+          "sections": 3,
+          "length": 1424,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 581,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 57 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.57:P:calvin-original-chapter-argument",
+          "hash": "42e7a83c40716e780433340b4bd13bc79702fcac3b2c48d36bbb8b7090d2cbca",
+          "sections": 4,
+          "length": 1701,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 639,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 59 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.59:P:calvin-original-chapter-argument",
+          "hash": "214a44280c09dc3579ba3c3b834ed6f468f095d1053cfaedd414aebf4b970f88",
+          "sections": 3,
+          "length": 1632,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 598,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 60 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument",
+          "hash": "e64745d94e6a596011a916ee038c8fafaabda99c1b2ad57ff13e3b2d2cb869dc",
+          "sections": 12,
+          "length": 6146,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 772,
+          "prior_sections": 5
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_scope_observations": [
+        {
+          "section_id": "nav:john-calvin:PSA.53:P:calvin-original-chapter-argument",
+          "observation": "Inherited editorial cross-reference and Hammond note retained; author attribution/scope review remains pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument",
+          "observation": "Inherited French translation note, numerical correction and Street note retained; Calvin's proposed reconciliation distinguished by heading, not independently verified."
         }
       ]
     }
