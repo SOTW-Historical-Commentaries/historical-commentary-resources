@@ -15862,6 +15862,13 @@
           "title": "The inscription and authorship",
           "heading_kind": "editorial",
           "start": 335,
+          "end": 1412
+        },
+        {
+          "id": "nav:john-calvin:PSA.72:P:calvin-original-chapter-argument:reading:5",
+          "title": "Solomon’s possible role and the meaning of the inscription",
+          "heading_kind": "editorial",
+          "start": 1412,
           "end": 1948
         },
         {
@@ -15876,6 +15883,13 @@
           "title": "The Davidic kingdom and its fulfillment in Christ",
           "heading_kind": "editorial",
           "start": 2652,
+          "end": 2989
+        },
+        {
+          "id": "nav:john-calvin:PSA.72:P:calvin-original-chapter-argument:reading:6",
+          "title": "The Davidic promise and its fulfillment in Christ",
+          "heading_kind": "editorial",
+          "start": 2989,
           "end": 4019
         }
       ]
@@ -15920,6 +15934,13 @@
           "title": "The Babylonian and Antiochene settings",
           "heading_kind": "editorial",
           "start": 1656,
+          "end": 2246
+        },
+        {
+          "id": "nav:john-calvin:PSA.74:P:calvin-original-chapter-argument:reading:6",
+          "title": "Proposed identity of Asaph and alternative dating",
+          "heading_kind": "editorial",
+          "start": 2246,
           "end": 3204
         },
         {
@@ -15927,6 +15948,13 @@
           "title": "The sanctuaries and the absence of prophets",
           "heading_kind": "editorial",
           "start": 3204,
+          "end": 3631
+        },
+        {
+          "id": "nav:john-calvin:PSA.74:P:calvin-original-chapter-argument:reading:7",
+          "title": "The synagogues and alternative explanation of destruction",
+          "heading_kind": "editorial",
+          "start": 3631,
           "end": 4561
         },
         {
@@ -15971,6 +15999,13 @@
           "title": "The inscription and the ten-tribe interpretation",
           "heading_kind": "editorial",
           "start": 376,
+          "end": 940
+        },
+        {
+          "id": "nav:john-calvin:PSA.80:P:calvin-original-chapter-argument:reading:7",
+          "title": "Hammond’s interpretation of the tribal names",
+          "heading_kind": "editorial",
+          "start": 940,
           "end": 2047
         },
         {
@@ -15985,6 +16020,13 @@
           "title": "Calvin’s argument and the editorial objection",
           "heading_kind": "editorial",
           "start": 2822,
+          "end": 3082
+        },
+        {
+          "id": "nav:john-calvin:PSA.80:P:calvin-original-chapter-argument:reading:8",
+          "title": "Inherited editorial objection to Calvin’s interpretation",
+          "heading_kind": "editorial",
+          "start": 3082,
           "end": 4170
         },
         {
@@ -15992,6 +16034,13 @@
           "title": "God’s care for the faithful remnant",
           "heading_kind": "editorial",
           "start": 4170,
+          "end": 4880
+        },
+        {
+          "id": "nav:john-calvin:PSA.80:P:calvin-original-chapter-argument:reading:9",
+          "title": "Divine care amid the apostasy",
+          "heading_kind": "editorial",
+          "start": 4880,
           "end": 5334
         },
         {
