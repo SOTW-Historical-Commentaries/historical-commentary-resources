@@ -26063,7 +26063,14 @@
       "indexed_books": [
         "2SA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 940,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "7a5330a9c9e2df52f0a74a5f63e0792c7ba0095f3bf550d8f85a7a87fcb81e5b"
+      }
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -26137,7 +26144,14 @@
       "indexed_books": [
         "3JN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 210,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "b31d0db1e5a7ddc41679117e8bbadbe87a2d5ff7cb7283b038aeffb3562f001d"
+      }
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -27085,7 +27099,14 @@
       "indexed_books": [
         "OBA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 94,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "41900197b5800705fe31d6cad5df4e985bdf5499e8e9a04ffcdca47b0ffd7094"
+      }
     },
     {
       "author_id": "jamieson-fausset-brown",
@@ -33116,7 +33137,8 @@
       "indexed_books": [
         "DAN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "keil-delitzsch",
@@ -33261,7 +33283,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 51,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "ef00141c282fd7fda2cf6af9a9562119cdbf8fb95177eb6d7c22dc9ad8724e81"
+      }
     },
     {
       "author_id": "keil-delitzsch",
@@ -33285,7 +33314,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 12,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "4a1e8544a0d9e1b556d1b83f5a1176e055bd992f6a9c5ab96b5785e9ac6e368e"
+      }
     },
     {
       "author_id": "keil-delitzsch",
@@ -33309,7 +33345,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 12,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "4a1e8544a0d9e1b556d1b83f5a1176e055bd992f6a9c5ab96b5785e9ac6e368e"
+      }
     },
     {
       "author_id": "keil-delitzsch",
@@ -55518,6 +55561,76 @@
           "hash": "4bd9006273cdbbe01c4996eb045f9b332aed0a31e218f9cdce9259788dd38d1a",
           "length": 2167,
           "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "b8388278ecd851328412bb1f1a764c0f285ad5c5",
+      "method": "Chapter introductions: preserve short originals and divide long historical discussion at textual transitions. Source-scope exceptions recorded separately.",
+      "records": [
+        {
+          "title": "Historico-Biographical Introduction",
+          "section_id": "nav:keil-delitzsch:DAN.1:P:historico-biographical-introduction",
+          "hash": "6ec21a078322a163c2301dd8c66965806a4ab447d7546de1f8fd138e3e7619c8",
+          "sections": 10,
+          "length": 36827,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "2 Samuel 22 · Introduction",
+          "section_id": "nav:jamieson-fausset-brown:2SA.22:P:chapter-introduction",
+          "hash": "7a5330a9c9e2df52f0a74a5f63e0792c7ba0095f3bf550d8f85a7a87fcb81e5b",
+          "length": 940,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "3 John · Original Chapter 1 Introduction",
+          "section_id": "nav:jamieson-fausset-brown:3JN.1:P:chapter-introduction-3-john-original-chapter-1-introduction-b31d0db",
+          "hash": "b31d0db1e5a7ddc41679117e8bbadbe87a2d5ff7cb7283b038aeffb3562f001d",
+          "length": 210,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Obadiah 1 · Original Chapter Heading",
+          "section_id": "nav:jamieson-fausset-brown:OBA.1:P:obadiah-1-original-chapter-heading",
+          "hash": "41900197b5800705fe31d6cad5df4e985bdf5499e8e9a04ffcdca47b0ffd7094",
+          "length": 94,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction to the first prophetic announcement. -",
+          "section_id": "nav:keil-delitzsch:EZK.3:P:introduction-to-the-first-prophetic-announcement",
+          "hash": "ef00141c282fd7fda2cf6af9a9562119cdbf8fb95177eb6d7c22dc9ad8724e81",
+          "length": 51,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:keil-delitzsch:EZK.38:P:introduction",
+          "hash": "4a1e8544a0d9e1b556d1b83f5a1176e055bd992f6a9c5ab96b5785e9ac6e368e",
+          "length": 12,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:keil-delitzsch:EZK.40:P:introduction",
+          "hash": "4a1e8544a0d9e1b556d1b83f5a1176e055bd992f6a9c5ab96b5785e9ac6e368e",
+          "length": 12,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        {
+          "section_id": "nav:jamieson-fausset-brown:2SA.22:P:chapter-introduction",
+          "observation": "Stored in 2 Samuel 22; original heading explicitly references 2 Samuel 23:1-7 and exposition concerns 23:1. No route changed; source-scope review needed."
+        },
+        {
+          "section_id": "nav:keil-delitzsch:DAN.1:P:historico-biographical-introduction",
+          "observation": "Preserved source includes lengthy Daniel 1:1 verse exposition following the historic introduction. Scope review remains pending."
         }
       ]
     }
