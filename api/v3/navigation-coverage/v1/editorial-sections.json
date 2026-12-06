@@ -18897,6 +18897,154 @@
           "end": 2057
         }
       ]
+    },
+    "8a07dd33cb3a20db6306376076ea00b9146aee1f6d4cb7c1d618d079317aac9d": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.113:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/113.json",
+        "chapter_file_sha256": "be4efdce4206496df45efd723d64672dd0ce8c30c7fd87f9758773781e3f8b3c",
+        "section_id": "nav:john-calvin:PSA.113:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.113.1-9:210:6298383:4707",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "8a07dd33cb3a20db6306376076ea00b9146aee1f6d4cb7c1d618d079317aac9d",
+        "character_span": [
+          128,
+          1837
+        ]
+      },
+      "text_length": 1348,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.113:P:calvin-original-chapter-argument:reading:1",
+          "title": "Providence and the praise of God",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 537
+        },
+        {
+          "id": "nav:john-calvin:PSA.113:P:calvin-original-chapter-argument:reading:2",
+          "title": "Inherited notes on the Hallel and possible authorship",
+          "heading_kind": "editorial",
+          "start": 537,
+          "end": 1348
+        }
+      ]
+    },
+    "afe800bfb9a24f73d312b8e42f3efb4bb802727b5e7a760fe5eebcf0177485c7": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.116:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/116.json",
+        "chapter_file_sha256": "e177e28ffb3be1da861f1d4ee104bf9ff436a6261a326fe46609ba1246b91dea",
+        "section_id": "nav:john-calvin:PSA.116:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.116.1-19:210:6383954:10693",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "afe800bfb9a24f73d312b8e42f3efb4bb802727b5e7a760fe5eebcf0177485c7",
+        "character_span": [
+          128,
+          1843
+        ]
+      },
+      "text_length": 1362,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.116:P:calvin-original-chapter-argument:reading:1",
+          "title": "Deliverance and thanksgiving",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 487
+        },
+        {
+          "id": "nav:john-calvin:PSA.116:P:calvin-original-chapter-argument:reading:2",
+          "title": "Inherited notes on the title and possible authorship",
+          "heading_kind": "editorial",
+          "start": 487,
+          "end": 1362
+        }
+      ]
+    },
+    "6c0d94cf042a7e2afe809759c189ce9afb8f62f45c2fde72946cf0eee5edf41e": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.146:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/146.json",
+        "chapter_file_sha256": "31c7e786fe8de4b0425863d417e2a6116b1310ae7c8fac75709b3affee84c333",
+        "section_id": "nav:john-calvin:PSA.146:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.146.1-10:211:895712:4976",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "6c0d94cf042a7e2afe809759c189ce9afb8f62f45c2fde72946cf0eee5edf41e",
+        "character_span": [
+          128,
+          1694
+        ]
+      },
+      "text_length": 1215,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.146:P:calvin-original-chapter-argument:reading:1",
+          "title": "Inherited notes on possible authorship and setting",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 785
+        },
+        {
+          "id": "nav:john-calvin:PSA.146:P:calvin-original-chapter-argument:reading:2",
+          "title": "Praise and hope in God",
+          "heading_kind": "editorial",
+          "start": 785,
+          "end": 1215
+        }
+      ]
+    },
+    "78b1f3fd8a2c272f13ae51c6ff3e16c1ce50ac3301e55e38d3d0f579c0ea4ae4": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.147:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/147.json",
+        "chapter_file_sha256": "3496feda70985b56f2102b7bd035425c28ae237549c02529d2bdaf0ffd2be700",
+        "section_id": "nav:john-calvin:PSA.147:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.147.1-20:211:916836:4106",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "78b1f3fd8a2c272f13ae51c6ff3e16c1ce50ac3301e55e38d3d0f579c0ea4ae4",
+        "character_span": [
+          128,
+          1687
+        ]
+      },
+      "text_length": 1168,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.147:P:calvin-original-chapter-argument:reading:1",
+          "title": "Praise for God’s government and care",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 449
+        },
+        {
+          "id": "nav:john-calvin:PSA.147:P:calvin-original-chapter-argument:reading:2",
+          "title": "Inherited notes on title and historical setting",
+          "heading_kind": "editorial",
+          "start": 449,
+          "end": 1168
+        }
+      ]
     }
   },
   "migration_audit": {
