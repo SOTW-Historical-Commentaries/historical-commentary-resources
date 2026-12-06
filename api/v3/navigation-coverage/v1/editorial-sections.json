@@ -16574,6 +16574,13 @@
           "title": "Alternative occasions and authorship",
           "heading_kind": "editorial",
           "start": 947,
+          "end": 1342
+        },
+        {
+          "id": "nav:john-calvin:PSA.118:P:calvin-original-chapter-argument:reading:4",
+          "title": "Phillips’s proposal for David’s inauguration",
+          "heading_kind": "editorial",
+          "start": 1342,
           "end": 2449
         },
         {
@@ -16662,6 +16669,13 @@
           "title": "Literary grandeur and divine perfections",
           "heading_kind": "editorial",
           "start": 671,
+          "end": 1211
+        },
+        {
+          "id": "nav:john-calvin:PSA.139:P:calvin-original-chapter-argument:reading:5",
+          "title": "Bishop Mant on divine omnipresence and omniscience",
+          "heading_kind": "editorial",
+          "start": 1211,
           "end": 1818
         },
         {
@@ -16676,6 +16690,13 @@
           "title": "Authorship and linguistic objections",
           "heading_kind": "editorial",
           "start": 2490,
+          "end": 2808
+        },
+        {
+          "id": "nav:john-calvin:PSA.139:P:calvin-original-chapter-argument:reading:6",
+          "title": "Counterarguments for Davidic authorship",
+          "heading_kind": "editorial",
+          "start": 2808,
           "end": 3735
         }
       ]
