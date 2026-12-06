@@ -31427,7 +31427,8 @@
       "indexed_books": [
         "DAN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -31571,7 +31572,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -31728,7 +31730,8 @@
       "indexed_books": [
         "HOS"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -31749,7 +31752,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -31823,7 +31827,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -31887,7 +31892,14 @@
       "indexed_books": [
         "JOL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2454,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "79be27f07f2077a87d79e92c5c7c03cd63a1b3b7cba167796d70404b62684395"
+      }
     },
     {
       "author_id": "john-gill",
@@ -31976,7 +31988,8 @@
       "indexed_books": [
         "LAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -54971,6 +54984,76 @@
         }
       ],
       "continuous_dispositions": []
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "e2a41b90eb186c09f831b18962aeb855c53c1c19",
+      "method": "John Gill major prophets, Hosea and Joel; editorial thematic divisions, short original text retained continuous.",
+      "records": [
+        {
+          "title": "Introduction · Daniel",
+          "section_id": "nav:john-gill:DAN:P:john-gill-book-introduction",
+          "hash": "de230f280ffdf90ef3d4ce61289ecfdf51a2d1798c92e566434dcc9f55f4cb82",
+          "sections": 5,
+          "length": 5953,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Ezekiel",
+          "section_id": "nav:john-gill:EZK:P:john-gill-book-introduction",
+          "hash": "9cb81ffed1add97a63e04be2c0c1a874dd8deb998946710bd762ac6bf55d6fbc",
+          "sections": 4,
+          "length": 4640,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Hosea",
+          "section_id": "nav:john-gill:HOS:P:john-gill-book-introduction",
+          "hash": "2b88c8d42cf336896a8b73ee8cfe8aa5867bd04e76c549692f2520f2418a6738",
+          "sections": 3,
+          "length": 3099,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Isaiah",
+          "section_id": "nav:john-gill:ISA:P:john-gill-book-introduction",
+          "hash": "23c9b379e10205e3b9f68d1b69dfbf8f1250eac452dc30e41ee8fa5dfeef50e8",
+          "sections": 4,
+          "length": 5345,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Jeremiah",
+          "section_id": "nav:john-gill:JER:P:john-gill-book-introduction",
+          "hash": "22cc45142766124ab407417eedba229531e8d7fefdc0d265b6a3711c768fa762",
+          "sections": 3,
+          "length": 3475,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Lamentations",
+          "section_id": "nav:john-gill:LAM:P:john-gill-book-introduction",
+          "hash": "ccd9163744f9456aa34cfe2e7608d91fb1228a1919918b1c99b40da22c0fab3e",
+          "sections": 4,
+          "length": 4383,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction · Joel",
+          "section_id": "nav:john-gill:JOL:P:john-gill-book-introduction",
+          "hash": "79be27f07f2077a87d79e92c5c7c03cd63a1b3b7cba167796d70404b62684395",
+          "length": 2454,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
     }
   ]
 }
