@@ -14833,6 +14833,247 @@
           "end": 5556
         }
       ]
+    },
+    "ec3ad365344446cb9512203cd53f79b146890f3a56eec05c8cb063ae0a587051": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/42.json",
+        "chapter_file_sha256": "b25ae8507c21f02eb3106e989299acfac7bbac91d8a1113186a66c97bcb9fe3d",
+        "section_id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.42.1-11:210:2302349:9875",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "ec3ad365344446cb9512203cd53f79b146890f3a56eec05c8cb063ae0a587051",
+        "character_span": [
+          126,
+          4509
+        ]
+      },
+      "text_length": 4002,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument:reading:1",
+          "title": "Exile, longing and hope",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 637
+        },
+        {
+          "id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument:reading:2",
+          "title": "The inscription and authorship question",
+          "heading_kind": "editorial",
+          "start": 637,
+          "end": 1987
+        },
+        {
+          "id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument:reading:3",
+          "title": "The meaning of maskil",
+          "heading_kind": "editorial",
+          "start": 1987,
+          "end": 2450
+        },
+        {
+          "id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument:reading:4",
+          "title": "The occasion of composition",
+          "heading_kind": "editorial",
+          "start": 2450,
+          "end": 4002
+        }
+      ]
+    },
+    "971dd6fe81b68ff647341b45a361a35d7883799eb000f8f7fe1025ac6df0f7d7": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/44.json",
+        "chapter_file_sha256": "e5146562e50d7f8cdb9f5b7338406dad264c0e395cf992dc72e644bcd9f28e4e",
+        "section_id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.44.1-26:210:2362784:9293",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "971dd6fe81b68ff647341b45a361a35d7883799eb000f8f7fe1025ac6df0f7d7",
+        "character_span": [
+          126,
+          4333
+        ]
+      },
+      "text_length": 3678,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument:reading:1",
+          "title": "The psalm’s three principal parts",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 879
+        },
+        {
+          "id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument:reading:2",
+          "title": "Authorship and possible historical settings",
+          "heading_kind": "editorial",
+          "start": 879,
+          "end": 2391
+        },
+        {
+          "id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument:reading:3",
+          "title": "The afflicted church and the cross",
+          "heading_kind": "editorial",
+          "start": 2391,
+          "end": 3283
+        },
+        {
+          "id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument:reading:4",
+          "title": "The meaning of maskil",
+          "heading_kind": "editorial",
+          "start": 3283,
+          "end": 3678
+        }
+      ]
+    },
+    "eb99818d588bd54a9a419c6951352ac3a16bc2dc6d115b0378d417b52ad69169": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.45:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/45.json",
+        "chapter_file_sha256": "bc85fe66727178c5b1f49aff682b77e23d13ccfcac6e111245c54a1de3126405",
+        "section_id": "nav:john-calvin:PSA.45:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.45.1-17:210:2435554:8299",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "eb99818d588bd54a9a419c6951352ac3a16bc2dc6d115b0378d417b52ad69169",
+        "character_span": [
+          126,
+          3849
+        ]
+      },
+      "text_length": 3032,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.45:P:calvin-original-chapter-argument:reading:1",
+          "title": "Solomon and the kingdom of Christ",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 776
+        },
+        {
+          "id": "nav:john-calvin:PSA.45:P:calvin-original-chapter-argument:reading:2",
+          "title": "Authorship and the song of loves",
+          "heading_kind": "editorial",
+          "start": 776,
+          "end": 1992
+        },
+        {
+          "id": "nav:john-calvin:PSA.45:P:calvin-original-chapter-argument:reading:3",
+          "title": "The holy union of Christ and the church",
+          "heading_kind": "editorial",
+          "start": 1992,
+          "end": 2447
+        },
+        {
+          "id": "nav:john-calvin:PSA.45:P:calvin-original-chapter-argument:reading:4",
+          "title": "The lilies and musical inscription",
+          "heading_kind": "editorial",
+          "start": 2447,
+          "end": 3032
+        }
+      ]
+    },
+    "65cd50597e572c91fd2224647ebb64ea458b665d83139d16ac81c9588bff8b65": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.46:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/46.json",
+        "chapter_file_sha256": "68eeddffb1db7a0ba833452e72ceaed1bd511b10791ee3b2ffdccdbdfaaed166",
+        "section_id": "nav:john-calvin:PSA.46:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.46.1-11:210:2499682:8950",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "65cd50597e572c91fd2224647ebb64ea458b665d83139d16ac81c9588bff8b65",
+        "character_span": [
+          126,
+          3097
+        ]
+      },
+      "text_length": 2441,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.46:P:calvin-original-chapter-argument:reading:1",
+          "title": "Deliverance and confidence in God",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 832
+        },
+        {
+          "id": "nav:john-calvin:PSA.46:P:calvin-original-chapter-argument:reading:2",
+          "title": "The meaning of Alamoth",
+          "heading_kind": "editorial",
+          "start": 832,
+          "end": 1222
+        },
+        {
+          "id": "nav:john-calvin:PSA.46:P:calvin-original-chapter-argument:reading:3",
+          "title": "Possible historical occasions and the reception of the psalm",
+          "heading_kind": "editorial",
+          "start": 1222,
+          "end": 2441
+        }
+      ]
+    },
+    "e0aadbdd021b9cab8e46a9ed18f7044c66cc9408becd707bb02c623e041fec60": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.50:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/50.json",
+        "chapter_file_sha256": "ffeef8dd54c2998fae66a34c5eb8f0b8603ae9a2de127d5ea81ec59e5217e473",
+        "section_id": "nav:john-calvin:PSA.50:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.50.1-23:210:2690895:14183",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "e0aadbdd021b9cab8e46a9ed18f7044c66cc9408becd707bb02c623e041fec60",
+        "character_span": [
+          126,
+          3543
+        ]
+      },
+      "text_length": 2775,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.50:P:calvin-original-chapter-argument:reading:1",
+          "title": "Spiritual worship and outward ceremony",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 683
+        },
+        {
+          "id": "nav:john-calvin:PSA.50:P:calvin-original-chapter-argument:reading:2",
+          "title": "Asaph and the attributed psalms",
+          "heading_kind": "editorial",
+          "start": 683,
+          "end": 1817
+        },
+        {
+          "id": "nav:john-calvin:PSA.50:P:calvin-original-chapter-argument:reading:3",
+          "title": "Ingratitude and the end of the wicked",
+          "heading_kind": "editorial",
+          "start": 1817,
+          "end": 2775
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -18358,6 +18599,101 @@
         }
       ],
       "source_scope_observations": []
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "e48bb3b6ac8faf3921d392b74a704940dfcc5ca3",
+      "method": "Calvin Psalms 41–50 chapter arguments; retain short works whole and divide extended arguments at natural transitions. Preserve existing source scope.",
+      "records": [
+        {
+          "title": "Psalm 42 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument",
+          "hash": "ec3ad365344446cb9512203cd53f79b146890f3a56eec05c8cb063ae0a587051",
+          "sections": 4,
+          "length": 4002,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Psalm 44 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument",
+          "hash": "971dd6fe81b68ff647341b45a361a35d7883799eb000f8f7fe1025ac6df0f7d7",
+          "sections": 4,
+          "length": 3678,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Psalm 45 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.45:P:calvin-original-chapter-argument",
+          "hash": "eb99818d588bd54a9a419c6951352ac3a16bc2dc6d115b0378d417b52ad69169",
+          "sections": 4,
+          "length": 3032,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Psalm 46 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.46:P:calvin-original-chapter-argument",
+          "hash": "65cd50597e572c91fd2224647ebb64ea458b665d83139d16ac81c9588bff8b65",
+          "sections": 3,
+          "length": 2441,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Psalm 50 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.50:P:calvin-original-chapter-argument",
+          "hash": "e0aadbdd021b9cab8e46a9ed18f7044c66cc9408becd707bb02c623e041fec60",
+          "sections": 3,
+          "length": 2775,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Psalm 41 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.41:P:calvin-original-chapter-argument",
+          "hash": "92744871dec0705d461f0d02d100d412f2cbf555ab941fcebc248355f8475934",
+          "length": 760,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 43 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.43:P:calvin-original-chapter-argument",
+          "hash": "1d6b891057c3af65bbd3b4931a6d0dde45215061282177185ee8d356b0db1f32",
+          "length": 944,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 47 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.47:P:calvin-original-chapter-argument",
+          "hash": "131e7bfb1bc37f0794a5f01a1cb1a7abc6e8068365a2ad539b432f6bc24b1522",
+          "length": 1424,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 48 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.48:P:calvin-original-chapter-argument",
+          "hash": "2ac074200f298b37b207836871e9f1a6db1971467b7b710ebaf862f86ef518f1",
+          "length": 2304,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 49 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.49:P:calvin-original-chapter-argument",
+          "hash": "36fa24aad39165d7e03efc393b9f9ff530a93aaf723e513afc65773a19ea303b",
+          "length": 1284,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        {
+          "section_id": "nav:john-calvin:PSA.50:P:calvin-original-chapter-argument",
+          "observation": "Ending discusses the wicked perishing like beasts and appears to echo Psalm 49; retained original indexed fragment, pending separate source-scope review."
+        }
+      ]
     }
   ]
 }
