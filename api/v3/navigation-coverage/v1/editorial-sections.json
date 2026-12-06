@@ -22673,6 +22673,242 @@
           "end": 1273
         }
       ]
+    },
+    "b8c6b22e133bbf7037165db5ec4102b5a422e2f3262451091cf5161b3be6c2a0": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.40:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/40.json",
+        "chapter_file_sha256": "cd027ad0e6def029017cb63b97000ed94c81650d1f1e49cc0f39f1e4b344f69d",
+        "section_id": "nav:matthew-henry:ISA.40:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19164,
+        "fragment_sha256": "b8c6b22e133bbf7037165db5ec4102b5a422e2f3262451091cf5161b3be6c2a0",
+        "character_span": [
+          0,
+          4173
+        ]
+      },
+      "text_length": 3292,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.40:P:original-chapter-introduction:reading:1",
+          "title": "From Assyria to Babylon and promises of comfort",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1227
+        },
+        {
+          "id": "nav:matthew-henry:ISA.40:P:original-chapter-introduction:reading:2",
+          "title": "Henry's reading of redemption in Christ",
+          "heading_kind": "editorial",
+          "start": 1227,
+          "end": 2390
+        },
+        {
+          "id": "nav:matthew-henry:ISA.40:P:original-chapter-introduction:reading:3",
+          "title": "Outline of the chapter",
+          "heading_kind": "editorial",
+          "start": 2390,
+          "end": 3292
+        }
+      ]
+    },
+    "2b238f539e3691edfc775413f3132eaf455708765461f83f80609dc1a0abd910": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.41:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/41.json",
+        "chapter_file_sha256": "ce18fd9d58db5102c16324a9a89128f111ef9a798d0864fa2d06cb63bd872397",
+        "section_id": "nav:matthew-henry:ISA.41:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19196,
+        "fragment_sha256": "2b238f539e3691edfc775413f3132eaf455708765461f83f80609dc1a0abd910",
+        "character_span": [
+          0,
+          1798
+        ]
+      },
+      "text_length": 1455,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.41:P:original-chapter-introduction:reading:1",
+          "title": "Conviction and comfort",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 631
+        },
+        {
+          "id": "nav:matthew-henry:ISA.41:P:original-chapter-introduction:reading:2",
+          "title": "God's power and the folly of idols",
+          "heading_kind": "editorial",
+          "start": 631,
+          "end": 1455
+        }
+      ]
+    },
+    "225e2f9d6e131a00393b1b89b860908d80eca8ed67e2c59c2293e72ed2a831c6": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.45:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/45.json",
+        "chapter_file_sha256": "cdee24bcaa420a849131da87b5a65225a29c68198606049c3b61c2a9fa523dcc",
+        "section_id": "nav:matthew-henry:ISA.45:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19310,
+        "fragment_sha256": "225e2f9d6e131a00393b1b89b860908d80eca8ed67e2c59c2293e72ed2a831c6",
+        "character_span": [
+          0,
+          1904
+        ]
+      },
+      "text_length": 1419,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.45:P:original-chapter-introduction:reading:1",
+          "title": "Cyrus, sovereignty and deliverance",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 749
+        },
+        {
+          "id": "nav:matthew-henry:ISA.45:P:original-chapter-introduction:reading:2",
+          "title": "Unbelief, encouragement and the true God",
+          "heading_kind": "editorial",
+          "start": 749,
+          "end": 1419
+        }
+      ]
+    },
+    "3fe33bc682727a41e035c6fbe4a119c90340dbbbba62be3d8a9b56d62af60692": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.49:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/49.json",
+        "chapter_file_sha256": "d7379f01359150622ba2f1744b40c214dc9e42a0ad25db9ac278d50eda688175",
+        "section_id": "nav:matthew-henry:ISA.49:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19389,
+        "fragment_sha256": "3fe33bc682727a41e035c6fbe4a119c90340dbbbba62be3d8a9b56d62af60692",
+        "character_span": [
+          0,
+          2073
+        ]
+      },
+      "text_length": 1577,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.49:P:original-chapter-introduction:reading:1",
+          "title": "Return from Babylon and Henry's larger interpretation",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 778
+        },
+        {
+          "id": "nav:matthew-henry:ISA.49:P:original-chapter-introduction:reading:2",
+          "title": "The Mediator and the reach of redemption",
+          "heading_kind": "editorial",
+          "start": 778,
+          "end": 1577
+        }
+      ]
+    },
+    "b8f830eca43e653309cdbd11cff33e5fc76015c521e6489b13b1a2f5b40af7a9": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.50:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/50.json",
+        "chapter_file_sha256": "10910705da8b27998b3d587e2c685b71ab2eca53fcf45e838394d5871dd97528",
+        "section_id": "nav:matthew-henry:ISA.50:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19416,
+        "fragment_sha256": "b8f830eca43e653309cdbd11cff33e5fc76015c521e6489b13b1a2f5b40af7a9",
+        "character_span": [
+          0,
+          2052
+        ]
+      },
+      "text_length": 1622,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.50:P:original-chapter-introduction:reading:1",
+          "title": "The charges, commission and message",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 747
+        },
+        {
+          "id": "nav:matthew-henry:ISA.50:P:original-chapter-introduction:reading:2",
+          "title": "Henry's twofold interpretation",
+          "heading_kind": "editorial",
+          "start": 747,
+          "end": 1622
+        }
+      ]
+    },
+    "901ef097e48b2b54823d34c693bb8804d4e9ca808b69a8093e39f58421ef9c21": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.51:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/51.json",
+        "chapter_file_sha256": "3fe0210793a4d205f6243f7f5bfd91e17328d0042f65747aebd556bc1810ddb0",
+        "section_id": "nav:matthew-henry:ISA.51:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19428,
+        "fragment_sha256": "901ef097e48b2b54823d34c693bb8804d4e9ca808b69a8093e39f58421ef9c21",
+        "character_span": [
+          0,
+          2641
+        ]
+      },
+      "text_length": 1851,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.51:P:original-chapter-introduction:reading:1",
+          "title": "Promises to the distressed church",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 781
+        },
+        {
+          "id": "nav:matthew-henry:ISA.51:P:original-chapter-introduction:reading:2",
+          "title": "Deliverance and reversal of oppression",
+          "heading_kind": "editorial",
+          "start": 781,
+          "end": 1309
+        },
+        {
+          "id": "nav:matthew-henry:ISA.51:P:original-chapter-introduction:reading:3",
+          "title": "Hearken and awake",
+          "heading_kind": "editorial",
+          "start": 1309,
+          "end": 1851
+        }
+      ]
     }
   },
   "migration_audit": {
