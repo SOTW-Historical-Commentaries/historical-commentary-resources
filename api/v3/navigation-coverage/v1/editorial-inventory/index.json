@@ -61655,6 +61655,129 @@
           "observation": "Preserve Keil’s translation, translator note and literary overview; distinguish these from a standalone chapter preface or Bible translation in scope review."
         }
       ]
+    },
+    {
+      "method": "Retrospective R28: final nine Henry plans independently checked; reconcile original 214 chapter records",
+      "records": [
+        {
+          "title": "Introduction · Genesis 1",
+          "section_id": "nav:matthew-henry:GEN.1:P",
+          "hash": "1795b2f51c73bf0f6cbf91d82f14378b366f1534e4db1ce5bcf4943eaa4a45c9",
+          "length": 2117,
+          "sections": 3,
+          "prior_sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 810,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Job 14 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.14:P:original-chapter-introduction",
+          "hash": "39f34b266d3ed3b86560033858991a0623e9279a366b19c867a34e0c8c1757da",
+          "length": 1416,
+          "sections": 3,
+          "prior_sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 551,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Job 20 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.20:P:original-chapter-introduction",
+          "hash": "b7a623b68b609f0b25239f5b47e03c2208d2627ba7251ea7847d6cf7feecd48b",
+          "length": 1411,
+          "sections": 2,
+          "prior_sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 739,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Job 21 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.21:P:original-chapter-introduction",
+          "hash": "063b711e3b73140211647ceef972b790d755941f7c7d5c564a0c0e79b0d6a098",
+          "length": 1803,
+          "sections": 3,
+          "prior_sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 690,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Job 24 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.24:P:original-chapter-introduction",
+          "hash": "a9e421e8e48ada5f7da3f4731797318bb3c8645683444fa05d9960e70e221550",
+          "length": 1490,
+          "sections": 2,
+          "prior_sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 767,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Job 28 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.28:P:original-chapter-introduction",
+          "hash": "8a65ca206d702d95bafea4e4d8ba5c5caaa8e1a6c09e006ba2ff11c8071840d8",
+          "length": 1901,
+          "sections": 3,
+          "prior_sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 672,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Job 29 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.29:P:original-chapter-introduction",
+          "hash": "2def2aa30360723757873e59243840e94118d09a7a66166bd26c83ca123b8f05",
+          "length": 1544,
+          "sections": 3,
+          "prior_sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 613,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Job 31 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.31:P:original-chapter-introduction",
+          "hash": "ae45d01d566c440fc4b7d62c554703e9696b4ee52afa5f1b994242119902c81a",
+          "length": 2635,
+          "sections": 5,
+          "prior_sections": 5,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 682,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Job 4 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.4:P:original-chapter-introduction",
+          "hash": "a664e97068d8edd816364dc3d3142821510dadd7da5d6f143924822168a90db1",
+          "length": 2489,
+          "sections": 4,
+          "prior_sections": 4,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 903,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        }
+      ],
+      "continuous_dispositions": []
     }
   ]
 }
