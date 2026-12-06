@@ -18737,6 +18737,166 @@
           "end": 2489
         }
       ]
+    },
+    "0a5ae81fe243b293e1188f6b5ddfec177495b650726e50710b3cb600264f3bf2": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.33:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/33.json",
+        "chapter_file_sha256": "66dfa93d76df8a4e143911bce437882248ce9d7d4fbf501aff99d193c8bc2e68",
+        "section_id": "nav:matthew-henry:JOB.33:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 14139,
+        "fragment_sha256": "0a5ae81fe243b293e1188f6b5ddfec177495b650726e50710b3cb600264f3bf2",
+        "character_span": [
+          0,
+          2371
+        ]
+      },
+      "text_length": 1790,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.33:P:original-chapter-introduction:reading:1",
+          "title": "Elihu addresses Job directly",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 610
+        },
+        {
+          "id": "nav:matthew-henry:JOB.33:P:original-chapter-introduction:reading:2",
+          "title": "Elihu’s charge and God’s sovereign dominion",
+          "heading_kind": "editorial",
+          "start": 610,
+          "end": 1103
+        },
+        {
+          "id": "nav:matthew-henry:JOB.33:P:original-chapter-introduction:reading:3",
+          "title": "Instruction through dreams",
+          "heading_kind": "editorial",
+          "start": 1103,
+          "end": 1275
+        },
+        {
+          "id": "nav:matthew-henry:JOB.33:P:original-chapter-introduction:reading:4",
+          "title": "Affliction, divine grace and the concluding request",
+          "heading_kind": "editorial",
+          "start": 1275,
+          "end": 1790
+        }
+      ]
+    },
+    "5c4d2bade2f06aa366b3eba47a6c4e274d27cc209897c8a075f7479276517e28": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.38:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/38.json",
+        "chapter_file_sha256": "a72d4ad791541f4d8499378d14236ecfec35edc2d2af88af2adf4e5b9314de58",
+        "section_id": "nav:matthew-henry:JOB.38:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 14287,
+        "fragment_sha256": "5c4d2bade2f06aa366b3eba47a6c4e274d27cc209897c8a075f7479276517e28",
+        "character_span": [
+          0,
+          3487
+        ]
+      },
+      "text_length": 2715,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.38:P:original-chapter-introduction:reading:1",
+          "title": "God has the final word",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 446
+        },
+        {
+          "id": "nav:matthew-henry:JOB.38:P:original-chapter-introduction:reading:2",
+          "title": "Job’s appeal and preparation for God’s answer",
+          "heading_kind": "editorial",
+          "start": 446,
+          "end": 1073
+        },
+        {
+          "id": "nav:matthew-henry:JOB.38:P:original-chapter-introduction:reading:3",
+          "title": "The purpose of God’s discourse",
+          "heading_kind": "editorial",
+          "start": 1073,
+          "end": 1516
+        },
+        {
+          "id": "nav:matthew-henry:JOB.38:P:original-chapter-introduction:reading:4",
+          "title": "Job’s ignorance of the earth, sea and heavens",
+          "heading_kind": "editorial",
+          "start": 1516,
+          "end": 1996
+        },
+        {
+          "id": "nav:matthew-henry:JOB.38:P:original-chapter-introduction:reading:5",
+          "title": "Human weakness before God’s works",
+          "heading_kind": "editorial",
+          "start": 1996,
+          "end": 2320
+        },
+        {
+          "id": "nav:matthew-henry:JOB.38:P:original-chapter-introduction:reading:6",
+          "title": "The argument from nature to providence",
+          "heading_kind": "editorial",
+          "start": 2320,
+          "end": 2715
+        }
+      ]
+    },
+    "8fff25f508daf0897ea1b0ae5a168281f40f3e4ae70bf698272cfb3f8b647c29": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.42:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/42.json",
+        "chapter_file_sha256": "850061a42f5aa46dbf55d3de825b8985b96f528505ff4e09ebe99e17360ae7a5",
+        "section_id": "nav:matthew-henry:JOB.42:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 14420,
+        "fragment_sha256": "8fff25f508daf0897ea1b0ae5a168281f40f3e4ae70bf698272cfb3f8b647c29",
+        "character_span": [
+          0,
+          2397
+        ]
+      },
+      "text_length": 2057,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.42:P:original-chapter-introduction:reading:1",
+          "title": "The end of Job’s story and his repentance",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 792
+        },
+        {
+          "id": "nav:matthew-henry:JOB.42:P:original-chapter-introduction:reading:2",
+          "title": "The reconciliation of Job and his friends",
+          "heading_kind": "editorial",
+          "start": 792,
+          "end": 1348
+        },
+        {
+          "id": "nav:matthew-henry:JOB.42:P:original-chapter-introduction:reading:3",
+          "title": "Job’s restoration and the lesson of hope",
+          "heading_kind": "editorial",
+          "start": 1348,
+          "end": 2057
+        }
+      ]
     }
   },
   "migration_audit": {
