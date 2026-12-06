@@ -13735,6 +13735,136 @@
           "end": 3965
         }
       ]
+    },
+    "52cc7b6dd8d0ecb92dec72e3060aced937cbe6347b585cbb47fbbe3f3943aad9": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:JHN:P:john-gill-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-john-2026-11-12/authors/john-gill/JHN/1.json",
+        "chapter_file_sha256": "0f47f20c9877258a8d15df531786d65de7989bfe3838915cf3f0748287902217",
+        "section_id": "nav:john-gill:JHN:P:john-gill-book-introduction",
+        "source_entry_id": null,
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "52cc7b6dd8d0ecb92dec72e3060aced937cbe6347b585cbb47fbbe3f3943aad9",
+        "character_span": null
+      },
+      "text_length": 3782,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:JHN:P:john-gill-book-introduction:reading:1",
+          "title": "Authorship and the purpose of John’s Gospel",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1634
+        },
+        {
+          "id": "nav:john-gill:JHN:P:john-gill-book-introduction:reading:2",
+          "title": "Distinctive content and eyewitness testimony",
+          "heading_kind": "editorial",
+          "start": 1634,
+          "end": 2970
+        },
+        {
+          "id": "nav:john-gill:JHN:P:john-gill-book-introduction:reading:3",
+          "title": "Place and date of composition",
+          "heading_kind": "editorial",
+          "start": 2970,
+          "end": 3782
+        }
+      ]
+    },
+    "5c69a0278e5f3621aec91fe3885f02bdb8eb125952570c75f4839ea448396f89": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:LUK:P:john-gill-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-luke-2026-11-12/authors/john-gill/LUK/1.json",
+        "chapter_file_sha256": "921970d28e7b3d99346123bee8b1b0e678e49b5c841b659281d873e415a63043",
+        "section_id": "nav:john-gill:LUK:P:john-gill-book-introduction",
+        "source_entry_id": null,
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "5c69a0278e5f3621aec91fe3885f02bdb8eb125952570c75f4839ea448396f89",
+        "character_span": null
+      },
+      "text_length": 3161,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:LUK:P:john-gill-book-introduction:reading:1",
+          "title": "Luke’s identity and travels",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1144
+        },
+        {
+          "id": "nav:john-gill:LUK:P:john-gill-book-introduction:reading:2",
+          "title": "Relationship to Paul and date of writing",
+          "heading_kind": "editorial",
+          "start": 1144,
+          "end": 2127
+        },
+        {
+          "id": "nav:john-gill:LUK:P:john-gill-book-introduction:reading:3",
+          "title": "Place of writing and authority",
+          "heading_kind": "editorial",
+          "start": 2127,
+          "end": 3161
+        }
+      ]
+    },
+    "3e3763d064fedece124d11d64dc22f531d53755fbf4b6e41e12afbec318f429c": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:MAT:P:john-gill-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-matthew-2026-11-11/authors/john-gill/MAT/1.json",
+        "chapter_file_sha256": "e640f91ccbe184a34793ac1fdce47262841b3dc3b17c9e24af7ef02d2fa445c1",
+        "section_id": "nav:john-gill:MAT:P:john-gill-book-introduction",
+        "source_entry_id": null,
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "3e3763d064fedece124d11d64dc22f531d53755fbf4b6e41e12afbec318f429c",
+        "character_span": null
+      },
+      "text_length": 5545,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:MAT:P:john-gill-book-introduction:reading:1",
+          "title": "The Gospel’s subject and message",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1071
+        },
+        {
+          "id": "nav:john-gill:MAT:P:john-gill-book-introduction:reading:2",
+          "title": "Matthew’s calling and identity",
+          "heading_kind": "editorial",
+          "start": 1071,
+          "end": 2043
+        },
+        {
+          "id": "nav:john-gill:MAT:P:john-gill-book-introduction:reading:3",
+          "title": "The language of Matthew’s Gospel",
+          "heading_kind": "editorial",
+          "start": 2043,
+          "end": 4468
+        },
+        {
+          "id": "nav:john-gill:MAT:P:john-gill-book-introduction:reading:4",
+          "title": "Date of composition and references",
+          "heading_kind": "editorial",
+          "start": 4468,
+          "end": 5545
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -16540,6 +16670,56 @@
         }
       ],
       "continuous_dispositions": []
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "47593005126315b6c081f8d5169f7e778b1dc314",
+      "method": "John Gill Gospels and Acts; longer introductions receive editorial topic sections, short works remain continuous.",
+      "records": [
+        {
+          "title": "John · Original Book Introduction",
+          "section_id": "nav:john-gill:JHN:P:john-gill-book-introduction",
+          "hash": "52cc7b6dd8d0ecb92dec72e3060aced937cbe6347b585cbb47fbbe3f3943aad9",
+          "sections": 3,
+          "length": 3782,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Luke · Original Book Introduction",
+          "section_id": "nav:john-gill:LUK:P:john-gill-book-introduction",
+          "hash": "5c69a0278e5f3621aec91fe3885f02bdb8eb125952570c75f4839ea448396f89",
+          "sections": 3,
+          "length": 3161,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Matthew · Original Book Introduction",
+          "section_id": "nav:john-gill:MAT:P:john-gill-book-introduction",
+          "hash": "3e3763d064fedece124d11d64dc22f531d53755fbf4b6e41e12afbec318f429c",
+          "sections": 4,
+          "length": 5545,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Acts · Original Book Introduction",
+          "section_id": "nav:john-gill:ACT:P:john-gill-book-introduction",
+          "hash": "571b22796d0a848b722e19fc45ff0eea6f53028ca5fee81932387082e66552e1",
+          "length": 2341,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Mark · Original Book Introduction",
+          "section_id": "nav:john-gill:MRK:P:john-gill-book-introduction",
+          "hash": "244dcec6d626b5152cb131a5b9b4dd6a2d3749621a3c85b8c3615f577b3f9e29",
+          "length": 1242,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
     }
   ]
 }

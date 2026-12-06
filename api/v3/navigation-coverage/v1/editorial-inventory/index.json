@@ -31364,7 +31364,14 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2341,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "571b22796d0a848b722e19fc45ff0eea6f53028ca5fee81932387082e66552e1"
+      }
     },
     {
       "author_id": "john-gill",
@@ -31852,7 +31859,8 @@
       "indexed_books": [
         "JHN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32043,7 +32051,8 @@
       "indexed_books": [
         "LUK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32086,7 +32095,8 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32129,7 +32139,14 @@
       "indexed_books": [
         "MRK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1242,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "244dcec6d626b5152cb131a5b9b4dd6a2d3749621a3c85b8c3615f577b3f9e29"
+      }
     },
     {
       "author_id": "john-gill",
@@ -55162,6 +55179,56 @@
         }
       ],
       "continuous_dispositions": []
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "47593005126315b6c081f8d5169f7e778b1dc314",
+      "method": "John Gill Gospels and Acts; longer introductions receive editorial topic sections, short works remain continuous.",
+      "records": [
+        {
+          "title": "John · Original Book Introduction",
+          "section_id": "nav:john-gill:JHN:P:john-gill-book-introduction",
+          "hash": "52cc7b6dd8d0ecb92dec72e3060aced937cbe6347b585cbb47fbbe3f3943aad9",
+          "sections": 3,
+          "length": 3782,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Luke · Original Book Introduction",
+          "section_id": "nav:john-gill:LUK:P:john-gill-book-introduction",
+          "hash": "5c69a0278e5f3621aec91fe3885f02bdb8eb125952570c75f4839ea448396f89",
+          "sections": 3,
+          "length": 3161,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Matthew · Original Book Introduction",
+          "section_id": "nav:john-gill:MAT:P:john-gill-book-introduction",
+          "hash": "3e3763d064fedece124d11d64dc22f531d53755fbf4b6e41e12afbec318f429c",
+          "sections": 4,
+          "length": 5545,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Acts · Original Book Introduction",
+          "section_id": "nav:john-gill:ACT:P:john-gill-book-introduction",
+          "hash": "571b22796d0a848b722e19fc45ff0eea6f53028ca5fee81932387082e66552e1",
+          "length": 2341,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Mark · Original Book Introduction",
+          "section_id": "nav:john-gill:MRK:P:john-gill-book-introduction",
+          "hash": "244dcec6d626b5152cb131a5b9b4dd6a2d3749621a3c85b8c3615f577b3f9e29",
+          "length": 1242,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
     }
   ]
 }
