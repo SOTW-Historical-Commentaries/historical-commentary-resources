@@ -44146,7 +44146,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 790,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "ed80d39a6de166c33b567f9fa4415636a60b8a1f419fb3c4d3008891ca4e05a9"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44170,7 +44177,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 836,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "b00de98fed4a6a886fb9c86afd1d19021a397e422826270cf8840777e57c67f9"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44194,7 +44208,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1233,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "2873a9d4206fa69cb33c850aea809b46c564ae286fb63ed825f136ecec92606d"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44249,7 +44270,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1411,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "b7a623b68b609f0b25239f5b47e03c2208d2627ba7251ea7847d6cf7feecd48b"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44273,7 +44301,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1803,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "063b711e3b73140211647ceef972b790d755941f7c7d5c564a0c0e79b0d6a098"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44297,7 +44332,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1017,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "c84b4b9c467b6f9cbdc71da47b6f6390b61a77870599f2b6d6e392186c59f2c7"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44321,7 +44363,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1215,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "20f8408e83257ba3ccf6f133e321b68fd4167d8aeb76803ffe0a94ce9ace5578"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44345,7 +44394,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1490,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "a9e421e8e48ada5f7da3f4731797318bb3c8645683444fa05d9960e70e221550"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44369,7 +44425,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 647,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "0e51457ede9813b72b8a18accbfcfb78ef7626053846aacf413e2078321d3e35"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44393,7 +44456,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 891,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "b6b361594937160357252e4ee6c88799fc84fbb4dea191680984c59f656891eb"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44417,7 +44487,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1244,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "7586708c8c75c7e0a0e09d3ca5cc4755bc0b9f0d60e4193655a5843bbc7af119"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44441,7 +44518,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1901,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "8a65ca206d702d95bafea4e4d8ba5c5caaa8e1a6c09e006ba2ff11c8071840d8"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44465,7 +44549,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1544,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "2def2aa30360723757873e59243840e94118d09a7a66166bd26c83ca123b8f05"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44520,7 +44611,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1356,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "0d4ffd03c6c7fb51c42efbf293a1c49307c26c17697babc2c648b996422326ab"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44544,7 +44642,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2635,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "ae45d01d566c440fc4b7d62c554703e9696b4ee52afa5f1b994242119902c81a"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44568,7 +44673,14 @@
       "indexed_books": [
         "JOB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1039,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "112929720d83a8dfb43c767cc5a6da9057791b04d7e26f874d4a55d3bde917c0"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -58494,6 +58606,127 @@
           "observation": "Longer but coherent overview of the controversy followed by Eliphaz's chapter outline; retain continuous reading."
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "c1e7473e6b358d19be44ac117f12fbad58225940",
+      "method": "Owner-approved 1000 UTF-16 character screening; four short introductions retained automatically, twelve longer introductions evaluated and retained with existing author outlines. Introduction scope only.",
+      "records": [],
+      "continuous_dispositions": [
+        {
+          "title": "Job 17 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.17:P:original-chapter-introduction",
+          "hash": "ed80d39a6de166c33b567f9fa4415636a60b8a1f419fb3c4d3008891ca4e05a9",
+          "length": 790,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Job 18 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.18:P:original-chapter-introduction",
+          "hash": "b00de98fed4a6a886fb9c86afd1d19021a397e422826270cf8840777e57c67f9",
+          "length": 836,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Job 19 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.19:P:original-chapter-introduction",
+          "hash": "2873a9d4206fa69cb33c850aea809b46c564ae286fb63ed825f136ecec92606d",
+          "length": 1233,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Job 20 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.20:P:original-chapter-introduction",
+          "hash": "b7a623b68b609f0b25239f5b47e03c2208d2627ba7251ea7847d6cf7feecd48b",
+          "length": 1411,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Job 21 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.21:P:original-chapter-introduction",
+          "hash": "063b711e3b73140211647ceef972b790d755941f7c7d5c564a0c0e79b0d6a098",
+          "length": 1803,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Job 22 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.22:P:original-chapter-introduction",
+          "hash": "c84b4b9c467b6f9cbdc71da47b6f6390b61a77870599f2b6d6e392186c59f2c7",
+          "length": 1017,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Job 23 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.23:P:original-chapter-introduction",
+          "hash": "20f8408e83257ba3ccf6f133e321b68fd4167d8aeb76803ffe0a94ce9ace5578",
+          "length": 1215,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Job 24 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.24:P:original-chapter-introduction",
+          "hash": "a9e421e8e48ada5f7da3f4731797318bb3c8645683444fa05d9960e70e221550",
+          "length": 1490,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Job 25 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.25:P:original-chapter-introduction",
+          "hash": "0e51457ede9813b72b8a18accbfcfb78ef7626053846aacf413e2078321d3e35",
+          "length": 647,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Job 26 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.26:P:original-chapter-introduction",
+          "hash": "b6b361594937160357252e4ee6c88799fc84fbb4dea191680984c59f656891eb",
+          "length": 891,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Job 27 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.27:P:original-chapter-introduction",
+          "hash": "7586708c8c75c7e0a0e09d3ca5cc4755bc0b9f0d60e4193655a5843bbc7af119",
+          "length": 1244,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Job 28 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.28:P:original-chapter-introduction",
+          "hash": "8a65ca206d702d95bafea4e4d8ba5c5caaa8e1a6c09e006ba2ff11c8071840d8",
+          "length": 1901,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Job 29 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.29:P:original-chapter-introduction",
+          "hash": "2def2aa30360723757873e59243840e94118d09a7a66166bd26c83ca123b8f05",
+          "length": 1544,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Job 30 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.30:P:original-chapter-introduction",
+          "hash": "0d4ffd03c6c7fb51c42efbf293a1c49307c26c17697babc2c648b996422326ab",
+          "length": 1356,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Job 31 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.31:P:original-chapter-introduction",
+          "hash": "ae45d01d566c440fc4b7d62c554703e9696b4ee52afa5f1b994242119902c81a",
+          "length": 2635,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Job 32 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.32:P:original-chapter-introduction",
+          "hash": "112929720d83a8dfb43c767cc5a6da9057791b04d7e26f874d4a55d3bde917c0",
+          "length": 1039,
+          "reason": "existing_author_outline_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": []
     }
   ]
 }
