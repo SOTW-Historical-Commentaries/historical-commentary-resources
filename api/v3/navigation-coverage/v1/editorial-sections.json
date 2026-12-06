@@ -14527,6 +14527,64 @@
           "end": 36827
         }
       ]
+    },
+    "cef841fc9b9a08185fc08eb3cbc35d90c3068939267bfbeed6d6d924257f93de": {
+      "author_id": "keil-delitzsch",
+      "section_id": "nav:keil-delitzsch:LAM.1:P:sorrow-and-wailing-over-the-fall-of-jerusalem-and-judah-original-poem-and-over",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/keil-delitzsch/LAM/1.json",
+        "chapter_file_sha256": "3a405a086e535a5191113003162304e4cde0c07eca0f496a7b0dec8c3981763f",
+        "section_id": "nav:keil-delitzsch:LAM.1:P:sorrow-and-wailing-over-the-fall-of-jerusalem-and-judah-original-poem-and-over",
+        "source_entry_id": "sword:kd:LAM.1.1-11:32:141:72822",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "cef841fc9b9a08185fc08eb3cbc35d90c3068939267bfbeed6d6d924257f93de",
+        "character_span": [
+          56151,
+          66604
+        ]
+      },
+      "text_length": 6805,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:keil-delitzsch:LAM.1:P:sorrow-and-wailing-over-the-fall-of-jerusalem-and-judah-original-poem-and-over:reading:1",
+          "title": "Title and translator’s note",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 839
+        },
+        {
+          "id": "nav:keil-delitzsch:LAM.1:P:sorrow-and-wailing-over-the-fall-of-jerusalem-and-judah-original-poem-and-over:reading:2",
+          "title": "Lamentations 1:1–11 · The city’s misery",
+          "heading_kind": "editorial",
+          "start": 839,
+          "end": 3026
+        },
+        {
+          "id": "nav:keil-delitzsch:LAM.1:P:sorrow-and-wailing-over-the-fall-of-jerusalem-and-judah-original-poem-and-over:reading:3",
+          "title": "Lamentations 1:12–16 · The city’s complaint",
+          "heading_kind": "editorial",
+          "start": 3026,
+          "end": 4037
+        },
+        {
+          "id": "nav:keil-delitzsch:LAM.1:P:sorrow-and-wailing-over-the-fall-of-jerusalem-and-judah-original-poem-and-over:reading:4",
+          "title": "Lamentations 1:17–22 · Confession and appeal",
+          "heading_kind": "editorial",
+          "start": 4037,
+          "end": 5143
+        },
+        {
+          "id": "nav:keil-delitzsch:LAM.1:P:sorrow-and-wailing-over-the-fall-of-jerusalem-and-judah-original-poem-and-over:reading:5",
+          "title": "Overview of the poem’s structure",
+          "heading_kind": "editorial",
+          "start": 5143,
+          "end": 6805
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -17653,6 +17711,73 @@
         {
           "section_id": "nav:keil-delitzsch:DAN.1:P:historico-biographical-introduction",
           "observation": "Preserved source includes lengthy Daniel 1:1 verse exposition following the historic introduction. Scope review remains pending."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "d3d0f7680acc5406d054aed6faa5020c1986ef2e",
+      "method": "Complete K&D chapter introductions. Preserve short source fragments and divide the Lamentations poem at its explicit verse and overview boundaries.",
+      "records": [
+        {
+          "title": "Sorrow and Wailing over the Fall of Jerusalem and Judah · Original Poem and Overview",
+          "section_id": "nav:keil-delitzsch:LAM.1:P:sorrow-and-wailing-over-the-fall-of-jerusalem-and-judah-original-poem-and-over",
+          "hash": "cef841fc9b9a08185fc08eb3cbc35d90c3068939267bfbeed6d6d924257f93de",
+          "sections": 5,
+          "length": 6805,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Mission of Jonah to Nineveh His Flight and Punishment - Jonah 1",
+          "section_id": "nav:keil-delitzsch:JON.1:P:mission-of-jonah-to-nineveh-his-flight-and-punishment-jonah-1",
+          "hash": "774b4cfdde9ed18fd5559ee4932e7ab68203e1ac5a5cb328fd77598694d4c043",
+          "length": 535,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "The Judgment upon Samaria and Judah - Micah 1",
+          "section_id": "nav:keil-delitzsch:MIC.1:P:the-judgment-upon-samaria-and-judah-micah-1",
+          "hash": "f20bed23a0a8274b0a80ae2080d1083d626b4da642acda7a50d2e52c374194f6",
+          "length": 535,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Sins of the Leaders of the Nation, and Destruction of Jerusalem - Mic 3:1-12",
+          "section_id": "nav:keil-delitzsch:MIC.3:P:sins-of-the-leaders-of-the-nation-and-destruction-of-jerusalem-mic-3-1-12",
+          "hash": "4decbc0b7ce21853a1d22a25635eaf53e09c956a0c78a8cff3c535c94c2072e4",
+          "length": 319,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Exhortation to Repentance, and Divine Threatening - Micah 6",
+          "section_id": "nav:keil-delitzsch:MIC.6:P:exhortation-to-repentance-and-divine-threatening-micah-6",
+          "hash": "b5b3c000ff8ed537ead2847d6f468582a991e498c9e4fa75a2edffd566b9d059",
+          "length": 247,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "The Church’s Penitential Prayer, and the Divine Promise - Micah 7",
+          "section_id": "nav:keil-delitzsch:MIC.7:P:the-churchs-penitential-prayer-and-the-divine-promise-micah-7",
+          "hash": "08c56f6cbed8d6def734e9b37197f92fc2f7ae8d851a39ab3a02b692cfe7293b",
+          "length": 338,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        {
+          "section_id": "nav:keil-delitzsch:MIC.3:P:sins-of-the-leaders-of-the-nation-and-destruction-of-jerusalem-mic-3-1-12",
+          "observation": "Available original navigation fragment ends with an open parenthesis; possible truncated extraction. Retained verbatim; source completeness review required."
+        },
+        {
+          "section_id": "nav:keil-delitzsch:MIC.6:P:exhortation-to-repentance-and-divine-threatening-micah-6",
+          "observation": "Available original navigation fragment ends with an open parenthesis; possible truncated extraction. Retained verbatim; source completeness review required."
+        },
+        {
+          "section_id": "nav:keil-delitzsch:MIC.7:P:the-churchs-penitential-prayer-and-the-divine-promise-micah-7",
+          "observation": "Available original navigation fragment ends with an open parenthesis; possible truncated extraction. Retained verbatim; source completeness review required."
         }
       ]
     }

@@ -33773,7 +33773,14 @@
       "indexed_books": [
         "JON"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 535,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "774b4cfdde9ed18fd5559ee4932e7ab68203e1ac5a5cb328fd77598694d4c043"
+      }
     },
     {
       "author_id": "keil-delitzsch",
@@ -33845,7 +33852,8 @@
       "indexed_books": [
         "LAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "keil-delitzsch",
@@ -33996,7 +34004,14 @@
       "indexed_books": [
         "MIC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 535,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "f20bed23a0a8274b0a80ae2080d1083d626b4da642acda7a50d2e52c374194f6"
+      }
     },
     {
       "author_id": "keil-delitzsch",
@@ -34051,7 +34066,14 @@
       "indexed_books": [
         "MIC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 319,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "4decbc0b7ce21853a1d22a25635eaf53e09c956a0c78a8cff3c535c94c2072e4"
+      }
     },
     {
       "author_id": "keil-delitzsch",
@@ -34075,7 +34097,14 @@
       "indexed_books": [
         "MIC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 247,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "b5b3c000ff8ed537ead2847d6f468582a991e498c9e4fa75a2edffd566b9d059"
+      }
     },
     {
       "author_id": "keil-delitzsch",
@@ -34130,7 +34159,14 @@
       "indexed_books": [
         "MIC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 338,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "08c56f6cbed8d6def734e9b37197f92fc2f7ae8d851a39ab3a02b692cfe7293b"
+      }
     },
     {
       "author_id": "keil-delitzsch",
@@ -55631,6 +55667,73 @@
         {
           "section_id": "nav:keil-delitzsch:DAN.1:P:historico-biographical-introduction",
           "observation": "Preserved source includes lengthy Daniel 1:1 verse exposition following the historic introduction. Scope review remains pending."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "d3d0f7680acc5406d054aed6faa5020c1986ef2e",
+      "method": "Complete K&D chapter introductions. Preserve short source fragments and divide the Lamentations poem at its explicit verse and overview boundaries.",
+      "records": [
+        {
+          "title": "Sorrow and Wailing over the Fall of Jerusalem and Judah · Original Poem and Overview",
+          "section_id": "nav:keil-delitzsch:LAM.1:P:sorrow-and-wailing-over-the-fall-of-jerusalem-and-judah-original-poem-and-over",
+          "hash": "cef841fc9b9a08185fc08eb3cbc35d90c3068939267bfbeed6d6d924257f93de",
+          "sections": 5,
+          "length": 6805,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Mission of Jonah to Nineveh His Flight and Punishment - Jonah 1",
+          "section_id": "nav:keil-delitzsch:JON.1:P:mission-of-jonah-to-nineveh-his-flight-and-punishment-jonah-1",
+          "hash": "774b4cfdde9ed18fd5559ee4932e7ab68203e1ac5a5cb328fd77598694d4c043",
+          "length": 535,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "The Judgment upon Samaria and Judah - Micah 1",
+          "section_id": "nav:keil-delitzsch:MIC.1:P:the-judgment-upon-samaria-and-judah-micah-1",
+          "hash": "f20bed23a0a8274b0a80ae2080d1083d626b4da642acda7a50d2e52c374194f6",
+          "length": 535,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Sins of the Leaders of the Nation, and Destruction of Jerusalem - Mic 3:1-12",
+          "section_id": "nav:keil-delitzsch:MIC.3:P:sins-of-the-leaders-of-the-nation-and-destruction-of-jerusalem-mic-3-1-12",
+          "hash": "4decbc0b7ce21853a1d22a25635eaf53e09c956a0c78a8cff3c535c94c2072e4",
+          "length": 319,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Exhortation to Repentance, and Divine Threatening - Micah 6",
+          "section_id": "nav:keil-delitzsch:MIC.6:P:exhortation-to-repentance-and-divine-threatening-micah-6",
+          "hash": "b5b3c000ff8ed537ead2847d6f468582a991e498c9e4fa75a2edffd566b9d059",
+          "length": 247,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "The Church’s Penitential Prayer, and the Divine Promise - Micah 7",
+          "section_id": "nav:keil-delitzsch:MIC.7:P:the-churchs-penitential-prayer-and-the-divine-promise-micah-7",
+          "hash": "08c56f6cbed8d6def734e9b37197f92fc2f7ae8d851a39ab3a02b692cfe7293b",
+          "length": 338,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        {
+          "section_id": "nav:keil-delitzsch:MIC.3:P:sins-of-the-leaders-of-the-nation-and-destruction-of-jerusalem-mic-3-1-12",
+          "observation": "Available original navigation fragment ends with an open parenthesis; possible truncated extraction. Retained verbatim; source completeness review required."
+        },
+        {
+          "section_id": "nav:keil-delitzsch:MIC.6:P:exhortation-to-repentance-and-divine-threatening-micah-6",
+          "observation": "Available original navigation fragment ends with an open parenthesis; possible truncated extraction. Retained verbatim; source completeness review required."
+        },
+        {
+          "section_id": "nav:keil-delitzsch:MIC.7:P:the-churchs-penitential-prayer-and-the-divine-promise-micah-7",
+          "observation": "Available original navigation fragment ends with an open parenthesis; possible truncated extraction. Retained verbatim; source completeness review required."
         }
       ]
     }
