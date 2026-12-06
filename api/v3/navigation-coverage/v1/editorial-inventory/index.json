@@ -39553,7 +39553,14 @@
       "indexed_books": [
         "GEN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2117,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "1795b2f51c73bf0f6cbf91d82f14378b366f1534e4db1ce5bcf4943eaa4a45c9"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47329,7 +47336,14 @@
       "indexed_books": [
         "NEH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 777,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "9405f28766d8564f71c5c899d55987fef502ec6df70535637afc8a352a4f0031"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47353,7 +47367,14 @@
       "indexed_books": [
         "NEH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1391,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "4b8d5acc45101d0dac9518fac48a009dbae1e5d31181672360c85e8fc98861d3"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47377,7 +47398,14 @@
       "indexed_books": [
         "NEH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 910,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "8e9201b22fc7f27c1700bb4c97e7544054792baf5dece32e6c2ee0e68c6de4c6"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47401,7 +47429,14 @@
       "indexed_books": [
         "NEH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 705,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "174595771b74277e143a4d14c82f13e45cbc42d919eda43b5d77640c8e9aa172"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47425,7 +47460,14 @@
       "indexed_books": [
         "NEH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1139,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "f6522c92d064621f29bd03a01830a862c73f593a459c1880dcee24706493a720"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47449,7 +47491,14 @@
       "indexed_books": [
         "NEH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 593,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "0a7cc34d501141ff4e410a72483b501d6e9f770f86bc8ff1fa61ce14bddc6b1b"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47473,7 +47522,14 @@
       "indexed_books": [
         "NEH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 685,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "c1ab7ca61d98211d4e01061a9747eba9c15a803667ebc99301d7c12d57691f4c"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -57939,6 +57995,71 @@
           "observation": "Inherited editorial discussion of occasion, attribution, textual/literary context retained; scope/attribution review pending."
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "f18240953c0abfbff924fad473dc18eb5be73ae1",
+      "method": "Matthew Henry Genesis 1 and Nehemiah 2–8; eight original chapter introductions individually inspected, preserving existing concise continuous readings and original outlines. Flat entry provenance and SWORD chapter-marker identity checked.",
+      "records": [],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction · Genesis 1",
+          "section_id": "nav:matthew-henry:GEN.1:P",
+          "hash": "1795b2f51c73bf0f6cbf91d82f14378b366f1534e4db1ce5bcf4943eaa4a45c9",
+          "length": 2117,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Nehemiah 2 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.2:P:original-chapter-introduction",
+          "hash": "9405f28766d8564f71c5c899d55987fef502ec6df70535637afc8a352a4f0031",
+          "length": 777,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Nehemiah 3 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.3:P:original-chapter-introduction",
+          "hash": "4b8d5acc45101d0dac9518fac48a009dbae1e5d31181672360c85e8fc98861d3",
+          "length": 1391,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Nehemiah 4 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.4:P:original-chapter-introduction",
+          "hash": "8e9201b22fc7f27c1700bb4c97e7544054792baf5dece32e6c2ee0e68c6de4c6",
+          "length": 910,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Nehemiah 5 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.5:P:original-chapter-introduction",
+          "hash": "174595771b74277e143a4d14c82f13e45cbc42d919eda43b5d77640c8e9aa172",
+          "length": 705,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Nehemiah 6 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.6:P:original-chapter-introduction",
+          "hash": "f6522c92d064621f29bd03a01830a862c73f593a459c1880dcee24706493a720",
+          "length": 1139,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Nehemiah 7 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.7:P:original-chapter-introduction",
+          "hash": "0a7cc34d501141ff4e410a72483b501d6e9f770f86bc8ff1fa61ce14bddc6b1b",
+          "length": 593,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Nehemiah 8 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.8:P:original-chapter-introduction",
+          "hash": "c1ab7ca61d98211d4e01061a9747eba9c15a803667ebc99301d7c12d57691f4c",
+          "length": 685,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": []
     }
   ]
 }
