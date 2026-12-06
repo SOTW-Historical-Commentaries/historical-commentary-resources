@@ -20580,6 +20580,94 @@
           "end": 1442
         }
       ]
+    },
+    "d7447128a82c75c99fb19c775259fcad84af1a01faa7bf2bbedca97e87e90b9c": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.50:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/50.json",
+        "chapter_file_sha256": "9253974133738df2a01024e43521df2a191cd6fa60550643707a06fccf565ead",
+        "section_id": "nav:matthew-henry:PSA.50:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15217,
+        "fragment_sha256": "d7447128a82c75c99fb19c775259fcad84af1a01faa7bf2bbedca97e87e90b9c",
+        "character_span": [
+          0,
+          2503
+        ]
+      },
+      "text_length": 1989,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.50:P:original-chapter-introduction:reading:1",
+          "title": "Reproof of merely outward religion",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 686
+        },
+        {
+          "id": "nav:matthew-henry:PSA.50:P:original-chapter-introduction:reading:2",
+          "title": "Worship, judgment and the Messiah",
+          "heading_kind": "editorial",
+          "start": 686,
+          "end": 1459
+        },
+        {
+          "id": "nav:matthew-henry:PSA.50:P:original-chapter-introduction:reading:3",
+          "title": "The judge's instructions and warnings",
+          "heading_kind": "editorial",
+          "start": 1459,
+          "end": 1989
+        }
+      ]
+    },
+    "e3de29b94c1f5becc0d28f29a09fb4a6a1b6ddc36ff24e0ee681cc5db1f6c201": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.51:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/51.json",
+        "chapter_file_sha256": "963059da336004c27bd798f9c21324ea8731b5b03fc57194ea6e86095418a758",
+        "section_id": "nav:matthew-henry:PSA.51:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15241,
+        "fragment_sha256": "e3de29b94c1f5becc0d28f29a09fb4a6a1b6ddc36ff24e0ee681cc5db1f6c201",
+        "character_span": [
+          0,
+          2719
+        ]
+      },
+      "text_length": 1929,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.51:P:original-chapter-introduction:reading:1",
+          "title": "David's repentance and the use of the psalm",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1012
+        },
+        {
+          "id": "nav:matthew-henry:PSA.51:P:original-chapter-introduction:reading:2",
+          "title": "Confession, pardon and renewed obedience",
+          "heading_kind": "editorial",
+          "start": 1012,
+          "end": 1476
+        },
+        {
+          "id": "nav:matthew-henry:PSA.51:P:original-chapter-introduction:reading:3",
+          "title": "Prayer for mercy through Christ",
+          "heading_kind": "editorial",
+          "start": 1476,
+          "end": 1929
+        }
+      ]
     }
   },
   "migration_audit": {
