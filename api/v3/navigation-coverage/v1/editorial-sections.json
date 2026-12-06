@@ -19925,6 +19925,131 @@
           "end": 1139
         }
       ]
+    },
+    "9a3581c2dd1b07b62a126435fcc71a1017055e3681139fb4e7988e506ad381c1": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.2:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/2.json",
+        "chapter_file_sha256": "42944a8291627d2538a1916172bf2bce68fbcebaa8363881c75bfa4d801c2754",
+        "section_id": "nav:matthew-henry:PSA.2:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 14446,
+        "fragment_sha256": "9a3581c2dd1b07b62a126435fcc71a1017055e3681139fb4e7988e506ad381c1",
+        "character_span": [
+          0,
+          2659
+        ]
+      },
+      "text_length": 1824,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.2:P:original-chapter-introduction:reading:1",
+          "title": "David's kingdom and the Messiah",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 763
+        },
+        {
+          "id": "nav:matthew-henry:PSA.2:P:original-chapter-introduction:reading:2",
+          "title": "The six-part prophetic outline",
+          "heading_kind": "editorial",
+          "start": 763,
+          "end": 1264
+        },
+        {
+          "id": "nav:matthew-henry:PSA.2:P:original-chapter-introduction:reading:3",
+          "title": "Alternative outline and gospel application",
+          "heading_kind": "editorial",
+          "start": 1264,
+          "end": 1824
+        }
+      ]
+    },
+    "ac86c3482ccb3cdb2475ea4806d44b39797fb21eeaf0d903738b9acf93fedcc6": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.4:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/4.json",
+        "chapter_file_sha256": "5a02241f3ffeedaf27026b971a88400b9979fab34582531d129b8c34cbd9975b",
+        "section_id": "nav:matthew-henry:PSA.4:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 14468,
+        "fragment_sha256": "ac86c3482ccb3cdb2475ea4806d44b39797fb21eeaf0d903738b9acf93fedcc6",
+        "character_span": [
+          0,
+          2150
+        ]
+      },
+      "text_length": 1563,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.4:P:original-chapter-introduction:reading:1",
+          "title": "David's instruction and devotional purpose",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 796
+        },
+        {
+          "id": "nav:matthew-henry:PSA.4:P:original-chapter-introduction:reading:2",
+          "title": "Prayer, instruction and experience of grace",
+          "heading_kind": "editorial",
+          "start": 796,
+          "end": 1563
+        }
+      ]
+    },
+    "cd2c48f169807f24e75aa6e6f09482fdb5f70dd220d5f924261810c53d174690": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.8:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/8.json",
+        "chapter_file_sha256": "29e727b0dc49c547be0952dcbc8a8c43ef926f59731aa5dae28fd4497cf2487f",
+        "section_id": "nav:matthew-henry:PSA.8:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 14519,
+        "fragment_sha256": "cd2c48f169807f24e75aa6e6f09482fdb5f70dd220d5f924261810c53d174690",
+        "character_span": [
+          0,
+          2171
+        ]
+      },
+      "text_length": 1586,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.8:P:original-chapter-introduction:reading:1",
+          "title": "Meditation on God's glory",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 561
+        },
+        {
+          "id": "nav:matthew-henry:PSA.8:P:original-chapter-introduction:reading:2",
+          "title": "God's goodness to humanity",
+          "heading_kind": "editorial",
+          "start": 561,
+          "end": 963
+        },
+        {
+          "id": "nav:matthew-henry:PSA.8:P:original-chapter-introduction:reading:3",
+          "title": "Christ and redemption",
+          "heading_kind": "editorial",
+          "start": 963,
+          "end": 1586
+        }
+      ]
     }
   },
   "migration_audit": {
