@@ -22416,6 +22416,101 @@
           "end": 1999
         }
       ]
+    },
+    "4ccc39f476bd7bf6fcfe6fa436af4dcbdcb84149c729e0e602d9d50da3408899": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.24:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/24.json",
+        "chapter_file_sha256": "ad1a58e359e4d0835479cf4fe96c9c164ac826e5db97c73ac3b2cf9c993db418",
+        "section_id": "nav:matthew-henry:ISA.24:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 18823,
+        "fragment_sha256": "4ccc39f476bd7bf6fcfe6fa436af4dcbdcb84149c729e0e602d9d50da3408899",
+        "character_span": [
+          0,
+          3646
+        ]
+      },
+      "text_length": 3163,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.24:P:original-chapter-introduction:reading:1",
+          "title": "The new discourse and extent of judgment",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 949
+        },
+        {
+          "id": "nav:matthew-henry:ISA.24:P:original-chapter-introduction:reading:2",
+          "title": "Historical possibilities and prophetic comfort",
+          "heading_kind": "editorial",
+          "start": 949,
+          "end": 1763
+        },
+        {
+          "id": "nav:matthew-henry:ISA.24:P:original-chapter-introduction:reading:3",
+          "title": "Broader application of the prophecy",
+          "heading_kind": "editorial",
+          "start": 1763,
+          "end": 2419
+        },
+        {
+          "id": "nav:matthew-henry:ISA.24:P:original-chapter-introduction:reading:4",
+          "title": "Pastoral application and the chapter outline",
+          "heading_kind": "editorial",
+          "start": 2419,
+          "end": 3163
+        }
+      ]
+    },
+    "09165a059b1ff84a250cb532fae891ca67c6ee2da44710f09d1f7fa5c2a1afda": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.26:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/26.json",
+        "chapter_file_sha256": "c24d70902206609569e537f08397911eb4b42709e743b1b21cd9c78c51f52449",
+        "section_id": "nav:matthew-henry:ISA.26:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 18860,
+        "fragment_sha256": "09165a059b1ff84a250cb532fae891ca67c6ee2da44710f09d1f7fa5c2a1afda",
+        "character_span": [
+          0,
+          2126
+        ]
+      },
+      "text_length": 1465,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.26:P:original-chapter-introduction:reading:1",
+          "title": "A song of praise and security",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 611
+        },
+        {
+          "id": "nav:matthew-henry:ISA.26:P:original-chapter-introduction:reading:2",
+          "title": "Waiting on God and responding to providence",
+          "heading_kind": "editorial",
+          "start": 611,
+          "end": 997
+        },
+        {
+          "id": "nav:matthew-henry:ISA.26:P:original-chapter-introduction:reading:3",
+          "title": "Past mercies and hope of deliverance",
+          "heading_kind": "editorial",
+          "start": 997,
+          "end": 1465
+        }
+      ]
     }
   },
   "migration_audit": {
