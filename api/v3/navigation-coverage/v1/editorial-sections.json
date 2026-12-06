@@ -20867,6 +20867,286 @@
           "end": 1331
         }
       ]
+    },
+    "bca763413c65eaef4dfc4617af4b0a8842417b947598fa2153c0184eb6988599": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.74:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/74.json",
+        "chapter_file_sha256": "1ed6151fa8ba94f05892b189453fe01e5b8ded95da003da31e115ee8f7b61418",
+        "section_id": "nav:matthew-henry:PSA.74:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15621,
+        "fragment_sha256": "bca763413c65eaef4dfc4617af4b0a8842417b947598fa2153c0184eb6988599",
+        "character_span": [
+          0,
+          1922
+        ]
+      },
+      "text_length": 1462,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.74:P:original-chapter-introduction:reading:1",
+          "title": "Possible authorship and setting",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 821
+        },
+        {
+          "id": "nav:matthew-henry:PSA.74:P:original-chapter-introduction:reading:2",
+          "title": "Lament and prayer for deliverance",
+          "heading_kind": "editorial",
+          "start": 821,
+          "end": 1462
+        }
+      ]
+    },
+    "5af77f96fa21098f7804c42ca12b3139470ea4657ca16eb976a79f608ef1372f": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.76:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/76.json",
+        "chapter_file_sha256": "e2063b11709c7ff677316b16f4ba8b47ba2829e8c4067efea76bcff8b65a67e1",
+        "section_id": "nav:matthew-henry:PSA.76:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15656,
+        "fragment_sha256": "5af77f96fa21098f7804c42ca12b3139470ea4657ca16eb976a79f608ef1372f",
+        "character_span": [
+          0,
+          2093
+        ]
+      },
+      "text_length": 1670,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.76:P:original-chapter-introduction:reading:1",
+          "title": "Possible occasions of victory",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 853
+        },
+        {
+          "id": "nav:matthew-henry:PSA.76:P:original-chapter-introduction:reading:2",
+          "title": "Praise, fear and trust",
+          "heading_kind": "editorial",
+          "start": 853,
+          "end": 1670
+        }
+      ]
+    },
+    "1242eec69d90553d1a7f87ea81657abf305c1e277386f3cd322c6cbd11e500b1": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.77:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/77.json",
+        "chapter_file_sha256": "cc294770d7125eb841e534d28be11d0c596b8fa6e67abf4014b2d0b30b4f18d3",
+        "section_id": "nav:matthew-henry:PSA.77:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15669,
+        "fragment_sha256": "1242eec69d90553d1a7f87ea81657abf305c1e277386f3cd322c6cbd11e500b1",
+        "character_span": [
+          0,
+          1826
+        ]
+      },
+      "text_length": 1540,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.77:P:original-chapter-introduction:reading:1",
+          "title": "Personal grief and public calamity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 755
+        },
+        {
+          "id": "nav:matthew-henry:PSA.77:P:original-chapter-introduction:reading:2",
+          "title": "Possible setting and the psalm's movement",
+          "heading_kind": "editorial",
+          "start": 755,
+          "end": 1540
+        }
+      ]
+    },
+    "850d9bf00cb745bc22ba2c9caaf0f11889d00805e5e0263f9e0b12dc31662a3d": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.78:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/78.json",
+        "chapter_file_sha256": "e39dfc20993d97c1775cd5486e52e9b5891e83622ac34cd87f1a1d10144dc737",
+        "section_id": "nav:matthew-henry:PSA.78:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15690,
+        "fragment_sha256": "850d9bf00cb745bc22ba2c9caaf0f11889d00805e5e0263f9e0b12dc31662a3d",
+        "character_span": [
+          0,
+          4266
+        ]
+      },
+      "text_length": 3137,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.78:P:original-chapter-introduction:reading:1",
+          "title": "History as instruction",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 708
+        },
+        {
+          "id": "nav:matthew-henry:PSA.78:P:original-chapter-introduction:reading:2",
+          "title": "Preface, history and general scope",
+          "heading_kind": "editorial",
+          "start": 708,
+          "end": 1417
+        },
+        {
+          "id": "nav:matthew-henry:PSA.78:P:original-chapter-introduction:reading:3",
+          "title": "God's works and Israel's ingratitude",
+          "heading_kind": "editorial",
+          "start": 1417,
+          "end": 2135
+        },
+        {
+          "id": "nav:matthew-henry:PSA.78:P:original-chapter-introduction:reading:4",
+          "title": "Judgment and returning mercy",
+          "heading_kind": "editorial",
+          "start": 2135,
+          "end": 2659
+        },
+        {
+          "id": "nav:matthew-henry:PSA.78:P:original-chapter-introduction:reading:5",
+          "title": "Lessons for worshippers",
+          "heading_kind": "editorial",
+          "start": 2659,
+          "end": 3137
+        }
+      ]
+    },
+    "d79cb1ea7ba233a7748c49a3018b8fb1bb2f1752d17ba269b7fd5a1b7017c1e3": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.79:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/79.json",
+        "chapter_file_sha256": "057a13df3a27cf63b173a95b6f000323b1798d10263b4d12299e117c7906defc",
+        "section_id": "nav:matthew-henry:PSA.79:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15763,
+        "fragment_sha256": "d79cb1ea7ba233a7748c49a3018b8fb1bb2f1752d17ba269b7fd5a1b7017c1e3",
+        "character_span": [
+          0,
+          2064
+        ]
+      },
+      "text_length": 1482,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.79:P:original-chapter-introduction:reading:1",
+          "title": "Possible historical setting",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 695
+        },
+        {
+          "id": "nav:matthew-henry:PSA.79:P:original-chapter-introduction:reading:2",
+          "title": "Lament, petitions and praise",
+          "heading_kind": "editorial",
+          "start": 695,
+          "end": 1482
+        }
+      ]
+    },
+    "e688cc7b93ae1deb17fc4918bf40cca79d0c7857e6e7a3c9c80e8fc0d9e3abfc": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.83:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/83.json",
+        "chapter_file_sha256": "415d1a5da84ec2c052e565ea6958dfd5c077b656a5689a71f1b9be3cc36560a9",
+        "section_id": "nav:matthew-henry:PSA.83:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15823,
+        "fragment_sha256": "e688cc7b93ae1deb17fc4918bf40cca79d0c7857e6e7a3c9c80e8fc0d9e3abfc",
+        "character_span": [
+          0,
+          1821
+        ]
+      },
+      "text_length": 1456,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.83:P:original-chapter-introduction:reading:1",
+          "title": "Possible historical alliances",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 764
+        },
+        {
+          "id": "nav:matthew-henry:PSA.83:P:original-chapter-introduction:reading:2",
+          "title": "Appeal to God and application",
+          "heading_kind": "editorial",
+          "start": 764,
+          "end": 1456
+        }
+      ]
+    },
+    "b71efc50bf95adf9d01cea462ad58c19a648ecda73ee0209ca76285285bb06f7": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.85:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/85.json",
+        "chapter_file_sha256": "95592329f6e5d2184eb3912a27265ccc8369009dcc87c6107b5d3e96f403e4b8",
+        "section_id": "nav:matthew-henry:PSA.85:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15855,
+        "fragment_sha256": "b71efc50bf95adf9d01cea462ad58c19a648ecda73ee0209ca76285285bb06f7",
+        "character_span": [
+          0,
+          1933
+        ]
+      },
+      "text_length": 1433,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.85:P:original-chapter-introduction:reading:1",
+          "title": "Return from captivity and distress",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 457
+        },
+        {
+          "id": "nav:matthew-henry:PSA.85:P:original-chapter-introduction:reading:2",
+          "title": "Prayer and assurance of mercy",
+          "heading_kind": "editorial",
+          "start": 457,
+          "end": 1433
+        }
+      ]
     }
   },
   "migration_audit": {
