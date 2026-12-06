@@ -21960,6 +21960,43 @@
           "end": 2277
         }
       ]
+    },
+    "9c09daa89a2dbc7f136aa5e0ad0d5696420338029234af71bbbe40700ad172a0": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.148:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/148.json",
+        "chapter_file_sha256": "cff7e1bd95a567bb1dcba03fdf284a499d3860a5f8038f2f3a0b53682697337f",
+        "section_id": "nav:matthew-henry:PSA.148:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 17018,
+        "fragment_sha256": "9c09daa89a2dbc7f136aa5e0ad0d5696420338029234af71bbbe40700ad172a0",
+        "character_span": [
+          0,
+          1722
+        ]
+      },
+      "text_length": 1332,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.148:P:original-chapter-introduction:reading:1",
+          "title": "The call of all creation to praise",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 693
+        },
+        {
+          "id": "nav:matthew-henry:PSA.148:P:original-chapter-introduction:reading:2",
+          "title": "Praise in the heavens and on earth",
+          "heading_kind": "editorial",
+          "start": 693,
+          "end": 1332
+        }
+      ]
     }
   },
   "migration_audit": {
