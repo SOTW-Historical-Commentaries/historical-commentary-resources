@@ -21828,6 +21828,138 @@
           "end": 3159
         }
       ]
+    },
+    "d6d4f072ab6a3ab997f9315e25e64dcccf745d952db2464054c713b087c93c0a": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.136:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/136.json",
+        "chapter_file_sha256": "f04f303cf0dc6253212e499b8f6df9d6b2eeb4ce9288e045eab8d1a9188ca43d",
+        "section_id": "nav:matthew-henry:PSA.136:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 16831,
+        "fragment_sha256": "d6d4f072ab6a3ab997f9315e25e64dcccf745d952db2464054c713b087c93c0a",
+        "character_span": [
+          0,
+          2906
+        ]
+      },
+      "text_length": 2314,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.136:P:original-chapter-introduction:reading:1",
+          "title": "The repeated refrain of enduring mercy",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 778
+        },
+        {
+          "id": "nav:matthew-henry:PSA.136:P:original-chapter-introduction:reading:2",
+          "title": "Mercy's continuance and the comfort of the saints",
+          "heading_kind": "editorial",
+          "start": 778,
+          "end": 1457
+        },
+        {
+          "id": "nav:matthew-henry:PSA.136:P:original-chapter-introduction:reading:3",
+          "title": "Examples of divine acceptance and reasons for praise",
+          "heading_kind": "editorial",
+          "start": 1457,
+          "end": 2314
+        }
+      ]
+    },
+    "0861ed2f22fcaa69c05cbec66f53be296643e75a799e9162cccafe219cde3247": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.137:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/137.json",
+        "chapter_file_sha256": "577bfa7adb6b597ced622db756a181b41af27d3a42e0d965d35141a96c1d5a30",
+        "section_id": "nav:matthew-henry:PSA.137:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 16858,
+        "fragment_sha256": "0861ed2f22fcaa69c05cbec66f53be296643e75a799e9162cccafe219cde3247",
+        "character_span": [
+          0,
+          1740
+        ]
+      },
+      "text_length": 1310,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.137:P:original-chapter-introduction:reading:1",
+          "title": "The captivity and possible authorship",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 679
+        },
+        {
+          "id": "nav:matthew-henry:PSA.137:P:original-chapter-introduction:reading:2",
+          "title": "Lament, remembrance and application",
+          "heading_kind": "editorial",
+          "start": 679,
+          "end": 1310
+        }
+      ]
+    },
+    "7cd2954ee3d84432c46c96366d5eca011ee614e4c765e331d972fdb3ebf05f1b": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.145:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/145.json",
+        "chapter_file_sha256": "6acab26ecf882f1b59fa641356985b8405c71a487ab11d348f46a8084a2bf0e8",
+        "section_id": "nav:matthew-henry:PSA.145:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 16964,
+        "fragment_sha256": "7cd2954ee3d84432c46c96366d5eca011ee614e4c765e331d972fdb3ebf05f1b",
+        "character_span": [
+          0,
+          2933
+        ]
+      },
+      "text_length": 2277,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.145:P:original-chapter-introduction:reading:1",
+          "title": "Prayer followed by thanksgiving",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 777
+        },
+        {
+          "id": "nav:matthew-henry:PSA.145:P:original-chapter-introduction:reading:2",
+          "title": "Praise as the conclusion of the Psalms",
+          "heading_kind": "editorial",
+          "start": 777,
+          "end": 1245
+        },
+        {
+          "id": "nav:matthew-henry:PSA.145:P:original-chapter-introduction:reading:3",
+          "title": "Alphabetical form and historical reception",
+          "heading_kind": "editorial",
+          "start": 1245,
+          "end": 1731
+        },
+        {
+          "id": "nav:matthew-henry:PSA.145:P:original-chapter-introduction:reading:4",
+          "title": "God's greatness, goodness and kingdom",
+          "heading_kind": "editorial",
+          "start": 1731,
+          "end": 2277
+        }
+      ]
     }
   },
   "migration_audit": {

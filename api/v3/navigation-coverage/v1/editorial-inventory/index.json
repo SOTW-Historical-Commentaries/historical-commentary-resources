@@ -49223,7 +49223,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 957,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "19b87c58f38b50ae00f690666c9d3f2d82014a36a8747a8d53c2f3f2f159cadc"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -49247,7 +49254,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 886,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "270e1c817253d930b1c728924c3aaea7b9594824dac5e9f989c1443316123393"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -49271,7 +49285,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -49295,7 +49310,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -49319,7 +49335,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 507,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "99b0957cecec3bfb31ffb5515aefe7284ff282ee4818a43a1573501e03e487c0"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -49343,7 +49366,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1032,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "c15246d67472ca99badfce10636ef35a1f5a3f16e72e73fcd8d9cd6a8621151e"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -49392,7 +49422,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 858,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "8646f08e8f762d3c5dffe0b49d3919c3608f5d3bdcfad4411ce04cfd9f4bc7b3"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -49416,7 +49453,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 675,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "cc5e3a98461605972726a2f666c43f5ae3e078ab8fb9cfa41b924c67a994f79f"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -49440,7 +49484,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 802,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "b3d0559a84e9aef36fc0de51d1d51e396f9ce4073e860307d7d875ae37861951"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -49464,7 +49515,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1196,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "c70cbba77e43993e2ee477dd7b61aaa56580a04dab7ec8c4d5b18e33a0a4b839"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -49488,7 +49546,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1154,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "452918b8ec8ca2d3e931802cbec210bfa7005e0873aab40a20472befd0e33ae7"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -49512,7 +49577,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -63681,6 +63747,114 @@
       ],
       "source_scope_observations": [
         "Historical/authorship conjectures and typological applications preserved as Henry's views; Psalm 123 doubled comma and Psalm 128 capitalization after comma flagged for source review. Psalm 128 prosperity language is Henry's application, not a new independent theological finding."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "b4cf766cf2742f88b66d8fb282b92045fe240873",
+      "method": "Checkpoint 95: individually reviewed Henry Psalms 134–145; natural editorial boundaries; 800 evaluation threshold, not a cap",
+      "records": [
+        {
+          "title": "Psalms 136 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.136:P:original-chapter-introduction",
+          "hash": "d6d4f072ab6a3ab997f9315e25e64dcccf745d952db2464054c713b087c93c0a",
+          "length": 2314,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 857,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalms 137 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.137:P:original-chapter-introduction",
+          "hash": "0861ed2f22fcaa69c05cbec66f53be296643e75a799e9162cccafe219cde3247",
+          "length": 1310,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 679,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalms 145 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.145:P:original-chapter-introduction",
+          "hash": "7cd2954ee3d84432c46c96366d5eca011ee614e4c765e331d972fdb3ebf05f1b",
+          "length": 2277,
+          "sections": 4,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 777,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Psalms 134 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.134:P:original-chapter-introduction",
+          "hash": "19b87c58f38b50ae00f690666c9d3f2d82014a36a8747a8d53c2f3f2f159cadc",
+          "length": 957,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Psalms 135 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.135:P:original-chapter-introduction",
+          "hash": "270e1c817253d930b1c728924c3aaea7b9594824dac5e9f989c1443316123393",
+          "length": 886,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Psalms 138 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.138:P:original-chapter-introduction",
+          "hash": "99b0957cecec3bfb31ffb5515aefe7284ff282ee4818a43a1573501e03e487c0",
+          "length": 507,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalms 139 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.139:P:original-chapter-introduction",
+          "hash": "c15246d67472ca99badfce10636ef35a1f5a3f16e72e73fcd8d9cd6a8621151e",
+          "length": 1032,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Psalms 140 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.140:P:original-chapter-introduction",
+          "hash": "8646f08e8f762d3c5dffe0b49d3919c3608f5d3bdcfad4411ce04cfd9f4bc7b3",
+          "length": 858,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Psalms 141 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.141:P:original-chapter-introduction",
+          "hash": "cc5e3a98461605972726a2f666c43f5ae3e078ab8fb9cfa41b924c67a994f79f",
+          "length": 675,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalms 142 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.142:P:original-chapter-introduction",
+          "hash": "b3d0559a84e9aef36fc0de51d1d51e396f9ce4073e860307d7d875ae37861951",
+          "length": 802,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Psalms 143 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.143:P:original-chapter-introduction",
+          "hash": "c70cbba77e43993e2ee477dd7b61aaa56580a04dab7ec8c4d5b18e33a0a4b839",
+          "length": 1196,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Psalms 144 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.144:P:original-chapter-introduction",
+          "hash": "452918b8ec8ca2d3e931802cbec210bfa7005e0873aab40a20472befd0e33ae7",
+          "length": 1154,
+          "reason": "existing_author_outline_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Psalm 136 apparent duplicated phrase 'and to take favour we ought to take notice of the mercy of God'; Psalm 145 possible misreference 'Ps. cxlv. 9' to preceding psalm and 'all praise, for praise,' retained; Psalm 142 IV punctuation noted. Historical/authorship conjectures, imprecatory interpretations (137, 140) and historical religious polemic (145) retained as Henry's views, not endorsed or independently certified."
       ]
     }
   ]
