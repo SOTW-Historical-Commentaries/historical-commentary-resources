@@ -21279,6 +21279,337 @@
           "end": 1711
         }
       ]
+    },
+    "b49ce82751dd75505928dec15fbc41a4836c75a3263eb6398acbbfc5bb5c5d6a": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.99:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/99.json",
+        "chapter_file_sha256": "9ee9e5471a189af0340eedd533d5782ab6b9e87332c576047c915e98514691b0",
+        "section_id": "nav:matthew-henry:PSA.99:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 16097,
+        "fragment_sha256": "b49ce82751dd75505928dec15fbc41a4836c75a3263eb6398acbbfc5bb5c5d6a",
+        "character_span": [
+          0,
+          2038
+        ]
+      },
+      "text_length": 1715,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.99:P:original-chapter-introduction:reading:1",
+          "title": "God's reign and the Mosaic ordinances",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 968
+        },
+        {
+          "id": "nav:matthew-henry:PSA.99:P:original-chapter-introduction:reading:2",
+          "title": "Worship, government and administration",
+          "heading_kind": "editorial",
+          "start": 968,
+          "end": 1715
+        }
+      ]
+    },
+    "e90702727886963c3e1e284230d0c94edda9d4c3239fa8190b16de0c77634ca3": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.101:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/101.json",
+        "chapter_file_sha256": "2eb6f347c0edfcf6a6351308aa963547fffe56e51e1ceb6587ea648430635ac1",
+        "section_id": "nav:matthew-henry:PSA.101:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 16113,
+        "fragment_sha256": "e90702727886963c3e1e284230d0c94edda9d4c3239fa8190b16de0c77634ca3",
+        "character_span": [
+          0,
+          1898
+        ]
+      },
+      "text_length": 1486,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.101:P:original-chapter-introduction:reading:1",
+          "title": "David's vow and household government",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 850
+        },
+        {
+          "id": "nav:matthew-henry:PSA.101:P:original-chapter-introduction:reading:2",
+          "title": "The vow's particulars and application",
+          "heading_kind": "editorial",
+          "start": 850,
+          "end": 1486
+        }
+      ]
+    },
+    "a040f3d657be727fe613483c5b4478b378ae3eeb15c2eab7d8b105e8a5ed06b4": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.102:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/102.json",
+        "chapter_file_sha256": "a4e9c4862ef499d473fa88be8458acea76411ad0e5bba3d54a17317744b7e437",
+        "section_id": "nav:matthew-henry:PSA.102:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 16122,
+        "fragment_sha256": "a040f3d657be727fe613483c5b4478b378ae3eeb15c2eab7d8b105e8a5ed06b4",
+        "character_span": [
+          0,
+          2236
+        ]
+      },
+      "text_length": 1585,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.102:P:original-chapter-introduction:reading:1",
+          "title": "Possible authorship and setting",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 657
+        },
+        {
+          "id": "nav:matthew-henry:PSA.102:P:original-chapter-introduction:reading:2",
+          "title": "Messianic reference, affliction and comfort",
+          "heading_kind": "editorial",
+          "start": 657,
+          "end": 1585
+        }
+      ]
+    },
+    "c92830efcf01486787e4d83378aa74cd648f2b34ff281a390625f5f3c7a03716": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.104:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/104.json",
+        "chapter_file_sha256": "58075ccc6f0e46cb4bfbe1e4bd53f460cf51c62ca314708f6d1d5eb8fe8ca2ef",
+        "section_id": "nav:matthew-henry:PSA.104:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 16174,
+        "fragment_sha256": "c92830efcf01486787e4d83378aa74cd648f2b34ff281a390625f5f3c7a03716",
+        "character_span": [
+          0,
+          2752
+        ]
+      },
+      "text_length": 2024,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.104:P:original-chapter-introduction:reading:1",
+          "title": "Creation and providence in contrast with Psalm 103",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 868
+        },
+        {
+          "id": "nav:matthew-henry:PSA.104:P:original-chapter-introduction:reading:2",
+          "title": "The poem's distinctive subject and literary character",
+          "heading_kind": "editorial",
+          "start": 868,
+          "end": 1403
+        },
+        {
+          "id": "nav:matthew-henry:PSA.104:P:original-chapter-introduction:reading:3",
+          "title": "The works of God and resolution to praise",
+          "heading_kind": "editorial",
+          "start": 1403,
+          "end": 2024
+        }
+      ]
+    },
+    "260464e8fdff50ede743da5c2b77102196358d3c0b3aa9ea5140278040b3b25a": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.105:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/105.json",
+        "chapter_file_sha256": "ea6bff3205fdd003217c8387641928f61326ced9bf35dbacd4b52c8ea9d8d39c",
+        "section_id": "nav:matthew-henry:PSA.105:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 16210,
+        "fragment_sha256": "260464e8fdff50ede743da5c2b77102196358d3c0b3aa9ea5140278040b3b25a",
+        "character_span": [
+          0,
+          2867
+        ]
+      },
+      "text_length": 2239,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.105:P:original-chapter-introduction:reading:1",
+          "title": "Length of devotion and abundance of scriptural praise",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 770
+        },
+        {
+          "id": "nav:matthew-henry:PSA.105:P:original-chapter-introduction:reading:2",
+          "title": "Special favours and the psalm's setting",
+          "heading_kind": "editorial",
+          "start": 770,
+          "end": 1450
+        },
+        {
+          "id": "nav:matthew-henry:PSA.105:P:original-chapter-introduction:reading:3",
+          "title": "Covenant history and application",
+          "heading_kind": "editorial",
+          "start": 1450,
+          "end": 2239
+        }
+      ]
+    },
+    "01c767f1bba211ca8e10d1fcf3a0595a5cc84c77ee997035a2dd364eea199821": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.106:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/106.json",
+        "chapter_file_sha256": "25b34dacc73da9ec7354a5085139343e8dace1f3e7d5ad77f05ee70d9813a1d3",
+        "section_id": "nav:matthew-henry:PSA.106:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 16256,
+        "fragment_sha256": "01c767f1bba211ca8e10d1fcf3a0595a5cc84c77ee997035a2dd364eea199821",
+        "character_span": [
+          0,
+          3127
+        ]
+      },
+      "text_length": 2162,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.106:P:original-chapter-introduction:reading:1",
+          "title": "Confession and praise",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 490
+        },
+        {
+          "id": "nav:matthew-henry:PSA.106:P:original-chapter-introduction:reading:2",
+          "title": "Possible date and setting",
+          "heading_kind": "editorial",
+          "start": 490,
+          "end": 1085
+        },
+        {
+          "id": "nav:matthew-henry:PSA.106:P:original-chapter-introduction:reading:3",
+          "title": "Preface and Israel's provocations",
+          "heading_kind": "editorial",
+          "start": 1085,
+          "end": 1733
+        },
+        {
+          "id": "nav:matthew-henry:PSA.106:P:original-chapter-introduction:reading:4",
+          "title": "Mercy, prayer and application",
+          "heading_kind": "editorial",
+          "start": 1733,
+          "end": 2162
+        }
+      ]
+    },
+    "5ff6466334c1ca42e4f22ea8a814ddaa607fedbbe38633358e8ae77bd72aa442": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.107:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/107.json",
+        "chapter_file_sha256": "7d2aa41d3a85b2f71d8678492c0bdf14c66845f1584e416bb9e45beafe62c8b9",
+        "section_id": "nav:matthew-henry:PSA.107:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 16305,
+        "fragment_sha256": "5ff6466334c1ca42e4f22ea8a814ddaa607fedbbe38633358e8ae77bd72aa442",
+        "character_span": [
+          0,
+          2202
+        ]
+      },
+      "text_length": 1754,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.107:P:original-chapter-introduction:reading:1",
+          "title": "God's providential care of mankind",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 847
+        },
+        {
+          "id": "nav:matthew-henry:PSA.107:P:original-chapter-introduction:reading:2",
+          "title": "Calamities and divine succour",
+          "heading_kind": "editorial",
+          "start": 847,
+          "end": 1297
+        },
+        {
+          "id": "nav:matthew-henry:PSA.107:P:original-chapter-introduction:reading:3",
+          "title": "Changes in nations and families, and application",
+          "heading_kind": "editorial",
+          "start": 1297,
+          "end": 1754
+        }
+      ]
+    },
+    "42a5508ef2e6275b39890d1b424d4baf1658f72e808fc0a881c47c50371fd3e0": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.109:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/109.json",
+        "chapter_file_sha256": "51b5bf84ad53de0aff83cf6cb405963858a339f3bc43b0f046735d18c6bf6420",
+        "section_id": "nav:matthew-henry:PSA.109:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 16363,
+        "fragment_sha256": "42a5508ef2e6275b39890d1b424d4baf1658f72e808fc0a881c47c50371fd3e0",
+        "character_span": [
+          0,
+          1735
+        ]
+      },
+      "text_length": 1258,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.109:P:original-chapter-introduction:reading:1",
+          "title": "Uncertain occasion and Henry's prophetic interpretation",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 612
+        },
+        {
+          "id": "nav:matthew-henry:PSA.109:P:original-chapter-introduction:reading:2",
+          "title": "Complaints, imprecations and prayer",
+          "heading_kind": "editorial",
+          "start": 612,
+          "end": 1258
+        }
+      ]
     }
   },
   "migration_audit": {

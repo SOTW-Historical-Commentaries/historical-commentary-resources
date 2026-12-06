@@ -48142,7 +48142,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 882,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "ce1fb01de0dbebe3c7b7dd3a5d5f665aa5ed2dffcea87e79108bb4145caa9d30"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -48166,7 +48173,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -48190,7 +48198,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -48214,7 +48223,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 650,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "43cfeaa9279057e06e73cf776242675968b4cdc2e64a1b5f6a64f3de35317839"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -48238,7 +48254,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -48262,7 +48279,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -48286,7 +48304,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -48310,7 +48329,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -48334,7 +48354,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 788,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "3790b80faada0ba0aa379d7a55ff19c90f1cb0945e2113d8cc18152791ebe290"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -48358,7 +48385,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -52113,7 +52141,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 656,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "fe23ac3566d5a8c80ad134027fb975c38ef7ef70f51546675ed394ea1f999fc1"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -52137,7 +52172,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -63166,6 +63202,134 @@
       ],
       "source_scope_observations": [
         "Historical/authorship conjectures in Psalms 86–92 and 96, typological readings, and Psalm 92's generalization about Jewish writers retained as historical source perspectives. Apparent transcription anomalies 'at lest' (90), 'hears witness' (93), and 'hearts filed' (96) preserved for source review."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "f45b73b31184dbcfb6fba052c4c2452111b37a51",
+      "method": "Checkpoint 92: individually reviewed Henry Psalms 98–109; natural editorial boundaries; 800 evaluation threshold, not a cap",
+      "records": [
+        {
+          "title": "Psalms 99 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.99:P:original-chapter-introduction",
+          "hash": "b49ce82751dd75505928dec15fbc41a4836c75a3263eb6398acbbfc5bb5c5d6a",
+          "length": 1715,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 968,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalms 101 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.101:P:original-chapter-introduction",
+          "hash": "e90702727886963c3e1e284230d0c94edda9d4c3239fa8190b16de0c77634ca3",
+          "length": 1486,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 850,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalms 102 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.102:P:original-chapter-introduction",
+          "hash": "a040f3d657be727fe613483c5b4478b378ae3eeb15c2eab7d8b105e8a5ed06b4",
+          "length": 1585,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 928,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalms 104 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.104:P:original-chapter-introduction",
+          "hash": "c92830efcf01486787e4d83378aa74cd648f2b34ff281a390625f5f3c7a03716",
+          "length": 2024,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 868,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalms 105 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.105:P:original-chapter-introduction",
+          "hash": "260464e8fdff50ede743da5c2b77102196358d3c0b3aa9ea5140278040b3b25a",
+          "length": 2239,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 789,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalms 106 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.106:P:original-chapter-introduction",
+          "hash": "01c767f1bba211ca8e10d1fcf3a0595a5cc84c77ee997035a2dd364eea199821",
+          "length": 2162,
+          "sections": 4,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 648,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalms 107 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.107:P:original-chapter-introduction",
+          "hash": "5ff6466334c1ca42e4f22ea8a814ddaa607fedbbe38633358e8ae77bd72aa442",
+          "length": 1754,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 847,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalms 109 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.109:P:original-chapter-introduction",
+          "hash": "42a5508ef2e6275b39890d1b424d4baf1658f72e808fc0a881c47c50371fd3e0",
+          "length": 1258,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 646,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Psalms 98 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.98:P:original-chapter-introduction",
+          "hash": "fe23ac3566d5a8c80ad134027fb975c38ef7ef70f51546675ed394ea1f999fc1",
+          "length": 656,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalms 100 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.100:P:original-chapter-introduction",
+          "hash": "ce1fb01de0dbebe3c7b7dd3a5d5f665aa5ed2dffcea87e79108bb4145caa9d30",
+          "length": 882,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Psalms 103 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.103:P:original-chapter-introduction",
+          "hash": "43cfeaa9279057e06e73cf776242675968b4cdc2e64a1b5f6a64f3de35317839",
+          "length": 650,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalms 108 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.108:P:original-chapter-introduction",
+          "hash": "3790b80faada0ba0aa379d7a55ff19c90f1cb0945e2113d8cc18152791ebe290",
+          "length": 788,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Historical/authorship conjectures in Psalms 100–102, 104–106 and 109, theological typologies throughout, and Psalm 109's imprecatory interpretation retained as Henry's views, not independent endorsements. Apparent missing wording 'If those who saw Christ's triumph thus' (98), repeated IV (104), repeated I (107), and 'former part it taken' (108) retained pending source review."
       ]
     }
   ]
