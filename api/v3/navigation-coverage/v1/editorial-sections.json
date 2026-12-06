@@ -16131,6 +16131,57 @@
           "end": 3234
         }
       ]
+    },
+    "52c412019f1a393de8122f95828c4b1eb575d1a7269f01a6b262dcf6dd6c8bfc": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.139:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/139.json",
+        "chapter_file_sha256": "6e21438210041a5bc8a92801059b6e057dc1d83405363ec9d04071176691a2c7",
+        "section_id": "nav:john-calvin:PSA.139:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.139.1-24:211:649334:10367",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "52c412019f1a393de8122f95828c4b1eb575d1a7269f01a6b262dcf6dd6c8bfc",
+        "character_span": [
+          128,
+          4427
+        ]
+      },
+      "text_length": 3735,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.139:P:calvin-original-chapter-argument:reading:1",
+          "title": "God’s knowledge and the psalmist’s integrity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 671
+        },
+        {
+          "id": "nav:john-calvin:PSA.139:P:calvin-original-chapter-argument:reading:2",
+          "title": "Literary grandeur and divine perfections",
+          "heading_kind": "editorial",
+          "start": 671,
+          "end": 1818
+        },
+        {
+          "id": "nav:john-calvin:PSA.139:P:calvin-original-chapter-argument:reading:3",
+          "title": "Comparison with ancient religious thought",
+          "heading_kind": "editorial",
+          "start": 1818,
+          "end": 2490
+        },
+        {
+          "id": "nav:john-calvin:PSA.139:P:calvin-original-chapter-argument:reading:4",
+          "title": "Authorship and linguistic objections",
+          "heading_kind": "editorial",
+          "start": 2490,
+          "end": 3735
+        }
+      ]
     }
   },
   "migration_audit": {
