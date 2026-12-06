@@ -17664,6 +17664,356 @@
           "end": 1574
         }
       ]
+    },
+    "ead7ef49704a337aab4a7c33144f6f19c0bf8eee0b113b2cc555e070f2d8b8b2": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.65:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/65.json",
+        "chapter_file_sha256": "639e782e3da97b6ad89d625eacd107d37bf37b9dc0a89dd44ffd643c441c5360",
+        "section_id": "nav:john-calvin:PSA.65:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.65.1-13:210:3299365:9750",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "ead7ef49704a337aab4a7c33144f6f19c0bf8eee0b113b2cc555e070f2d8b8b2",
+        "character_span": [
+          126,
+          2337
+        ]
+      },
+      "text_length": 1863,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.65:P:calvin-original-chapter-argument:reading:1",
+          "title": "Petition, thanksgiving and divine care",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 569
+        },
+        {
+          "id": "nav:john-calvin:PSA.65:P:calvin-original-chapter-argument:reading:2",
+          "title": "Mudge’s suggested occasion",
+          "heading_kind": "editorial",
+          "start": 569,
+          "end": 1001
+        },
+        {
+          "id": "nav:john-calvin:PSA.65:P:calvin-original-chapter-argument:reading:3",
+          "title": "Rain after drought and famine",
+          "heading_kind": "editorial",
+          "start": 1001,
+          "end": 1431
+        },
+        {
+          "id": "nav:john-calvin:PSA.65:P:calvin-original-chapter-argument:reading:4",
+          "title": "Harvest thanksgiving and uncertainty",
+          "heading_kind": "editorial",
+          "start": 1431,
+          "end": 1863
+        }
+      ]
+    },
+    "36450f2682a82e100c71c3e43e5992b8e6461bcd8a20b1cd68b3c7044795904a": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.67:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/67.json",
+        "chapter_file_sha256": "038dead16e6254cc2858b91ec9ca2e5c29661fca780061d6ad98b15c36d6941b",
+        "section_id": "nav:john-calvin:PSA.67:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.67.1-7:210:3522795:5918",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "36450f2682a82e100c71c3e43e5992b8e6461bcd8a20b1cd68b3c7044795904a",
+        "character_span": [
+          126,
+          2103
+        ]
+      },
+      "text_length": 1506,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.67:P:calvin-original-chapter-argument:reading:1",
+          "title": "Blessing and expansion of the Church",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 440
+        },
+        {
+          "id": "nav:john-calvin:PSA.67:P:calvin-original-chapter-argument:reading:2",
+          "title": "Proposed occasions: ark and tabernacles",
+          "heading_kind": "editorial",
+          "start": 440,
+          "end": 899
+        },
+        {
+          "id": "nav:john-calvin:PSA.67:P:calvin-original-chapter-argument:reading:3",
+          "title": "Calmet’s post-exilic setting and the prayer’s meaning",
+          "heading_kind": "editorial",
+          "start": 899,
+          "end": 1506
+        }
+      ]
+    },
+    "cfe97856bedbddba4f23032204312010c56152d379ded84b6321902ad57fbb45": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.73:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/73.json",
+        "chapter_file_sha256": "d0750fa7555d52fca8e8337a86557e2ddc7058c6e995ab172ea8da0cad862ec8",
+        "section_id": "nav:john-calvin:PSA.73:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.73.1-28:210:3911097:14603",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "cfe97856bedbddba4f23032204312010c56152d379ded84b6321902ad57fbb45",
+        "character_span": [
+          126,
+          2197
+        ]
+      },
+      "text_length": 1715,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.73:P:calvin-original-chapter-argument:reading:1",
+          "title": "God’s righteousness and the prosperity of the wicked",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 391
+        },
+        {
+          "id": "nav:john-calvin:PSA.73:P:calvin-original-chapter-argument:reading:2",
+          "title": "The afflictions of the righteous and the crisis of faith",
+          "heading_kind": "editorial",
+          "start": 391,
+          "end": 922
+        },
+        {
+          "id": "nav:john-calvin:PSA.73:P:calvin-original-chapter-argument:reading:3",
+          "title": "Patience and correction of rash judgment",
+          "heading_kind": "editorial",
+          "start": 922,
+          "end": 1190
+        },
+        {
+          "id": "nav:john-calvin:PSA.73:P:calvin-original-chapter-argument:reading:4",
+          "title": "Providence and the final outcome",
+          "heading_kind": "editorial",
+          "start": 1190,
+          "end": 1715
+        }
+      ]
+    },
+    "d3da2ae9cbf2b2ef4bb794fadfdcd28121186b4aab772c070b40287e2752cf7f": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.76:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/76.json",
+        "chapter_file_sha256": "058b0372b8e657101ecb62ecbc0c0d9d9a037bb097780057ce6d7529dad80eb2",
+        "section_id": "nav:john-calvin:PSA.76:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.76.1-12:210:4144982:5336",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "d3da2ae9cbf2b2ef4bb794fadfdcd28121186b4aab772c070b40287e2752cf7f",
+        "character_span": [
+          126,
+          3143
+        ]
+      },
+      "text_length": 2383,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.76:P:calvin-original-chapter-argument:reading:1",
+          "title": "God’s protection of Jerusalem",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 432
+        },
+        {
+          "id": "nav:john-calvin:PSA.76:P:calvin-original-chapter-argument:reading:2",
+          "title": "Proposed historical settings and Assyrian deliverance",
+          "heading_kind": "editorial",
+          "start": 432,
+          "end": 1200
+        },
+        {
+          "id": "nav:john-calvin:PSA.76:P:calvin-original-chapter-argument:reading:3",
+          "title": "Septuagint title and Asaph’s identity",
+          "heading_kind": "editorial",
+          "start": 1200,
+          "end": 1859
+        },
+        {
+          "id": "nav:john-calvin:PSA.76:P:calvin-original-chapter-argument:reading:4",
+          "title": "Alternative setting and confidence in God’s protection",
+          "heading_kind": "editorial",
+          "start": 1859,
+          "end": 2383
+        }
+      ]
+    },
+    "7846efe06691655e27af0bed329a9f4dc8298a83e7d7711c418a796352925f09": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.79:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/79.json",
+        "chapter_file_sha256": "9e642537fed1ddd5d1ad390a122dd49bd208157222ef863da6e6a0871e855b2c",
+        "section_id": "nav:john-calvin:PSA.79:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.79.1-13:210:4423096:9202",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "7846efe06691655e27af0bed329a9f4dc8298a83e7d7711c418a796352925f09",
+        "character_span": [
+          126,
+          2298
+        ]
+      },
+      "text_length": 1893,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.79:P:calvin-original-chapter-argument:reading:1",
+          "title": "Lament, chastisement and appeal for mercy",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 567
+        },
+        {
+          "id": "nav:john-calvin:PSA.79:P:calvin-original-chapter-argument:reading:2",
+          "title": "Authorship and prophetic interpretation",
+          "heading_kind": "editorial",
+          "start": 567,
+          "end": 1055
+        },
+        {
+          "id": "nav:john-calvin:PSA.79:P:calvin-original-chapter-argument:reading:3",
+          "title": "Possible historical occasions",
+          "heading_kind": "editorial",
+          "start": 1055,
+          "end": 1446
+        },
+        {
+          "id": "nav:john-calvin:PSA.79:P:calvin-original-chapter-argument:reading:4",
+          "title": "Oppression and the danger of faithful worship",
+          "heading_kind": "editorial",
+          "start": 1446,
+          "end": 1893
+        }
+      ]
+    },
+    "b303d0f1a9ad45ff0965ad75e7d159c9a6f7e53f308ce04721bfb52e720db539": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.82:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/82.json",
+        "chapter_file_sha256": "745d8d6fbf775c60dcacb98cf4ebe0d4e84e06e23d213da552c6576d8fddbc42",
+        "section_id": "nav:john-calvin:PSA.82:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.82.1-8:210:4570953:8919",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "b303d0f1a9ad45ff0965ad75e7d159c9a6f7e53f308ce04721bfb52e720db539",
+        "character_span": [
+          126,
+          2267
+        ]
+      },
+      "text_length": 1685,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.82:P:calvin-original-chapter-argument:reading:1",
+          "title": "Accountability of rulers before God",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 498
+        },
+        {
+          "id": "nav:john-calvin:PSA.82:P:calvin-original-chapter-argument:reading:2",
+          "title": "Kimchi’s proposed setting under Jehoshaphat",
+          "heading_kind": "editorial",
+          "start": 498,
+          "end": 917
+        },
+        {
+          "id": "nav:john-calvin:PSA.82:P:calvin-original-chapter-argument:reading:3",
+          "title": "Morison’s proposed setting under Hezekiah",
+          "heading_kind": "editorial",
+          "start": 917,
+          "end": 1273
+        },
+        {
+          "id": "nav:john-calvin:PSA.82:P:calvin-original-chapter-argument:reading:4",
+          "title": "Reform and judicial oppression",
+          "heading_kind": "editorial",
+          "start": 1273,
+          "end": 1685
+        }
+      ]
+    },
+    "7593e8ab53eb474aef1c8b4c2a87c62552d534e2cb19488b6496baec0226e74d": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.85:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/85.json",
+        "chapter_file_sha256": "09f3b2b967ce10b36903f870e06a1664cb0d901469547f27d6c031284e028758",
+        "section_id": "nav:john-calvin:PSA.85:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.85.1-13:210:4689743:6521",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "7593e8ab53eb474aef1c8b4c2a87c62552d534e2cb19488b6496baec0226e74d",
+        "character_span": [
+          126,
+          2863
+        ]
+      },
+      "text_length": 1992,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.85:P:calvin-original-chapter-argument:reading:1",
+          "title": "Restoration, renewed affliction and hope",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 578
+        },
+        {
+          "id": "nav:john-calvin:PSA.85:P:calvin-original-chapter-argument:reading:2",
+          "title": "Clarke and Hammond on the bearing away of sin",
+          "heading_kind": "editorial",
+          "start": 578,
+          "end": 1109
+        },
+        {
+          "id": "nav:john-calvin:PSA.85:P:calvin-original-chapter-argument:reading:3",
+          "title": "The scapegoat and exile",
+          "heading_kind": "editorial",
+          "start": 1109,
+          "end": 1692
+        },
+        {
+          "id": "nav:john-calvin:PSA.85:P:calvin-original-chapter-argument:reading:4",
+          "title": "Return from captivity and remission",
+          "heading_kind": "editorial",
+          "start": 1692,
+          "end": 1992
+        }
+      ]
     }
   },
   "migration_audit": {
