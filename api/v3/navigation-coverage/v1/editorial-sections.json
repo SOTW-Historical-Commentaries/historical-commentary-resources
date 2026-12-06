@@ -15999,6 +15999,138 @@
           "end": 3780
         }
       ]
+    },
+    "7d54a236bfb2f244edf61d14b8c58cda63cb9335ae90fac34c63ecb0e2c17e66": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.111:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/111.json",
+        "chapter_file_sha256": "3e2e58c8398dba99bd44621a9c7d48721067c6de79ac1022c91e95575d86ff80",
+        "section_id": "nav:john-calvin:PSA.111:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.111.1-10:210:6234737:9761",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "7d54a236bfb2f244edf61d14b8c58cda63cb9335ae90fac34c63ecb0e2c17e66",
+        "character_span": [
+          128,
+          4039
+        ]
+      },
+      "text_length": 3382,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.111:P:calvin-original-chapter-argument:reading:1",
+          "title": "The Passover Hallel and its historical interpretation",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 2135
+        },
+        {
+          "id": "nav:john-calvin:PSA.111:P:calvin-original-chapter-argument:reading:2",
+          "title": "The psalmist’s example of praise",
+          "heading_kind": "editorial",
+          "start": 2135,
+          "end": 2471
+        },
+        {
+          "id": "nav:john-calvin:PSA.111:P:calvin-original-chapter-argument:reading:3",
+          "title": "Alphabetical structure and verse division",
+          "heading_kind": "editorial",
+          "start": 2471,
+          "end": 3382
+        }
+      ]
+    },
+    "482e374b7f4f331104cc371e37b44b2d0c92365ba80347160836ebe7f7f801ed": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.118:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/118.json",
+        "chapter_file_sha256": "10a328027b39334d90f53aa73ac68ef8fa3ddfe7f5825156da0d3fb9cf40bd15",
+        "section_id": "nav:john-calvin:PSA.118:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.118.1-29:210:6438706:9183",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "482e374b7f4f331104cc371e37b44b2d0c92365ba80347160836ebe7f7f801ed",
+        "character_span": [
+          128,
+          3548
+        ]
+      },
+      "text_length": 2999,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.118:P:calvin-original-chapter-argument:reading:1",
+          "title": "David’s deliverance and the kingdom of God’s Son",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 947
+        },
+        {
+          "id": "nav:john-calvin:PSA.118:P:calvin-original-chapter-argument:reading:2",
+          "title": "Alternative occasions and authorship",
+          "heading_kind": "editorial",
+          "start": 947,
+          "end": 2449
+        },
+        {
+          "id": "nav:john-calvin:PSA.118:P:calvin-original-chapter-argument:reading:3",
+          "title": "Further proposals and public thanksgiving",
+          "heading_kind": "editorial",
+          "start": 2449,
+          "end": 2999
+        }
+      ]
+    },
+    "18f6b8ea24c5a226b1fdf81ecfe6a08fff963b07416be611c9efd7f97c478c45": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.119:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/119.json",
+        "chapter_file_sha256": "df7f04340d2b26f96c4fcbb7361ff2fb9d28e5ee88d41e61468df3be7cf42884",
+        "section_id": "nav:john-calvin:PSA.119:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.119.1-176:211:0:33990",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "18f6b8ea24c5a226b1fdf81ecfe6a08fff963b07416be611c9efd7f97c478c45",
+        "character_span": [
+          128,
+          3747
+        ]
+      },
+      "text_length": 3234,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.119:P:calvin-original-chapter-argument:reading:1",
+          "title": "The purposes of the psalm and devotion to the Law",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 790
+        },
+        {
+          "id": "nav:john-calvin:PSA.119:P:calvin-original-chapter-argument:reading:2",
+          "title": "The question of connection between its thoughts",
+          "heading_kind": "editorial",
+          "start": 790,
+          "end": 2070
+        },
+        {
+          "id": "nav:john-calvin:PSA.119:P:calvin-original-chapter-argument:reading:3",
+          "title": "Variety and continuity in the psalm",
+          "heading_kind": "editorial",
+          "start": 2070,
+          "end": 3234
+        }
+      ]
     }
   },
   "migration_audit": {
