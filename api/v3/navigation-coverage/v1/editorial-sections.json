@@ -16182,6 +16182,189 @@
           "end": 3735
         }
       ]
+    },
+    "012ec62233c05c00ffb425b83b44d20b2c18c8ef82744645a1a15944111ac2b3": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/3.json",
+        "chapter_file_sha256": "68f0bb0b8c533983145ad5c6e2becda5d131bceab3831ba05196b600bb6a546e",
+        "section_id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.3.1-8:210:71142:7425",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "012ec62233c05c00ffb425b83b44d20b2c18c8ef82744645a1a15944111ac2b3",
+        "character_span": [
+          124,
+          3681
+        ]
+      },
+      "text_length": 2887,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument:reading:1",
+          "title": "David’s prayer and deliverance",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 459
+        },
+        {
+          "id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument:reading:2",
+          "title": "The Absalom inscription and David’s distress",
+          "heading_kind": "editorial",
+          "start": 459,
+          "end": 1471
+        },
+        {
+          "id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument:reading:3",
+          "title": "Repentance and confidence in God",
+          "heading_kind": "editorial",
+          "start": 1471,
+          "end": 2289
+        },
+        {
+          "id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument:reading:4",
+          "title": "Application to believers",
+          "heading_kind": "editorial",
+          "start": 2289,
+          "end": 2887
+        }
+      ]
+    },
+    "bb0ee91448ece5645b99cdb48c6197d199a8839693bbe8685649c8e752ef7dc8": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/4.json",
+        "chapter_file_sha256": "11a8dd9988ef9bf4431de3f817abe048e2165d6eed8672711611251199d7f55c",
+        "section_id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.4.1-8:210:98503:10948",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "bb0ee91448ece5645b99cdb48c6197d199a8839693bbe8685649c8e752ef7dc8",
+        "character_span": [
+          124,
+          4042
+        ]
+      },
+      "text_length": 2983,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument:reading:1",
+          "title": "Prayer and confidence in God",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 535
+        },
+        {
+          "id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument:reading:2",
+          "title": "Historical occasion",
+          "heading_kind": "editorial",
+          "start": 535,
+          "end": 1416
+        },
+        {
+          "id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument:reading:3",
+          "title": "Meaning of the chief musician",
+          "heading_kind": "editorial",
+          "start": 1416,
+          "end": 2582
+        },
+        {
+          "id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument:reading:4",
+          "title": "Neginoth and musical instruments",
+          "heading_kind": "editorial",
+          "start": 2582,
+          "end": 2983
+        }
+      ]
+    },
+    "ed5ba82d0c94d8f106f3f27c033122e7f9aa5984fc672e18fbe7f5df45a8f12b": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.5:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/5.json",
+        "chapter_file_sha256": "c447a72394459916e540fd255c16a8a5f7c46c7fa4acdf98f3e15c07b3ec55d5",
+        "section_id": "nav:john-calvin:PSA.5:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.5.1-12:210:139180:9204",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "ed5ba82d0c94d8f106f3f27c033122e7f9aa5984fc672e18fbe7f5df45a8f12b",
+        "character_span": [
+          124,
+          2415
+        ]
+      },
+      "text_length": 1615,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.5:P:calvin-original-chapter-argument:reading:1",
+          "title": "Prayer, faith and deliverance",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 712
+        },
+        {
+          "id": "nav:john-calvin:PSA.5:P:calvin-original-chapter-argument:reading:2",
+          "title": "Meaning of Nehiloth",
+          "heading_kind": "editorial",
+          "start": 712,
+          "end": 1615
+        }
+      ]
+    },
+    "61e39cbce0251e84cd27c7b05cb4970d28ebcdb7d5f504b48809a3589cf09682": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.9:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/9.json",
+        "chapter_file_sha256": "38765a385095ac079294f80b8a3dcf0e724db55a9bda86022c7e3cc4a3df6bea",
+        "section_id": "nav:john-calvin:PSA.9:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.9.1-20:210:314079:9183",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "61e39cbce0251e84cd27c7b05cb4970d28ebcdb7d5f504b48809a3589cf09682",
+        "character_span": [
+          124,
+          2441
+        ]
+      },
+      "text_length": 1830,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.9:P:calvin-original-chapter-argument:reading:1",
+          "title": "Past victories and present prayer",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 352
+        },
+        {
+          "id": "nav:john-calvin:PSA.9:P:calvin-original-chapter-argument:reading:2",
+          "title": "Meaning of Almuth Laben",
+          "heading_kind": "editorial",
+          "start": 352,
+          "end": 1033
+        },
+        {
+          "id": "nav:john-calvin:PSA.9:P:calvin-original-chapter-argument:reading:3",
+          "title": "The scope of David’s thanksgiving",
+          "heading_kind": "editorial",
+          "start": 1033,
+          "end": 1830
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -20335,6 +20518,56 @@
         {
           "section_id": "nav:john-calvin:PSA.108:P:calvin-original-chapter-argument",
           "observation": "Indexed argument is heading-only (PSALM 108); preserve and verify source completeness separately."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "e3807772f76a1348464932d26d5f2c1965ddcb30",
+      "method": "Retrospective mandatory 1400-character subdivision, Calvin Psalms 3, 4, 5, 9; natural thematic boundaries.",
+      "records": [
+        {
+          "title": "Psalm 3 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument",
+          "hash": "012ec62233c05c00ffb425b83b44d20b2c18c8ef82744645a1a15944111ac2b3",
+          "sections": 4,
+          "length": 2887,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Psalm 4 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument",
+          "hash": "bb0ee91448ece5645b99cdb48c6197d199a8839693bbe8685649c8e752ef7dc8",
+          "sections": 4,
+          "length": 2983,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Psalm 5 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.5:P:calvin-original-chapter-argument",
+          "hash": "ed5ba82d0c94d8f106f3f27c033122e7f9aa5984fc672e18fbe7f5df45a8f12b",
+          "sections": 2,
+          "length": 1615,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Psalm 9 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.9:P:calvin-original-chapter-argument",
+          "hash": "61e39cbce0251e84cd27c7b05cb4970d28ebcdb7d5f504b48809a3589cf09682",
+          "sections": 3,
+          "length": 1830,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_scope_observations": [
+        {
+          "section_id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument",
+          "observation": "Inherited Fry quotation and French notes preserved; attribution/scope review remains pending."
         }
       ]
     }
