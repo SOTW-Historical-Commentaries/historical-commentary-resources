@@ -19415,6 +19415,117 @@
           "end": 1356
         }
       ]
+    },
+    "3782cff0ba837f24e8c5b3041c2efd86ef9003df30cb14df7c8e21c70e3139dc": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.8:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/8.json",
+        "chapter_file_sha256": "ab343bbf86cee46938ae7f9a1cd8fa787b3abb228ac0efe70d28cd8eef78755c",
+        "section_id": "nav:matthew-henry:JOB.8:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 13493,
+        "fragment_sha256": "3782cff0ba837f24e8c5b3041c2efd86ef9003df30cb14df7c8e21c70e3139dc",
+        "character_span": [
+          0,
+          1841
+        ]
+      },
+      "text_length": 1370,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.8:P:original-chapter-introduction:reading:1",
+          "title": "The friends’ accusations and Bildad’s position",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 809
+        },
+        {
+          "id": "nav:matthew-henry:JOB.8:P:original-chapter-introduction:reading:2",
+          "title": "Bildad’s five arguments",
+          "heading_kind": "editorial",
+          "start": 809,
+          "end": 1370
+        }
+      ]
+    },
+    "4b8d5acc45101d0dac9518fac48a009dbae1e5d31181672360c85e8fc98861d3": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:NEH.3:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/3.json",
+        "chapter_file_sha256": "20ada07f2e18627799406fee3bd1412ab456842c492ec3a11658d42b61f2910e",
+        "section_id": "nav:matthew-henry:NEH.3:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 12761,
+        "fragment_sha256": "4b8d5acc45101d0dac9518fac48a009dbae1e5d31181672360c85e8fc98861d3",
+        "character_span": [
+          0,
+          1908
+        ]
+      },
+      "text_length": 1391,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:NEH.3:P:original-chapter-introduction:reading:1",
+          "title": "The builders’ diligence and example",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 887
+        },
+        {
+          "id": "nav:matthew-henry:NEH.3:P:original-chapter-introduction:reading:2",
+          "title": "The order of the wall repairs",
+          "heading_kind": "editorial",
+          "start": 887,
+          "end": 1391
+        }
+      ]
+    },
+    "f6522c92d064621f29bd03a01830a862c73f593a459c1880dcee24706493a720": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:NEH.6:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/matthew-henry/NEH/6.json",
+        "chapter_file_sha256": "20eae1d0dc6e1f990077a12f4e9876c6e0df39860769d56f750b4f6d4db538cd",
+        "section_id": "nav:matthew-henry:NEH.6:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 12838,
+        "fragment_sha256": "f6522c92d064621f29bd03a01830a862c73f593a459c1880dcee24706493a720",
+        "character_span": [
+          0,
+          1567
+        ]
+      },
+      "text_length": 1139,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:NEH.6:P:original-chapter-introduction:reading:1",
+          "title": "The rebuilding despite opposition",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 446
+        },
+        {
+          "id": "nav:matthew-henry:NEH.6:P:original-chapter-introduction:reading:2",
+          "title": "Attempts to divert Nehemiah and the completed wall",
+          "heading_kind": "editorial",
+          "start": 446,
+          "end": 1139
+        }
+      ]
     }
   },
   "migration_audit": {

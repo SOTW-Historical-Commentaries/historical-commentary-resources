@@ -44342,7 +44342,7 @@
       "editorial_disposition": {
         "text_length": 1039,
         "offset_unit": "utf16_code_unit",
-        "reason": "existing_author_outline_preserve_complete_text",
+        "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous",
         "source_fragment_sha256": "112929720d83a8dfb43c767cc5a6da9057791b04d7e26f874d4a55d3bde917c0"
       }
     },
@@ -44690,7 +44690,7 @@
       "editorial_disposition": {
         "text_length": 817,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous",
         "source_fragment_sha256": "34eb5ce9ded88dfde0d97fe8e1457a23a6e21beedbe46f2b5d86a6f7abfbabc3"
       }
     },
@@ -44721,7 +44721,7 @@
       "editorial_disposition": {
         "text_length": 1004,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous",
         "source_fragment_sha256": "a1a54a604a8a7592bc2f5e7c3df96139c88c1f7375f4682fdb0973180d35f597"
       }
     },
@@ -44779,13 +44779,7 @@
         "JOB"
       ],
       "editorial_status": "pending_source_review",
-      "editorial_plan_status": "reviewed_continuous",
-      "editorial_disposition": {
-        "text_length": 1370,
-        "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
-        "source_fragment_sha256": "3782cff0ba837f24e8c5b3041c2efd86ef9003df30cb14df7c8e21c70e3139dc"
-      }
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -44814,7 +44808,7 @@
       "editorial_disposition": {
         "text_length": 956,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous",
         "source_fragment_sha256": "3c79854bd1904f71e87ac410353b85561f23892ccd5fb4d84a03b0afd7896b3c"
       }
     },
@@ -47235,7 +47229,7 @@
       "editorial_disposition": {
         "text_length": 877,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous",
         "source_fragment_sha256": "9d7916d63923b9889c211c2a75b2e7667b95af8c54fcfe6318e7147716c42ac4"
       }
     },
@@ -47328,7 +47322,7 @@
       "editorial_disposition": {
         "text_length": 955,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous",
         "source_fragment_sha256": "e55b2828c1347bb64dc4386607cbb4477b373b4a1684601ca0ee8bf38fc08ea4"
       }
     },
@@ -47386,13 +47380,7 @@
         "NEH"
       ],
       "editorial_status": "pending_source_review",
-      "editorial_plan_status": "reviewed_continuous",
-      "editorial_disposition": {
-        "text_length": 1391,
-        "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
-        "source_fragment_sha256": "4b8d5acc45101d0dac9518fac48a009dbae1e5d31181672360c85e8fc98861d3"
-      }
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -47421,7 +47409,7 @@
       "editorial_disposition": {
         "text_length": 910,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous",
         "source_fragment_sha256": "8e9201b22fc7f27c1700bb4c97e7544054792baf5dece32e6c2ee0e68c6de4c6"
       }
     },
@@ -47479,13 +47467,7 @@
         "NEH"
       ],
       "editorial_status": "pending_source_review",
-      "editorial_plan_status": "reviewed_continuous",
-      "editorial_disposition": {
-        "text_length": 1139,
-        "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
-        "source_fragment_sha256": "f6522c92d064621f29bd03a01830a862c73f593a459c1880dcee24706493a720"
-      }
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -47576,7 +47558,7 @@
       "editorial_disposition": {
         "text_length": 896,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous",
         "source_fragment_sha256": "3cb40f14e9da6bfe08ea72d2613d8575c87f5fc46556f60ef9becaa717691393"
       }
     },
@@ -59722,6 +59704,105 @@
           "section_id": "nav:matthew-henry:JOB.26:P:original-chapter-introduction",
           "hash": "b6b361594937160357252e4ee6c88799fc84fbb4dea191680984c59f656891eb",
           "length": 891,
+          "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous"
+        }
+      ],
+      "source_scope_observations": []
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "60b2a78bfb63ad5431077089e02b53a9adceaf5a",
+      "method": "Retrospective R13: final eleven original mid-length readings individually evaluated from actual indexed sources. Preserve coherent original outlines; subdivide useful natural transitions. Forward queue held at Psalm 2.",
+      "records": [
+        {
+          "title": "Job 8 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.8:P:original-chapter-introduction",
+          "hash": "3782cff0ba837f24e8c5b3041c2efd86ef9003df30cb14df7c8e21c70e3139dc",
+          "length": 1370,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 809,
+          "prior_sections": 0
+        },
+        {
+          "title": "Nehemiah 3 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.3:P:original-chapter-introduction",
+          "hash": "4b8d5acc45101d0dac9518fac48a009dbae1e5d31181672360c85e8fc98861d3",
+          "length": 1391,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 887,
+          "prior_sections": 0
+        },
+        {
+          "title": "Nehemiah 6 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.6:P:original-chapter-introduction",
+          "hash": "f6522c92d064621f29bd03a01830a862c73f593a459c1880dcee24706493a720",
+          "length": 1139,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 693,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Job 32 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.32:P:original-chapter-introduction",
+          "hash": "112929720d83a8dfb43c767cc5a6da9057791b04d7e26f874d4a55d3bde917c0",
+          "length": 1039,
+          "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous"
+        },
+        {
+          "title": "Job 5 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.5:P:original-chapter-introduction",
+          "hash": "34eb5ce9ded88dfde0d97fe8e1457a23a6e21beedbe46f2b5d86a6f7abfbabc3",
+          "length": 817,
+          "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous"
+        },
+        {
+          "title": "Job 6 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.6:P:original-chapter-introduction",
+          "hash": "a1a54a604a8a7592bc2f5e7c3df96139c88c1f7375f4682fdb0973180d35f597",
+          "length": 1004,
+          "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous"
+        },
+        {
+          "title": "Job 9 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOB.9:P:original-chapter-introduction",
+          "hash": "3c79854bd1904f71e87ac410353b85561f23892ccd5fb4d84a03b0afd7896b3c",
+          "length": 956,
+          "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous"
+        },
+        {
+          "title": "Nehemiah 10 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.10:P:original-chapter-introduction",
+          "hash": "9d7916d63923b9889c211c2a75b2e7667b95af8c54fcfe6318e7147716c42ac4",
+          "length": 877,
+          "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous"
+        },
+        {
+          "title": "Nehemiah 13 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.13:P:original-chapter-introduction",
+          "hash": "e55b2828c1347bb64dc4386607cbb4477b373b4a1684601ca0ee8bf38fc08ea4",
+          "length": 955,
+          "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous"
+        },
+        {
+          "title": "Nehemiah 4 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.4:P:original-chapter-introduction",
+          "hash": "8e9201b22fc7f27c1700bb4c97e7544054792baf5dece32e6c2ee0e68c6de4c6",
+          "length": 910,
+          "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous"
+        },
+        {
+          "title": "Nehemiah 9 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.9:P:original-chapter-introduction",
+          "hash": "3cb40f14e9da6bfe08ea72d2613d8575c87f5fc46556f60ef9becaa717691393",
+          "length": 896,
           "reason": "retrospective_mid_length_existing_author_outline_preserve_continuous"
         }
       ],
