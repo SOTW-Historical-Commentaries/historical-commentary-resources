@@ -18336,6 +18336,407 @@
           "end": 1625
         }
       ]
+    },
+    "1795b2f51c73bf0f6cbf91d82f14378b366f1534e4db1ce5bcf4943eaa4a45c9": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:GEN.1:P",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-genesis-2026-11-03/authors/matthew-henry/GEN/1.json",
+        "chapter_file_sha256": "aa829340a557d9344046dd1056d0e50d436a44bb331de71b178683a4a95f2658",
+        "section_id": "nav:matthew-henry:GEN.1:P",
+        "source_entry_id": "sword:mhc:GEN.1.1-2:1:224:58564",
+        "fragment_sha256": "1795b2f51c73bf0f6cbf91d82f14378b366f1534e4db1ce5bcf4943eaa4a45c9",
+        "character_span": [
+          42398,
+          45361
+        ]
+      },
+      "text_length": 2117,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:GEN.1:P:reading:1",
+          "title": "God as Creator and the foundation of religion",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 686
+        },
+        {
+          "id": "nav:matthew-henry:GEN.1:P:reading:2",
+          "title": "Revelation and the origin of the world",
+          "heading_kind": "editorial",
+          "start": 686,
+          "end": 1496
+        },
+        {
+          "id": "nav:matthew-henry:GEN.1:P:reading:3",
+          "title": "Outline of the creation account",
+          "heading_kind": "editorial",
+          "start": 1496,
+          "end": 2117
+        }
+      ]
+    },
+    "39f34b266d3ed3b86560033858991a0623e9279a366b19c867a34e0c8c1757da": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.14:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/14.json",
+        "chapter_file_sha256": "2dd3fc871fbfce8240b7e6a03fceb8c96151ea4fcceeb65f9a585101983c6d86",
+        "section_id": "nav:matthew-henry:JOB.14:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 13651,
+        "fragment_sha256": "39f34b266d3ed3b86560033858991a0623e9279a366b19c867a34e0c8c1757da",
+        "character_span": [
+          0,
+          2298
+        ]
+      },
+      "text_length": 1416,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.14:P:original-chapter-introduction:reading:1",
+          "title": "Human frailty and mortality",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 456
+        },
+        {
+          "id": "nav:matthew-henry:JOB.14:P:original-chapter-introduction:reading:2",
+          "title": "Death and the end of earthly life",
+          "heading_kind": "editorial",
+          "start": 456,
+          "end": 865
+        },
+        {
+          "id": "nav:matthew-henry:JOB.14:P:original-chapter-introduction:reading:3",
+          "title": "Job’s plea and preparation for death",
+          "heading_kind": "editorial",
+          "start": 865,
+          "end": 1416
+        }
+      ]
+    },
+    "b7a623b68b609f0b25239f5b47e03c2208d2627ba7251ea7847d6cf7feecd48b": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.20:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/20.json",
+        "chapter_file_sha256": "94d09eba79a02de8f2560a09063ca169b3f4caca8d3cd47621f7108b551fb381",
+        "section_id": "nav:matthew-henry:JOB.20:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 13802,
+        "fragment_sha256": "b7a623b68b609f0b25239f5b47e03c2208d2627ba7251ea7847d6cf7feecd48b",
+        "character_span": [
+          0,
+          1798
+        ]
+      },
+      "text_length": 1411,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.20:P:original-chapter-introduction:reading:1",
+          "title": "Zophar’s renewed attack and central argument",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 672
+        },
+        {
+          "id": "nav:matthew-henry:JOB.20:P:original-chapter-introduction:reading:2",
+          "title": "Instances of misery and the error of Zophar’s inference",
+          "heading_kind": "editorial",
+          "start": 672,
+          "end": 1411
+        }
+      ]
+    },
+    "063b711e3b73140211647ceef972b790d755941f7c7d5c564a0c0e79b0d6a098": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.21:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/21.json",
+        "chapter_file_sha256": "19f770c76da1da8faeffeb5f9913610ca6c7317d76b7d1aa36d59f220754ed03",
+        "section_id": "nav:matthew-henry:JOB.21:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 13832,
+        "fragment_sha256": "063b711e3b73140211647ceef972b790d755941f7c7d5c564a0c0e79b0d6a098",
+        "character_span": [
+          0,
+          2318
+        ]
+      },
+      "text_length": 1803,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.21:P:original-chapter-introduction:reading:1",
+          "title": "The dispute over prosperity and integrity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 690
+        },
+        {
+          "id": "nav:matthew-henry:JOB.21:P:original-chapter-introduction:reading:2",
+          "title": "Job’s answer concerning divine providence",
+          "heading_kind": "editorial",
+          "start": 690,
+          "end": 1192
+        },
+        {
+          "id": "nav:matthew-henry:JOB.21:P:original-chapter-introduction:reading:3",
+          "title": "Prosperity, impiety and eventual judgment",
+          "heading_kind": "editorial",
+          "start": 1192,
+          "end": 1803
+        }
+      ]
+    },
+    "a9e421e8e48ada5f7da3f4731797318bb3c8645683444fa05d9960e70e221550": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.24:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/24.json",
+        "chapter_file_sha256": "0ade38da029c02c1fdf61fae85ba3c3bed0d9f5c296e7abeecd4d0ce5cf80965",
+        "section_id": "nav:matthew-henry:JOB.24:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 13916,
+        "fragment_sha256": "a9e421e8e48ada5f7da3f4731797318bb3c8645683444fa05d9960e70e221550",
+        "character_span": [
+          0,
+          2064
+        ]
+      },
+      "text_length": 1490,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.24:P:original-chapter-introduction:reading:1",
+          "title": "The prosperity of unjust people",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 767
+        },
+        {
+          "id": "nav:matthew-henry:JOB.24:P:original-chapter-introduction:reading:2",
+          "title": "The general proposition and examples of injustice",
+          "heading_kind": "editorial",
+          "start": 767,
+          "end": 1490
+        }
+      ]
+    },
+    "8a65ca206d702d95bafea4e4d8ba5c5caaa8e1a6c09e006ba2ff11c8071840d8": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.28:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/28.json",
+        "chapter_file_sha256": "44baceb1cedbde56312b4d0bc3dec52348a57c20824e0a6f2a4050f8824d4d6a",
+        "section_id": "nav:matthew-henry:JOB.28:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 13988,
+        "fragment_sha256": "8a65ca206d702d95bafea4e4d8ba5c5caaa8e1a6c09e006ba2ff11c8071840d8",
+        "character_span": [
+          0,
+          2533
+        ]
+      },
+      "text_length": 1901,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.28:P:original-chapter-introduction:reading:1",
+          "title": "The place of wisdom in the controversy",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 672
+        },
+        {
+          "id": "nav:matthew-henry:JOB.28:P:original-chapter-introduction:reading:2",
+          "title": "The hidden reasons of providence",
+          "heading_kind": "editorial",
+          "start": 672,
+          "end": 1255
+        },
+        {
+          "id": "nav:matthew-henry:JOB.28:P:original-chapter-introduction:reading:3",
+          "title": "Earthly wealth and hidden and revealed wisdom",
+          "heading_kind": "editorial",
+          "start": 1255,
+          "end": 1901
+        }
+      ]
+    },
+    "2def2aa30360723757873e59243840e94118d09a7a66166bd26c83ca123b8f05": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.29:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/29.json",
+        "chapter_file_sha256": "0215c2b73c01646484e2134f3d1ece2c191fbbd8afd38a69feec81a0d31989b8",
+        "section_id": "nav:matthew-henry:JOB.29:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 14017,
+        "fragment_sha256": "2def2aa30360723757873e59243840e94118d09a7a66166bd26c83ca123b8f05",
+        "character_span": [
+          0,
+          1985
+        ]
+      },
+      "text_length": 1544,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.29:P:original-chapter-introduction:reading:1",
+          "title": "Job resumes his discourse",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 548
+        },
+        {
+          "id": "nav:matthew-henry:JOB.29:P:original-chapter-introduction:reading:2",
+          "title": "Prosperity, adversity and integrity",
+          "heading_kind": "editorial",
+          "start": 548,
+          "end": 931
+        },
+        {
+          "id": "nav:matthew-henry:JOB.29:P:original-chapter-introduction:reading:3",
+          "title": "Family, public honour and service",
+          "heading_kind": "editorial",
+          "start": 931,
+          "end": 1544
+        }
+      ]
+    },
+    "ae45d01d566c440fc4b7d62c554703e9696b4ee52afa5f1b994242119902c81a": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.31:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/31.json",
+        "chapter_file_sha256": "21029800a74b782f1fd1921aecae42fa76c53e3f18482d7a5bc94d69645a7427",
+        "section_id": "nav:matthew-henry:JOB.31:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 14075,
+        "fragment_sha256": "ae45d01d566c440fc4b7d62c554703e9696b4ee52afa5f1b994242119902c81a",
+        "character_span": [
+          0,
+          3483
+        ]
+      },
+      "text_length": 2635,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.31:P:original-chapter-introduction:reading:1",
+          "title": "Job’s particular vindication",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 562
+        },
+        {
+          "id": "nav:matthew-henry:JOB.31:P:original-chapter-introduction:reading:2",
+          "title": "His solemn oath and inward sincerity",
+          "heading_kind": "editorial",
+          "start": 562,
+          "end": 1244
+        },
+        {
+          "id": "nav:matthew-henry:JOB.31:P:original-chapter-introduction:reading:3",
+          "title": "Fear of God and the first charges denied",
+          "heading_kind": "editorial",
+          "start": 1244,
+          "end": 1843
+        },
+        {
+          "id": "nav:matthew-henry:JOB.31:P:original-chapter-introduction:reading:4",
+          "title": "Further charges denied and appeal to God",
+          "heading_kind": "editorial",
+          "start": 1843,
+          "end": 2261
+        },
+        {
+          "id": "nav:matthew-henry:JOB.31:P:original-chapter-introduction:reading:5",
+          "title": "Moral instruction and the example of integrity",
+          "heading_kind": "editorial",
+          "start": 2261,
+          "end": 2635
+        }
+      ]
+    },
+    "a664e97068d8edd816364dc3d3142821510dadd7da5d6f143924822168a90db1": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOB.4:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/4.json",
+        "chapter_file_sha256": "02785392cda0be5db1fd0cdcb75ecaf96196926700af5006d5cddfc588eb11c6",
+        "section_id": "nav:matthew-henry:JOB.4:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 13390,
+        "fragment_sha256": "a664e97068d8edd816364dc3d3142821510dadd7da5d6f143924822168a90db1",
+        "character_span": [
+          0,
+          2906
+        ]
+      },
+      "text_length": 2489,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOB.4:P:original-chapter-introduction:reading:1",
+          "title": "The friends’ verdict and the beginning of debate",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 903
+        },
+        {
+          "id": "nav:matthew-henry:JOB.4:P:original-chapter-introduction:reading:2",
+          "title": "The question of Job’s integrity",
+          "heading_kind": "editorial",
+          "start": 903,
+          "end": 1631
+        },
+        {
+          "id": "nav:matthew-henry:JOB.4:P:original-chapter-introduction:reading:3",
+          "title": "Eliphaz’s opening and accusation",
+          "heading_kind": "editorial",
+          "start": 1631,
+          "end": 2058
+        },
+        {
+          "id": "nav:matthew-henry:JOB.4:P:original-chapter-introduction:reading:4",
+          "title": "Eliphaz’s argument and vision",
+          "heading_kind": "editorial",
+          "start": 2058,
+          "end": 2489
+        }
+      ]
     }
   },
   "migration_audit": {
