@@ -14114,6 +14114,326 @@
           "end": 3161
         }
       ]
+    },
+    "5a18e6e7befefb850d86939664e34d9104a018b10830bad7ea7ea861e31515d4": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:1JN:P:book-introduction-1-john-original-book-introduction-5a18e6e",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-john-2026-11-15/authors/john-gill/1JN/1.json",
+        "chapter_file_sha256": "bfb8a4422fdf8b857583a8d46788f1a7f30036d46b70cc148373a7b4d5678a85",
+        "section_id": "nav:john-gill:1JN:P:book-introduction-1-john-original-book-introduction-5a18e6e",
+        "source_entry_id": null,
+        "source_record_kind": "HelloAO_book_introduction",
+        "source_marker_index": null,
+        "fragment_sha256": "5a18e6e7befefb850d86939664e34d9104a018b10830bad7ea7ea861e31515d4",
+        "character_span": [
+          0,
+          5169
+        ]
+      },
+      "text_length": 5167,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:1JN:P:book-introduction-1-john-original-book-introduction-5a18e6e:reading:1",
+          "title": "Authorship and canonical reception",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 980
+        },
+        {
+          "id": "nav:john-gill:1JN:P:book-introduction-1-john-original-book-introduction-5a18e6e:reading:2",
+          "title": "Recipients and possible settings",
+          "heading_kind": "editorial",
+          "start": 980,
+          "end": 1914
+        },
+        {
+          "id": "nav:john-gill:1JN:P:book-introduction-1-john-original-book-introduction-5a18e6e:reading:3",
+          "title": "Date and place of writing",
+          "heading_kind": "editorial",
+          "start": 1914,
+          "end": 2763
+        },
+        {
+          "id": "nav:john-gill:1JN:P:book-introduction-1-john-original-book-introduction-5a18e6e:reading:4",
+          "title": "Brotherly love and the epistle’s purpose",
+          "heading_kind": "editorial",
+          "start": 2763,
+          "end": 3370
+        },
+        {
+          "id": "nav:john-gill:1JN:P:book-introduction-1-john-original-book-introduction-5a18e6e:reading:5",
+          "title": "Licentious practices and doctrinal errors",
+          "heading_kind": "editorial",
+          "start": 3370,
+          "end": 5167
+        }
+      ]
+    },
+    "bf2e1a81200fb163ddc8b4262543270d580a69aff1fac676329cf166fd43f2e9": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:1PE:P:book-introduction-book-1-peter-original-book-introduction-bf2e1a8",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-peter-2026-11-15/authors/john-gill/1PE/1.json",
+        "chapter_file_sha256": "b967062c8af11d4454961aad28c9f6ba7e037cf05073c30c8244300dbda1d7e7",
+        "section_id": "nav:john-gill:1PE:P:book-introduction-book-1-peter-original-book-introduction-bf2e1a8",
+        "source_entry_id": null,
+        "source_record_kind": "HelloAO_book_introduction",
+        "source_marker_index": null,
+        "fragment_sha256": "bf2e1a81200fb163ddc8b4262543270d580a69aff1fac676329cf166fd43f2e9",
+        "character_span": [
+          0,
+          3948
+        ]
+      },
+      "text_length": 3948,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:1PE:P:book-introduction-book-1-peter-original-book-introduction-bf2e1a8:reading:1",
+          "title": "Authorship and reception",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 579
+        },
+        {
+          "id": "nav:john-gill:1PE:P:book-introduction-book-1-peter-original-book-introduction-bf2e1a8:reading:2",
+          "title": "Date and place of writing",
+          "heading_kind": "editorial",
+          "start": 579,
+          "end": 1327
+        },
+        {
+          "id": "nav:john-gill:1PE:P:book-introduction-book-1-peter-original-book-introduction-bf2e1a8:reading:3",
+          "title": "Recipients and their circumstances",
+          "heading_kind": "editorial",
+          "start": 1327,
+          "end": 2691
+        },
+        {
+          "id": "nav:john-gill:1PE:P:book-introduction-book-1-peter-original-book-introduction-bf2e1a8:reading:4",
+          "title": "Occasion, grace and perseverance",
+          "heading_kind": "editorial",
+          "start": 2691,
+          "end": 3948
+        }
+      ]
+    },
+    "203d4788968b17e93257bea5ce6d19acee0546d5e1f18d7edbba6cc201c70dc6": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:2PE:P:book-introduction-2-peter-original-book-introduction-203d478",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-peter-2026-11-15/authors/john-gill/2PE/1.json",
+        "chapter_file_sha256": "e9b18ddbf70ddd9e0d2b987a07d6927291be310a0e8b0dea17ca87f385535c6e",
+        "section_id": "nav:john-gill:2PE:P:book-introduction-2-peter-original-book-introduction-203d478",
+        "source_entry_id": null,
+        "source_record_kind": "HelloAO_book_introduction",
+        "source_marker_index": null,
+        "fragment_sha256": "203d4788968b17e93257bea5ce6d19acee0546d5e1f18d7edbba6cc201c70dc6",
+        "character_span": [
+          0,
+          3861
+        ]
+      },
+      "text_length": 3859,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:2PE:P:book-introduction-2-peter-original-book-introduction-203d478:reading:1",
+          "title": "Early reception and authenticity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 899
+        },
+        {
+          "id": "nav:john-gill:2PE:P:book-introduction-2-peter-original-book-introduction-203d478:reading:2",
+          "title": "Objections based on style",
+          "heading_kind": "editorial",
+          "start": 899,
+          "end": 1867
+        },
+        {
+          "id": "nav:john-gill:2PE:P:book-introduction-2-peter-original-book-introduction-203d478:reading:3",
+          "title": "Peter’s eyewitness testimony",
+          "heading_kind": "editorial",
+          "start": 1867,
+          "end": 2905
+        },
+        {
+          "id": "nav:john-gill:2PE:P:book-introduction-2-peter-original-book-introduction-203d478:reading:4",
+          "title": "Date, recipients and scope",
+          "heading_kind": "editorial",
+          "start": 2905,
+          "end": 3859
+        }
+      ]
+    },
+    "25e12a2592b1643b716dc6cd9580f63f7021abd0479ccd3b87a83b1bf902ee20": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:JAS:P:book-introduction-book-james-original-book-introduction-25e12a2",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-james-2026-11-15/authors/john-gill/JAS/1.json",
+        "chapter_file_sha256": "4ecd3228707a363c97da8c6fe7449fedc8ed69813e28f0bd4901a6fdfc16fdf3",
+        "section_id": "nav:john-gill:JAS:P:book-introduction-book-james-original-book-introduction-25e12a2",
+        "source_entry_id": null,
+        "source_record_kind": "HelloAO_book_introduction",
+        "source_marker_index": null,
+        "fragment_sha256": "25e12a2592b1643b716dc6cd9580f63f7021abd0479ccd3b87a83b1bf902ee20",
+        "character_span": [
+          0,
+          3687
+        ]
+      },
+      "text_length": 3687,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:JAS:P:book-introduction-book-james-original-book-introduction-25e12a2:reading:1",
+          "title": "Recipients and authorship",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1993
+        },
+        {
+          "id": "nav:john-gill:JAS:P:book-introduction-book-james-original-book-introduction-25e12a2:reading:2",
+          "title": "Canonical reception and objections",
+          "heading_kind": "editorial",
+          "start": 1993,
+          "end": 2889
+        },
+        {
+          "id": "nav:john-gill:JAS:P:book-introduction-book-james-original-book-introduction-25e12a2:reading:3",
+          "title": "Occasion and purpose",
+          "heading_kind": "editorial",
+          "start": 2889,
+          "end": 3687
+        }
+      ]
+    },
+    "cee0abec59cd8fb20cbc4e748454a3fd76e3276e8d92901f600ba5ec1c25b20c": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:JUD:P:book-introduction-jude-original-book-introduction-cee0abe",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jude-2026-11-15/authors/john-gill/JUD/1.json",
+        "chapter_file_sha256": "b83c5e30a9e91ffa61f19cf7528bd95ae8598af7d75a2fbd80496af7dbd28bda",
+        "section_id": "nav:john-gill:JUD:P:book-introduction-jude-original-book-introduction-cee0abe",
+        "source_entry_id": null,
+        "source_record_kind": "HelloAO_book_introduction",
+        "source_marker_index": null,
+        "fragment_sha256": "cee0abec59cd8fb20cbc4e748454a3fd76e3276e8d92901f600ba5ec1c25b20c",
+        "character_span": [
+          0,
+          3990
+        ]
+      },
+      "text_length": 3988,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:JUD:P:book-introduction-jude-original-book-introduction-cee0abe:reading:1",
+          "title": "Jude’s identity and apostolic status",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1642
+        },
+        {
+          "id": "nav:john-gill:JUD:P:book-introduction-jude-original-book-introduction-cee0abe:reading:2",
+          "title": "Authenticity and early reception",
+          "heading_kind": "editorial",
+          "start": 1642,
+          "end": 2212
+        },
+        {
+          "id": "nav:john-gill:JUD:P:book-introduction-jude-original-book-introduction-cee0abe:reading:3",
+          "title": "Enoch and the dispute concerning Moses",
+          "heading_kind": "editorial",
+          "start": 2212,
+          "end": 3134
+        },
+        {
+          "id": "nav:john-gill:JUD:P:book-introduction-jude-original-book-introduction-cee0abe:reading:4",
+          "title": "Recipients and purpose",
+          "heading_kind": "editorial",
+          "start": 3134,
+          "end": 3988
+        }
+      ]
+    },
+    "9c54a7327738a44548b420fdd187bf785f90ec1bba8dfb46e4fad23eb0c158af": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:REV:P:book-introduction-revelation-original-book-introduction-9c54a73",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-revelation-2026-11-15/authors/john-gill/REV/1.json",
+        "chapter_file_sha256": "ca4ceda316e69940782988ca131305ce6ab3e3b071803480f86b60fd989d4886",
+        "section_id": "nav:john-gill:REV:P:book-introduction-revelation-original-book-introduction-9c54a73",
+        "source_entry_id": null,
+        "source_record_kind": "HelloAO_book_introduction",
+        "source_marker_index": null,
+        "fragment_sha256": "9c54a7327738a44548b420fdd187bf785f90ec1bba8dfb46e4fad23eb0c158af",
+        "character_span": [
+          0,
+          6424
+        ]
+      },
+      "text_length": 6422,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:REV:P:book-introduction-revelation-original-book-introduction-9c54a73:reading:1",
+          "title": "Authorship and ancient testimony",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 868
+        },
+        {
+          "id": "nav:john-gill:REV:P:book-introduction-revelation-original-book-introduction-9c54a73:reading:2",
+          "title": "Alternative authorship proposals and titles",
+          "heading_kind": "editorial",
+          "start": 868,
+          "end": 2644
+        },
+        {
+          "id": "nav:john-gill:REV:P:book-introduction-revelation-original-book-introduction-9c54a73:reading:3",
+          "title": "Style, internal evidence and authority",
+          "heading_kind": "editorial",
+          "start": 2644,
+          "end": 4187
+        },
+        {
+          "id": "nav:john-gill:REV:P:book-introduction-revelation-original-book-introduction-9c54a73:reading:4",
+          "title": "Time and place of writing",
+          "heading_kind": "editorial",
+          "start": 4187,
+          "end": 4744
+        },
+        {
+          "id": "nav:john-gill:REV:P:book-introduction-revelation-original-book-introduction-9c54a73:reading:5",
+          "title": "Doctrinal and prophetic scope",
+          "heading_kind": "editorial",
+          "start": 4744,
+          "end": 5451
+        },
+        {
+          "id": "nav:john-gill:REV:P:book-introduction-revelation-original-book-introduction-9c54a73:reading:6",
+          "title": "Reading and interpreting Revelation",
+          "heading_kind": "editorial",
+          "start": 5451,
+          "end": 6422
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -17092,6 +17412,83 @@
           "section_id": "nav:john-gill:2TI:P:2-timothy-original-book-introduction",
           "hash": "334250e71bc6ecfc8a90340995935b547d8e30951966ecda2646733a5e1d985b",
           "length": 2512,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "d91abfffb29cefd8943597a5834e9e6a5e988f19",
+      "method": "John Gill final general epistles and Revelation; editorial sections and continuous dispositions preserve complete original source.",
+      "records": [
+        {
+          "title": "1 John · Original Book Introduction",
+          "section_id": "nav:john-gill:1JN:P:book-introduction-1-john-original-book-introduction-5a18e6e",
+          "hash": "5a18e6e7befefb850d86939664e34d9104a018b10830bad7ea7ea861e31515d4",
+          "sections": 5,
+          "length": 5167,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "1 Peter · Original Book Introduction",
+          "section_id": "nav:john-gill:1PE:P:book-introduction-book-1-peter-original-book-introduction-bf2e1a8",
+          "hash": "bf2e1a81200fb163ddc8b4262543270d580a69aff1fac676329cf166fd43f2e9",
+          "sections": 4,
+          "length": 3948,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "2 Peter · Original Book Introduction",
+          "section_id": "nav:john-gill:2PE:P:book-introduction-2-peter-original-book-introduction-203d478",
+          "hash": "203d4788968b17e93257bea5ce6d19acee0546d5e1f18d7edbba6cc201c70dc6",
+          "sections": 4,
+          "length": 3859,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "James · Original Book Introduction",
+          "section_id": "nav:john-gill:JAS:P:book-introduction-book-james-original-book-introduction-25e12a2",
+          "hash": "25e12a2592b1643b716dc6cd9580f63f7021abd0479ccd3b87a83b1bf902ee20",
+          "sections": 3,
+          "length": 3687,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Jude · Original Book Introduction",
+          "section_id": "nav:john-gill:JUD:P:book-introduction-jude-original-book-introduction-cee0abe",
+          "hash": "cee0abec59cd8fb20cbc4e748454a3fd76e3276e8d92901f600ba5ec1c25b20c",
+          "sections": 4,
+          "length": 3988,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Revelation · Original Book Introduction",
+          "section_id": "nav:john-gill:REV:P:book-introduction-revelation-original-book-introduction-9c54a73",
+          "hash": "9c54a7327738a44548b420fdd187bf785f90ec1bba8dfb46e4fad23eb0c158af",
+          "sections": 6,
+          "length": 6422,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "2 John · Original Book Introduction",
+          "section_id": "nav:john-gill:2JN:P:book-introduction-2-john-original-book-introduction-b10dffc",
+          "hash": "b10dffc2f6c9b9db9e217a5c92a992d8b7db885a81b9e0cde8bfedaab7319b0f",
+          "length": 1648,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "3 John · Original Book Introduction",
+          "section_id": "nav:john-gill:3JN:P:book-introduction-3-john-original-book-introduction-4bd9006",
+          "hash": "4bd9006273cdbbe01c4996eb045f9b332aed0a31e218f9cdce9259788dd38d1a",
+          "length": 2167,
           "reason": "short_introduction_preserve_complete_text"
         }
       ]

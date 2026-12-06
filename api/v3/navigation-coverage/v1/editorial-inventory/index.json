@@ -31016,7 +31016,8 @@
       "indexed_books": [
         "1JN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -31060,7 +31061,8 @@
       "indexed_books": [
         "1PE"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -31223,7 +31225,14 @@
       "indexed_books": [
         "2JN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1648,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "b10dffc2f6c9b9db9e217a5c92a992d8b7db885a81b9e0cde8bfedaab7319b0f"
+      }
     },
     {
       "author_id": "john-gill",
@@ -31273,7 +31282,8 @@
       "indexed_books": [
         "2PE"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -31385,7 +31395,14 @@
       "indexed_books": [
         "3JN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2167,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "4bd9006273cdbbe01c4996eb045f9b332aed0a31e218f9cdce9259788dd38d1a"
+      }
     },
     {
       "author_id": "john-gill",
@@ -31845,7 +31862,8 @@
       "indexed_books": [
         "JAS"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32037,7 +32055,8 @@
       "indexed_books": [
         "JUD"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32426,7 +32445,8 @@
       "indexed_books": [
         "REV"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -55420,6 +55440,83 @@
           "section_id": "nav:john-gill:2TI:P:2-timothy-original-book-introduction",
           "hash": "334250e71bc6ecfc8a90340995935b547d8e30951966ecda2646733a5e1d985b",
           "length": 2512,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "d91abfffb29cefd8943597a5834e9e6a5e988f19",
+      "method": "John Gill final general epistles and Revelation; editorial sections and continuous dispositions preserve complete original source.",
+      "records": [
+        {
+          "title": "1 John · Original Book Introduction",
+          "section_id": "nav:john-gill:1JN:P:book-introduction-1-john-original-book-introduction-5a18e6e",
+          "hash": "5a18e6e7befefb850d86939664e34d9104a018b10830bad7ea7ea861e31515d4",
+          "sections": 5,
+          "length": 5167,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "1 Peter · Original Book Introduction",
+          "section_id": "nav:john-gill:1PE:P:book-introduction-book-1-peter-original-book-introduction-bf2e1a8",
+          "hash": "bf2e1a81200fb163ddc8b4262543270d580a69aff1fac676329cf166fd43f2e9",
+          "sections": 4,
+          "length": 3948,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "2 Peter · Original Book Introduction",
+          "section_id": "nav:john-gill:2PE:P:book-introduction-2-peter-original-book-introduction-203d478",
+          "hash": "203d4788968b17e93257bea5ce6d19acee0546d5e1f18d7edbba6cc201c70dc6",
+          "sections": 4,
+          "length": 3859,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "James · Original Book Introduction",
+          "section_id": "nav:john-gill:JAS:P:book-introduction-book-james-original-book-introduction-25e12a2",
+          "hash": "25e12a2592b1643b716dc6cd9580f63f7021abd0479ccd3b87a83b1bf902ee20",
+          "sections": 3,
+          "length": 3687,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Jude · Original Book Introduction",
+          "section_id": "nav:john-gill:JUD:P:book-introduction-jude-original-book-introduction-cee0abe",
+          "hash": "cee0abec59cd8fb20cbc4e748454a3fd76e3276e8d92901f600ba5ec1c25b20c",
+          "sections": 4,
+          "length": 3988,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Revelation · Original Book Introduction",
+          "section_id": "nav:john-gill:REV:P:book-introduction-revelation-original-book-introduction-9c54a73",
+          "hash": "9c54a7327738a44548b420fdd187bf785f90ec1bba8dfb46e4fad23eb0c158af",
+          "sections": 6,
+          "length": 6422,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "2 John · Original Book Introduction",
+          "section_id": "nav:john-gill:2JN:P:book-introduction-2-john-original-book-introduction-b10dffc",
+          "hash": "b10dffc2f6c9b9db9e217a5c92a992d8b7db885a81b9e0cde8bfedaab7319b0f",
+          "length": 1648,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "3 John · Original Book Introduction",
+          "section_id": "nav:john-gill:3JN:P:book-introduction-3-john-original-book-introduction-4bd9006",
+          "hash": "4bd9006273cdbbe01c4996eb045f9b332aed0a31e218f9cdce9259788dd38d1a",
+          "length": 2167,
           "reason": "short_introduction_preserve_complete_text"
         }
       ]
