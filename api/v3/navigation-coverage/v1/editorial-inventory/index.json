@@ -42137,7 +42137,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1149,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "fab89a263068b4fddb1ac7d9e08d3aee022b9ea2faaed4c4752ff6bd6f6cbb0a"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -42161,7 +42168,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -42351,7 +42359,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1188,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "693379d3f33a6dd097c048093f9da7af9e9101c32a96041242775c203465954e"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -42375,7 +42390,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1034,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "6fd98103bb80e66edf1d07ba7db669e01ef680b22df1f20030d955ee181cf46e"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -42591,7 +42613,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -42855,7 +42878,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1242,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "182933083f7b131b5aeda82b51b4f3ddb0c07a5690d5e3c6087f6002dae6e69a"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43119,7 +43149,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 903,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "6f15b90c0618688d048b52c45c3007610478250f9ecfe237a942423d14585f56"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43383,7 +43420,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -43431,7 +43469,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 933,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "fde6b1663051bb240171ab33d6d8e2cf12afeba87156948bd5b889f6a98e19c2"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43455,7 +43500,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1128,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "de00f33015f69cfb4431e34999da76470807a49b71b730cfe4b111b8f751540f"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43479,7 +43531,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 673,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "b78c6763de313453660187833e99257dfebfbcc6b0bd7aa7d6ce34d67497d1b5"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43503,7 +43562,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 710,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "65eff0bacacd5260eaf2f0a9fbb0f014a1f70d217bb7ad14c80dc35b5d6ce4aa"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -65241,6 +65307,114 @@
       ],
       "source_scope_observations": [
         "Isaiah 53 incomplete phrase 'an invincible and exemplary'; Isaiah 58 alternative historical settings and historical polemic; Isaiah 61 'they decays' and 'prosperity shall enjoy' possible transcription anomalies; Henry's messianic and church typology in Isaiah 52–63 retained as his interpretation; scope review pending."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "98d8ba23168f7d795ffa98077896cb30cc5f1ab8",
+      "method": "Checkpoint 104: individually reviewed Henry Isaiah 64–65 and Jeremiah 2–11; remaining unreviewed introductions in canonical order",
+      "records": [
+        {
+          "title": "Isaiah 65 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.65:P:original-chapter-introduction",
+          "hash": "c254bfee2bd6cf6588a5e0789819a19a727bb4e3f75aade9db6a0dee8b9d7676",
+          "length": 1469,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 762,
+          "prior_sections": 0
+        },
+        {
+          "title": "Jeremiah 2 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.2:P:original-chapter-introduction",
+          "hash": "26bf26a95633c327d865dcda3aa91ccb82a6525b45f33e6d6cd4bbf200403078",
+          "length": 2263,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 922,
+          "prior_sections": 0
+        },
+        {
+          "title": "Jeremiah 5 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.5:P:original-chapter-introduction",
+          "hash": "dea99544bb03f7b27cdcfd4917cef0eb86c2f244c7f9844867225aa841910430",
+          "length": 1678,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 936,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Isaiah 64 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.64:P:original-chapter-introduction",
+          "hash": "fab89a263068b4fddb1ac7d9e08d3aee022b9ea2faaed4c4752ff6bd6f6cbb0a",
+          "length": 1149,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 3 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.3:P:original-chapter-introduction",
+          "hash": "182933083f7b131b5aeda82b51b4f3ddb0c07a5690d5e3c6087f6002dae6e69a",
+          "length": 1242,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 4 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.4:P:original-chapter-introduction",
+          "hash": "6f15b90c0618688d048b52c45c3007610478250f9ecfe237a942423d14585f56",
+          "length": 903,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 6 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.6:P:original-chapter-introduction",
+          "hash": "fde6b1663051bb240171ab33d6d8e2cf12afeba87156948bd5b889f6a98e19c2",
+          "length": 933,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 7 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.7:P:original-chapter-introduction",
+          "hash": "de00f33015f69cfb4431e34999da76470807a49b71b730cfe4b111b8f751540f",
+          "length": 1128,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 8 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.8:P:original-chapter-introduction",
+          "hash": "b78c6763de313453660187833e99257dfebfbcc6b0bd7aa7d6ce34d67497d1b5",
+          "length": 673,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 9 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.9:P:original-chapter-introduction",
+          "hash": "65eff0bacacd5260eaf2f0a9fbb0f014a1f70d217bb7ad14c80dc35b5d6ce4aa",
+          "length": 710,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 10 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.10:P:original-chapter-introduction",
+          "hash": "693379d3f33a6dd097c048093f9da7af9e9101c32a96041242775c203465954e",
+          "length": 1188,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Jeremiah 11 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.11:P:original-chapter-introduction",
+          "hash": "6fd98103bb80e66edf1d07ba7db669e01ef680b22df1f20030d955ee181cf46e",
+          "length": 1034,
+          "reason": "existing_author_outline_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Isaiah 65 historical polemic and typological interpretation retained; Jeremiah 2 conjectured first sermon and apparent transcription anomalies; Jeremiah 4 proposed chapter boundary; Jeremiah 5 and 10 conjectured historical dating retained as Henry's views. Scope review pending."
       ]
     }
   ]

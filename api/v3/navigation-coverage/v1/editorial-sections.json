@@ -23064,6 +23064,124 @@
           "end": 1544
         }
       ]
+    },
+    "c254bfee2bd6cf6588a5e0789819a19a727bb4e3f75aade9db6a0dee8b9d7676": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.65:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/65.json",
+        "chapter_file_sha256": "e29ca2f9e77ad3ea0de5b5be0c9512ef768477ea52454e6d54fc1fe8805bf6f2",
+        "section_id": "nav:matthew-henry:ISA.65:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19666,
+        "fragment_sha256": "c254bfee2bd6cf6588a5e0789819a19a727bb4e3f75aade9db6a0dee8b9d7676",
+        "character_span": [
+          0,
+          2084
+        ]
+      },
+      "text_length": 1469,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.65:P:original-chapter-introduction:reading:1",
+          "title": "Henry's interpretation of the new creation",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 707
+        },
+        {
+          "id": "nav:matthew-henry:ISA.65:P:original-chapter-introduction:reading:2",
+          "title": "The chapter outline and return from captivity",
+          "heading_kind": "editorial",
+          "start": 707,
+          "end": 1469
+        }
+      ]
+    },
+    "26bf26a95633c327d865dcda3aa91ccb82a6525b45f33e6d6cd4bbf200403078": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JER.2:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/2.json",
+        "chapter_file_sha256": "2d741923a0a9546c073af99cdbfef7c2e07045eb00717090662914a482224ec1",
+        "section_id": "nav:matthew-henry:JER.2:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19738,
+        "fragment_sha256": "26bf26a95633c327d865dcda3aa91ccb82a6525b45f33e6d6cd4bbf200403078",
+        "character_span": [
+          0,
+          3092
+        ]
+      },
+      "text_length": 2263,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JER.2:P:original-chapter-introduction:reading:1",
+          "title": "Jeremiah's commission and charge of idolatry",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 886
+        },
+        {
+          "id": "nav:matthew-henry:JER.2:P:original-chapter-introduction:reading:2",
+          "title": "Ingratitude and covenant departure",
+          "heading_kind": "editorial",
+          "start": 886,
+          "end": 1341
+        },
+        {
+          "id": "nav:matthew-henry:JER.2:P:original-chapter-introduction:reading:3",
+          "title": "Persistence, shame and the call to repent",
+          "heading_kind": "editorial",
+          "start": 1341,
+          "end": 2263
+        }
+      ]
+    },
+    "dea99544bb03f7b27cdcfd4917cef0eb86c2f244c7f9844867225aa841910430": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JER.5:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/5.json",
+        "chapter_file_sha256": "a8326de15c748cc201709e4ddf369adf64e08cbc89c98fae5aad29bd684388e6",
+        "section_id": "nav:matthew-henry:JER.5:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19834,
+        "fragment_sha256": "dea99544bb03f7b27cdcfd4917cef0eb86c2f244c7f9844867225aa841910430",
+        "character_span": [
+          0,
+          2679
+        ]
+      },
+      "text_length": 1678,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JER.5:P:original-chapter-introduction:reading:1",
+          "title": "Reproof and the sins of Judah",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 936
+        },
+        {
+          "id": "nav:matthew-henry:JER.5:P:original-chapter-introduction:reading:2",
+          "title": "Threatened judgments and mercy",
+          "heading_kind": "editorial",
+          "start": 936,
+          "end": 1678
+        }
+      ]
     }
   },
   "migration_audit": {
