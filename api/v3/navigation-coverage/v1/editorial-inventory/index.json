@@ -47291,7 +47291,7 @@
       "editorial_disposition": {
         "text_length": 494,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_short_source_identity_verified_continuous",
         "source_fragment_sha256": "8ae62422e67a7accaebab357ef79087c3af748ff2f77e48512dcc48be7048c15"
       }
     },
@@ -47353,7 +47353,7 @@
       "editorial_disposition": {
         "text_length": 777,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_short_source_identity_verified_continuous",
         "source_fragment_sha256": "9405f28766d8564f71c5c899d55987fef502ec6df70535637afc8a352a4f0031"
       }
     },
@@ -47440,7 +47440,7 @@
       "editorial_disposition": {
         "text_length": 705,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_short_source_identity_verified_continuous",
         "source_fragment_sha256": "174595771b74277e143a4d14c82f13e45cbc42d919eda43b5d77640c8e9aa172"
       }
     },
@@ -47496,7 +47496,7 @@
       "editorial_disposition": {
         "text_length": 593,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_short_source_identity_verified_continuous",
         "source_fragment_sha256": "0a7cc34d501141ff4e410a72483b501d6e9f770f86bc8ff1fa61ce14bddc6b1b"
       }
     },
@@ -47527,7 +47527,7 @@
       "editorial_disposition": {
         "text_length": 685,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_short_source_identity_verified_continuous",
         "source_fragment_sha256": "c1ab7ca61d98211d4e01061a9747eba9c15a803667ebc99301d7c12d57691f4c"
       }
     },
@@ -60519,6 +60519,50 @@
           "section_id": "nav:matthew-henry:NEH.11:P:original-chapter-introduction",
           "hash": "698bc515ce39554124e695604d498abd0b99e2f85f0c775bfbbaab145a027bb8",
           "length": 481,
+          "reason": "retrospective_short_source_identity_verified_continuous"
+        }
+      ],
+      "source_scope_observations": []
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "d36807eae891c63f32c8e3c74be0daaeff83efe8",
+      "method": "Retrospective R20: final five short chapter readings verified against actual indexed source; retain continuous under 800 UTF-16 units. 319 openings closed; forward Psalm 2 held.",
+      "records": [],
+      "continuous_dispositions": [
+        {
+          "title": "Nehemiah 12 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.12:P:original-chapter-introduction",
+          "hash": "8ae62422e67a7accaebab357ef79087c3af748ff2f77e48512dcc48be7048c15",
+          "length": 494,
+          "reason": "retrospective_short_source_identity_verified_continuous"
+        },
+        {
+          "title": "Nehemiah 2 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.2:P:original-chapter-introduction",
+          "hash": "9405f28766d8564f71c5c899d55987fef502ec6df70535637afc8a352a4f0031",
+          "length": 777,
+          "reason": "retrospective_short_source_identity_verified_continuous"
+        },
+        {
+          "title": "Nehemiah 5 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.5:P:original-chapter-introduction",
+          "hash": "174595771b74277e143a4d14c82f13e45cbc42d919eda43b5d77640c8e9aa172",
+          "length": 705,
+          "reason": "retrospective_short_source_identity_verified_continuous"
+        },
+        {
+          "title": "Nehemiah 7 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.7:P:original-chapter-introduction",
+          "hash": "0a7cc34d501141ff4e410a72483b501d6e9f770f86bc8ff1fa61ce14bddc6b1b",
+          "length": 593,
+          "reason": "retrospective_short_source_identity_verified_continuous"
+        },
+        {
+          "title": "Nehemiah 8 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:NEH.8:P:original-chapter-introduction",
+          "hash": "c1ab7ca61d98211d4e01061a9747eba9c15a803667ebc99301d7c12d57691f4c",
+          "length": 685,
           "reason": "retrospective_short_source_identity_verified_continuous"
         }
       ],
