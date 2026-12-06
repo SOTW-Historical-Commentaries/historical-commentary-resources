@@ -40428,7 +40428,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1189,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "3a9bc69e0d5e689e9998b99dfb3bd86e2df97715a31409c878ad607b0a0a4bc1"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -40452,7 +40459,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -40476,7 +40484,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 897,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "008eeffcb3771e8a8440e1eeb650e2c1dd604e07d014a64f3caf91c0c5d1f686"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -40500,7 +40515,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -40524,7 +40540,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 758,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "24cf7f9c49dbcd13110dbde5aea9954c1158bf5124a6092828a1887f29e7b775"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -40548,7 +40571,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 660,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "2e73ebeb3778532229ec0809af518f495bba23fe1de648b2b8c4b9720ec19f09"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -41204,7 +41234,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 485,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "a4b397a280d77419c3c6f1e35dbcbd7fd54e5fecaf78f79c6796e9a75406adfe"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -41468,7 +41505,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -41732,7 +41770,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1147,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "10c02896e09f20f0ecb452cbe345c03dff92e96b8ef7ae8b8be08b8897fc3b70"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -41900,7 +41945,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 962,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "cb43fa437ca0be51365ea4241cb141b4b7aa08a731a69905c9150c8f9457f5fc"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -41924,7 +41976,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -41948,7 +42001,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1179,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "f6e859860fb3a5cf81fcd3ab3d8434eac201ff4b68860a5da99901413e1b2e99"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -64381,6 +64441,118 @@
       ],
       "source_scope_observations": [
         "Ecclesiastes 12 possible transcription 'lie a good orator'; Song 8 unmatched closing parenthesis. Song of Solomon Christ/church allegorical reading, Isaiah 2 historical polemic concerning Jews and gospel rejection, Isaiah 3 Babylonian and Roman judgment interpretation retained as Henry's views, not independent findings. Ecclesiastes 10 historical political applications preserved. Original wording unchanged; source scope review pending."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "28bd19fd70a803b14b695244c13358c9c5b2c172",
+      "method": "Checkpoint 99: individually reviewed Henry Isaiah 4–15; natural editorial boundaries, coherent author outlines retained",
+      "records": [
+        {
+          "title": "Isaiah 5 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.5:P:original-chapter-introduction",
+          "hash": "74a81fa3f7c1629087049c77e2be0c0ab20c2f005f57a2cec5bd970853cb8096",
+          "length": 1341,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 533,
+          "prior_sections": 0
+        },
+        {
+          "title": "Isaiah 8 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.8:P:original-chapter-introduction",
+          "hash": "8fa86276e351d07b904f9ffc73809b5eb9d0b457659f54e741556bd57e4b4c92",
+          "length": 1491,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 746,
+          "prior_sections": 0
+        },
+        {
+          "title": "Isaiah 11 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.11:P:original-chapter-introduction",
+          "hash": "3c4892f83b4b35c80dc689611f7457263f17491f31f2c848f7e6219bc0185b83",
+          "length": 1376,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 750,
+          "prior_sections": 0
+        },
+        {
+          "title": "Isaiah 13 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.13:P:original-chapter-introduction",
+          "hash": "2a4caa1436cb823f2775224d795d845ec71cd00db93959a38dfc7a12a392556c",
+          "length": 1999,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 770,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Isaiah 4 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.4:P:original-chapter-introduction",
+          "hash": "a4b397a280d77419c3c6f1e35dbcbd7fd54e5fecaf78f79c6796e9a75406adfe",
+          "length": 485,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 6 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.6:P:original-chapter-introduction",
+          "hash": "10c02896e09f20f0ecb452cbe345c03dff92e96b8ef7ae8b8be08b8897fc3b70",
+          "length": 1147,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 7 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.7:P:original-chapter-introduction",
+          "hash": "cb43fa437ca0be51365ea4241cb141b4b7aa08a731a69905c9150c8f9457f5fc",
+          "length": 962,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 9 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.9:P:original-chapter-introduction",
+          "hash": "f6e859860fb3a5cf81fcd3ab3d8434eac201ff4b68860a5da99901413e1b2e99",
+          "length": 1179,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 10 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.10:P:original-chapter-introduction",
+          "hash": "3a9bc69e0d5e689e9998b99dfb3bd86e2df97715a31409c878ad607b0a0a4bc1",
+          "length": 1189,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 12 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.12:P:original-chapter-introduction",
+          "hash": "008eeffcb3771e8a8440e1eeb650e2c1dd604e07d014a64f3caf91c0c5d1f686",
+          "length": 897,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 14 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.14:P:original-chapter-introduction",
+          "hash": "24cf7f9c49dbcd13110dbde5aea9954c1158bf5124a6092828a1887f29e7b775",
+          "length": 758,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 15 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.15:P:original-chapter-introduction",
+          "hash": "2e73ebeb3778532229ec0809af518f495bba23fe1de648b2b8c4b9720ec19f09",
+          "length": 660,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Isaiah 5 'desolation in threatened', Isaiah 9 outline jumps from 1 to 3, Isaiah 12 unmatched parenthesis, Isaiah 14 repeated I numbering retained as possible transcription/format anomalies. Isaiah 6 commission chronology, Isaiah 11 Hezekiah/return of tribes typology and Isaiah 13 historical conjecture retained as Henry's views; source-scope review pending."
       ]
     }
   ]

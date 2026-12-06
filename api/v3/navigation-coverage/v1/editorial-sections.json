@@ -22247,6 +22247,175 @@
           "end": 1286
         }
       ]
+    },
+    "74a81fa3f7c1629087049c77e2be0c0ab20c2f005f57a2cec5bd970853cb8096": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.5:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/5.json",
+        "chapter_file_sha256": "12e53b20975fb30e16c6b610c48dc4c8adc2ee25d708e6b15052ae9e5d2733b4",
+        "section_id": "nav:matthew-henry:ISA.5:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 18448,
+        "fragment_sha256": "74a81fa3f7c1629087049c77e2be0c0ab20c2f005f57a2cec5bd970853cb8096",
+        "character_span": [
+          0,
+          2035
+        ]
+      },
+      "text_length": 1341,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.5:P:original-chapter-introduction:reading:1",
+          "title": "The unfruitful vineyard",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 425
+        },
+        {
+          "id": "nav:matthew-henry:ISA.5:P:original-chapter-introduction:reading:2",
+          "title": "Sins and corresponding judgments",
+          "heading_kind": "editorial",
+          "start": 425,
+          "end": 808
+        },
+        {
+          "id": "nav:matthew-henry:ISA.5:P:original-chapter-introduction:reading:3",
+          "title": "Further sins and threatened desolation",
+          "heading_kind": "editorial",
+          "start": 808,
+          "end": 1341
+        }
+      ]
+    },
+    "8fa86276e351d07b904f9ffc73809b5eb9d0b457659f54e741556bd57e4b4c92": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.8:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/8.json",
+        "chapter_file_sha256": "d7b22f2b974881e3736616bf987644fc5e8a2f4a2a2f855a6fdbd16d4a28dffe",
+        "section_id": "nav:matthew-henry:ISA.8:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 18519,
+        "fragment_sha256": "8fa86276e351d07b904f9ffc73809b5eb9d0b457659f54e741556bd57e4b4c92",
+        "character_span": [
+          0,
+          1971
+        ]
+      },
+      "text_length": 1491,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.8:P:original-chapter-introduction:reading:1",
+          "title": "Assyrian invasion and the prophetic discourse",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 746
+        },
+        {
+          "id": "nav:matthew-henry:ISA.8:P:original-chapter-introduction:reading:2",
+          "title": "Encouragement and refuge in God",
+          "heading_kind": "editorial",
+          "start": 746,
+          "end": 1203
+        },
+        {
+          "id": "nav:matthew-henry:ISA.8:P:original-chapter-introduction:reading:3",
+          "title": "Warning against consulting familiar spirits",
+          "heading_kind": "editorial",
+          "start": 1203,
+          "end": 1491
+        }
+      ]
+    },
+    "3c4892f83b4b35c80dc689611f7457263f17491f31f2c848f7e6219bc0185b83": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.11:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/11.json",
+        "chapter_file_sha256": "68beccbd775b81679153e3b9038b321182cf291b6da536508f1e4734ea836d03",
+        "section_id": "nav:matthew-henry:ISA.11:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 18599,
+        "fragment_sha256": "3c4892f83b4b35c80dc689611f7457263f17491f31f2c848f7e6219bc0185b83",
+        "character_span": [
+          0,
+          1848
+        ]
+      },
+      "text_length": 1376,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.11:P:original-chapter-introduction:reading:1",
+          "title": "Transition from temporal deliverance to messianic salvation",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 626
+        },
+        {
+          "id": "nav:matthew-henry:ISA.11:P:original-chapter-introduction:reading:2",
+          "title": "The Messiah's qualifications, kingdom and historical types",
+          "heading_kind": "editorial",
+          "start": 626,
+          "end": 1376
+        }
+      ]
+    },
+    "2a4caa1436cb823f2775224d795d845ec71cd00db93959a38dfc7a12a392556c": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.13:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/13.json",
+        "chapter_file_sha256": "df84385d0a60886bb80fb9e860bcad42fdb028d38b06a0c70a19d831e9a5db54",
+        "section_id": "nav:matthew-henry:ISA.13:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 18623,
+        "fragment_sha256": "2a4caa1436cb823f2775224d795d845ec71cd00db93959a38dfc7a12a392556c",
+        "character_span": [
+          0,
+          2397
+        ]
+      },
+      "text_length": 1999,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.13:P:original-chapter-introduction:reading:1",
+          "title": "The prophetic turn toward neighboring nations",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 770
+        },
+        {
+          "id": "nav:matthew-henry:ISA.13:P:original-chapter-introduction:reading:2",
+          "title": "Purposes of the warnings to surrounding nations",
+          "heading_kind": "editorial",
+          "start": 770,
+          "end": 1441
+        },
+        {
+          "id": "nav:matthew-henry:ISA.13:P:original-chapter-introduction:reading:3",
+          "title": "The burden of Babylon and its outline",
+          "heading_kind": "editorial",
+          "start": 1441,
+          "end": 1999
+        }
+      ]
     }
   },
   "migration_audit": {
