@@ -30985,7 +30985,14 @@
       "indexed_books": [
         "1CO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2693,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "620a0caec5d3ffeb56e1a1fbdeb3ab3de65717114e389653f566be3e59077b47"
+      }
     },
     {
       "author_id": "john-gill",
@@ -31171,7 +31178,14 @@
       "indexed_books": [
         "2CO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2189,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "05682d15b6cdbf6f6b91591138fe70c658afb6af0416f53a415cfe3c3b71f352"
+      }
     },
     {
       "author_id": "john-gill",
@@ -31414,7 +31428,14 @@
       "indexed_books": [
         "COL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2553,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "e9284d65ffc4ee83428fc4d43b0a7c00f5d47d7fae56bae27eefd82a5fe9fbb3"
+      }
     },
     {
       "author_id": "john-gill",
@@ -31508,7 +31529,14 @@
       "indexed_books": [
         "EPH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2592,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "ca094a8ecfd20a5e0780e1eccbdb3d534ccbd22b0fc36eff5c9e131b1e15864d"
+      }
     },
     {
       "author_id": "john-gill",
@@ -31628,7 +31656,8 @@
       "indexed_books": [
         "GAL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32292,7 +32321,14 @@
       "indexed_books": [
         "PHP"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2386,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "5a2e762fd400544e66d8b21b75290c95abe968ce9c3a51e4de63fac6580d0544"
+      }
     },
     {
       "author_id": "john-gill",
@@ -32381,7 +32417,8 @@
       "indexed_books": [
         "ROM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -55226,6 +55263,68 @@
           "section_id": "nav:john-gill:MRK:P:john-gill-book-introduction",
           "hash": "244dcec6d626b5152cb131a5b9b4dd6a2d3749621a3c85b8c3615f577b3f9e29",
           "length": 1242,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "ab1c5a2511a9330035d9e46c2307d84003d2d9ac",
+      "method": "John Gill Romans through Colossians; longer introductions receive editorial topic sections, shorter ones remain continuous. Nested and flat source provenance preserved.",
+      "records": [
+        {
+          "title": "Galatians · Original Book Introduction",
+          "section_id": "nav:john-gill:GAL:P:john-gill-book-introduction",
+          "hash": "8a391f46b41c583b416a70d0acdce5e811fd2c9a917a0ac6bac74cc3db0f097d",
+          "sections": 4,
+          "length": 4654,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Romans · Original Book Introduction",
+          "section_id": "nav:john-gill:ROM:P:john-gill-book-introduction",
+          "hash": "1aa34e0152cd3a52443871ef51c5416e8ce29fab09cd82368d3b2636616d9ba1",
+          "sections": 4,
+          "length": 4387,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "1 Corinthians · Original Book Introduction",
+          "section_id": "nav:john-gill:1CO:P:john-gill-book-introduction",
+          "hash": "620a0caec5d3ffeb56e1a1fbdeb3ab3de65717114e389653f566be3e59077b47",
+          "length": 2693,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Corinthians · Original Book Introduction",
+          "section_id": "nav:john-gill:2CO:P:john-gill-book-introduction",
+          "hash": "05682d15b6cdbf6f6b91591138fe70c658afb6af0416f53a415cfe3c3b71f352",
+          "length": 2189,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Colossians · Original Book Introduction",
+          "section_id": "nav:john-gill:COL:P:colossians-original-book-introduction",
+          "hash": "e9284d65ffc4ee83428fc4d43b0a7c00f5d47d7fae56bae27eefd82a5fe9fbb3",
+          "length": 2553,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Ephesians · Original Book Introduction",
+          "section_id": "nav:john-gill:EPH:P:ephesians-original-book-introduction",
+          "hash": "ca094a8ecfd20a5e0780e1eccbdb3d534ccbd22b0fc36eff5c9e131b1e15864d",
+          "length": 2592,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Philippians · Original Book Introduction",
+          "section_id": "nav:john-gill:PHP:P:philippians-original-book-introduction",
+          "hash": "5a2e762fd400544e66d8b21b75290c95abe968ce9c3a51e4de63fac6580d0544",
+          "length": 2386,
           "reason": "short_introduction_preserve_complete_text"
         }
       ]
