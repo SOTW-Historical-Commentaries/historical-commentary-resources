@@ -50223,7 +50223,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1228,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "d82240a6a3bd8ef9c99ad44d473704712a1bb09d267ec92813d8e96897c97b7e"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -50247,7 +50254,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -50296,7 +50304,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -50320,7 +50329,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1044,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "e077cf4a753930d309d6aece272634bd028e19e24b1d0a5d7b6a48750185b431"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -50344,7 +50360,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -50368,7 +50385,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1078,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "e43e1f0eb6036f5565df1729dc654b0bc39fa4006e353e02b9457b6c464edf2c"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -50392,7 +50416,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -50416,7 +50441,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -50440,7 +50466,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1158,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "9a42a11889448c21a3c58c85749cee3c1b3e287b4c4f01b37d3c716cb69ba24b"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -50464,7 +50497,14 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 972,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "d8e0fe688bb503d83a44c6cca01fb4a574d085552bf423b6aec127e0dee06830"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -50488,7 +50528,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -50512,7 +50553,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -62314,6 +62356,130 @@
           "section_id": "nav:matthew-henry:PSA.37:P:original-chapter-introduction",
           "observation": "Inherited punctuation anomalies retained for scope/source review."
         }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "b2f4bda420c82a7e3387e9880c4745d748392b6a",
+      "method": "Checkpoint 87: individually reviewed Henry Psalms 38–49",
+      "records": [
+        {
+          "title": "Psalms 39 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.39:P:original-chapter-introduction",
+          "hash": "23172e39c59c5f82371d0a96ce458254cd1780a77711addefa753322bb177b64",
+          "length": 1852,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 945,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalms 40 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.40:P:original-chapter-introduction",
+          "hash": "522d17ea7fb75940c68e59cbd56015abc85570a57ebddf74b65c2cf1ee62b9c3",
+          "length": 1374,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 843,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalms 42 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.42:P:original-chapter-introduction",
+          "hash": "67798569c829e108a6ac38a234fac34807fa993cf9a31ae8575a20393451f212",
+          "length": 2187,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1297,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalms 44 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.44:P:original-chapter-introduction",
+          "hash": "88c15a59f7a4e8ac98a2d9cc38a2d3bb50b8dd6d7a6a45c80252b84439adff5f",
+          "length": 1831,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1134,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalms 45 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.45:P:original-chapter-introduction",
+          "hash": "771b2dcd1f3a5bdc4f66355f3138cd105e73cfafabeaaa465a31fae57f86fd5e",
+          "length": 1703,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 995,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalms 48 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.48:P:original-chapter-introduction",
+          "hash": "84a45285508b7997b3e88448482e763aa79c14c15667125dc8bae046389e1392",
+          "length": 1396,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 728,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalms 49 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.49:P:original-chapter-introduction",
+          "hash": "ec33b57e5587b0655d07d446a905e97c1ac85bd56c7879fd3bf1f54c1046047c",
+          "length": 1442,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 866,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Psalms 38 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.38:P:original-chapter-introduction",
+          "hash": "d82240a6a3bd8ef9c99ad44d473704712a1bb09d267ec92813d8e96897c97b7e",
+          "length": 1228,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Psalms 41 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.41:P:original-chapter-introduction",
+          "hash": "e077cf4a753930d309d6aece272634bd028e19e24b1d0a5d7b6a48750185b431",
+          "length": 1044,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Psalms 43 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.43:P:original-chapter-introduction",
+          "hash": "e43e1f0eb6036f5565df1729dc654b0bc39fa4006e353e02b9457b6c464edf2c",
+          "length": 1078,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Psalms 46 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.46:P:original-chapter-introduction",
+          "hash": "9a42a11889448c21a3c58c85749cee3c1b3e287b4c4f01b37d3c716cb69ba24b",
+          "length": 1158,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Psalms 47 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:PSA.47:P:original-chapter-introduction",
+          "hash": "d8e0fe688bb503d83a44c6cca01fb4a574d085552bf423b6aec127e0dee06830",
+          "length": 972,
+          "reason": "existing_author_outline_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Psalm 38: 'sing of the by way'; Psalm 39: 'meditations of morality' and 'pardon of his sons'; preserve pending source review. Historical and messianic interpretations remain Henry's own."
       ]
     }
   ]
