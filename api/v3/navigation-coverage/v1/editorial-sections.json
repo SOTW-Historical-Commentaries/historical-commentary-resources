@@ -20668,6 +20668,205 @@
           "end": 1929
         }
       ]
+    },
+    "98f146f6a0ee789f9f9c28faf3333c5643fee9aec8883d3cc7ca8312e908b32d": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.68:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/68.json",
+        "chapter_file_sha256": "89ad437b3b4f803fef002a49cd5b2254d489a98073e2ce0e348449e01a1b5ad3",
+        "section_id": "nav:matthew-henry:PSA.68:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15467,
+        "fragment_sha256": "98f146f6a0ee789f9f9c28faf3333c5643fee9aec8883d3cc7ca8312e908b32d",
+        "character_span": [
+          0,
+          2894
+        ]
+      },
+      "text_length": 1925,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.68:P:original-chapter-introduction:reading:1",
+          "title": "Possible occasion and messianic prophecy",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 776
+        },
+        {
+          "id": "nav:matthew-henry:PSA.68:P:original-chapter-introduction:reading:2",
+          "title": "Prayer and praise for God's works",
+          "heading_kind": "editorial",
+          "start": 776,
+          "end": 1371
+        },
+        {
+          "id": "nav:matthew-henry:PSA.68:P:original-chapter-introduction:reading:3",
+          "title": "God's presence, Christ's ascension and kingdom",
+          "heading_kind": "editorial",
+          "start": 1371,
+          "end": 1925
+        }
+      ]
+    },
+    "05270493fc9dbb0ec5356ef14e9dada21c7a7e0d514b4d51d910b51b479494df": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.69:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/69.json",
+        "chapter_file_sha256": "a4c6283df9192f66233d12d84dc73330707e2532521900e2f8ec713a0e27290b",
+        "section_id": "nav:matthew-henry:PSA.69:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15503,
+        "fragment_sha256": "05270493fc9dbb0ec5356ef14e9dada21c7a7e0d514b4d51d910b51b479494df",
+        "character_span": [
+          0,
+          1733
+        ]
+      },
+      "text_length": 1186,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.69:P:original-chapter-introduction:reading:1",
+          "title": "David's distress and assurance of deliverance",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 414
+        },
+        {
+          "id": "nav:matthew-henry:PSA.69:P:original-chapter-introduction:reading:2",
+          "title": "Henry's interpretation of Christ's sufferings and glory",
+          "heading_kind": "editorial",
+          "start": 414,
+          "end": 1186
+        }
+      ]
+    },
+    "80c50d7e369dd069a302d3e03142daa402ad1151722927b14d7b831462a506c3": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.71:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/71.json",
+        "chapter_file_sha256": "195405695d371694b545e8103afeac7c6c9db4eefdf0e1332161997556e92d6f",
+        "section_id": "nav:matthew-henry:PSA.71:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15546,
+        "fragment_sha256": "80c50d7e369dd069a302d3e03142daa402ad1151722927b14d7b831462a506c3",
+        "character_span": [
+          0,
+          2422
+        ]
+      },
+      "text_length": 1448,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.71:P:original-chapter-introduction:reading:1",
+          "title": "Affliction in David's later years",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 678
+        },
+        {
+          "id": "nav:matthew-henry:PSA.71:P:original-chapter-introduction:reading:2",
+          "title": "Believing prayers and praises",
+          "heading_kind": "editorial",
+          "start": 678,
+          "end": 1448
+        }
+      ]
+    },
+    "d1ff2bf3817b4e2a67b562b0309053ba02cc4d3a34c8c8e2d636fc7c405adf4e": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.72:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/72.json",
+        "chapter_file_sha256": "37bf511db0db00e3a30a6d7f009b34cc466ce1c460f2dacb878809312eb5babc",
+        "section_id": "nav:matthew-henry:PSA.72:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15571,
+        "fragment_sha256": "d1ff2bf3817b4e2a67b562b0309053ba02cc4d3a34c8c8e2d636fc7c405adf4e",
+        "character_span": [
+          0,
+          2090
+        ]
+      },
+      "text_length": 1676,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.72:P:original-chapter-introduction:reading:1",
+          "title": "David's prayer for his successor",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 799
+        },
+        {
+          "id": "nav:matthew-henry:PSA.72:P:original-chapter-introduction:reading:2",
+          "title": "Solomon as a type of Christ's kingdom",
+          "heading_kind": "editorial",
+          "start": 799,
+          "end": 1305
+        },
+        {
+          "id": "nav:matthew-henry:PSA.72:P:original-chapter-introduction:reading:3",
+          "title": "Prayer, prediction and praise",
+          "heading_kind": "editorial",
+          "start": 1305,
+          "end": 1676
+        }
+      ]
+    },
+    "e5c7219025634a7bf57177667d220cf5fb7fc61386f3fe1643087355047b18f2": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.73:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/73.json",
+        "chapter_file_sha256": "2ee89b699ff0154f94fabf1fcb3dfec4ffc899bdb8beb6aa1d61b53849526be7",
+        "section_id": "nav:matthew-henry:PSA.73:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15592,
+        "fragment_sha256": "e5c7219025634a7bf57177667d220cf5fb7fc61386f3fe1643087355047b18f2",
+        "character_span": [
+          0,
+          1750
+        ]
+      },
+      "text_length": 1331,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.73:P:original-chapter-introduction:reading:1",
+          "title": "Asaph and the authorship of the psalm",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 655
+        },
+        {
+          "id": "nav:matthew-henry:PSA.73:P:original-chapter-introduction:reading:2",
+          "title": "The struggle against envy",
+          "heading_kind": "editorial",
+          "start": 655,
+          "end": 1331
+        }
+      ]
     }
   },
   "migration_audit": {
