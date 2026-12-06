@@ -15860,6 +15860,145 @@
           "end": 3535
         }
       ]
+    },
+    "7bd3d5f9d64e320e6aa84e15da17cfca9df504e64d06b94cb38856922264b1ef": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.102:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/102.json",
+        "chapter_file_sha256": "4787c5d94854382f7826b427538bef3035cd5317d3cbc3dcc9b5cac8172202c1",
+        "section_id": "nav:john-calvin:PSA.102:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.102.1-28:210:5567212:8213",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "7bd3d5f9d64e320e6aa84e15da17cfca9df504e64d06b94cb38856922264b1ef",
+        "character_span": [
+          128,
+          5547
+        ]
+      },
+      "text_length": 4549,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.102:P:calvin-original-chapter-argument:reading:1",
+          "title": "The afflicted community and the hope of restoration",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 883
+        },
+        {
+          "id": "nav:john-calvin:PSA.102:P:calvin-original-chapter-argument:reading:2",
+          "title": "The occasion and purpose of the prayer",
+          "heading_kind": "editorial",
+          "start": 883,
+          "end": 2581
+        },
+        {
+          "id": "nav:john-calvin:PSA.102:P:calvin-original-chapter-argument:reading:3",
+          "title": "The title as encouragement to pray",
+          "heading_kind": "editorial",
+          "start": 2581,
+          "end": 3256
+        },
+        {
+          "id": "nav:john-calvin:PSA.102:P:calvin-original-chapter-argument:reading:4",
+          "title": "The language of distress and meditation",
+          "heading_kind": "editorial",
+          "start": 3256,
+          "end": 4549
+        }
+      ]
+    },
+    "a7c9b29c1aa33cc4a727dfa45a7b540e7948ab1edb35dcccc367e64eb968bcd5": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.107:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/107.json",
+        "chapter_file_sha256": "8fcf4afb45d90842e7e693a44703bc028aa661599c981d0c94c99fb487042c20",
+        "section_id": "nav:john-calvin:PSA.107:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.107.1-43:210:6036499:11961",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "a7c9b29c1aa33cc4a727dfa45a7b540e7948ab1edb35dcccc367e64eb968bcd5",
+        "character_span": [
+          128,
+          3982
+        ]
+      },
+      "text_length": 3569,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.107:P:calvin-original-chapter-argument:reading:1",
+          "title": "Divine providence in adversity and prosperity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 921
+        },
+        {
+          "id": "nav:john-calvin:PSA.107:P:calvin-original-chapter-argument:reading:2",
+          "title": "Authorship and the recurring responses",
+          "heading_kind": "editorial",
+          "start": 921,
+          "end": 2060
+        },
+        {
+          "id": "nav:john-calvin:PSA.107:P:calvin-original-chapter-argument:reading:3",
+          "title": "The poetic structure and themes of deliverance",
+          "heading_kind": "editorial",
+          "start": 2060,
+          "end": 3569
+        }
+      ]
+    },
+    "0a602b1c7c09d163345ae3ab8f7f533384f19cf68d1cc89512fbe8bea7d391b8": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.110:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/110.json",
+        "chapter_file_sha256": "f82b5df7a2bb13ce066913a9eaf6a4fb3db6d5a83b224b900cc28d7661e0ecb0",
+        "section_id": "nav:john-calvin:PSA.110:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.110.1-7:210:6185982:15916",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "0a602b1c7c09d163345ae3ab8f7f533384f19cf68d1cc89512fbe8bea7d391b8",
+        "character_span": [
+          128,
+          4680
+        ]
+      },
+      "text_length": 3780,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.110:P:calvin-original-chapter-argument:reading:1",
+          "title": "Christ’s reign and perpetual priesthood",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 770
+        },
+        {
+          "id": "nav:john-calvin:PSA.110:P:calvin-original-chapter-argument:reading:2",
+          "title": "The testimony of Christ and the apostles",
+          "heading_kind": "editorial",
+          "start": 770,
+          "end": 2902
+        },
+        {
+          "id": "nav:john-calvin:PSA.110:P:calvin-original-chapter-argument:reading:3",
+          "title": "The interpretation of kingship and priesthood",
+          "heading_kind": "editorial",
+          "start": 2902,
+          "end": 3780
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -19922,6 +20061,97 @@
         {
           "section_id": "nav:john-calvin:PSA.91:P:calvin-original-chapter-argument",
           "observation": "Inherited Ainsworth note on early after the dark night of afflictions appears at end; retained for separate source-scope review."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "fe68e35e830a59dbee7e52597bf04d5020175274",
+      "method": "Calvin Psalms 101–110 chapter arguments; keep concise works and heading-only fragment continuous; divide longer arguments at natural transitions.",
+      "records": [
+        {
+          "title": "Psalm 102 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.102:P:calvin-original-chapter-argument",
+          "hash": "7bd3d5f9d64e320e6aa84e15da17cfca9df504e64d06b94cb38856922264b1ef",
+          "sections": 4,
+          "length": 4549,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Psalm 107 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.107:P:calvin-original-chapter-argument",
+          "hash": "a7c9b29c1aa33cc4a727dfa45a7b540e7948ab1edb35dcccc367e64eb968bcd5",
+          "sections": 3,
+          "length": 3569,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Psalm 110 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.110:P:calvin-original-chapter-argument",
+          "hash": "0a602b1c7c09d163345ae3ab8f7f533384f19cf68d1cc89512fbe8bea7d391b8",
+          "sections": 3,
+          "length": 3780,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Psalm 101 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.101:P:calvin-original-chapter-argument",
+          "hash": "c84fe05edf58cb500b1e1284fb6f359076bfe219ddc5de4792cc9e3b857c50ad",
+          "length": 461,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 103 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.103:P:calvin-original-chapter-argument",
+          "hash": "0b37949a80534a1ad7f5f94f8223e90a372336744d11c4ff043651106e691d75",
+          "length": 646,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 104 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.104:P:calvin-original-chapter-argument",
+          "hash": "cf7452391bff34b964a9db21107ef0abf6dd942633384c029214c57f2781f9c8",
+          "length": 1043,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 105 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.105:P:calvin-original-chapter-argument",
+          "hash": "90ccb86df63fb35699de203760747f67ec712c1424b35d74ea077b0ac5b85261",
+          "length": 1517,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 106 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.106:P:calvin-original-chapter-argument",
+          "hash": "ca934eb2651520e40a891b22723ccc76fc8a7b5a007d469a5ff5a82fa13a4dbb",
+          "length": 1775,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 108 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.108:P:calvin-original-chapter-argument",
+          "hash": "185030a20bbcc41be4ddeaf9407c59c282d3ba15dbaf79ce77dc967353d98474",
+          "length": 9,
+          "reason": "original_heading_only_no_standalone_subdivision"
+        },
+        {
+          "title": "Psalm 109 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.109:P:calvin-original-chapter-argument",
+          "hash": "a9510c5f896bc5ad1bef0e8512053b7da7f81ec5ffebcf1054c38a3fac0067a1",
+          "length": 1748,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        {
+          "section_id": "nav:john-calvin:PSA.108:P:calvin-original-chapter-argument",
+          "observation": "Indexed argument is heading-only (PSALM 108); preserve and verify source completeness separately."
         }
       ]
     }
