@@ -23182,6 +23182,43 @@
           "end": 1678
         }
       ]
+    },
+    "e95b456e0c3c34227a7ee1c1f0f118caa0de366686be0ef20b0282832a1ca1bc": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JER.15:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/15.json",
+        "chapter_file_sha256": "cc8b7cafffc294505d76c0256eeb9358d7c3142340dc17d5939a911782f1911f",
+        "section_id": "nav:matthew-henry:JER.15:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 20101,
+        "fragment_sha256": "e95b456e0c3c34227a7ee1c1f0f118caa0de366686be0ef20b0282832a1ca1bc",
+        "character_span": [
+          0,
+          1694
+        ]
+      },
+      "text_length": 1257,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JER.15:P:original-chapter-introduction:reading:1",
+          "title": "Judgment despite intercession",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 515
+        },
+        {
+          "id": "nav:matthew-henry:JER.15:P:original-chapter-introduction:reading:2",
+          "title": "Jeremiah's distress and renewed assurance",
+          "heading_kind": "editorial",
+          "start": 515,
+          "end": 1257
+        }
+      ]
     }
   },
   "migration_audit": {
