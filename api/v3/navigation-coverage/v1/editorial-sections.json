@@ -12604,6 +12604,143 @@
           "end": 6931
         }
       ]
+    },
+    "89c0a2eeb68316c2313c8e831f78ea491284689013a844a1d9495081c8dca4e8": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:1CH:P:john-gill-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/john-gill/1CH/1.json",
+        "chapter_file_sha256": "87bbda03030dd7579f69d7cd17fd486ecad5e23910c286ee1c67265b89645476",
+        "section_id": "nav:john-gill:1CH:P:john-gill-book-introduction",
+        "source_entry_id": null,
+        "fragment_sha256": "89c0a2eeb68316c2313c8e831f78ea491284689013a844a1d9495081c8dca4e8",
+        "character_span": null,
+        "source_record_kind": null,
+        "source_marker_index": null
+      },
+      "text_length": 5028,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:1CH:P:john-gill-book-introduction:reading:1",
+          "title": "Titles and genealogies",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1425
+        },
+        {
+          "id": "nav:john-gill:1CH:P:john-gill-book-introduction:reading:2",
+          "title": "Authorship and historical setting",
+          "heading_kind": "editorial",
+          "start": 1425,
+          "end": 2656
+        },
+        {
+          "id": "nav:john-gill:1CH:P:john-gill-book-introduction:reading:3",
+          "title": "Canonical reception and New Testament references",
+          "heading_kind": "editorial",
+          "start": 2656,
+          "end": 3638
+        },
+        {
+          "id": "nav:john-gill:1CH:P:john-gill-book-introduction:reading:4",
+          "title": "Purpose and chronology",
+          "heading_kind": "editorial",
+          "start": 3638,
+          "end": 5028
+        }
+      ]
+    },
+    "683fb17c89b058b3d236064e7f60c619f8388ba7783294fe63de24ef83b38e89": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:1KI:P:gill-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/john-gill/1KI/1.json",
+        "chapter_file_sha256": "e28795b714ded6671e957c5739fa03a1dea65750fb4255a6153c2da75d0bbed6",
+        "section_id": "nav:john-gill:1KI:P:gill-book-introduction",
+        "source_entry_id": null,
+        "fragment_sha256": "683fb17c89b058b3d236064e7f60c619f8388ba7783294fe63de24ef83b38e89",
+        "character_span": null,
+        "source_record_kind": null,
+        "source_marker_index": null
+      },
+      "text_length": 5120,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:1KI:P:gill-book-introduction:reading:1",
+          "title": "The books and kings of Israel and Judah",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1647
+        },
+        {
+          "id": "nav:john-gill:1KI:P:gill-book-introduction:reading:2",
+          "title": "Questions of authorship",
+          "heading_kind": "editorial",
+          "start": 1647,
+          "end": 3706
+        },
+        {
+          "id": "nav:john-gill:1KI:P:gill-book-introduction:reading:3",
+          "title": "Canonical authority and New Testament references",
+          "heading_kind": "editorial",
+          "start": 3706,
+          "end": 4590
+        },
+        {
+          "id": "nav:john-gill:1KI:P:gill-book-introduction:reading:4",
+          "title": "Purpose of the histories",
+          "heading_kind": "editorial",
+          "start": 4590,
+          "end": 5120
+        }
+      ]
+    },
+    "a652f019ac7cb383da42d4df4ffcd15c360732b9906d708c2b7728ea3da8d2a5": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:EST:P:john-gill-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-esther-2026-11-06/authors/john-gill/EST/1.json",
+        "chapter_file_sha256": "c3434c8d4ceaf4a691d4b94deb976dfa5a1b62a18d023eb71c6ae2e7cce1797e",
+        "section_id": "nav:john-gill:EST:P:john-gill-book-introduction",
+        "source_entry_id": null,
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "a652f019ac7cb383da42d4df4ffcd15c360732b9906d708c2b7728ea3da8d2a5",
+        "character_span": null
+      },
+      "text_length": 3841,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:EST:P:john-gill-book-introduction:reading:1",
+          "title": "Title and authorship",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 823
+        },
+        {
+          "id": "nav:john-gill:EST:P:john-gill-book-introduction:reading:2",
+          "title": "Canonical reception and divine providence",
+          "heading_kind": "editorial",
+          "start": 823,
+          "end": 2631
+        },
+        {
+          "id": "nav:john-gill:EST:P:john-gill-book-introduction:reading:3",
+          "title": "Purim, practical instruction and chronology",
+          "heading_kind": "editorial",
+          "start": 2631,
+          "end": 3841
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -15107,6 +15244,84 @@
           "section_id": "nav:john-gill:RUT:P:book-introduction",
           "hash": "21f210658f2eff2cf8a3bbbb6158b48cdf29df6f1b1b3b342dddcb9c9f5d2dcb",
           "length": 2121,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "45118bc13d2f87aa1fac46f32ab81d24aebc14a6",
+      "method": "John Gill historical openings; editorial topic divisions in longer texts; distinct short original introductions remain continuous, even when referring to preceding books.",
+      "records": [
+        {
+          "title": "Introduction · 1 Chronicles",
+          "section_id": "nav:john-gill:1CH:P:john-gill-book-introduction",
+          "hash": "89c0a2eeb68316c2313c8e831f78ea491284689013a844a1d9495081c8dca4e8",
+          "sections": 4,
+          "length": 5028,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · 1 Kings",
+          "section_id": "nav:john-gill:1KI:P:gill-book-introduction",
+          "hash": "683fb17c89b058b3d236064e7f60c619f8388ba7783294fe63de24ef83b38e89",
+          "sections": 4,
+          "length": 5120,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Introduction · Esther",
+          "section_id": "nav:john-gill:EST:P:john-gill-book-introduction",
+          "hash": "a652f019ac7cb383da42d4df4ffcd15c360732b9906d708c2b7728ea3da8d2a5",
+          "sections": 3,
+          "length": 3841,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction · 1 Samuel",
+          "section_id": "nav:john-gill:1SA:P:book-introduction",
+          "hash": "f2391606eb48fb8b4d9bef30d6402e5884adcd0394f25cdaebe8a0b3d8767fcf",
+          "length": 2242,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction · 2 Chronicles",
+          "section_id": "nav:john-gill:2CH:P:john-gill-book-introduction",
+          "hash": "72855fdc4f85640cf58389fe8d137c60cd7585ef61e3589a7a868819bfa3eee7",
+          "length": 955,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction · 2 Kings",
+          "section_id": "nav:john-gill:2KI:P:gill-book-introduction",
+          "hash": "cdda934362bccf8d032292d288737fafe99bf18a10a7743e678ac45d150472ff",
+          "length": 346,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction · 2 Samuel",
+          "section_id": "nav:john-gill:2SA:P:book-introduction",
+          "hash": "60dd65cb7c0cf8279074cdd425fd7332a89928903bf7f7546741cd451fff2e30",
+          "length": 2246,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction · Ezra",
+          "section_id": "nav:john-gill:EZR:P:john-gill-book-introduction",
+          "hash": "3acfe3a79223f6e78b72b78324d1145fb5cab79c10ce15cfe19d2597cff84ed2",
+          "length": 1995,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction · Nehemiah",
+          "section_id": "nav:john-gill:NEH:P:john-gill-book-introduction",
+          "hash": "07a02ea040cc0ccbfbdbcfafa39e519b7aab71ac79a2fad6d286c1636e797824",
+          "length": 1431,
           "reason": "short_introduction_preserve_complete_text"
         }
       ]
