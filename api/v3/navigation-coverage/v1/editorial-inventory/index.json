@@ -61611,6 +61611,50 @@
           "observation": "Inherited edition notes, possible displaced translation annotations, historical hypotheses and attribution preserved; separate scope review pending."
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "f0d5c032f74a035805b807071c144289a854491a",
+      "method": "Retrospective R27: independent K&D plan audit; refine the lengthy Daniel historical introduction and Lamentations poem/overview at meaningful sentence or verse boundaries. Retain every character and existing IDs at unchanged starts; preserve original verse numbering and historical source claims.",
+      "records": [
+        {
+          "title": "Historico-Biographical Introduction",
+          "section_id": "nav:keil-delitzsch:DAN.1:P:historico-biographical-introduction",
+          "hash": "6ec21a078322a163c2301dd8c66965806a4ab447d7546de1f8fd138e3e7619c8",
+          "length": 36827,
+          "sections": 37,
+          "prior_sections": 10,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1370,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "refined_natural_boundaries"
+        },
+        {
+          "title": "Sorrow and Wailing over the Fall of Jerusalem and Judah · Original Poem and Overview",
+          "section_id": "nav:keil-delitzsch:LAM.1:P:sorrow-and-wailing-over-the-fall-of-jerusalem-and-judah-original-poem-and-over",
+          "hash": "cef841fc9b9a08185fc08eb3cbc35d90c3068939267bfbeed6d6d924257f93de",
+          "length": 6805,
+          "sections": 7,
+          "prior_sections": 5,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1124,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "refined_natural_boundaries"
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_scope_observations": [
+        {
+          "section_id": "nav:keil-delitzsch:DAN.1:P:historico-biographical-introduction",
+          "observation": "Indexed historical introduction includes Daniel 1:1 exposition, historical hypotheses, and apparent erroneous references. Preserve author text and original route, with scope/accuracy review pending."
+        },
+        {
+          "section_id": "nav:keil-delitzsch:LAM.1:P:sorrow-and-wailing-over-the-fall-of-jerusalem-and-judah-original-poem-and-over",
+          "observation": "Preserve Keil’s translation, translator note and literary overview; distinguish these from a standalone chapter preface or Bible translation in scope review."
+        }
+      ]
     }
   ]
 }
