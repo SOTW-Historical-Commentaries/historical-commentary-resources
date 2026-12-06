@@ -5,20 +5,18 @@ Date: 2026-12-06. Active work: retrospective review of already evaluated chapter
 ## Owner rule (current)
 Meaningful navigation first. Under 1,000 UTF-16 characters generally continuous unless logical navigation helps; 1,000–1,400 evaluate; over 1,400 requires subdivision. Where subdivision is necessary, aim for roughly 800 characters or fewer per section; use shorter sections where logical. Do not split sentences mechanically or create generic numbered headings. Preserve the full exact source text, author sequence, notes, quotations, source IDs and source scope. Editorial headings are navigation metadata, not original author text. Existing source scope/attribution issues remain pending separately.
 
-## Current checkpoint
-Parent baseline: 6859025c9e675f4339f7cce973ab0301d20d3f58. This checkpoint changes only the two existing navigation metadata files and this resume record. Original chapter snapshots, prefaces, book intros, reader code, other datasets and workflows unchanged. Recovery: prior metadata is in the parent commit; restore only affected paths while preserving concurrent changes.
+## Current checkpoint — retrospective batch 3
+Parent baseline: 2014dad9a7c556e99f2e0dab9b41c8ac00596a2b. Prior batch 2 at that commit corrected Calvin Psalms 3, 4, 5, 10, 16, 22, 32, 35, 36 (41 sections). Batch 3 corrected Calvin Psalms 6, 7, 18, 37, 38, 39 (39 sections). Both batches verified exact content_plain reconstruction with contiguous UTF-16 offsets, every section at most 800 characters; source entry IDs, fragment hash fields and spans matched. Original bytes and source scope unchanged. Independent SHA-256 recomputation and browser/deployment testing not performed. Existing reading IDs preserved at unchanged starts; new IDs allocated for new starts. Psalm 9 already meets the target. Original prefaces/book intros and all runtime code untouched. Recovery: use the parent commit's two affected metadata paths and this checkpoint, preserve unrelated newer work.
 
-Completed this checkpoint: Calvin Psalms 3, 4, 5, 10, 16, 22, 32, 35, 36. 41 logical sections; all contiguous UTF-16 slices concatenate exactly to original content_plain, all at most 800 characters. Source IDs, indexed fragment hash fields and spans matched; cryptographic source-byte recomputation and browser/deployment testing not performed. Existing reading IDs preserved at unchanged start offsets; new IDs assigned only for new starts. Psalm 9 already meets the target (prior checkpoint).
-
-## Inventory remaining at this checkpoint
+## Inventory remaining
 {
   "unreviewed": 1634,
-  "continuous": 170,
-  "curated": 44,
-  "continuousOver1400": 33,
+  "continuous": 167,
+  "curated": 47,
+  "continuousOver1400": 30,
   "continuous1000to1400": 26,
-  "curatedOver800": 34,
-  "curatedSectionsOver800": 98
+  "curatedOver800": 31,
+  "curatedSectionsOver800": 91
 }
 
-Next: revisit Calvin Psalm 6, 7 and 18 existing long subdivisions and remaining overlong continuous chapters (begin Psalm 37, 38, 39); proceed through all flagged chapters, including Henry and Keil & Delitzsch. Individually assess the 1,000–1,400 group; retain continuous where no useful subdivisions are warranted. Preserve and update this checkpoint and the existing editorial_batches in both JSON files atomically at each batch. Before advancing reread current main; do not restart already completed material or assume prior lengths imply source scope approval. After retrospective clearance resume Matthew Henry Job 33 onward, then remaining chapter inventory. No blanket source review or SEO publishing claim.
+Next: Calvin Psalm 30 and 34 existing overlong sections, then Psalm 42, 44, 47, 48 and onward; include all remaining flagged Henry and Keil & Delitzsch records. Evaluate every 1,000–1,400 continuous introduction for useful navigation. Keep new chapter processing paused until retrospective clearance. Resume Henry Job 33 onward afterward. Re-read current main and checkpoint, retain prior editorial_batches, update both JSON metadata files and checkpoint atomically per batch. Do not restart previously corrected chapters or claim source-scope approval from navigation QA.
