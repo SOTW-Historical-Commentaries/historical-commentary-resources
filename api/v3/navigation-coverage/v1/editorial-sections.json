@@ -21147,6 +21147,138 @@
           "end": 1433
         }
       ]
+    },
+    "e21e5d390e856b5dec00824811280d5f45ab5bfae3f975cd3c8208d7e1258ce4": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.89:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/89.json",
+        "chapter_file_sha256": "a8e87ab812db8db48d5fe8d4f728a3cf2647410857130a42e27fa99d19d9fc53",
+        "section_id": "nav:matthew-henry:PSA.89:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15914,
+        "fragment_sha256": "e21e5d390e856b5dec00824811280d5f45ab5bfae3f975cd3c8208d7e1258ce4",
+        "character_span": [
+          0,
+          2400
+        ]
+      },
+      "text_length": 1830,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.89:P:original-chapter-introduction:reading:1",
+          "title": "Possible historical setting",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 906
+        },
+        {
+          "id": "nav:matthew-henry:PSA.89:P:original-chapter-introduction:reading:2",
+          "title": "Mercy, truth and the Davidic covenant",
+          "heading_kind": "editorial",
+          "start": 906,
+          "end": 1438
+        },
+        {
+          "id": "nav:matthew-henry:PSA.89:P:original-chapter-introduction:reading:3",
+          "title": "Lament over the royal family and prayer",
+          "heading_kind": "editorial",
+          "start": 1438,
+          "end": 1830
+        }
+      ]
+    },
+    "ba77d5cc38bae118cbb2ed5fa802141f8846e2d26bdadb9852e22e8a064285e7": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.90:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/90.json",
+        "chapter_file_sha256": "b77bc010eb4d8482ac5948c12a035347cd37ab1e7cdcabca02818cf0517cb415",
+        "section_id": "nav:matthew-henry:PSA.90:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15967,
+        "fragment_sha256": "ba77d5cc38bae118cbb2ed5fa802141f8846e2d26bdadb9852e22e8a064285e7",
+        "character_span": [
+          0,
+          2742
+        ]
+      },
+      "text_length": 2076,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.90:P:original-chapter-introduction:reading:1",
+          "title": "Moses and the prayer's distinctive character",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 539
+        },
+        {
+          "id": "nav:matthew-henry:PSA.90:P:original-chapter-introduction:reading:2",
+          "title": "Possible wilderness setting",
+          "heading_kind": "editorial",
+          "start": 539,
+          "end": 1303
+        },
+        {
+          "id": "nav:matthew-henry:PSA.90:P:original-chapter-introduction:reading:3",
+          "title": "God's eternity, human frailty and prayer",
+          "heading_kind": "editorial",
+          "start": 1303,
+          "end": 2076
+        }
+      ]
+    },
+    "a9bb8b5b1bb68321979ecb8b2ae2fa9bb8d937bed28d67381407d9b0b166c355": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.91:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/91.json",
+        "chapter_file_sha256": "a2d76c1f7a2ee2125c8ed77b95f670d0bb42faeef5254ea9f28fd544f58c2314",
+        "section_id": "nav:matthew-henry:PSA.91:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 15985,
+        "fragment_sha256": "a9bb8b5b1bb68321979ecb8b2ae2fa9bb8d937bed28d67381407d9b0b166c355",
+        "character_span": [
+          0,
+          2535
+        ]
+      },
+      "text_length": 1711,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.91:P:original-chapter-introduction:reading:1",
+          "title": "Possible authorship and divine protection",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 682
+        },
+        {
+          "id": "nav:matthew-henry:PSA.91:P:original-chapter-introduction:reading:2",
+          "title": "Resolution and promises of protection",
+          "heading_kind": "editorial",
+          "start": 682,
+          "end": 1324
+        },
+        {
+          "id": "nav:matthew-henry:PSA.91:P:original-chapter-introduction:reading:3",
+          "title": "Application and Christological reading",
+          "heading_kind": "editorial",
+          "start": 1324,
+          "end": 1711
+        }
+      ]
     }
   },
   "migration_audit": {
