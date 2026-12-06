@@ -41758,7 +41758,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 847,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "780c32bcaf5dfc56cbe9b83e2efdce723d70bbf2d86c11aaf55757d22310906c"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -41782,7 +41789,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -41806,7 +41814,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -41830,7 +41839,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1319,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "127b2c5d840d40114963b079a43ff090894ff72b7f2ba9dc352abc7384f26e7f"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -41854,7 +41870,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 820,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "91fec91c6e74dd5967cfbfd66d8abe566aa51133242dc0108590366f9e66d854"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -41878,7 +41901,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 534,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "0ae91e57601d4e616c0064d16c0eab8dbda51be9d1de1a457f95c84f549ae8d5"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -41902,7 +41932,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -41926,7 +41957,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1003,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "c8f79768f050ec6c4159a061ed90b4f8801a5e9cf8279631ca6837ae19f47efb"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -41981,7 +42019,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -42005,7 +42044,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1107,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "f1eb5688667368b77a97bc8171d09925bc39244b1e7f08264f10ccf0ebd9743e"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -42029,7 +42075,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 880,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "1f672c2e50e60992e10e87e5eb9e4747fef0646c529b87498aab34a176ff6f20"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -42053,7 +42106,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1217,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "47d90895ee2fae2effa6837945f539cd247d94b58e21abc13c47ee8dcd265c09"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -65069,6 +65129,118 @@
       ],
       "source_scope_observations": [
         "Isaiah 40 malformed OSIS references Isa.401 and Isa.2 and Henry's fulfillment interpretation; Isaiah 41 'in intended'; Isaiah 42 historical polemic; Isaiah 49 approximate return count and doubled comma; Isaiah 50 historical polemic and double reference; Isaiah 51 uncertain primary audience retained; scope review pending."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "1f76b8b2b8d09cf24f4bff5c8d8b1b1b4982596f",
+      "method": "Checkpoint 103: individually reviewed Henry Isaiah 52–63; natural editorial boundaries, coherent author outlines retained",
+      "records": [
+        {
+          "title": "Isaiah 53 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.53:P:original-chapter-introduction",
+          "hash": "523df6dc8c6ec5b456a71143d208ec73d37ba0f7781e53d3749230ffacbea32a",
+          "length": 1746,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 984,
+          "prior_sections": 0
+        },
+        {
+          "title": "Isaiah 54 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.54:P:original-chapter-introduction",
+          "hash": "8a9b3b9a675b6edf983e686d627db9966f338f83730507b6064bed94e24aac01",
+          "length": 1821,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1007,
+          "prior_sections": 0
+        },
+        {
+          "title": "Isaiah 58 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.58:P:original-chapter-introduction",
+          "hash": "d5083cb3ae141cead459811ac62afdedd084a9949cc7892770105278d344b9ef",
+          "length": 1725,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1208,
+          "prior_sections": 0
+        },
+        {
+          "title": "Isaiah 60 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.60:P:original-chapter-introduction",
+          "hash": "c6f6819a2e26ff739b81fd71b66fe6fd0ea61eb16c19882012cc982651c500bf",
+          "length": 1544,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 566,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Isaiah 52 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.52:P:original-chapter-introduction",
+          "hash": "780c32bcaf5dfc56cbe9b83e2efdce723d70bbf2d86c11aaf55757d22310906c",
+          "length": 847,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 55 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.55:P:original-chapter-introduction",
+          "hash": "127b2c5d840d40114963b079a43ff090894ff72b7f2ba9dc352abc7384f26e7f",
+          "length": 1319,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 56 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.56:P:original-chapter-introduction",
+          "hash": "91fec91c6e74dd5967cfbfd66d8abe566aa51133242dc0108590366f9e66d854",
+          "length": 820,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 57 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.57:P:original-chapter-introduction",
+          "hash": "0ae91e57601d4e616c0064d16c0eab8dbda51be9d1de1a457f95c84f549ae8d5",
+          "length": 534,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 59 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.59:P:original-chapter-introduction",
+          "hash": "c8f79768f050ec6c4159a061ed90b4f8801a5e9cf8279631ca6837ae19f47efb",
+          "length": 1003,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 61 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.61:P:original-chapter-introduction",
+          "hash": "f1eb5688667368b77a97bc8171d09925bc39244b1e7f08264f10ccf0ebd9743e",
+          "length": 1107,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 62 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.62:P:original-chapter-introduction",
+          "hash": "1f672c2e50e60992e10e87e5eb9e4747fef0646c529b87498aab34a176ff6f20",
+          "length": 880,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 63 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:ISA.63:P:original-chapter-introduction",
+          "hash": "47d90895ee2fae2effa6837945f539cd247d94b58e21abc13c47ee8dcd265c09",
+          "length": 1217,
+          "reason": "existing_author_outline_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Isaiah 53 incomplete phrase 'an invincible and exemplary'; Isaiah 58 alternative historical settings and historical polemic; Isaiah 61 'they decays' and 'prosperity shall enjoy' possible transcription anomalies; Henry's messianic and church typology in Isaiah 52–63 retained as his interpretation; scope review pending."
       ]
     }
   ]

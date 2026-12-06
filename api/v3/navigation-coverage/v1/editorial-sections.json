@@ -22909,6 +22909,161 @@
           "end": 1851
         }
       ]
+    },
+    "523df6dc8c6ec5b456a71143d208ec73d37ba0f7781e53d3749230ffacbea32a": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.53:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/53.json",
+        "chapter_file_sha256": "6decae51e81052260848d65578f6554f901be8a33c4cf60cf6ee138efd3d7b06",
+        "section_id": "nav:matthew-henry:ISA.53:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19468,
+        "fragment_sha256": "523df6dc8c6ec5b456a71143d208ec73d37ba0f7781e53d3749230ffacbea32a",
+        "character_span": [
+          0,
+          2417
+        ]
+      },
+      "text_length": 1746,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.53:P:original-chapter-introduction:reading:1",
+          "title": "The sufferings and glory of Christ",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 762
+        },
+        {
+          "id": "nav:matthew-henry:ISA.53:P:original-chapter-introduction:reading:2",
+          "title": "The reproach and honor of Christ's suffering",
+          "heading_kind": "editorial",
+          "start": 762,
+          "end": 1746
+        }
+      ]
+    },
+    "8a9b3b9a675b6edf983e686d627db9966f338f83730507b6064bed94e24aac01": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.54:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/54.json",
+        "chapter_file_sha256": "0c9eaac7beb401497270cbcad7220d25a6219c6842493225f9fc4d3d3bf02c4a",
+        "section_id": "nav:matthew-henry:ISA.54:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19481,
+        "fragment_sha256": "8a9b3b9a675b6edf983e686d627db9966f338f83730507b6064bed94e24aac01",
+        "character_span": [
+          0,
+          2307
+        ]
+      },
+      "text_length": 1821,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.54:P:original-chapter-introduction:reading:1",
+          "title": "Henry's interpretation of the promise",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1007
+        },
+        {
+          "id": "nav:matthew-henry:ISA.54:P:original-chapter-introduction:reading:2",
+          "title": "Promises for the church",
+          "heading_kind": "editorial",
+          "start": 1007,
+          "end": 1821
+        }
+      ]
+    },
+    "d5083cb3ae141cead459811ac62afdedd084a9949cc7892770105278d344b9ef": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.58:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/58.json",
+        "chapter_file_sha256": "831805d14fe92615f54f227493507a762ac5898b82e60bf42b32894217e36fd9",
+        "section_id": "nav:matthew-henry:ISA.58:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19548,
+        "fragment_sha256": "d5083cb3ae141cead459811ac62afdedd084a9949cc7892770105278d344b9ef",
+        "character_span": [
+          0,
+          2463
+        ]
+      },
+      "text_length": 1725,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.58:P:original-chapter-introduction:reading:1",
+          "title": "Hypocrisy and the possible historical settings",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1208
+        },
+        {
+          "id": "nav:matthew-henry:ISA.58:P:original-chapter-introduction:reading:2",
+          "title": "True fasting and Sabbath observance",
+          "heading_kind": "editorial",
+          "start": 1208,
+          "end": 1725
+        }
+      ]
+    },
+    "c6f6819a2e26ff739b81fd71b66fe6fd0ea61eb16c19882012cc982651c500bf": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.60:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/60.json",
+        "chapter_file_sha256": "b20b642db2661d1cf4f8c246886f039dfa674c73b32121217c5b8b4f245d34d5",
+        "section_id": "nav:matthew-henry:ISA.60:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19585,
+        "fragment_sha256": "c6f6819a2e26ff739b81fd71b66fe6fd0ea61eb16c19882012cc982651c500bf",
+        "character_span": [
+          0,
+          2083
+        ]
+      },
+      "text_length": 1544,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.60:P:original-chapter-introduction:reading:1",
+          "title": "The covenant and the extent of the church",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 494
+        },
+        {
+          "id": "nav:matthew-henry:ISA.60:P:original-chapter-introduction:reading:2",
+          "title": "Promises of enlargement and peace",
+          "heading_kind": "editorial",
+          "start": 494,
+          "end": 1060
+        },
+        {
+          "id": "nav:matthew-henry:ISA.60:P:original-chapter-introduction:reading:3",
+          "title": "Henry's understanding of fulfillment",
+          "heading_kind": "editorial",
+          "start": 1060,
+          "end": 1544
+        }
+      ]
     }
   },
   "migration_audit": {
