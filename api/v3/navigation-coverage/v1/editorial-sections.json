@@ -21997,6 +21997,175 @@
           "end": 1332
         }
       ]
+    },
+    "aef84e4534e8bb5f8dc9d5d6150cb5da77b955bb73ed193490396998e37b4aed": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PRO.9:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/9.json",
+        "chapter_file_sha256": "4781aca45db1de480106dc3c895794e5cca4a3c0203205bd9af0ab548763d8c3",
+        "section_id": "nav:matthew-henry:PRO.9:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 17297,
+        "fragment_sha256": "aef84e4534e8bb5f8dc9d5d6150cb5da77b955bb73ed193490396998e37b4aed",
+        "character_span": [
+          0,
+          1924
+        ]
+      },
+      "text_length": 1378,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PRO.9:P:original-chapter-introduction:reading:1",
+          "title": "The rival invitations of Christ and sin",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 735
+        },
+        {
+          "id": "nav:matthew-henry:PRO.9:P:original-chapter-introduction:reading:2",
+          "title": "Wisdom's invitation and the consequences of folly",
+          "heading_kind": "editorial",
+          "start": 735,
+          "end": 1378
+        }
+      ]
+    },
+    "e999aa9e1d829ca19149a94c75d8a5ceb1c0d18f9dbb62113126bcad458c97a7": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PRO.31:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/31.json",
+        "chapter_file_sha256": "590705d56dd47b1f52b781f426987137775d02d85ba796191792a284a4a20007",
+        "section_id": "nav:matthew-henry:PRO.31:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 17965,
+        "fragment_sha256": "e999aa9e1d829ca19149a94c75d8a5ceb1c0d18f9dbb62113126bcad458c97a7",
+        "character_span": [
+          0,
+          1565
+        ]
+      },
+      "text_length": 1268,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PRO.31:P:original-chapter-introduction:reading:1",
+          "title": "Authorship, inspiration and counsel to Lemuel",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 622
+        },
+        {
+          "id": "nav:matthew-henry:PRO.31:P:original-chapter-introduction:reading:2",
+          "title": "The virtuous woman and household responsibilities",
+          "heading_kind": "editorial",
+          "start": 622,
+          "end": 1268
+        }
+      ]
+    },
+    "555b78d238e0a81311f1e245523300e70463d84d59a7df58c3ce4899677abd6e": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ECC.5:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/5.json",
+        "chapter_file_sha256": "7fac1523aeae79fa356ad70b6e312c3eea3d9fe1103c349e1cb7d22bb8e4ae62",
+        "section_id": "nav:matthew-henry:ECC.5:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 18084,
+        "fragment_sha256": "555b78d238e0a81311f1e245523300e70463d84d59a7df58c3ce4899677abd6e",
+        "character_span": [
+          0,
+          3082
+        ]
+      },
+      "text_length": 2234,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ECC.5:P:original-chapter-introduction:reading:1",
+          "title": "Worship as a remedy against vanity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 690
+        },
+        {
+          "id": "nav:matthew-henry:ECC.5:P:original-chapter-introduction:reading:2",
+          "title": "Vanity in religious exercises and its remedies",
+          "heading_kind": "editorial",
+          "start": 690,
+          "end": 1103
+        },
+        {
+          "id": "nav:matthew-henry:ECC.5:P:original-chapter-introduction:reading:3",
+          "title": "The vanity of wealth",
+          "heading_kind": "editorial",
+          "start": 1103,
+          "end": 1656
+        },
+        {
+          "id": "nav:matthew-henry:ECC.5:P:original-chapter-introduction:reading:4",
+          "title": "Receiving God's gifts and managing our duties",
+          "heading_kind": "editorial",
+          "start": 1656,
+          "end": 2234
+        }
+      ]
+    },
+    "cbba82d74b0c636852b787ee500832b4f5a7897f1097c0981066409356185928": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ECC.6:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ecclesiastes-2026-11-08/authors/matthew-henry/ECC/6.json",
+        "chapter_file_sha256": "44eaf906fe5b13907a83ecab3660523914466602446a785360804a09bfbbf660",
+        "section_id": "nav:matthew-henry:ECC.6:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 18105,
+        "fragment_sha256": "cbba82d74b0c636852b787ee500832b4f5a7897f1097c0981066409356185928",
+        "character_span": [
+          0,
+          2365
+        ]
+      },
+      "text_length": 1601,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ECC.6:P:original-chapter-introduction:reading:1",
+          "title": "The vanity of hoarded wealth and its symptoms",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 702
+        },
+        {
+          "id": "nav:matthew-henry:ECC.6:P:original-chapter-introduction:reading:2",
+          "title": "The misery and insufficiency of covetousness",
+          "heading_kind": "editorial",
+          "start": 702,
+          "end": 1049
+        },
+        {
+          "id": "nav:matthew-henry:ECC.6:P:original-chapter-introduction:reading:3",
+          "title": "Unsatisfied desires and the conclusion",
+          "heading_kind": "editorial",
+          "start": 1049,
+          "end": 1601
+        }
+      ]
     }
   },
   "migration_audit": {
