@@ -14775,6 +14775,64 @@
           "end": 4146
         }
       ]
+    },
+    "ad5c820e18ae98aa02a23f1593aa8de1e3459b8a749eb71443629c3856730022": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/34.json",
+        "chapter_file_sha256": "1d351b95e4e1dfee660fa4d82a700d06f9874cf75a5d6c19185e6e37aff197a9",
+        "section_id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.34.1-22:210:1642813:9749",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "ad5c820e18ae98aa02a23f1593aa8de1e3459b8a749eb71443629c3856730022",
+        "character_span": [
+          126,
+          6793
+        ]
+      },
+      "text_length": 5556,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:1",
+          "title": "Calvin’s argument: thanksgiving for deliverance",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 486
+        },
+        {
+          "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:2",
+          "title": "David’s escape from Achish",
+          "heading_kind": "editorial",
+          "start": 486,
+          "end": 1528
+        },
+        {
+          "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:3",
+          "title": "The name Abimelech and the meaning of countenance",
+          "heading_kind": "editorial",
+          "start": 1528,
+          "end": 3156
+        },
+        {
+          "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:4",
+          "title": "God’s deliverance and David’s device",
+          "heading_kind": "editorial",
+          "start": 3156,
+          "end": 3740
+        },
+        {
+          "id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument:reading:5",
+          "title": "The moral question of feigned madness",
+          "heading_kind": "editorial",
+          "start": 3740,
+          "end": 5556
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -18214,6 +18272,88 @@
           "section_id": "nav:john-calvin:PSA.29:P:calvin-original-chapter-argument",
           "hash": "2ce7b5d7256111b69584b64d6083075d374897a039ee4689ca1e5439cd803865",
           "length": 511,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": []
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "9c04b75976aebcca261b076ee14279d648e155be",
+      "method": "Calvin Psalms 31–40 chapter arguments; keep short texts continuous and divide extended inscription exposition at natural transitions.",
+      "records": [
+        {
+          "title": "Psalm 34 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument",
+          "hash": "ad5c820e18ae98aa02a23f1593aa8de1e3459b8a749eb71443629c3856730022",
+          "sections": 5,
+          "length": 5556,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Psalm 31 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.31:P:calvin-original-chapter-argument",
+          "hash": "4e1b4165da1af7ac6ab4b1ef238b59b39446962a5c27a1f90e6f390910d98bf8",
+          "length": 454,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 32 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.32:P:calvin-original-chapter-argument",
+          "hash": "9b320425e6fee3fe8da2c56b68dc0c7670e0002c63c96d59152b36a669523d18",
+          "length": 1708,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 33 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.33:P:calvin-original-chapter-argument",
+          "hash": "72a2938fecac4410e929be9ee32108bc2370d72678b9c43f15a4bc458b9e2517",
+          "length": 395,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 35 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.35:P:calvin-original-chapter-argument",
+          "hash": "900ff667da48f4b72b1fa577a9e3624906981b3bfacfe208b83bfaa44d2b3751",
+          "length": 1441,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 36 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.36:P:calvin-original-chapter-argument",
+          "hash": "93dbcad4f11d2cc60e1784af4117dc8478d563f0a7b186c4e23a77301cc27d5c",
+          "length": 1690,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 37 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.37:P:calvin-original-chapter-argument",
+          "hash": "c537b2a07a5a7ccd4e3732a2b25804fd86c600a5ee809eeafef246b3ccbfd505",
+          "length": 2095,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 38 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.38:P:calvin-original-chapter-argument",
+          "hash": "1ffbd4f2d80bb3649ecf5c8896d7b0bf79bb8de088c20da78d2727c0a46ce2ed",
+          "length": 2193,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 39 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.39:P:calvin-original-chapter-argument",
+          "hash": "f2f1d60336b14ab341964a4263e6c55455dce9eaa127a55e98f5a9c39192ca08",
+          "length": 1985,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Psalm 40 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.40:P:calvin-original-chapter-argument",
+          "hash": "dd64c136f2b67232ce8251bc4939878321a4048ac9e4e616b25c67e01c5ae60e",
+          "length": 700,
           "reason": "short_introduction_preserve_complete_text"
         }
       ],
