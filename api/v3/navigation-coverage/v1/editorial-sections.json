@@ -21610,6 +21610,224 @@
           "end": 1258
         }
       ]
+    },
+    "13b33aa5524a81e008feb08eb5a70a8e45fdbc9f5ef64f834113ed75aa946341": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.110:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/110.json",
+        "chapter_file_sha256": "30fd2c4e6961101362729ce24747f4b953d7e8ff007dad865957398f1cf213db",
+        "section_id": "nav:matthew-henry:PSA.110:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 16395,
+        "fragment_sha256": "13b33aa5524a81e008feb08eb5a70a8e45fdbc9f5ef64f834113ed75aa946341",
+        "character_span": [
+          0,
+          2137
+        ]
+      },
+      "text_length": 1602,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.110:P:original-chapter-introduction:reading:1",
+          "title": "Henry's messianic interpretation",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 820
+        },
+        {
+          "id": "nav:matthew-henry:PSA.110:P:original-chapter-introduction:reading:2",
+          "title": "Christ's offices and exaltation",
+          "heading_kind": "editorial",
+          "start": 820,
+          "end": 1602
+        }
+      ]
+    },
+    "023ca07b738a2cef48a8e49b86513f35d2690cd4b75bdf8d01124650963406d8": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.118:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/118.json",
+        "chapter_file_sha256": "d1ec94a476e2e82dbddcc691aef0c8ecea069852e38bbed357bae050e523ac79",
+        "section_id": "nav:matthew-henry:PSA.118:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 16486,
+        "fragment_sha256": "023ca07b738a2cef48a8e49b86513f35d2690cd4b75bdf8d01124650963406d8",
+        "character_span": [
+          0,
+          1949
+        ]
+      },
+      "text_length": 1513,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.118:P:original-chapter-introduction:reading:1",
+          "title": "Possible setting and messianic application",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 882
+        },
+        {
+          "id": "nav:matthew-henry:PSA.118:P:original-chapter-introduction:reading:2",
+          "title": "Thanksgiving, trust and the Redeemer's kingdom",
+          "heading_kind": "editorial",
+          "start": 882,
+          "end": 1513
+        }
+      ]
+    },
+    "51a82e29530887aad2289571bf9c8df61a6cf13fc546eaf5cc81403a93ba182c": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.119:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/119.json",
+        "chapter_file_sha256": "fa0aebf4fca29f0312dec0d13224009829cd638a155b66822a5d59369c71d561",
+        "section_id": "nav:matthew-henry:PSA.119:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 16516,
+        "fragment_sha256": "51a82e29530887aad2289571bf9c8df61a6cf13fc546eaf5cc81403a93ba182c",
+        "character_span": [
+          0,
+          7170
+        ]
+      },
+      "text_length": 6700,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.119:P:original-chapter-introduction:reading:1",
+          "title": "Distinctive length and Henry's composition hypothesis",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 828
+        },
+        {
+          "id": "nav:matthew-henry:PSA.119:P:original-chapter-introduction:reading:2",
+          "title": "Devotional use",
+          "heading_kind": "editorial",
+          "start": 828,
+          "end": 1316
+        },
+        {
+          "id": "nav:matthew-henry:PSA.119:P:original-chapter-introduction:reading:3",
+          "title": "Alphabetical structure",
+          "heading_kind": "editorial",
+          "start": 1316,
+          "end": 1951
+        },
+        {
+          "id": "nav:matthew-henry:PSA.119:P:original-chapter-introduction:reading:4",
+          "title": "Memory and instruction",
+          "heading_kind": "editorial",
+          "start": 1951,
+          "end": 2932
+        },
+        {
+          "id": "nav:matthew-henry:PSA.119:P:original-chapter-introduction:reading:5",
+          "title": "Purpose of divine revelation",
+          "heading_kind": "editorial",
+          "start": 2932,
+          "end": 3804
+        },
+        {
+          "id": "nav:matthew-henry:PSA.119:P:original-chapter-introduction:reading:6",
+          "title": "Names of Scripture: law through precepts",
+          "heading_kind": "editorial",
+          "start": 3804,
+          "end": 4303
+        },
+        {
+          "id": "nav:matthew-henry:PSA.119:P:original-chapter-introduction:reading:7",
+          "title": "Names of Scripture: word through truth",
+          "heading_kind": "editorial",
+          "start": 4303,
+          "end": 5117
+        },
+        {
+          "id": "nav:matthew-henry:PSA.119:P:original-chapter-introduction:reading:8",
+          "title": "Esteem for Scripture",
+          "heading_kind": "editorial",
+          "start": 5117,
+          "end": 5471
+        },
+        {
+          "id": "nav:matthew-henry:PSA.119:P:original-chapter-introduction:reading:9",
+          "title": "Worship, encouragement and meditation",
+          "heading_kind": "editorial",
+          "start": 5471,
+          "end": 6700
+        }
+      ]
+    },
+    "16e1f134664a7bb359f244c646859e81a6425f94b12d849e991292ca1a515d1a": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:PSA.120:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/matthew-henry/PSA/120.json",
+        "chapter_file_sha256": "560f381db4e1a77032109495f215b4961a133aa98d1150888ed05062f65a6fcb",
+        "section_id": "nav:matthew-henry:PSA.120:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 16693,
+        "fragment_sha256": "16e1f134664a7bb359f244c646859e81a6425f94b12d849e991292ca1a515d1a",
+        "character_span": [
+          0,
+          4116
+        ]
+      },
+      "text_length": 3159,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:PSA.120:P:original-chapter-introduction:reading:1",
+          "title": "The collection of songs of degrees",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 874
+        },
+        {
+          "id": "nav:matthew-henry:PSA.120:P:original-chapter-introduction:reading:2",
+          "title": "Possible meanings of the title",
+          "heading_kind": "editorial",
+          "start": 874,
+          "end": 1390
+        },
+        {
+          "id": "nav:matthew-henry:PSA.120:P:original-chapter-introduction:reading:3",
+          "title": "Short songs and collective singing",
+          "heading_kind": "editorial",
+          "start": 1390,
+          "end": 1839
+        },
+        {
+          "id": "nav:matthew-henry:PSA.120:P:original-chapter-introduction:reading:4",
+          "title": "Ascending poetic figures",
+          "heading_kind": "editorial",
+          "start": 1839,
+          "end": 2398
+        },
+        {
+          "id": "nav:matthew-henry:PSA.120:P:original-chapter-introduction:reading:5",
+          "title": "Psalm 120: setting, prayer and complaints",
+          "heading_kind": "editorial",
+          "start": 2398,
+          "end": 3159
+        }
+      ]
     }
   },
   "migration_audit": {
