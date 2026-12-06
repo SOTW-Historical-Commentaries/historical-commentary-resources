@@ -30533,13 +30533,7 @@
         "PSA"
       ],
       "editorial_status": "pending_source_review",
-      "editorial_plan_status": "reviewed_continuous",
-      "editorial_disposition": {
-        "text_length": 1695,
-        "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
-        "source_fragment_sha256": "d9afc0c5f10d95670ea2ba9528c5d593b926371b3d614cebe1b506c7b42ff9c0"
-      }
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-calvin",
@@ -30564,13 +30558,7 @@
         "PSA"
       ],
       "editorial_status": "pending_source_review",
-      "editorial_plan_status": "reviewed_continuous",
-      "editorial_disposition": {
-        "text_length": 1574,
-        "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
-        "source_fragment_sha256": "312057d497bf4d54a5dbed9a8a5ec00c00f9f87b08178849354ee2876f589296"
-      }
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-calvin",
@@ -59044,6 +59032,90 @@
         {
           "section_id": "nav:john-calvin:PSA.60:P:calvin-original-chapter-argument",
           "observation": "Inherited French translation note, numerical correction and Street note retained; Calvin's proposed reconciliation distinguished by heading, not independently verified."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "8a7453ac6d2c3627ed27e2acb4172fbb741aa149",
+      "method": "Retrospective 800-character target; subject-specific boundaries; preserve source text and IDs at unchanged starts.",
+      "records": [
+        {
+          "title": "Psalm 45 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.45:P:calvin-original-chapter-argument",
+          "hash": "eb99818d588bd54a9a419c6951352ac3a16bc2dc6d115b0378d417b52ad69169",
+          "sections": 6,
+          "length": 3032,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 693,
+          "prior_sections": 4
+        },
+        {
+          "title": "Psalm 46 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.46:P:calvin-original-chapter-argument",
+          "hash": "65cd50597e572c91fd2224647ebb64ea458b665d83139d16ac81c9588bff8b65",
+          "sections": 6,
+          "length": 2441,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 518,
+          "prior_sections": 3
+        },
+        {
+          "title": "Psalm 50 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.50:P:calvin-original-chapter-argument",
+          "hash": "e0aadbdd021b9cab8e46a9ed18f7044c66cc9408becd707bb02c623e041fec60",
+          "sections": 5,
+          "length": 2775,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 739,
+          "prior_sections": 3
+        },
+        {
+          "title": "Psalm 56 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.56:P:calvin-original-chapter-argument",
+          "hash": "4c96f7f6620ac43f36885dcddc4e041852aa4c3fe68b460f357f5c1f4b383610",
+          "sections": 9,
+          "length": 3531,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 505,
+          "prior_sections": 4
+        },
+        {
+          "title": "Psalm 62 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.62:P:calvin-original-chapter-argument",
+          "hash": "d9afc0c5f10d95670ea2ba9528c5d593b926371b3d614cebe1b506c7b42ff9c0",
+          "sections": 3,
+          "length": 1695,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 666,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 63 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.63:P:calvin-original-chapter-argument",
+          "hash": "312057d497bf4d54a5dbed9a8a5ec00c00f9f87b08178849354ee2876f589296",
+          "sections": 4,
+          "length": 1574,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 576,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_scope_observations": [
+        {
+          "section_id": "nav:john-calvin:PSA.50:P:calvin-original-chapter-argument",
+          "observation": "Closing discussion of human dignity and perishing like beasts appears potentially displaced; preserve exact text and flag for separate source scope review."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.46:P:calvin-original-chapter-argument",
+          "observation": "Inherited historical note on Luther retained; not independently verified."
         }
       ]
     }
