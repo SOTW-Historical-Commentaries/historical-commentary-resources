@@ -16213,16 +16213,30 @@
         },
         {
           "id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument:reading:2",
-          "title": "The Absalom inscription and David’s distress",
+          "title": "The Absalom inscription and Fry’s note",
           "heading_kind": "editorial",
           "start": 459,
+          "end": 930
+        },
+        {
+          "id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument:reading:5",
+          "title": "David’s distress and God’s promise",
+          "heading_kind": "editorial",
+          "start": 930,
           "end": 1471
         },
         {
           "id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument:reading:3",
-          "title": "Repentance and confidence in God",
+          "title": "The omitted confession of sin",
           "heading_kind": "editorial",
           "start": 1471,
+          "end": 1801
+        },
+        {
+          "id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument:reading:6",
+          "title": "Forgiveness and the protection of God",
+          "heading_kind": "editorial",
+          "start": 1801,
           "end": 2289
         },
         {
@@ -16264,16 +16278,37 @@
         },
         {
           "id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument:reading:2",
-          "title": "Historical occasion",
+          "title": "Historical occasion: Saul or Absalom",
           "heading_kind": "editorial",
           "start": 535,
+          "end": 1028
+        },
+        {
+          "id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument:reading:5",
+          "title": "Evidence of a prolonged struggle",
+          "heading_kind": "editorial",
+          "start": 1028,
           "end": 1416
         },
         {
           "id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument:reading:3",
-          "title": "Meaning of the chief musician",
+          "title": "Proposed meaning of Lamnetsah",
           "heading_kind": "editorial",
           "start": 1416,
+          "end": 1845
+        },
+        {
+          "id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument:reading:6",
+          "title": "The chief musician’s role",
+          "heading_kind": "editorial",
+          "start": 1845,
+          "end": 2375
+        },
+        {
+          "id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument:reading:7",
+          "title": "Why ‘conqueror’ is rejected",
+          "heading_kind": "editorial",
+          "start": 2375,
           "end": 2582
         },
         {
@@ -16315,9 +16350,16 @@
         },
         {
           "id": "nav:john-calvin:PSA.5:P:calvin-original-chapter-argument:reading:2",
-          "title": "Meaning of Nehiloth",
+          "title": "Nehiloth: heritages or armies",
           "heading_kind": "editorial",
           "start": 712,
+          "end": 1199
+        },
+        {
+          "id": "nav:john-calvin:PSA.5:P:calvin-original-chapter-argument:reading:3",
+          "title": "Calvin’s musical interpretation",
+          "heading_kind": "editorial",
+          "start": 1199,
           "end": 1615
         }
       ]
@@ -16363,6 +16405,319 @@
           "heading_kind": "editorial",
           "start": 1033,
           "end": 1830
+        }
+      ]
+    },
+    "d11bef363f4ea278f463a2665f5623cf7cf487a7f3081408d2e0724dd245c288": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.10:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/10.json",
+        "chapter_file_sha256": "d43e7d0250151f8351a41af4dd582fea1f00529ebd35ac58277854b8c0d605a0",
+        "section_id": "nav:john-calvin:PSA.10:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.10.1-18:210:387003:8109",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "d11bef363f4ea278f463a2665f5623cf7cf487a7f3081408d2e0724dd245c288",
+        "character_span": [
+          126,
+          1815
+        ]
+      },
+      "text_length": 1538,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.10:P:calvin-original-chapter-argument:reading:1",
+          "title": "David’s complaint and hope of deliverance",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 601
+        },
+        {
+          "id": "nav:john-calvin:PSA.10:P:calvin-original-chapter-argument:reading:2",
+          "title": "A mirror of corrupt society",
+          "heading_kind": "editorial",
+          "start": 601,
+          "end": 943
+        },
+        {
+          "id": "nav:john-calvin:PSA.10:P:calvin-original-chapter-argument:reading:3",
+          "title": "Encouragement from the experience of the faithful",
+          "heading_kind": "editorial",
+          "start": 943,
+          "end": 1221
+        },
+        {
+          "id": "nav:john-calvin:PSA.10:P:calvin-original-chapter-argument:reading:4",
+          "title": "Seeking God’s help",
+          "heading_kind": "editorial",
+          "start": 1221,
+          "end": 1538
+        }
+      ]
+    },
+    "4893c4934a3c443a2ad40c0e597ca8c014a027f7f523b9b28b796eec16da8c2d": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.16:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/16.json",
+        "chapter_file_sha256": "6d58340b42a4c7c4e6c16c3489bf4d5ccd783477615405e08615c91edfc53d0b",
+        "section_id": "nav:john-calvin:PSA.16:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.16.1-11:210:636500:5895",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "4893c4934a3c443a2ad40c0e597ca8c014a027f7f523b9b28b796eec16da8c2d",
+        "character_span": [
+          126,
+          2970
+        ]
+      },
+      "text_length": 2083,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.16:P:calvin-original-chapter-argument:reading:1",
+          "title": "David’s confidence in God",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 563
+        },
+        {
+          "id": "nav:john-calvin:PSA.16:P:calvin-original-chapter-argument:reading:2",
+          "title": "Mictam and the gold interpretation",
+          "heading_kind": "editorial",
+          "start": 563,
+          "end": 1016
+        },
+        {
+          "id": "nav:john-calvin:PSA.16:P:calvin-original-chapter-argument:reading:3",
+          "title": "Engraved memorial interpretation",
+          "heading_kind": "editorial",
+          "start": 1016,
+          "end": 1385
+        },
+        {
+          "id": "nav:john-calvin:PSA.16:P:calvin-original-chapter-argument:reading:4",
+          "title": "Bishop Mant’s illustration and the musical interpretation",
+          "heading_kind": "editorial",
+          "start": 1385,
+          "end": 2083
+        }
+      ]
+    },
+    "259061ef5861ca7a123a2d71e5c613a0786d7753156166011ac79d4e22d4e9e7": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.22:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/22.json",
+        "chapter_file_sha256": "ebf1a7848cc4a1ab635e721123bdf6d5087a5a2a4b4521a216c45c485e003ce3",
+        "section_id": "nav:john-calvin:PSA.22:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.22.1-31:210:1056004:17204",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "259061ef5861ca7a123a2d71e5c613a0786d7753156166011ac79d4e22d4e9e7",
+        "character_span": [
+          126,
+          4255
+        ]
+      },
+      "text_length": 2917,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.22:P:calvin-original-chapter-argument:reading:1",
+          "title": "David’s distress and assurance of deliverance",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 328
+        },
+        {
+          "id": "nav:john-calvin:PSA.22:P:calvin-original-chapter-argument:reading:2",
+          "title": "David as a type of Christ",
+          "heading_kind": "editorial",
+          "start": 328,
+          "end": 835
+        },
+        {
+          "id": "nav:john-calvin:PSA.22:P:calvin-original-chapter-argument:reading:3",
+          "title": "The title and proposed meanings",
+          "heading_kind": "editorial",
+          "start": 835,
+          "end": 1608
+        },
+        {
+          "id": "nav:john-calvin:PSA.22:P:calvin-original-chapter-argument:reading:4",
+          "title": "The allegorical interpretation of the hind",
+          "heading_kind": "editorial",
+          "start": 1608,
+          "end": 2304
+        },
+        {
+          "id": "nav:john-calvin:PSA.22:P:calvin-original-chapter-argument:reading:5",
+          "title": "The song title and historical occasion",
+          "heading_kind": "editorial",
+          "start": 2304,
+          "end": 2917
+        }
+      ]
+    },
+    "9b320425e6fee3fe8da2c56b68dc0c7670e0002c63c96d59152b36a669523d18": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.32:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/32.json",
+        "chapter_file_sha256": "4eff6af05c84fc79f18d7e041dd4712db65d4c4374b7ba735a8370cbd590fcd4",
+        "section_id": "nav:john-calvin:PSA.32:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.32.1-11:210:1544652:13684",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "9b320425e6fee3fe8da2c56b68dc0c7670e0002c63c96d59152b36a669523d18",
+        "character_span": [
+          126,
+          2420
+        ]
+      },
+      "text_length": 1708,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.32:P:calvin-original-chapter-argument:reading:1",
+          "title": "The happiness of forgiveness",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 451
+        },
+        {
+          "id": "nav:john-calvin:PSA.32:P:calvin-original-chapter-argument:reading:2",
+          "title": "The instructive title, Maskil",
+          "heading_kind": "editorial",
+          "start": 451,
+          "end": 905
+        },
+        {
+          "id": "nav:john-calvin:PSA.32:P:calvin-original-chapter-argument:reading:3",
+          "title": "David’s experience as instruction to the Church",
+          "heading_kind": "editorial",
+          "start": 905,
+          "end": 1255
+        },
+        {
+          "id": "nav:john-calvin:PSA.32:P:calvin-original-chapter-argument:reading:4",
+          "title": "Reconciliation and free forgiveness",
+          "heading_kind": "editorial",
+          "start": 1255,
+          "end": 1708
+        }
+      ]
+    },
+    "900ff667da48f4b72b1fa577a9e3624906981b3bfacfe208b83bfaa44d2b3751": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.35:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/35.json",
+        "chapter_file_sha256": "b65aedcab3dd225553981b96d188851149ce127b6f901607e18d0a5339ef79ed",
+        "section_id": "nav:john-calvin:PSA.35:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.35.1-28:210:1700153:4480",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "900ff667da48f4b72b1fa577a9e3624906981b3bfacfe208b83bfaa44d2b3751",
+        "character_span": [
+          126,
+          1782
+        ]
+      },
+      "text_length": 1441,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.35:P:calvin-original-chapter-argument:reading:1",
+          "title": "The conspiracy against David",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 444
+        },
+        {
+          "id": "nav:john-calvin:PSA.35:P:calvin-original-chapter-argument:reading:2",
+          "title": "Deliberate malice and appeal to God",
+          "heading_kind": "editorial",
+          "start": 444,
+          "end": 784
+        },
+        {
+          "id": "nav:john-calvin:PSA.35:P:calvin-original-chapter-argument:reading:3",
+          "title": "David’s innocence and plea for deliverance",
+          "heading_kind": "editorial",
+          "start": 784,
+          "end": 1081
+        },
+        {
+          "id": "nav:john-calvin:PSA.35:P:calvin-original-chapter-argument:reading:4",
+          "title": "Hope and lifelong thanksgiving",
+          "heading_kind": "editorial",
+          "start": 1081,
+          "end": 1441
+        }
+      ]
+    },
+    "93dbcad4f11d2cc60e1784af4117dc8478d563f0a7b186c4e23a77301cc27d5c": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.36:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/36.json",
+        "chapter_file_sha256": "915e841a2b4b4e627a83f6b88c0380120fdd0aabba30f848b42b26dfcfcdfe91",
+        "section_id": "nav:john-calvin:PSA.36:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.36.1-12:210:1926322:8387",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "93dbcad4f11d2cc60e1784af4117dc8478d563f0a7b186c4e23a77301cc27d5c",
+        "character_span": [
+          126,
+          2163
+        ]
+      },
+      "text_length": 1690,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.36:P:calvin-original-chapter-argument:reading:1",
+          "title": "Two readings of the psalm",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 320
+        },
+        {
+          "id": "nav:john-calvin:PSA.36:P:calvin-original-chapter-argument:reading:2",
+          "title": "Refuge in God’s goodness",
+          "heading_kind": "editorial",
+          "start": 320,
+          "end": 961
+        },
+        {
+          "id": "nav:john-calvin:PSA.36:P:calvin-original-chapter-argument:reading:3",
+          "title": "David as the servant of Jehovah",
+          "heading_kind": "editorial",
+          "start": 961,
+          "end": 1367
+        },
+        {
+          "id": "nav:john-calvin:PSA.36:P:calvin-original-chapter-argument:reading:4",
+          "title": "Faith amid prevailing ungodliness",
+          "heading_kind": "editorial",
+          "start": 1367,
+          "end": 1690
         }
       ]
     }
@@ -20568,6 +20923,135 @@
         {
           "section_id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument",
           "observation": "Inherited Fry quotation and French notes preserved; attribution/scope review remains pending."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "6859025c9e675f4339f7cce973ab0301d20d3f58",
+      "method": "Owner-directed retrospective chapter navigation: subject-specific natural boundaries, roughly 800 UTF-16 characters maximum per subdivision, shorter when logical. Existing reading IDs retained at matching start offsets. No source scope or original text changes.",
+      "records": [
+        {
+          "title": "Psalm 3 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument",
+          "hash": "012ec62233c05c00ffb425b83b44d20b2c18c8ef82744645a1a15944111ac2b3",
+          "sections": 6,
+          "length": 2887,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 598,
+          "prior_sections": 4
+        },
+        {
+          "title": "Psalm 4 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument",
+          "hash": "bb0ee91448ece5645b99cdb48c6197d199a8839693bbe8685649c8e752ef7dc8",
+          "sections": 7,
+          "length": 2983,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 535,
+          "prior_sections": 4
+        },
+        {
+          "title": "Psalm 5 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.5:P:calvin-original-chapter-argument",
+          "hash": "ed5ba82d0c94d8f106f3f27c033122e7f9aa5984fc672e18fbe7f5df45a8f12b",
+          "sections": 3,
+          "length": 1615,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 712,
+          "prior_sections": 2
+        },
+        {
+          "title": "Psalm 10 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.10:P:calvin-original-chapter-argument",
+          "hash": "d11bef363f4ea278f463a2665f5623cf7cf487a7f3081408d2e0724dd245c288",
+          "sections": 4,
+          "length": 1538,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 601,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 16 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.16:P:calvin-original-chapter-argument",
+          "hash": "4893c4934a3c443a2ad40c0e597ca8c014a027f7f523b9b28b796eec16da8c2d",
+          "sections": 4,
+          "length": 2083,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 698,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 22 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.22:P:calvin-original-chapter-argument",
+          "hash": "259061ef5861ca7a123a2d71e5c613a0786d7753156166011ac79d4e22d4e9e7",
+          "sections": 5,
+          "length": 2917,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 773,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 32 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.32:P:calvin-original-chapter-argument",
+          "hash": "9b320425e6fee3fe8da2c56b68dc0c7670e0002c63c96d59152b36a669523d18",
+          "sections": 4,
+          "length": 1708,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 454,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 35 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.35:P:calvin-original-chapter-argument",
+          "hash": "900ff667da48f4b72b1fa577a9e3624906981b3bfacfe208b83bfaa44d2b3751",
+          "sections": 4,
+          "length": 1441,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 444,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 36 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.36:P:calvin-original-chapter-argument",
+          "hash": "93dbcad4f11d2cc60e1784af4117dc8478d563f0a7b186c4e23a77301cc27d5c",
+          "sections": 4,
+          "length": 1690,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 641,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_scope_observations": [
+        {
+          "section_id": "nav:john-calvin:PSA.3:P:calvin-original-chapter-argument",
+          "observation": "Inherited notes and quotations retained in exact source order; attribution and source scope remain pending where previously pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument",
+          "observation": "Inherited notes and quotations retained in exact source order; attribution and source scope remain pending where previously pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.5:P:calvin-original-chapter-argument",
+          "observation": "Inherited notes and quotations retained in exact source order; attribution and source scope remain pending where previously pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.16:P:calvin-original-chapter-argument",
+          "observation": "Inherited notes and quotations retained in exact source order; attribution and source scope remain pending where previously pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.22:P:calvin-original-chapter-argument",
+          "observation": "Inherited notes and quotations retained in exact source order; attribution and source scope remain pending where previously pending."
         }
       ]
     }
