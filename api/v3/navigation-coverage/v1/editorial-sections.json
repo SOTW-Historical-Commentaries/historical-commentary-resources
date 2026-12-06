@@ -22511,6 +22511,168 @@
           "end": 1465
         }
       ]
+    },
+    "da6b6bb2f9ae3d370babd27c1201276d960b8d7a95d5c1f49d2aa63160a1a23b": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.34:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/34.json",
+        "chapter_file_sha256": "3c12ecb3f4756eaa9f7ecc1ea5d7348633f8a3cf83cfde9f6fb1e4001059eacc",
+        "section_id": "nav:matthew-henry:ISA.34:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19041,
+        "fragment_sha256": "da6b6bb2f9ae3d370babd27c1201276d960b8d7a95d5c1f49d2aa63160a1a23b",
+        "character_span": [
+          0,
+          2102
+        ]
+      },
+      "text_length": 1627,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.34:P:original-chapter-introduction:reading:1",
+          "title": "Edom and possible historical fulfillments",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 799
+        },
+        {
+          "id": "nav:matthew-henry:ISA.34:P:original-chapter-introduction:reading:2",
+          "title": "Broader and final judgment",
+          "heading_kind": "editorial",
+          "start": 799,
+          "end": 1203
+        },
+        {
+          "id": "nav:matthew-henry:ISA.34:P:original-chapter-introduction:reading:3",
+          "title": "Outline of the threatened desolation",
+          "heading_kind": "editorial",
+          "start": 1203,
+          "end": 1627
+        }
+      ]
+    },
+    "5c1f340e58f787dd5d360883c9f7afef98979cedff802f5428ebec9eb8c03319": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.35:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/35.json",
+        "chapter_file_sha256": "f748b3849dfb51578addd814e31e7d1080fd836aaad4c452c32d5dc4cddc8180",
+        "section_id": "nav:matthew-henry:ISA.35:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19059,
+        "fragment_sha256": "5c1f340e58f787dd5d360883c9f7afef98979cedff802f5428ebec9eb8c03319",
+        "character_span": [
+          0,
+          1900
+        ]
+      },
+      "text_length": 1329,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.35:P:original-chapter-introduction:reading:1",
+          "title": "Historical and typological setting of the promise",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 852
+        },
+        {
+          "id": "nav:matthew-henry:ISA.35:P:original-chapter-introduction:reading:2",
+          "title": "Henry's outline of gospel restoration and joy",
+          "heading_kind": "editorial",
+          "start": 852,
+          "end": 1329
+        }
+      ]
+    },
+    "6e08efd9e6a2156dbc0082f25838d928ee8ea24cb25b53caaedd367e1f4ebde2": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.36:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/36.json",
+        "chapter_file_sha256": "adccfdc34c83f1292d45ba5e9154d49777621d43b054f3ab9df47c7525f08296",
+        "section_id": "nav:matthew-henry:ISA.36:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19070,
+        "fragment_sha256": "6e08efd9e6a2156dbc0082f25838d928ee8ea24cb25b53caaedd367e1f4ebde2",
+        "character_span": [
+          0,
+          2420
+        ]
+      },
+      "text_length": 1878,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.36:P:original-chapter-introduction:reading:1",
+          "title": "History as the key to prophecy",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 798
+        },
+        {
+          "id": "nav:matthew-henry:ISA.36:P:original-chapter-introduction:reading:2",
+          "title": "Parallel accounts in Kings and Chronicles",
+          "heading_kind": "editorial",
+          "start": 798,
+          "end": 1281
+        },
+        {
+          "id": "nav:matthew-henry:ISA.36:P:original-chapter-introduction:reading:3",
+          "title": "Assyrian invasion and Rabshakeh's demands",
+          "heading_kind": "editorial",
+          "start": 1281,
+          "end": 1878
+        }
+      ]
+    },
+    "9986d0227a7a7b3d123237590960a26528c8fa3a20730308a1db22c7b66a386d": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ISA.37:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/37.json",
+        "chapter_file_sha256": "fc7ee77b02e7b06f01cc88a59d19fffffedd39997f4c2934d733b5a4b137dd48",
+        "section_id": "nav:matthew-henry:ISA.37:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 19093,
+        "fragment_sha256": "9986d0227a7a7b3d123237590960a26528c8fa3a20730308a1db22c7b66a386d",
+        "character_span": [
+          0,
+          1905
+        ]
+      },
+      "text_length": 1273,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ISA.37:P:original-chapter-introduction:reading:1",
+          "title": "Hezekiah's response and the Assyrian threats",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 806
+        },
+        {
+          "id": "nav:matthew-henry:ISA.37:P:original-chapter-introduction:reading:2",
+          "title": "Prayer, prophetic answer and deliverance",
+          "heading_kind": "editorial",
+          "start": 806,
+          "end": 1273
+        }
+      ]
     }
   },
   "migration_audit": {
