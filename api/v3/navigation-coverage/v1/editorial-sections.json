@@ -23219,6 +23219,242 @@
           "end": 1257
         }
       ]
+    },
+    "20ba8250422b8941ab20da1975ac7a0f7f8c06716d3364feceb5a4a3da1ed834": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JER.24:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/24.json",
+        "chapter_file_sha256": "bc083c6dff0088752a1201e691842a61b1ea014472d10bc4c26b2806e12eae4d",
+        "section_id": "nav:matthew-henry:JER.24:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 20319,
+        "fragment_sha256": "20ba8250422b8941ab20da1975ac7a0f7f8c06716d3364feceb5a4a3da1ed834",
+        "character_span": [
+          0,
+          1512
+        ]
+      },
+      "text_length": 1173,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JER.24:P:original-chapter-introduction:reading:1",
+          "title": "Encouragement amid Jerusalem's coming ruin",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 795
+        },
+        {
+          "id": "nav:matthew-henry:JER.24:P:original-chapter-introduction:reading:2",
+          "title": "The two baskets of figs",
+          "heading_kind": "editorial",
+          "start": 795,
+          "end": 1173
+        }
+      ]
+    },
+    "3d40c7684c5e027008853d88374cc59d3e48e25c8c3dd9be2ed07d9a1f72f72e": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JER.25:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/25.json",
+        "chapter_file_sha256": "b854af1693854ad1905d170220dcb084d4e20c05af50a3603b2b10a47b1c83f9",
+        "section_id": "nav:matthew-henry:JER.25:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 20330,
+        "fragment_sha256": "3d40c7684c5e027008853d88374cc59d3e48e25c8c3dd9be2ed07d9a1f72f72e",
+        "character_span": [
+          0,
+          1692
+        ]
+      },
+      "text_length": 1198,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JER.25:P:original-chapter-introduction:reading:1",
+          "title": "Judah's judgment and promised return",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 830
+        },
+        {
+          "id": "nav:matthew-henry:JER.25:P:original-chapter-introduction:reading:2",
+          "title": "Judgment on neighboring nations",
+          "heading_kind": "editorial",
+          "start": 830,
+          "end": 1198
+        }
+      ]
+    },
+    "1646bbdabe41089618d3d48ec736f0a1d2f4beb5f517929df12dd480a46880ad": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JER.27:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/27.json",
+        "chapter_file_sha256": "dd4f03ec7eef95e39836d3f13f7f014327011801589eac3dcd6cd59e1bb1e8c0",
+        "section_id": "nav:matthew-henry:JER.27:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 20394,
+        "fragment_sha256": "1646bbdabe41089618d3d48ec736f0a1d2f4beb5f517929df12dd480a46880ad",
+        "character_span": [
+          0,
+          1628
+        ]
+      },
+      "text_length": 1285,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JER.27:P:original-chapter-introduction:reading:1",
+          "title": "Counsel to the neighboring kings",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 813
+        },
+        {
+          "id": "nav:matthew-henry:JER.27:P:original-chapter-introduction:reading:2",
+          "title": "Counsel to Judah's king, priests and people",
+          "heading_kind": "editorial",
+          "start": 813,
+          "end": 1285
+        }
+      ]
+    },
+    "fc7d957fc9589b37f08e570e4a84ef691ad9be71fc4c35148c04c27bba06849c": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JER.29:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/29.json",
+        "chapter_file_sha256": "1197050b8ecd4f3d06a548032efcaed6ddb73b0e133fa0288faf9e6931bf3912",
+        "section_id": "nav:matthew-henry:JER.29:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 20435,
+        "fragment_sha256": "fc7d957fc9589b37f08e570e4a84ef691ad9be71fc4c35148c04c27bba06849c",
+        "character_span": [
+          0,
+          2136
+        ]
+      },
+      "text_length": 1540,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JER.29:P:original-chapter-introduction:reading:1",
+          "title": "Letter to the exiles: conduct and hope",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 804
+        },
+        {
+          "id": "nav:matthew-henry:JER.29:P:original-chapter-introduction:reading:2",
+          "title": "Jeremiah's warnings to the unfaithful",
+          "heading_kind": "editorial",
+          "start": 804,
+          "end": 1195
+        },
+        {
+          "id": "nav:matthew-henry:JER.29:P:original-chapter-introduction:reading:3",
+          "title": "Shemaiah's letter and its consequences",
+          "heading_kind": "editorial",
+          "start": 1195,
+          "end": 1540
+        }
+      ]
+    },
+    "a8d1b1955276e24110e48631dfb7e65997569187b733e249b85a8d0eade6f626": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JER.30:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/30.json",
+        "chapter_file_sha256": "a87c28c1846f3b0a2b05401825661853fd2f65a87b42a2711e874d5f926912d6",
+        "section_id": "nav:matthew-henry:JER.30:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 20468,
+        "fragment_sha256": "a8d1b1955276e24110e48631dfb7e65997569187b733e249b85a8d0eade6f626",
+        "character_span": [
+          0,
+          2176
+        ]
+      },
+      "text_length": 1432,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JER.30:P:original-chapter-introduction:reading:1",
+          "title": "Promises of restoration and their purpose",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 603
+        },
+        {
+          "id": "nav:matthew-henry:JER.30:P:original-chapter-introduction:reading:2",
+          "title": "A joyful restoration despite distress",
+          "heading_kind": "editorial",
+          "start": 603,
+          "end": 1125
+        },
+        {
+          "id": "nav:matthew-henry:JER.30:P:original-chapter-introduction:reading:3",
+          "title": "A settled people and renewed covenant",
+          "heading_kind": "editorial",
+          "start": 1125,
+          "end": 1432
+        }
+      ]
+    },
+    "954b0e945bd77f10414dd07e4d80800a2160e3209868e17c4ad9953292e98057": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JER.31:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/31.json",
+        "chapter_file_sha256": "0015532b427a9fe4217b2e5b01151060a58bc12022257a3488a0327d483b1791",
+        "section_id": "nav:matthew-henry:JER.31:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 20493,
+        "fragment_sha256": "954b0e945bd77f10414dd07e4d80800a2160e3209868e17c4ad9953292e98057",
+        "character_span": [
+          0,
+          1860
+        ]
+      },
+      "text_length": 1308,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JER.31:P:original-chapter-introduction:reading:1",
+          "title": "Restoration, repentance and renewed prosperity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 826
+        },
+        {
+          "id": "nav:matthew-henry:JER.31:P:original-chapter-introduction:reading:2",
+          "title": "Renewed covenant and enduring promises",
+          "heading_kind": "editorial",
+          "start": 826,
+          "end": 1308
+        }
+      ]
     }
   },
   "migration_audit": {
