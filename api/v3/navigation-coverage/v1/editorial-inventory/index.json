@@ -60923,6 +60923,197 @@
           "observation": "Inherited edition notes, quotations, historical attributions or possible transcription anomalies retained; separate source-scope review pending."
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "9f20fafa825bf701475792fb362a0eeb971240ec",
+      "method": "Retrospective R23: independent pre-R10 plan audit, fourteen Calvin chapter arguments. Verify exact source span, unique section IDs, contiguous UTF-16 boundaries and reconstruction; preserve existing coherent plans.",
+      "records": [
+        {
+          "title": "Psalm 32 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.32:P:calvin-original-chapter-argument",
+          "hash": "9b320425e6fee3fe8da2c56b68dc0c7670e0002c63c96d59152b36a669523d18",
+          "length": 1708,
+          "sections": 4,
+          "prior_sections": 4,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 454,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 34 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.34:P:calvin-original-chapter-argument",
+          "hash": "ad5c820e18ae98aa02a23f1593aa8de1e3459b8a749eb71443629c3856730022",
+          "length": 5556,
+          "sections": 12,
+          "prior_sections": 12,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 657,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 35 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.35:P:calvin-original-chapter-argument",
+          "hash": "900ff667da48f4b72b1fa577a9e3624906981b3bfacfe208b83bfaa44d2b3751",
+          "length": 1441,
+          "sections": 4,
+          "prior_sections": 4,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 444,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 36 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.36:P:calvin-original-chapter-argument",
+          "hash": "93dbcad4f11d2cc60e1784af4117dc8478d563f0a7b186c4e23a77301cc27d5c",
+          "length": 1690,
+          "sections": 4,
+          "prior_sections": 4,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 641,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 37 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.37:P:calvin-original-chapter-argument",
+          "hash": "c537b2a07a5a7ccd4e3732a2b25804fd86c600a5ee809eeafef246b3ccbfd505",
+          "length": 2095,
+          "sections": 4,
+          "prior_sections": 4,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 760,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 38 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.38:P:calvin-original-chapter-argument",
+          "hash": "1ffbd4f2d80bb3649ecf5c8896d7b0bf79bb8de088c20da78d2727c0a46ce2ed",
+          "length": 2193,
+          "sections": 5,
+          "prior_sections": 5,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 615,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 39 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.39:P:calvin-original-chapter-argument",
+          "hash": "f2f1d60336b14ab341964a4263e6c55455dce9eaa127a55e98f5a9c39192ca08",
+          "length": 1985,
+          "sections": 4,
+          "prior_sections": 4,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 650,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 4 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.4:P:calvin-original-chapter-argument",
+          "hash": "bb0ee91448ece5645b99cdb48c6197d199a8839693bbe8685649c8e752ef7dc8",
+          "length": 2983,
+          "sections": 7,
+          "prior_sections": 7,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 535,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 42 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.42:P:calvin-original-chapter-argument",
+          "hash": "ec3ad365344446cb9512203cd53f79b146890f3a56eec05c8cb063ae0a587051",
+          "length": 4002,
+          "sections": 8,
+          "prior_sections": 8,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 697,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 44 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.44:P:calvin-original-chapter-argument",
+          "hash": "971dd6fe81b68ff647341b45a361a35d7883799eb000f8f7fe1025ac6df0f7d7",
+          "length": 3678,
+          "sections": 7,
+          "prior_sections": 7,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 676,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 45 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.45:P:calvin-original-chapter-argument",
+          "hash": "eb99818d588bd54a9a419c6951352ac3a16bc2dc6d115b0378d417b52ad69169",
+          "length": 3032,
+          "sections": 6,
+          "prior_sections": 6,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 693,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 46 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.46:P:calvin-original-chapter-argument",
+          "hash": "65cd50597e572c91fd2224647ebb64ea458b665d83139d16ac81c9588bff8b65",
+          "length": 2441,
+          "sections": 6,
+          "prior_sections": 6,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 518,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 47 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.47:P:calvin-original-chapter-argument",
+          "hash": "131e7bfb1bc37f0794a5f01a1cb1a7abc6e8068365a2ad539b432f6bc24b1522",
+          "length": 1424,
+          "sections": 3,
+          "prior_sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 674,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        },
+        {
+          "title": "Psalm 48 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.48:P:calvin-original-chapter-argument",
+          "hash": "2ac074200f298b37b207836871e9f1a6db1971467b7b710ebaf862f86ef518f1",
+          "length": 2304,
+          "sections": 5,
+          "prior_sections": 5,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 719,
+          "retrospective_verification": "source_identity_and_exact_reconstruction_pass",
+          "disposition": "existing_plan_verified_preserved"
+        }
+      ],
+      "continuous_dispositions": [],
+      "source_scope_observations": []
     }
   ]
 }
