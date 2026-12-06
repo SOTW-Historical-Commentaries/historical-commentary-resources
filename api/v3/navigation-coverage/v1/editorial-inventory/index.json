@@ -31110,7 +31110,14 @@
       "indexed_books": [
         "1TH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2412,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "f620824cc287609338920b7c66545816529daf88e118d2846db3e9d879237a8c"
+      }
     },
     {
       "author_id": "john-gill",
@@ -31131,7 +31138,14 @@
       "indexed_books": [
         "1TI"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2281,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "14f6bd015ee4f1fc14761e46177c0d2c496991817a7ac05bcfcdbc4c813364a5"
+      }
     },
     {
       "author_id": "john-gill",
@@ -31309,7 +31323,14 @@
       "indexed_books": [
         "2TH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1173,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "a9c30ad87abc754cf533cc0a86464ae3118a556956c8db03d6cafe377190d29b"
+      }
     },
     {
       "author_id": "john-gill",
@@ -31333,7 +31354,14 @@
       "indexed_books": [
         "2TI"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 2512,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "334250e71bc6ecfc8a90340995935b547d8e30951966ecda2646733a5e1d985b"
+      }
     },
     {
       "author_id": "john-gill",
@@ -31748,7 +31776,8 @@
       "indexed_books": [
         "HEB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32300,7 +32329,8 @@
       "indexed_books": [
         "PHM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -32493,7 +32523,8 @@
       "indexed_books": [
         "TIT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-gill",
@@ -55325,6 +55356,70 @@
           "section_id": "nav:john-gill:PHP:P:philippians-original-book-introduction",
           "hash": "5a2e762fd400544e66d8b21b75290c95abe968ce9c3a51e4de63fac6580d0544",
           "length": 2386,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "93dcea4902bb3ef876275826d0f97930ce91137b",
+      "method": "John Gill Thessalonians through Hebrews; longer introductions receive editorial divisions, shorter ones remain continuous; original provenance retained.",
+      "records": [
+        {
+          "title": "Hebrews · Original Book Introduction",
+          "section_id": "nav:john-gill:HEB:P:hebrews-original-book-introduction",
+          "hash": "7a5c8230027cb5f9d87c67b94fa1c1acc81df7d1dcfbe2ef455a1cffda9b479b",
+          "sections": 6,
+          "length": 6986,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Philemon · Original Book Introduction",
+          "section_id": "nav:john-gill:PHM:P:philemon-original-book-introduction",
+          "hash": "2eee7dc503b80fda60d1b2c554a052118469e57613a3cdc1f987c5ee13a77b31",
+          "sections": 3,
+          "length": 3005,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Titus · Original Book Introduction",
+          "section_id": "nav:john-gill:TIT:P:titus-original-book-introduction",
+          "hash": "ff6f78281417b5a919f6a7e71ac7faadefa3abf2ccaea100a5219bfeb212ba23",
+          "sections": 3,
+          "length": 3161,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "1 Thessalonians · Original Book Introduction",
+          "section_id": "nav:john-gill:1TH:P:1-thessalonians-original-book-introduction",
+          "hash": "f620824cc287609338920b7c66545816529daf88e118d2846db3e9d879237a8c",
+          "length": 2412,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "1 Timothy · Original Book Introduction",
+          "section_id": "nav:john-gill:1TI:P:1-timothy-original-book-introduction",
+          "hash": "14f6bd015ee4f1fc14761e46177c0d2c496991817a7ac05bcfcdbc4c813364a5",
+          "length": 2281,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Thessalonians · Original Book Introduction",
+          "section_id": "nav:john-gill:2TH:P:2-thessalonians-original-book-introduction",
+          "hash": "a9c30ad87abc754cf533cc0a86464ae3118a556956c8db03d6cafe377190d29b",
+          "length": 1173,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Timothy · Original Book Introduction",
+          "section_id": "nav:john-gill:2TI:P:2-timothy-original-book-introduction",
+          "hash": "334250e71bc6ecfc8a90340995935b547d8e30951966ecda2646733a5e1d985b",
+          "length": 2512,
           "reason": "short_introduction_preserve_complete_text"
         }
       ]

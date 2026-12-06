@@ -13961,6 +13961,159 @@
           "end": 4387
         }
       ]
+    },
+    "7a5c8230027cb5f9d87c67b94fa1c1acc81df7d1dcfbe2ef455a1cffda9b479b": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:HEB:P:hebrews-original-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-hebrews-2026-11-14/authors/john-gill/HEB/1.json",
+        "chapter_file_sha256": "a765c08e0f78b58dc65982bea7b786c59db206096048528333180768051686dd",
+        "section_id": "nav:john-gill:HEB:P:hebrews-original-book-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "HelloAO_book_introduction",
+        "source_marker_index": null,
+        "fragment_sha256": "7a5c8230027cb5f9d87c67b94fa1c1acc81df7d1dcfbe2ef455a1cffda9b479b",
+        "character_span": [
+          0,
+          6986
+        ]
+      },
+      "text_length": 6986,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:HEB:P:hebrews-original-book-introduction:reading:1",
+          "title": "Early reception and authorship proposals",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1022
+        },
+        {
+          "id": "nav:john-gill:HEB:P:hebrews-original-book-introduction:reading:2",
+          "title": "Gill’s arguments for Pauline authorship",
+          "heading_kind": "editorial",
+          "start": 1022,
+          "end": 2382
+        },
+        {
+          "id": "nav:john-gill:HEB:P:hebrews-original-book-introduction:reading:3",
+          "title": "Objections to Pauline authorship",
+          "heading_kind": "editorial",
+          "start": 2382,
+          "end": 3728
+        },
+        {
+          "id": "nav:john-gill:HEB:P:hebrews-original-book-introduction:reading:4",
+          "title": "Recipients of Hebrews",
+          "heading_kind": "editorial",
+          "start": 3728,
+          "end": 4757
+        },
+        {
+          "id": "nav:john-gill:HEB:P:hebrews-original-book-introduction:reading:5",
+          "title": "Language and date of composition",
+          "heading_kind": "editorial",
+          "start": 4757,
+          "end": 5877
+        },
+        {
+          "id": "nav:john-gill:HEB:P:hebrews-original-book-introduction:reading:6",
+          "title": "Christ’s supremacy and the epistle’s purpose",
+          "heading_kind": "editorial",
+          "start": 5877,
+          "end": 6986
+        }
+      ]
+    },
+    "2eee7dc503b80fda60d1b2c554a052118469e57613a3cdc1f987c5ee13a77b31": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:PHM:P:philemon-original-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-philemon-2026-11-14/authors/john-gill/PHM/1.json",
+        "chapter_file_sha256": "aa72c34832c440a0ecb703f938f217b076a65317289992c944cae83b9b3d46ee",
+        "section_id": "nav:john-gill:PHM:P:philemon-original-book-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "HelloAO_book_introduction",
+        "source_marker_index": null,
+        "fragment_sha256": "2eee7dc503b80fda60d1b2c554a052118469e57613a3cdc1f987c5ee13a77b31",
+        "character_span": [
+          0,
+          3005
+        ]
+      },
+      "text_length": 3005,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:PHM:P:philemon-original-book-introduction:reading:1",
+          "title": "Authorship, date and recipient",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 809
+        },
+        {
+          "id": "nav:john-gill:PHM:P:philemon-original-book-introduction:reading:2",
+          "title": "Onesimus and the appeal to Philemon",
+          "heading_kind": "editorial",
+          "start": 809,
+          "end": 1634
+        },
+        {
+          "id": "nav:john-gill:PHM:P:philemon-original-book-introduction:reading:3",
+          "title": "Gill’s practical observations and canonical reception",
+          "heading_kind": "editorial",
+          "start": 1634,
+          "end": 3005
+        }
+      ]
+    },
+    "ff6f78281417b5a919f6a7e71ac7faadefa3abf2ccaea100a5219bfeb212ba23": {
+      "author_id": "john-gill",
+      "section_id": "nav:john-gill:TIT:P:titus-original-book-introduction",
+      "role": "book_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-titus-2026-11-14/authors/john-gill/TIT/1.json",
+        "chapter_file_sha256": "87cb2fda72ae22d211903ac531859403188c3bfc1c20a9c6b339f925973ef5ce",
+        "section_id": "nav:john-gill:TIT:P:titus-original-book-introduction",
+        "source_entry_id": null,
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "ff6f78281417b5a919f6a7e71ac7faadefa3abf2ccaea100a5219bfeb212ba23",
+        "character_span": [
+          0,
+          3163
+        ]
+      },
+      "text_length": 3161,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-gill:TIT:P:titus-original-book-introduction:reading:1",
+          "title": "Titus’s background and ministry",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1039
+        },
+        {
+          "id": "nav:john-gill:TIT:P:titus-original-book-introduction:reading:2",
+          "title": "Place and date of writing",
+          "heading_kind": "editorial",
+          "start": 1039,
+          "end": 1948
+        },
+        {
+          "id": "nav:john-gill:TIT:P:titus-original-book-introduction:reading:3",
+          "title": "Occasion and instructions for the churches",
+          "heading_kind": "editorial",
+          "start": 1948,
+          "end": 3161
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -16875,6 +17028,70 @@
           "section_id": "nav:john-gill:PHP:P:philippians-original-book-introduction",
           "hash": "5a2e762fd400544e66d8b21b75290c95abe968ce9c3a51e4de63fac6580d0544",
           "length": 2386,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "baseline_commit": "93dcea4902bb3ef876275826d0f97930ce91137b",
+      "method": "John Gill Thessalonians through Hebrews; longer introductions receive editorial divisions, shorter ones remain continuous; original provenance retained.",
+      "records": [
+        {
+          "title": "Hebrews · Original Book Introduction",
+          "section_id": "nav:john-gill:HEB:P:hebrews-original-book-introduction",
+          "hash": "7a5c8230027cb5f9d87c67b94fa1c1acc81df7d1dcfbe2ef455a1cffda9b479b",
+          "sections": 6,
+          "length": 6986,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Philemon · Original Book Introduction",
+          "section_id": "nav:john-gill:PHM:P:philemon-original-book-introduction",
+          "hash": "2eee7dc503b80fda60d1b2c554a052118469e57613a3cdc1f987c5ee13a77b31",
+          "sections": 3,
+          "length": 3005,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        },
+        {
+          "title": "Titus · Original Book Introduction",
+          "section_id": "nav:john-gill:TIT:P:titus-original-book-introduction",
+          "hash": "ff6f78281417b5a919f6a7e71ac7faadefa3abf2ccaea100a5219bfeb212ba23",
+          "sections": 3,
+          "length": 3161,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "1 Thessalonians · Original Book Introduction",
+          "section_id": "nav:john-gill:1TH:P:1-thessalonians-original-book-introduction",
+          "hash": "f620824cc287609338920b7c66545816529daf88e118d2846db3e9d879237a8c",
+          "length": 2412,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "1 Timothy · Original Book Introduction",
+          "section_id": "nav:john-gill:1TI:P:1-timothy-original-book-introduction",
+          "hash": "14f6bd015ee4f1fc14761e46177c0d2c496991817a7ac05bcfcdbc4c813364a5",
+          "length": 2281,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Thessalonians · Original Book Introduction",
+          "section_id": "nav:john-gill:2TH:P:2-thessalonians-original-book-introduction",
+          "hash": "a9c30ad87abc754cf533cc0a86464ae3118a556956c8db03d6cafe377190d29b",
+          "length": 1173,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Timothy · Original Book Introduction",
+          "section_id": "nav:john-gill:2TI:P:2-timothy-original-book-introduction",
+          "hash": "334250e71bc6ecfc8a90340995935b547d8e30951966ecda2646733a5e1d985b",
+          "length": 2512,
           "reason": "short_introduction_preserve_complete_text"
         }
       ]
