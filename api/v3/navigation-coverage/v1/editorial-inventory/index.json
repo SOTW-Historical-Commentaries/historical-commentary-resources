@@ -29269,7 +29269,7 @@
       "editorial_disposition": {
         "text_length": 985,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_mid_length_interleaved_or_compact_note_preserve_continuous",
         "source_fragment_sha256": "e0e48efcaff16f34aa83bfa4b429cd06478de78cb38bbb835c6e234023307aa3"
       }
     },
@@ -29325,7 +29325,7 @@
       "editorial_disposition": {
         "text_length": 1099,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_mid_length_interleaved_or_compact_note_preserve_continuous",
         "source_fragment_sha256": "cbcb450c53814ff01ac98712737099fd470c1f51a0a4287afbaea366c9241b95"
       }
     },
@@ -29356,7 +29356,7 @@
       "editorial_disposition": {
         "text_length": 918,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_mid_length_coherent_compact_reading_continuous",
         "source_fragment_sha256": "8fdc63a09186bcfc8e0522b79115afd9dcdb76d85a810c52c4a8259020d333da"
       }
     },
@@ -29941,7 +29941,7 @@
       "editorial_disposition": {
         "text_length": 944,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_mid_length_interleaved_or_compact_note_preserve_continuous",
         "source_fragment_sha256": "1d6b891057c3af65bbd3b4931a6d0dde45215061282177185ee8d356b0db1f32"
       }
     },
@@ -30093,13 +30093,7 @@
         "PSA"
       ],
       "editorial_status": "pending_source_review",
-      "editorial_plan_status": "reviewed_continuous",
-      "editorial_disposition": {
-        "text_length": 1284,
-        "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
-        "source_fragment_sha256": "36fa24aad39165d7e03efc393b9f9ff530a93aaf723e513afc65773a19ea303b"
-      }
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-calvin",
@@ -30249,13 +30243,7 @@
         "PSA"
       ],
       "editorial_status": "pending_source_review",
-      "editorial_plan_status": "reviewed_continuous",
-      "editorial_disposition": {
-        "text_length": 1358,
-        "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
-        "source_fragment_sha256": "69687112c8db781ccfe71c0a4abd8fa16cbf2a71f6fd5bc8e58c75c2a5061566"
-      }
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-calvin",
@@ -30573,13 +30561,7 @@
         "PSA"
       ],
       "editorial_status": "pending_source_review",
-      "editorial_plan_status": "reviewed_continuous",
-      "editorial_disposition": {
-        "text_length": 1234,
-        "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
-        "source_fragment_sha256": "85c4275ead472ca97e1313cdcc6790a2c4840044cbd6283735bb7790b0994122"
-      }
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-calvin",
@@ -30739,7 +30721,7 @@
       "editorial_disposition": {
         "text_length": 848,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_mid_length_interleaved_or_compact_note_preserve_continuous",
         "source_fragment_sha256": "c20e75436d3869e642bbb700e65a021d89784410e8fdfb61f178d4ae6c28e370"
       }
     },
@@ -30928,13 +30910,7 @@
         "PSA"
       ],
       "editorial_status": "pending_source_review",
-      "editorial_plan_status": "reviewed_continuous",
-      "editorial_disposition": {
-        "text_length": 1079,
-        "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
-        "source_fragment_sha256": "d35232e805775cd6fc0558d2d110431c5bdab762cf521be9c4038d49d33c8d73"
-      }
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "john-calvin",
@@ -31455,7 +31431,7 @@
       "editorial_disposition": {
         "text_length": 1166,
         "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
+        "reason": "retrospective_mid_length_interleaved_or_compact_note_preserve_continuous",
         "source_fragment_sha256": "419a5f207798a2e4e1cfc061a549a093c6facf63b38bed2dc0b59e602f2ebd72"
       }
     },
@@ -38202,13 +38178,7 @@
         "EST"
       ],
       "editorial_status": "pending_source_review",
-      "editorial_plan_status": "reviewed_continuous",
-      "editorial_disposition": {
-        "text_length": 1293,
-        "offset_unit": "utf16_code_unit",
-        "reason": "short_introduction_preserve_complete_text",
-        "source_fragment_sha256": "67a1b5c1904ad0aaf3baa9e07f5a9198f74e0ef8ef5e73000238b11bc8c1a258"
-      }
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -59541,6 +59511,142 @@
         {
           "section_id": "nav:john-calvin:PSA.17:P:calvin-original-chapter-argument",
           "observation": "Inherited notes, historical conjectures or later author quotations remain intact; attribution and source scope review pending."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "7d153dd96f2123941373ac38f2b788e5e5425165",
+      "method": "Retrospective R11: next eleven mid-length chapter readings evaluated against actual indexed sources. Preserve coherent original readings; subdivide only useful natural transitions. Forward queue held at Henry Psalm 2.",
+      "records": [
+        {
+          "title": "Psalm 49 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.49:P:calvin-original-chapter-argument",
+          "hash": "36fa24aad39165d7e03efc393b9f9ff530a93aaf723e513afc65773a19ea303b",
+          "length": 1284,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 686,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 54 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.54:P:calvin-original-chapter-argument",
+          "hash": "69687112c8db781ccfe71c0a4abd8fa16cbf2a71f6fd5bc8e58c75c2a5061566",
+          "length": 1358,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 867,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 66 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.66:P:calvin-original-chapter-argument",
+          "hash": "85c4275ead472ca97e1313cdcc6790a2c4840044cbd6283735bb7790b0994122",
+          "length": 1234,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 719,
+          "prior_sections": 0
+        },
+        {
+          "title": "Psalm 78 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.78:P:calvin-original-chapter-argument",
+          "hash": "d35232e805775cd6fc0558d2d110431c5bdab762cf521be9c4038d49d33c8d73",
+          "length": 1079,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 701,
+          "prior_sections": 0
+        },
+        {
+          "title": "Esther 9 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EST.9:P:original-chapter-introduction",
+          "hash": "67a1b5c1904ad0aaf3baa9e07f5a9198f74e0ef8ef5e73000238b11bc8c1a258",
+          "length": 1293,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 896,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Psalm 21 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.21:P:calvin-original-chapter-argument",
+          "hash": "e0e48efcaff16f34aa83bfa4b429cd06478de78cb38bbb835c6e234023307aa3",
+          "length": 985,
+          "reason": "retrospective_mid_length_interleaved_or_compact_note_preserve_continuous"
+        },
+        {
+          "title": "Psalm 23 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.23:P:calvin-original-chapter-argument",
+          "hash": "cbcb450c53814ff01ac98712737099fd470c1f51a0a4287afbaea366c9241b95",
+          "length": 1099,
+          "reason": "retrospective_mid_length_interleaved_or_compact_note_preserve_continuous"
+        },
+        {
+          "title": "Psalm 24 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.24:P:calvin-original-chapter-argument",
+          "hash": "8fdc63a09186bcfc8e0522b79115afd9dcdb76d85a810c52c4a8259020d333da",
+          "length": 918,
+          "reason": "retrospective_mid_length_coherent_compact_reading_continuous"
+        },
+        {
+          "title": "Psalm 43 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.43:P:calvin-original-chapter-argument",
+          "hash": "1d6b891057c3af65bbd3b4931a6d0dde45215061282177185ee8d356b0db1f32",
+          "length": 944,
+          "reason": "retrospective_mid_length_interleaved_or_compact_note_preserve_continuous"
+        },
+        {
+          "title": "Psalm 71 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.71:P:calvin-original-chapter-argument",
+          "hash": "c20e75436d3869e642bbb700e65a021d89784410e8fdfb61f178d4ae6c28e370",
+          "length": 848,
+          "reason": "retrospective_mid_length_interleaved_or_compact_note_preserve_continuous"
+        },
+        {
+          "title": "Psalm 95 · Calvin’s original chapter argument",
+          "section_id": "nav:john-calvin:PSA.95:P:calvin-original-chapter-argument",
+          "hash": "419a5f207798a2e4e1cfc061a549a093c6facf63b38bed2dc0b59e602f2ebd72",
+          "length": 1166,
+          "reason": "retrospective_mid_length_interleaved_or_compact_note_preserve_continuous"
+        }
+      ],
+      "source_scope_observations": [
+        {
+          "section_id": "nav:john-calvin:PSA.21:P:calvin-original-chapter-argument",
+          "observation": "Inherited edition commentary, translation notes or historical attribution retained as printed; separate attribution and source-scope review pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.23:P:calvin-original-chapter-argument",
+          "observation": "Inherited edition commentary, translation notes or historical attribution retained as printed; separate attribution and source-scope review pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.43:P:calvin-original-chapter-argument",
+          "observation": "Inherited edition commentary, translation notes or historical attribution retained as printed; separate attribution and source-scope review pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.49:P:calvin-original-chapter-argument",
+          "observation": "Inherited edition commentary, translation notes or historical attribution retained as printed; separate attribution and source-scope review pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.66:P:calvin-original-chapter-argument",
+          "observation": "Inherited edition commentary, translation notes or historical attribution retained as printed; separate attribution and source-scope review pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.71:P:calvin-original-chapter-argument",
+          "observation": "Inherited edition commentary, translation notes or historical attribution retained as printed; separate attribution and source-scope review pending."
+        },
+        {
+          "section_id": "nav:john-calvin:PSA.95:P:calvin-original-chapter-argument",
+          "observation": "Inherited edition commentary, translation notes or historical attribution retained as printed; separate attribution and source-scope review pending."
         }
       ]
     }

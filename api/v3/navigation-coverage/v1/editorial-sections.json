@@ -19045,6 +19045,191 @@
           "end": 1168
         }
       ]
+    },
+    "36fa24aad39165d7e03efc393b9f9ff530a93aaf723e513afc65773a19ea303b": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.49:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/49.json",
+        "chapter_file_sha256": "752ef8817f1a4606e58871dce64cda20a56d4dddcb4dee12ce9833c24f49390b",
+        "section_id": "nav:john-calvin:PSA.49:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.49.1-20:210:2615835:10569",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "36fa24aad39165d7e03efc393b9f9ff530a93aaf723e513afc65773a19ea303b",
+        "character_span": [
+          126,
+          1836
+        ]
+      },
+      "text_length": 1284,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.49:P:calvin-original-chapter-argument:reading:1",
+          "title": "The fleeting prosperity of the wicked",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 686
+        },
+        {
+          "id": "nav:john-calvin:PSA.49:P:calvin-original-chapter-argument:reading:2",
+          "title": "Inherited note on the sons of Korah",
+          "heading_kind": "editorial",
+          "start": 686,
+          "end": 1284
+        }
+      ]
+    },
+    "69687112c8db781ccfe71c0a4abd8fa16cbf2a71f6fd5bc8e58c75c2a5061566": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.54:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/54.json",
+        "chapter_file_sha256": "b505a53959565c7c7567f825ba4d71d94d535b7b80dcc10660e0745e7f8f14d2",
+        "section_id": "nav:john-calvin:PSA.54:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.54.1-7:210:2887711:4060",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "69687112c8db781ccfe71c0a4abd8fa16cbf2a71f6fd5bc8e58c75c2a5061566",
+        "character_span": [
+          126,
+          1827
+        ]
+      },
+      "text_length": 1358,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.54:P:calvin-original-chapter-argument:reading:1",
+          "title": "David’s prayer in danger",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 491
+        },
+        {
+          "id": "nav:john-calvin:PSA.54:P:calvin-original-chapter-argument:reading:2",
+          "title": "Historical setting and confidence in divine help",
+          "heading_kind": "editorial",
+          "start": 491,
+          "end": 1358
+        }
+      ]
+    },
+    "85c4275ead472ca97e1313cdcc6790a2c4840044cbd6283735bb7790b0994122": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.66:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/66.json",
+        "chapter_file_sha256": "92ac4dc1ef4940e29e4faa713a10c7a2d8a2f8960ad7fcfa7bdf4085c63f7db7",
+        "section_id": "nav:john-calvin:PSA.66:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.66.1-20:210:3349685:5489",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "85c4275ead472ca97e1313cdcc6790a2c4840044cbd6283735bb7790b0994122",
+        "character_span": [
+          126,
+          1685
+        ]
+      },
+      "text_length": 1234,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.66:P:calvin-original-chapter-argument:reading:1",
+          "title": "Deliverance, testing and answered prayer",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 719
+        },
+        {
+          "id": "nav:john-calvin:PSA.66:P:calvin-original-chapter-argument:reading:2",
+          "title": "Inherited note on uncertain historical setting",
+          "heading_kind": "editorial",
+          "start": 719,
+          "end": 1234
+        }
+      ]
+    },
+    "d35232e805775cd6fc0558d2d110431c5bdab762cf521be9c4038d49d33c8d73": {
+      "author_id": "john-calvin",
+      "section_id": "nav:john-calvin:PSA.78:P:calvin-original-chapter-argument",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/78.json",
+        "chapter_file_sha256": "a7dd64a70793019ae4465931f685e648b82e0dfd81b6d706509aa7d3897f03b8",
+        "section_id": "nav:john-calvin:PSA.78:P:calvin-original-chapter-argument",
+        "source_entry_id": "sword:calvincommentaries:PSA.78.1-72:210:4247439:11933",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "d35232e805775cd6fc0558d2d110431c5bdab762cf521be9c4038d49d33c8d73",
+        "character_span": [
+          126,
+          1420
+        ]
+      },
+      "text_length": 1079,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:john-calvin:PSA.78:P:calvin-original-chapter-argument:reading:1",
+          "title": "God’s care for his people",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 378
+        },
+        {
+          "id": "nav:john-calvin:PSA.78:P:calvin-original-chapter-argument:reading:2",
+          "title": "Israel’s rebellion and renewed grace",
+          "heading_kind": "editorial",
+          "start": 378,
+          "end": 1079
+        }
+      ]
+    },
+    "67a1b5c1904ad0aaf3baa9e07f5a9198f74e0ef8ef5e73000238b11bc8c1a258": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:EST.9:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/9.json",
+        "chapter_file_sha256": "d837f9293cd9d299f23252dbb06e30a7cf2eeae45046c29f3d5c3e8c3cef1711",
+        "section_id": "nav:matthew-henry:EST.9:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 13288,
+        "fragment_sha256": "67a1b5c1904ad0aaf3baa9e07f5a9198f74e0ef8ef5e73000238b11bc8c1a258",
+        "character_span": [
+          0,
+          1580
+        ]
+      },
+      "text_length": 1293,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:EST.9:P:original-chapter-introduction:reading:1",
+          "title": "The two royal decrees and preparation for conflict",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 896
+        },
+        {
+          "id": "nav:matthew-henry:EST.9:P:original-chapter-introduction:reading:2",
+          "title": "Deliverance and the feast of Purim",
+          "heading_kind": "editorial",
+          "start": 896,
+          "end": 1293
+        }
+      ]
     }
   },
   "migration_audit": {
