@@ -101,7 +101,11 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
    const label=document.createElement('span'),fit=document.createElement('button');
    fit.type='button';fit.textContent='Fit page';
    fit.style.cssText='font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:8px;padding:8px 12px;min-height:36px';
-   status.replaceChildren(label,fit);status.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:8px';
+   const buttons=document.createElement('div');buttons.style.cssText='display:flex;gap:6px;flex-wrap:wrap;justify-content:center';
+   const left=fit.cloneNode(),right=fit.cloneNode();
+   left.textContent='Column 1';right.textContent='Column 2';fit.textContent='Double Column';
+   buttons.append(left,right,fit);
+   status.replaceChildren(label,buttons);status.style.cssText='display:flex;flex-direction:column;align-items:center;gap:6px';
    holder.style.overscrollBehavior='contain';holder.style.touchAction='pan-x pan-y';
    canvas.style.boxSizing='border-box';
    function size(){
@@ -116,7 +120,7 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
     canvas.style.margin=zoom>1?'0':'0 auto';
     holder.scrollLeft=zoom===1?0:ax*zoom-x;holder.scrollTop=zoom===1?0:ay*zoom-y;
     label.textContent='Zoom: '+Math.round(zoom*100)+'%';
-    fit.textContent=zoom>1?'Double Column':'Single Column';
+    
    }
    function sharpen(){
     clearTimeout(timer);const id=++revision;
@@ -207,7 +211,10 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
    },{passive:false});
    holder.addEventListener('touchcancel',()=>{if(pinch)sharpen();pinch=null;tapStart=null;lastTap=null});
    for(const name of ['gesturestart','gesturechange'])holder.addEventListener(name,e=>e.preventDefault(),{passive:false});
-   fit.onclick=()=>{stopGlide();apply(zoom>1?1:2.5,0,0,0,0);sharpen()};
+   function preset(z,rightSide){stopGlide();apply(z,0,0,0,0);if(rightSide)holder.scrollLeft=holder.scrollWidth-holder.clientWidth;sharpen()}
+   left.onclick=()=>preset(2.5,false);
+   right.onclick=()=>preset(2.5,true);
+   fit.onclick=()=>preset(1,false);
    apply(ctx.mobileScanZoom||1,0,0,0,0);
    if(zoom>1)sharpen();
   }
@@ -251,9 +258,27 @@ function renderAsvScanPage(ctx,i){
  let before=i-1,after=i+1;
  while(before>=0&&!valid(before))before--;
  while(after<ctx.index.pages.length&&!valid(after))after++;
- prev.disabled=before<0;next.disabled=after>=ctx.index.pages.length;
- prev.addEventListener('click',()=>renderAsvScanPage(ctx,before));
- next.addEventListener('click',()=>renderAsvScanPage(ctx,after));
+ const bookPos=BOOKS.findIndex(b=>b.code===ctx.index.book_code);
+ prev.disabled=before<0&&bookPos<=0;next.disabled=after>=ctx.index.pages.length&&bookPos>=BOOKS.length-1;
+ let busy=false;
+ async function step(d){
+  if(busy)return;
+  const target=d<0?before:after;
+  if(valid(target)){renderAsvScanPage(ctx,target);return}
+  const book=BOOKS[bookPos+d];if(!book)return;
+  busy=true;const oldPrev=prev.disabled,oldNext=next.disabled;prev.disabled=next.disabled=true;
+  try{
+   const adjacent=await desktopIndex(book.code);
+   if(!root.isConnected)return;
+   const ids=adjacent.index.pages.map((p,i)=>validDesktopPage(p)?i:-1).filter(i=>i>=0);
+   const i=d>0?ids[0]:ids[ids.length-1];
+   if(!Number.isInteger(i))throw Error('No mapped page');
+   renderAsvScanPage({...adjacent,mobileScanZoom:ctx.mobileScanZoom},i);
+  }catch(_){if(root.isConnected){const error=document.createElement('p');error.className='asv-metadata';error.textContent='Adjacent book scan unavailable. Please retry.';nav.after(error)}}
+  finally{busy=false;prev.disabled=oldPrev;next.disabled=oldNext}
+ }
+ prev.addEventListener('click',()=>step(-1));
+ next.addEventListener('click',()=>step(1));
  const pageCount=document.createElement('span');pageCount.className='asv-metadata';
  pageCount.textContent='Printed '+(p.printed_page??'?');
  nav.append(prev,pageCount,next);
