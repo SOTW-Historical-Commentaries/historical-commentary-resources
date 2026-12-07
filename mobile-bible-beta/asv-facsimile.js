@@ -93,6 +93,37 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
   if(!context)throw Error('Canvas unavailable');
   await page.render({canvasContext:context,viewport}).promise;
   if(stale())return;
+  if(!desktop && matchMedia('(pointer:coarse)').matches){
+   // Keep the native one-finger scroll; intercept only two-finger zoom.
+   const w=parseFloat(canvas.style.width),h=parseFloat(canvas.style.height);
+   let zoom=1,pinch=null;
+   holder.style.maxHeight='min(65svh, 720px)';
+   holder.style.overscrollBehavior='contain';
+   holder.style.touchAction='pan-x pan-y';
+   canvas.style.boxSizing='border-box';
+   canvas.style.margin='0 auto';
+   function geometry(t){
+    const r=holder.getBoundingClientRect();
+    return {x:(t[0].clientX+t[1].clientX)/2-r.left,y:(t[0].clientY+t[1].clientY)/2-r.top,d:Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY)};
+   }
+   holder.addEventListener('touchstart',e=>{
+    if(e.touches.length!==2)return;
+    e.preventDefault();
+    const g=geometry(e.touches),r=canvas.getBoundingClientRect(),a=holder.getBoundingClientRect();
+    pinch={d:Math.max(1,g.d),z:zoom,x:(g.x+a.left-r.left)/zoom,y:(g.y+a.top-r.top)/zoom};
+   },{passive:false});
+   holder.addEventListener('touchmove',e=>{
+    if(e.touches.length!==2||!pinch)return;
+    e.preventDefault();
+    const g=geometry(e.touches);
+    zoom=Math.max(1,Math.min(5,pinch.z*g.d/pinch.d));
+    canvas.style.width=w*zoom+'px';canvas.style.height=h*zoom+'px';
+    canvas.style.margin=zoom>1?'0':'0 auto';
+    holder.scrollLeft=pinch.x*zoom-g.x;holder.scrollTop=pinch.y*zoom-g.y;
+   },{passive:false});
+   for(const name of ['touchend','touchcancel'])holder.addEventListener(name,()=>{pinch=null});
+   for(const name of ['gesturestart','gesturechange'])holder.addEventListener(name,e=>e.preventDefault(),{passive:false});
+  }
   holder.replaceChildren(canvas);
   status.textContent='Original scan ready';
   if(fallback)fallback.hidden=true;
