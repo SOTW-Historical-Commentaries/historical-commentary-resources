@@ -630,7 +630,13 @@ body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-crumb{
 /* Preserve the shared reader controls; extend only the header's invisible vertical hit area. */
 body.mobile-beta #readerMoreModal .modal-head>.modal-close{flex:none;min-height:36px;position:relative;touch-action:manipulation;cursor:pointer}
 body.mobile-beta #readerMoreModal .modal-head>.modal-close::before{content:'';position:absolute;inset:-4px 0;background:transparent}
-body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-action{touch-action:manipulation}
+/* Keep the shared text-only footer and right alignment. Enlarge its real click area,
+   without a new button treatment or overlapping invisible pseudo-elements. */
+body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-action{touch-action:manipulation;min-height:50px;min-width:44px;padding-block:10px;padding-inline:12px;box-sizing:border-box}
+body.mobile-beta #readerMoreModal .reader-menu-navigation{pointer-events:auto}
+body.mobile-beta #readerMoreModal .reader-menu-scroll{touch-action:pan-y}
+body.mobile-beta #readerMoreModal .reader-info-link,body.mobile-beta #readerMoreModal .more-resource-links a{min-height:44px;display:inline-flex;align-items:center;touch-action:manipulation;box-sizing:border-box}
+body.mobile-beta #readerMoreModal .reader-info-entry:not(.reader-info-target)>summary{touch-action:manipulation}
 body.mobile-beta #readerMoreModal .more-resource>summary{touch-action:manipulation;min-height:48px;box-sizing:border-box}
 body.mobile-beta #readerMoreModal .modal-content{overflow-anchor:none}
 body.mobile-beta #readerMoreModal .reader-info-target>.reader-library-overview>p{margin:0 0 16px!important}
@@ -1392,7 +1398,10 @@ function readerInfoShow(target){
  updateReaderInfoContext();
 }
 function openReaderInformation(path,origin){
- const target=readerLibraryTargets.get(path);if(!target||!readerInfoScroll.contains(target))return false;
+ return openReaderInformationTarget(readerLibraryTargets.get(path),origin);
+}
+function openReaderInformationTarget(target,origin){
+ if(!target||!readerInfoScroll.contains(target))return false;
  const panel=readerInfoScroll;
  if(moreModal.veil.classList.contains('is-open')){
   if(readerInfoTarget===target)return true;
@@ -1409,6 +1418,7 @@ function readerInfoGoBack(){
  if(previous){
   readerInfoShow(previous.target);
   readerInfoScroll.scrollTop=previous.scroll;
+  updateReaderInfoContext();
   requestAnimationFrame(()=>{if(readerInfoTarget!==previous.target)return;previous.origin?.focus({preventScroll:true});readerInfoScroll.scrollTop=previous.scroll;updateReaderInfoContext();});
  }
  else moreModal.veil.classList.remove('is-open');
@@ -1471,7 +1481,7 @@ function historicalEnhanceMenu(){
   for(const p of fallback)overview.append(p);
   const content=document.createElement('div');content.className='reader-library-content';overview.append(content);item.append(overview);
   if(author){overviewTitle.textContent=title+' · Life, ministry & commentary history';readerLibraryTargets.set('author-profile/'+author+'/',overview);}
-  const primaryPath=paths[0];item.classList.add('reader-info-entry');item.querySelector(':scope > summary').addEventListener('click',event=>{event.preventDefault();if(readerInfoTarget!==item)openReaderInformation(primaryPath,event.currentTarget);});
+  item.classList.add('reader-info-entry');
   let loaded=false,busy=false;
   async function loadOverview(){
    if(!overview.open||loaded||busy)return;busy=true;content.textContent='Loading library information…';
@@ -1535,6 +1545,22 @@ for(const [path,id] of [['study-tools/bible-topics/','historicalTopicsAttributio
 
 
 const licenseSummary=licenseFolder.querySelector('summary');licenseSummary.textContent='Licenses & Source Information';
+// Every menu row, including local guides, licenses and late-loaded publisher credits,
+// opens a focused page through the same history stack. Native details toggles no longer
+// compete with menu navigation. External source links keep their normal behavior.
+function markReaderMenuEntries(){
+ for(const item of readerInfoScroll.querySelectorAll('details.more-resource')){
+  if(item.querySelector(':scope > summary'))item.classList.add('reader-info-entry');
+ }
+}
+markReaderMenuEntries();
+readerInfoScroll.addEventListener('click',event=>{
+ const summary=event.target.closest('summary');
+ const item=summary?.parentElement;
+ if(!item?.matches('details.more-resource')||!readerInfoScroll.contains(item)||item.querySelector(':scope > summary')!==summary)return;
+ event.preventDefault();
+ if(item!==readerInfoTarget)openReaderInformationTarget(item,summary);
+});
 shareVerseAction.textContent='Share Scripture';
 shareVerseAction.style.fontSize='0.85rem';
 const ministryFooter=document.createElement('p');ministryFooter.className='modern-panel-desc';ministryFooter.style.textAlign='center';ministryFooter.append(document.createTextNode('Resources and study tools provided freely, without advertisements, by:'),document.createElement('br'),document.createTextNode('Servants of the Way'));readerInfoScroll.append(ministryFooter);moreModal.panel.append(readerInfoNav);
@@ -1544,6 +1570,7 @@ function organizeReaderAttributions(){
   const node=document.getElementById(id);
   if(node&&node.parentElement===sourcesSection)licenseFolder.append(node);
  }
+ markReaderMenuEntries();
 }
 new MutationObserver(organizeReaderAttributions).observe(sourcesSection,{childList:true});
 organizeReaderAttributions();
