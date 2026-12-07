@@ -34058,6 +34058,228 @@
           "end": 826
         }
       ]
+    },
+    "3d1e809ccc5ba801ffb341fed96dfa42a1359bfa3ec89f99bc31887bf6859203": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:NEH.13:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/adam-clarke/NEH/13.json",
+        "chapter_file_sha256": "1fb132ed31d21df7291519c815d76acdc41f496a9535c07e8809365de22c2116",
+        "section_id": "nav:adam-clarke:NEH.13:P:introduction",
+        "source_entry_id": "sword:clarke:NEH.13.1-1:16:161818:2861",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "3d1e809ccc5ba801ffb341fed96dfa42a1359bfa3ec89f99bc31887bf6859203",
+        "character_span": [
+          33,
+          1855
+        ]
+      },
+      "text_length": 1040,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:NEH.13:P:introduction:reading:1",
+          "title": "Separation and purification of the temple chambers",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 475
+        },
+        {
+          "id": "nav:adam-clarke:NEH.13:P:introduction:reading:2",
+          "title": "Tithes, Sabbath observance and marriage reforms",
+          "heading_kind": "editorial",
+          "start": 475,
+          "end": 1040
+        }
+      ]
+    },
+    "8cc3f272ab806c12458535d92e1432abbbbfa47b5b535a467d0f6117e7561c74": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:EST.2:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-esther-2026-11-06/authors/adam-clarke/EST/2.json",
+        "chapter_file_sha256": "624273da72383806fbd96ee1d6c7f095eff8ed5688e77a4ff6fb0da5d75a7b71",
+        "section_id": "nav:adam-clarke:EST.2:P:introduction",
+        "source_entry_id": "sword:clarke:EST.2.1-1:17:43313:1478",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "8cc3f272ab806c12458535d92e1432abbbbfa47b5b535a467d0f6117e7561c74",
+        "character_span": [
+          33,
+          1478
+        ]
+      },
+      "text_length": 940,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:EST.2:P:introduction:reading:1",
+          "title": "Selection and preparation of the young women",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 547
+        },
+        {
+          "id": "nav:adam-clarke:EST.2:P:introduction:reading:2",
+          "title": "Esther's queenship and Mordecai's discovery",
+          "heading_kind": "editorial",
+          "start": 547,
+          "end": 940
+        }
+      ]
+    },
+    "2eae599ffe18119689b7368f8ddb0e6c90fafac667945d827511c9f564422650": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:EST.4:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-esther-2026-11-06/authors/adam-clarke/EST/4.json",
+        "chapter_file_sha256": "d32c3031d880233fa66ad80ef95b4acf257834acd19be56e3fd01740e339cc56",
+        "section_id": "nav:adam-clarke:EST.4:P:introduction",
+        "source_entry_id": "sword:clarke:EST.4.1-1:17:73449:2186",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "2eae599ffe18119689b7368f8ddb0e6c90fafac667945d827511c9f564422650",
+        "character_span": [
+          33,
+          1788
+        ]
+      },
+      "text_length": 1081,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:EST.4:P:introduction:reading:1",
+          "title": "Mourning and Mordecai's appeal to Esther",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 486
+        },
+        {
+          "id": "nav:adam-clarke:EST.4:P:introduction:reading:2",
+          "title": "Esther's peril, fasting and resolve",
+          "heading_kind": "editorial",
+          "start": 486,
+          "end": 1081
+        }
+      ]
+    },
+    "9d678e6d4c7e67cbd05147be83ebc566e16ea9324bdaf46df49c90191892b8bc": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:EST.5:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-esther-2026-11-06/authors/adam-clarke/EST/5.json",
+        "chapter_file_sha256": "b742d2502c07e885ffaeca2ce9664433464aaf860df4af97bc4649dd1f328317",
+        "section_id": "nav:adam-clarke:EST.5:P:introduction",
+        "source_entry_id": "sword:clarke:EST.5.1-1:17:83128:1749",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "9d678e6d4c7e67cbd05147be83ebc566e16ea9324bdaf46df49c90191892b8bc",
+        "character_span": [
+          33,
+          1544
+        ]
+      },
+      "text_length": 856,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:EST.5:P:introduction:reading:1",
+          "title": "Esther's audience and invitations",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 386
+        },
+        {
+          "id": "nav:adam-clarke:EST.5:P:introduction:reading:2",
+          "title": "Haman's anger and counsel against Mordecai",
+          "heading_kind": "editorial",
+          "start": 386,
+          "end": 856
+        }
+      ]
+    },
+    "aa367623d262cde0335c623bb68d6246d9b43ed9dcc0ae77ec547f72a36b5830": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:EST.6:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-esther-2026-11-06/authors/adam-clarke/EST/6.json",
+        "chapter_file_sha256": "ef905af5044c51cdce989f593d7d796e552c947a095e74ff8464d532043be6b4",
+        "section_id": "nav:adam-clarke:EST.6:P:introduction",
+        "source_entry_id": "sword:clarke:EST.6.1-1:17:90279:4477",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "aa367623d262cde0335c623bb68d6246d9b43ed9dcc0ae77ec547f72a36b5830",
+        "character_span": [
+          33,
+          1512
+        ]
+      },
+      "text_length": 862,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:EST.6:P:introduction:reading:1",
+          "title": "The king's sleepless night and Mordecai's unrewarded service",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 332
+        },
+        {
+          "id": "nav:adam-clarke:EST.6:P:introduction:reading:2",
+          "title": "Haman's counsel, humiliation and summons",
+          "heading_kind": "editorial",
+          "start": 332,
+          "end": 862
+        }
+      ]
+    },
+    "f12af24069bdaf315a7cdf6c73198f14350122776cc0b61a481aba8b5fc1b947": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:EST.8:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-esther-2026-11-06/authors/adam-clarke/EST/8.json",
+        "chapter_file_sha256": "fcf399a5c105e84063daa7c7b4303668b8adb90c962f9711c95c5980b15e2de9",
+        "section_id": "nav:adam-clarke:EST.8:P:introduction",
+        "source_entry_id": "sword:clarke:EST.8.1-1:17:103969:2069",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "f12af24069bdaf315a7cdf6c73198f14350122776cc0b61a481aba8b5fc1b947",
+        "character_span": [
+          33,
+          1483
+        ]
+      },
+      "text_length": 874,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:EST.8:P:introduction:reading:1",
+          "title": "Mordecai's advancement and Esther's petition",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 209
+        },
+        {
+          "id": "nav:adam-clarke:EST.8:P:introduction:reading:2",
+          "title": "The new letters and Jewish response",
+          "heading_kind": "editorial",
+          "start": 209,
+          "end": 874
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -42263,6 +42485,120 @@
       ],
       "source_scope_observations": [
         "Ezra 6–10 active navigation fragments consist solely of the heading Introduction; underlying source entries have further material. Flag extraction scope/completeness; do not expand indexed fragments. Nehemiah 2 royal commission and opposition, 4 ancient conflict, 5 debts and servitude, 6 allegations and chronology, 7 register and historical terminology, 8 interpretation and observance preserved as Clarke's text, not independently certified. Nehemiah 4 outline ends at verse 22; flag coverage without inventing missing material. Raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "cb2e627c3fd15a354562ec516791db78bfde1381",
+      "method": "Checkpoint 164: individually reviewed Adam Clarke Nehemiah 9–13 and Esther 2–8; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:NEH.13:P:introduction",
+          "hash": "3d1e809ccc5ba801ffb341fed96dfa42a1359bfa3ec89f99bc31887bf6859203",
+          "sections": 2,
+          "length": 1040,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 565
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EST.2:P:introduction",
+          "hash": "8cc3f272ab806c12458535d92e1432abbbbfa47b5b535a467d0f6117e7561c74",
+          "sections": 2,
+          "length": 940,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 547
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EST.4:P:introduction",
+          "hash": "2eae599ffe18119689b7368f8ddb0e6c90fafac667945d827511c9f564422650",
+          "sections": 2,
+          "length": 1081,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 595
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EST.5:P:introduction",
+          "hash": "9d678e6d4c7e67cbd05147be83ebc566e16ea9324bdaf46df49c90191892b8bc",
+          "sections": 2,
+          "length": 856,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 470
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EST.6:P:introduction",
+          "hash": "aa367623d262cde0335c623bb68d6246d9b43ed9dcc0ae77ec547f72a36b5830",
+          "sections": 2,
+          "length": 862,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 530
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EST.8:P:introduction",
+          "hash": "f12af24069bdaf315a7cdf6c73198f14350122776cc0b61a481aba8b5fc1b947",
+          "sections": 2,
+          "length": 874,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 665
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:NEH.9:P:introduction",
+          "hash": "b6ebfbe34f0bd3381b62c151ba8a5b752d4790f68e72fa042401c711a8069e0b",
+          "length": 341,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:NEH.10:P:introduction",
+          "hash": "57f4225b60cca3143b40a2b1732b947fca06527528aa38bf56d7323be59e3c7f",
+          "length": 375,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:NEH.11:P:introduction",
+          "hash": "e4b7344811253b734dca2ab4724bfcd2ebe4150f569a004f848f65bb19155bd2",
+          "length": 696,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:NEH.12:P:introduction",
+          "hash": "660a563333d6cf5d6a9135dc054e4d3b83393f88926d4b33f11c6e903bca131c",
+          "length": 279,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EST.3:P:introduction",
+          "hash": "fb6d928f49180a11f687a7156ea0c0c06b96dfbfc30e54e52039f42e88537165",
+          "length": 760,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EST.7:P:introduction",
+          "hash": "198c46b4e1be61d595f39da383e8cd42a583e4ab12492bdab779399a8dd56acd",
+          "length": 507,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Nehemiah 9 fasting and covenant, 10 marriage and temple obligations, 11 population distribution, 12 wall dedication, 13 ‘joined opinion with Sanballat’, ethnic separation and marriage terminology preserved as source wording. Esther 2 coercive royal selection and ancient court terminology, 3 planned massacre and payment, 4 royal access and fasting, 5 gallows dimensions, 6 reversal and historical court customs, 7 execution language, 8 ‘kings seal’ and outline skips explicit verse 7 retained and flagged without independent historical certification. Raw archive checksum pending."
       ]
     }
   ]
