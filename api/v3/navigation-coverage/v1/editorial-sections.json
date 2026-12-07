@@ -32621,6 +32621,153 @@
           "end": 827
         }
       ]
+    },
+    "52012ff37cfebe72c596426113c8292f91e05e9366834189397237c2803d9b26": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:1SA.30:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/adam-clarke/1SA/30.json",
+        "chapter_file_sha256": "8c69c94f1d1ba0a3cb5625050e090698c633a663e2dddf599eda2edab6bd7572",
+        "section_id": "nav:adam-clarke:1SA.30:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:1SA.30.1-1:9:450661:3065",
+        "fragment_sha256": "52012ff37cfebe72c596426113c8292f91e05e9366834189397237c2803d9b26",
+        "character_span": [
+          33,
+          2363
+        ]
+      },
+      "text_length": 1405,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:1SA.30:P:chapter-introduction:reading:1",
+          "title": "Ziklag’s destruction and David’s distress",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 399
+        },
+        {
+          "id": "nav:adam-clarke:1SA.30:P:chapter-introduction:reading:2",
+          "title": "Inquiry, pursuit and the defeat of the Amalekites",
+          "heading_kind": "editorial",
+          "start": 399,
+          "end": 937
+        },
+        {
+          "id": "nav:adam-clarke:1SA.30:P:chapter-introduction:reading:3",
+          "title": "Recovery and distribution of the spoil",
+          "heading_kind": "editorial",
+          "start": 937,
+          "end": 1405
+        }
+      ]
+    },
+    "b8c5733c8b7cde9e7b61ee366518e02b9a94a165aa9449ce2bde654f884c5d87": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:1SA.31:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/adam-clarke/1SA/31.json",
+        "chapter_file_sha256": "8ad973f6db5a679f3f942946f1e71e116d05baa07921a2e594a59e914d56ebba",
+        "section_id": "nav:adam-clarke:1SA.31:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:1SA.31.1-1:9:464466:1914",
+        "fragment_sha256": "b8c5733c8b7cde9e7b61ee366518e02b9a94a165aa9449ce2bde654f884c5d87",
+        "character_span": [
+          33,
+          1472
+        ]
+      },
+      "text_length": 962,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:1SA.31:P:chapter-introduction:reading:1",
+          "title": "Israel’s defeat and Saul’s death",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 387
+        },
+        {
+          "id": "nav:adam-clarke:1SA.31:P:chapter-introduction:reading:2",
+          "title": "The aftermath and burial at Jabesh",
+          "heading_kind": "editorial",
+          "start": 387,
+          "end": 962
+        }
+      ]
+    },
+    "de0e481a5e09aa86ddb00f699a1ddd16e8e17dd69c0cef78a761eaf2c793971e": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:2SA.3:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/adam-clarke/2SA/3.json",
+        "chapter_file_sha256": "baaa87289c029947a66cadca22ef1c3ddc922e33e38ab84bd33e1edd6caa1f48",
+        "section_id": "nav:adam-clarke:2SA.3:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:2SA.3.1-1:10:25960:2049",
+        "fragment_sha256": "de0e481a5e09aa86ddb00f699a1ddd16e8e17dd69c0cef78a761eaf2c793971e",
+        "character_span": [
+          33,
+          1705
+        ]
+      },
+      "text_length": 938,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:2SA.3:P:chapter-introduction:reading:1",
+          "title": "Abner’s alliance with David and his death",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 455
+        },
+        {
+          "id": "nav:adam-clarke:2SA.3:P:chapter-introduction:reading:2",
+          "title": "David’s mourning and response",
+          "heading_kind": "editorial",
+          "start": 455,
+          "end": 938
+        }
+      ]
+    },
+    "6f22f1476a3df532fc75c78021118d1f123f5f72dd955d5874c6c98c17340d25": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:2SA.6:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/adam-clarke/2SA/6.json",
+        "chapter_file_sha256": "2c220fba070a5f45340105d4015f370380ea451b9b339c49e82624ec3ae61d6e",
+        "section_id": "nav:adam-clarke:2SA.6:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:2SA.6.1-1:10:55878:1999",
+        "fragment_sha256": "6f22f1476a3df532fc75c78021118d1f123f5f72dd955d5874c6c98c17340d25",
+        "character_span": [
+          33,
+          1762
+        ]
+      },
+      "text_length": 1030,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:2SA.6:P:chapter-introduction:reading:1",
+          "title": "The ark’s first journey and Obed-edom",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 492
+        },
+        {
+          "id": "nav:adam-clarke:2SA.6:P:chapter-introduction:reading:2",
+          "title": "The ark arrives in Jerusalem and Michal’s response",
+          "heading_kind": "editorial",
+          "start": 492,
+          "end": 1030
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -39854,6 +40001,114 @@
       ],
       "source_scope_observations": [
         "1 Samuel 14 ‘Saul and has company’; 15, 17–18 and 22 ancient warfare, marriage and casualty terminology; 17 Goliath’s height and verse-reference convention; 19 ‘Spirit of coming upon them’; 23 outline skips 23–24; 24 outline skips 16; 25 missing punctuation after 36–38. Retain without correction or endorsement; raw archive checksum and source scope pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "d76d2bda61f17b29ae576485d77cb21ee1d9fe2f",
+      "method": "Checkpoint 155: individually reviewed Adam Clarke 1 Samuel 26–31 and 2 Samuel 2–7; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "1 Samuel 30 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.30:P:chapter-introduction",
+          "hash": "52012ff37cfebe72c596426113c8292f91e05e9366834189397237c2803d9b26",
+          "sections": 3,
+          "length": 1405,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 538
+        },
+        {
+          "title": "1 Samuel 31 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.31:P:chapter-introduction",
+          "hash": "b8c5733c8b7cde9e7b61ee366518e02b9a94a165aa9449ce2bde654f884c5d87",
+          "sections": 2,
+          "length": 962,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 575
+        },
+        {
+          "title": "2 Samuel 3 · Introduction",
+          "section_id": "nav:adam-clarke:2SA.3:P:chapter-introduction",
+          "hash": "de0e481a5e09aa86ddb00f699a1ddd16e8e17dd69c0cef78a761eaf2c793971e",
+          "sections": 2,
+          "length": 938,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 483
+        },
+        {
+          "title": "2 Samuel 6 · Introduction",
+          "section_id": "nav:adam-clarke:2SA.6:P:chapter-introduction",
+          "hash": "6f22f1476a3df532fc75c78021118d1f123f5f72dd955d5874c6c98c17340d25",
+          "sections": 2,
+          "length": 1030,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 538
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "1 Samuel 26 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.26:P:chapter-introduction",
+          "hash": "616e8636d94e243d80b71127ba206586a2c1fdc83bb3c81bdf9a1959321ddf6d",
+          "length": 743,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "1 Samuel 27 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.27:P:chapter-introduction",
+          "hash": "c79cc63123df517e18b938a39d89aa4c3c5c1d895ed8989d4b06321de1a8a238",
+          "length": 400,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "1 Samuel 28 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.28:P:chapter-introduction",
+          "hash": "8759ff546dcd30600e9bf83d1f3db9860fe7a7badf5340110090ac70006cd31c",
+          "length": 591,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "1 Samuel 29 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.29:P:chapter-introduction",
+          "hash": "2c8a24df159b82c195ba7379525d9c120cd283621860a46f2c591c123b49270c",
+          "length": 381,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Samuel 2 · Introduction",
+          "section_id": "nav:adam-clarke:2SA.2:P:chapter-introduction",
+          "hash": "7215db3c6abdb2825d8191a26ef027291871ebb01d4db2d646363a9668fd7351",
+          "length": 755,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Samuel 4 · Introduction",
+          "section_id": "nav:adam-clarke:2SA.4:P:chapter-introduction",
+          "hash": "5c9fe767b542c16d1ce55632b55d8d541865c0e8eef89aba4ce4107d0fd73262",
+          "length": 298,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Samuel 5 · Introduction",
+          "section_id": "nav:adam-clarke:2SA.5:P:chapter-introduction",
+          "hash": "618ba09dffe69292a205c4ce03fedb50d02a62ba4ec9bd3629e344ffb4f11e6d",
+          "length": 678,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Samuel 7 · Introduction",
+          "section_id": "nav:adam-clarke:2SA.7:P:chapter-introduction",
+          "hash": "e8f96980d6fe7961af8102f5ac10d8b84608b0e958fd6e5195d024e42497cc55",
+          "length": 381,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "1 Samuel 27 ancient warfare and deception; 28 ‘witch at En-dor’ and Samuel’s appearance as Clarke’s reading; 30 ancient counts and spoil statute; 31 ‘cut of their heads’ and death/burial narrative; 2 Samuel 2 regnal chronology and count, 3 accusation wording, 5 geographic naming and ancient marriage terminology, 6 ‘to being the ark’ and Michal interpretation, 7 temple promise. Retain without independent certification or endorsement; raw archive checksum and source scope pending."
       ]
     }
   ]
