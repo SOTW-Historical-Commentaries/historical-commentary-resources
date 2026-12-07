@@ -24331,7 +24331,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -24355,7 +24356,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -24379,7 +24381,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -24403,7 +24406,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -24427,7 +24431,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -24451,7 +24456,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -24475,7 +24481,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -24499,7 +24506,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -24523,7 +24531,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -24547,7 +24556,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -24596,7 +24606,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -24620,7 +24631,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -75419,6 +75431,101 @@
       ],
       "source_scope_observations": [
         "Psalms 68–79 each index only the Introduction heading. Underlying entries contain further introductory material; preserve indexed fragments and flag extraction scope/completeness. Apparent source wording anomalies in Psalms 68, 69, 70, 74, 76 and 77 remain unchanged. Identical heading hashes do not merge distinct source identities. Raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "d4cd609fef299851a2926965a2aa74631c3401a2",
+      "method": "Checkpoint 172: individually checked Adam Clarke Psalms 80–91 (12 distinct indexed introductions); heading-only fragments preserved",
+      "records": [],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.80:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.81:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.82:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.83:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.84:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.85:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.86:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.87:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.88:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.89:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.90:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.91:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        }
+      ],
+      "source_scope_observations": [
+        "Psalms 80–91 each index only the Introduction heading; underlying entries contain further text. Preserve indexed fragments; flag extraction scope/completeness and preserve historical conjectures (Psalms 82–83, 87–89, 91), Psalm 84 'sons of Torah' wording and other source wording unchanged. Identical heading hashes do not merge distinct source identities. Raw archive checksum pending."
       ]
     }
   ]
