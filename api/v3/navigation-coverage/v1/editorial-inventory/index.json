@@ -487,7 +487,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -729,7 +730,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -751,7 +753,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -773,7 +776,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -795,7 +799,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -817,7 +822,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -839,7 +845,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -3791,7 +3798,8 @@
       "indexed_books": [
         "2SA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -3813,7 +3821,8 @@
       "indexed_books": [
         "2SA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -3835,7 +3844,8 @@
       "indexed_books": [
         "2SA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -3857,7 +3867,8 @@
       "indexed_books": [
         "2SA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -3879,7 +3890,8 @@
       "indexed_books": [
         "2SA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -73703,6 +73715,111 @@
       ],
       "source_scope_observations": [
         "2 Samuel 8 ancient conquest and tribute; 11–13 sexual exploitation, assault, grief and violence; 12 ‘pronounce his on condemnation’; 14 hair weight and vv. 1–20; 15 outline skips 5–6; 16 ‘masters property’; 17 death of Ahithophel; 18 historical count and 19 restoration disputes. Preserve Clarke’s wording and interpretation; source scope and raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "c6643204d796d75a8bd83e276799654cf47e9acf",
+      "method": "Checkpoint 157: individually reviewed Adam Clarke 2 Samuel 20–24 and 1 Chronicles 2–8; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "2 Samuel 21 · Introduction",
+          "section_id": "nav:adam-clarke:2SA.21:P:chapter-introduction",
+          "hash": "871e2241c95a75bf33f8fc2ec8a088523c1b064e389c9464ae366fc626a225c2",
+          "sections": 3,
+          "length": 1028,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 423
+        },
+        {
+          "title": "2 Samuel 24 · Introduction",
+          "section_id": "nav:adam-clarke:2SA.24:P:chapter-introduction",
+          "hash": "fc6601e6e70acb6434bb50697ff98857a6e59af2be0e31cf72f09f8a9af3562c",
+          "sections": 3,
+          "length": 1020,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 536
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.3:P:chapter-introduction-1-1-introduction",
+          "hash": "52f8a14248de405dee3ef6a8de60a1917bc1e612374eb052cc387bb088f3fdae",
+          "sections": 3,
+          "length": 971,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 484
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "2 Samuel 20 · Introduction",
+          "section_id": "nav:adam-clarke:2SA.20:P:chapter-introduction",
+          "hash": "1fb38939b3eda38759da785785addb153220dcfcf505fec9f063fe670cd471f8",
+          "length": 727,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Samuel 22 · Introduction",
+          "section_id": "nav:adam-clarke:2SA.22:P:chapter-introduction",
+          "hash": "7b1c6660ad8be1d0a5484d87c1d518d93cc334aad73c75b9cb754278f9816419",
+          "length": 199,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "2 Samuel 23 · Introduction",
+          "section_id": "nav:adam-clarke:2SA.23:P:chapter-introduction",
+          "hash": "63f3779de63f2be04f68b711d4c79a3d7ebfa877c78b8fdbe3a29dca9d9a1467",
+          "length": 114,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.2:P:chapter-introduction-1-1-introduction",
+          "hash": "569c5fc602583efca63bff9b3d95061f079831ea06c9ac701edd3e96acd738e4",
+          "length": 329,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.4:P:chapter-introduction-1-1-introduction",
+          "hash": "63ed10adae2cce9ba9a90455848f5ccfe0e5ddde84ef37478aa0537d53ed108e",
+          "length": 771,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.5:P:chapter-introduction-1-1-introduction",
+          "hash": "e90f06b5bc88246481b78e4db86d448a048e6194076b9cbc30f180d12e7b5144",
+          "length": 689,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.6:P:chapter-introduction-1-1-introduction",
+          "hash": "252ca6d228da40a3afd0d27b4cb89ef70b7654e7363cad32ab18244f1279acd9",
+          "length": 577,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.7:P:chapter-introduction-1-1-introduction",
+          "hash": "d39c6d1f876a1ad6fbc0491faaddfb1c026029b03633d21adbd8cff2f4d7a4d0",
+          "length": 190,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.8:P:chapter-introduction-1-1-introduction",
+          "hash": "6cdd3219bf31e1413f2b0470dc9dc1c9d4ce3e319f22f173201e02f98837c71c",
+          "length": 224,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "2 Samuel 20 coercion and ancient violence; 21 famine, Gibeonites and Rizpah; 22 messianic interpretation; 23 ‘of has thirty-seven’; 24 census and judgment counts. 1 Chronicles 2–6 and 8 indexed introductions include actual Verse 1 commentary; retain whole indexed fragments and flag scope for later review. 1 Chronicles 3 Targum/Jarchi attribution, 4 public-register conjecture, 5 birthright interpretation, 6 priestly authorship conjecture preserved without independent certification. Raw archive checksum pending."
       ]
     }
   ]
