@@ -593,13 +593,10 @@ body.mobile-beta #readerMoreModal .modal-head{position:static!important;flex:0 0
 body.mobile-beta #readerMoreModal .reader-menu-scroll{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;overflow-anchor:none;-webkit-overflow-scrolling:touch;padding-bottom:max(12px,env(safe-area-inset-bottom,0px))}
 body.mobile-beta #readerMoreModal .reader-menu-navigation{position:static;flex:0 0 auto;min-width:0;box-sizing:border-box;margin:0}
 body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-crumb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-body.mobile-beta #readerMoreModal .modal-head>.modal-close{flex:none;min-height:48px;min-width:76px;padding:10px 15px;touch-action:manipulation;cursor:pointer}
-body.mobile-beta #readerMoreModal .reader-menu-navigation{padding:8px 4px max(8px,env(safe-area-inset-bottom,0px))}
-body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-actions{display:flex;flex-wrap:nowrap;gap:8px}
-body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-action{flex:1 1 0;min-width:0;min-height:52px;padding:10px 8px;font:650 14px/1.35 system-ui;text-align:center;touch-action:manipulation;border:1px solid #50626c;border-radius:9px;background:#2d3c43;color:#e1edf0}
-body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-action:active,body.mobile-beta #readerMoreModal .modal-close:active{background:#405660}
-body.mobile-beta.beta-light #readerMoreModal .reader-menu-navigation .shared-context-action{background:#edf3f1;color:#293f47;border-color:#c2d1ce}
-body.mobile-beta.beta-light #readerMoreModal .reader-menu-navigation .shared-context-action:active,body.mobile-beta.beta-light #readerMoreModal .modal-close:active{background:#dcebed}
+/* Preserve the shared reader controls; extend only the header's invisible vertical hit area. */
+body.mobile-beta #readerMoreModal .modal-head>.modal-close{flex:none;min-height:36px;position:relative;touch-action:manipulation;cursor:pointer}
+body.mobile-beta #readerMoreModal .modal-head>.modal-close::before{content:'';position:absolute;inset:-4px 0;background:transparent}
+body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-action{touch-action:manipulation}
 body.mobile-beta #readerMoreModal .more-resource>summary{touch-action:manipulation;min-height:48px;box-sizing:border-box}
 body.mobile-beta #readerMoreModal .modal-content{overflow-anchor:none}
 body.mobile-beta #readerMoreModal .reader-info-target>.reader-library-overview>p{margin:0 0 16px!important}
