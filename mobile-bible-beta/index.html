@@ -596,7 +596,7 @@ body.mobile-beta #readerMoreModal .modal-head{gap:8px}
 body.mobile-beta #readerMoreModal .modal-head strong{flex:1;min-width:0}
 
 /* Focused information views retain real menu nodes, never another reader page. */
-body.mobile-beta #readerMoreModal .reader-info-focus > :not(.modal-head):not(.reader-info-branch):not(.reader-info-target){display:none!important}
+body.mobile-beta #readerMoreModal .reader-info-focus > :not(.modal-head):not(.reader-info-branch):not(.reader-info-target):not(.reader-menu-navigation){display:none!important}
 body.mobile-beta #readerMoreModal .reader-info-branch > :not(.reader-info-branch):not(.reader-info-target){display:none!important}
 body.mobile-beta #readerMoreModal .reader-info-branch,body.mobile-beta #readerMoreModal .reader-info-target{margin:0!important;width:100%!important;max-width:100%!important;min-width:0!important;border:0!important;padding:0!important}
 body.mobile-beta #readerMoreModal .reader-info-target > summary{font-size:21.6px!important;cursor:default;padding:12px 8px 18px!important}
@@ -621,9 +621,9 @@ body.mobile-beta #readerMoreModal .reader-info-target>.reader-library-overview{b
 body.mobile-beta #readerMoreModal .reader-info-target:not(.reader-info-category)>.reader-library-overview>summary{display:none!important}
 body.mobile-beta #readerMoreModal .reader-info-category.reader-info-target>.reader-library-overview{border-top:1px solid #53666d!important}
 body.mobile-beta.beta-light #readerMoreModal .reader-info-category.reader-info-target>.reader-library-overview{border-top-color:#a8c2be!important}
-body.mobile-beta #readerMoreModal .modal-head{flex-wrap:wrap}
-body.mobile-beta #readerMoreModal .reader-menu-context{flex:0 0 100%;min-width:0;box-sizing:border-box;margin:0!important;padding:0 0 3px!important;color:#a9c5cf;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-body.mobile-beta.beta-light #readerMoreModal .reader-menu-context{color:#497782}
+/* Match Tools' contextual navigation at the bottom of the scrolling information sheet. */
+body.mobile-beta #readerMoreModal .reader-menu-navigation{position:sticky;bottom:0;z-index:9;box-sizing:border-box;margin:12px 0 0;isolation:isolate}
+body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-crumb{white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 body.mobile-beta #readerMoreModal .modal-head>.modal-close{flex:none;min-height:36px}
 body.mobile-beta #readerMoreModal .modal-content{overflow-anchor:none}
 body.mobile-beta #readerMoreModal .reader-info-target>.reader-library-overview>p{margin:0 0 16px!important}
@@ -1328,36 +1328,71 @@ const readerInfoTrail=[];
 const readerInfoBack=document.createElement('button');readerInfoBack.type='button';readerInfoBack.className='modal-close';readerInfoBack.textContent='‹ Back';readerInfoBack.hidden=true;
 const readerInfoHead=moreModal.panel.querySelector('.modal-head');
 readerInfoHead.querySelector('.modal-close').before(readerInfoBack);
+const readerInfoNav=document.createElement('nav');
+readerInfoNav.className='shared-context-nav reader-menu-navigation';
+readerInfoNav.dataset.contextSurface='reader-menu';
+readerInfoNav.setAttribute('aria-label','Reader information navigation');
+readerInfoNav.hidden=true;
 const readerInfoContext=document.createElement('div');
-readerInfoContext.className='shared-context-crumb reader-menu-context';
-readerInfoContext.hidden=true;readerInfoHead.append(readerInfoContext);
+readerInfoContext.className='shared-context-crumb';readerInfoNav.append(readerInfoContext);
+const readerInfoActions=document.createElement('div');readerInfoActions.className='shared-context-actions';readerInfoNav.append(readerInfoActions);
+const readerInfoHeadingBack=document.createElement('button');readerInfoHeadingBack.type='button';readerInfoHeadingBack.className='shared-context-action';readerInfoHeadingBack.textContent='Back to heading ↑';readerInfoActions.append(readerInfoHeadingBack);
+const readerInfoSectionClose=document.createElement('button');readerInfoSectionClose.type='button';readerInfoSectionClose.className='shared-context-action';readerInfoActions.append(readerInfoSectionClose);
 let readerInfoOpened=[];
 let readerInfoFrame=0;
+let readerInfoCurrentHeading=null,readerInfoCurrentDisclosure=null;
 function readerInfoName(target){
  return target?.querySelector(':scope > summary')?.textContent.trim()||'Reader Menu';
 }
+function readerInfoReturnToHeading(heading){
+ if(!heading?.isConnected)return;
+ const panel=moreModal.panel;
+ const offset=heading.getBoundingClientRect().top-readerInfoHead.getBoundingClientRect().bottom-8;
+ if(heading.matches('summary,button,a'))heading.focus({preventScroll:true});
+ panel.scrollTop=Math.max(0,panel.scrollTop+offset);
+ scheduleReaderInfoContext();
+}
+readerInfoHeadingBack.addEventListener('click',()=>readerInfoReturnToHeading(readerInfoCurrentHeading));
+readerInfoSectionClose.addEventListener('click',()=>{
+ const disclosure=readerInfoCurrentDisclosure;
+ if(disclosure?.open){
+  const heading=disclosure.querySelector(':scope > summary');disclosure.open=false;
+  readerInfoReturnToHeading(heading);
+ }else readerInfoBack.click();
+});
 function updateReaderInfoContext(){
  readerInfoFrame=0;
- const target=readerInfoTarget;
- readerInfoContext.hidden=!target;
- if(!target){readerInfoContext.textContent='';readerInfoBack.removeAttribute('title');readerInfoBack.removeAttribute('aria-label');return;}
+ const target=readerInfoTarget,panel=moreModal.panel;
+ readerInfoCurrentHeading=null;readerInfoCurrentDisclosure=null;
+ if(!target){readerInfoNav.hidden=true;readerInfoContext.textContent='';readerInfoBack.removeAttribute('title');readerInfoBack.removeAttribute('aria-label');return;}
  const prior=readerInfoTrail[readerInfoTrail.length-1];
  const destination=prior?readerInfoName(prior.target):(readerInfoOrigin?'Study tools':'Reader Menu');
  readerInfoBack.setAttribute('aria-label','Back to '+destination);
  readerInfoBack.title='Back to '+destination;
  const names=['Reader Menu',...readerInfoTrail.filter(x=>x.target).map(x=>readerInfoName(x.target)),readerInfoName(target)];
- if(moreModal.panel.scrollTop>2){
-  const readingTop=readerInfoHead.getBoundingClientRect().bottom+12;
-  let section='';
-  for(const heading of target.querySelectorAll('.reader-library-content h2,.reader-library-content h3,.historical-preface details[open]>summary')){
-   if(!heading.getClientRects().length)continue;
-   if(heading.getBoundingClientRect().top<=readingTop)section=heading.textContent.trim();
-  }
-  if(section&&section!==names[names.length-1])names.push(section);
+ const readingTop=readerInfoHead.getBoundingClientRect().bottom+12;
+ const visible=node=>!!node?.getClientRects().length&&!node.closest('[hidden]');
+ readerInfoCurrentHeading=target.querySelector(':scope > summary');
+ const open=[...target.querySelectorAll('details[open]')].filter(d=>{
+  if(readerInfoOpened.includes(d)||!visible(d))return false;
+  const r=d.getBoundingClientRect();return r.top<=readingTop&&r.bottom>readingTop;
+ });
+ readerInfoCurrentDisclosure=open[open.length-1]||null;
+ if(readerInfoCurrentDisclosure)readerInfoCurrentHeading=readerInfoCurrentDisclosure.querySelector(':scope > summary');
+ for(const heading of target.querySelectorAll('.reader-library-content h2,.reader-library-content h3,.reader-library-content h4')){
+  if(!visible(heading))continue;
+  const bounds=heading.getBoundingClientRect();
+  if(bounds.top<=readingTop&&(!readerInfoCurrentDisclosure||readerInfoCurrentDisclosure.contains(heading)))readerInfoCurrentHeading=heading;
  }
+ const section=readerInfoCurrentHeading?.textContent.trim();
+ if(section&&section!==names[names.length-1])names.push(section);
  const label=names.filter((name,index)=>index===0||name!==names[index-1]).join(' › ');
  if(readerInfoContext.textContent!==label)readerInfoContext.textContent=label;
  readerInfoContext.title=label;
+ readerInfoHeadingBack.hidden=!readerInfoCurrentHeading||readerInfoCurrentHeading.getBoundingClientRect().top>=readingTop-12;
+ readerInfoSectionClose.textContent=readerInfoCurrentDisclosure?'Close subsection ×':'Close information ×';
+ readerInfoSectionClose.setAttribute('aria-label',readerInfoCurrentDisclosure?'Close '+readerInfoName(readerInfoCurrentDisclosure):'Back to '+destination);
+ readerInfoNav.hidden=!moreModal.veil.classList.contains('is-open')||(panel.scrollTop<=2&&!readerInfoCurrentDisclosure);
 }
 function scheduleReaderInfoContext(){if(!readerInfoFrame)readerInfoFrame=requestAnimationFrame(updateReaderInfoContext);}
 moreModal.panel.addEventListener('scroll',scheduleReaderInfoContext,{passive:true});
@@ -1546,7 +1581,7 @@ for(const [path,id] of [['study-tools/bible-topics/','historicalTopicsAttributio
 const licenseSummary=licenseFolder.querySelector('summary');licenseSummary.textContent='Licenses & Source Information';
 shareVerseAction.textContent='Share Scripture';
 shareVerseAction.style.fontSize='0.85rem';
-const ministryFooter=document.createElement('p');ministryFooter.className='modern-panel-desc';ministryFooter.style.textAlign='center';ministryFooter.append(document.createTextNode('Resources and study tools provided freely, without advertisements, by:'),document.createElement('br'),document.createTextNode('Servants of the Way'));moreModal.panel.append(ministryFooter);
+const ministryFooter=document.createElement('p');ministryFooter.className='modern-panel-desc';ministryFooter.style.textAlign='center';ministryFooter.append(document.createTextNode('Resources and study tools provided freely, without advertisements, by:'),document.createElement('br'),document.createTextNode('Servants of the Way'));moreModal.panel.append(ministryFooter,readerInfoNav);
 // Keep attribution nodes in their folder, preserving their existing source-dialog handlers.
 function organizeReaderAttributions(){
  for(const id of ['historicalTopicsAttribution','universalSearchAttribution','approvedNameSourceAttribution']){
