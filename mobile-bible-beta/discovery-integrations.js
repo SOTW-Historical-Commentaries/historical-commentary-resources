@@ -695,30 +695,33 @@ function createContextNavigation({pane,body,categoryHeading,closeCategory,catego
   }else if(crossing.length)active=crossing[crossing.length-1];
   else if(body===pane&&!active){const inView=open.filter(d=>{const r=d.getBoundingClientRect();return r.bottom>p.top&&r.top<p.bottom;});if(inView.length)active=inView[0];}
   else if(active){const r=active.getBoundingClientRect();if(r.bottom<=p.top||r.top>=p.bottom)active=null;}
-  const next=active?active.querySelector(':scope > summary'):categoryHeading;
+  let readingUnit=null;
+  if(footer.dataset.contextSurface==='overlay'&&studyView==='author'){
+   const units=[...body.querySelectorAll('.commentary-reading-unit')].filter(node=>node.getClientRects().length&&!node.closest('[hidden],details:not([open])'));
+   readingUnit=[...units].reverse().find(node=>{const r=node.getBoundingClientRect();return r.top<=y&&r.bottom>y;})||units.find(node=>{const r=node.getBoundingClientRect();return r.bottom>p.top&&r.top<p.bottom;})||units[0]||null;
+   const intro=body.querySelector('.commentary-intro[open]');
+   active=[...open].reverse().find(d=>d!==intro&&(!readingUnit||d.contains(readingUnit)||readingUnit.contains(d))&&crossing.includes(d))||intro||null;
+  }
+  const next=active?active.querySelector(':scope > summary'):readingUnit?.querySelector(':scope > .commentary-scope-label')||categoryHeading;
   if(next!==heading){observer?.disconnect();heading=next;if(typeof IntersectionObserver==='function'&&pane.contains(heading)){observer=new IntersectionObserver(()=>{back.hidden=visible(heading);},{root:pane,threshold:[0,1]});observer.observe(heading);}}
   back.hidden=heading===categoryHeading&&!pane.contains(heading)?pane.scrollTop<=2:visible(heading);
   const category=typeof categoryName==='function'?categoryName():categoryName;
-  const name=active?(heading?.textContent||'section').trim():category;
+  const name=active?(active.dataset.introLabel||heading?.textContent||'section').trim():category;
   const parent=active?.parentElement.closest('.discovery-verse-topic');
   const parentName=parent&&parent!==active?parent.querySelector(':scope > summary')?.textContent.trim():null;
   const parents=[];for(let d=active?.parentElement.closest('details[open]');d&&body.contains(d);d=d.parentElement.closest('details[open]')){const title=d.querySelector(':scope > summary')?.textContent.trim();if(title)parents.unshift(title);}
   let trail=[category,...parents,...(active?[name]:[])];
-  // For author commentary, the reading unit identifies the published scope,
-  // not merely the verse that opened the author card. Track the visible unit.
   if(footer.dataset.contextSurface==='overlay'&&studyView==='author'){
-   const units=[...body.querySelectorAll('.commentary-reading-unit')].filter(node=>node.getClientRects().length&&!node.closest('details:not([open])'));
-   const readingY=p.top+Math.min(85,p.height*.25);
-   const unit=[...units].reverse().find(node=>{const r=node.getBoundingClientRect();return r.top<=readingY&&r.bottom>readingY;})
-    ||(active?units.find(node=>active.contains(node)):units.find(node=>{const r=node.getBoundingClientRect();return r.bottom>p.top&&r.top<p.bottom;}));
-   const scope=unit?.dataset.commentaryScope||active?.dataset.commentaryScope;
+   const scope=readingUnit?.dataset.commentaryScope||active?.dataset.commentaryScope;
    if(scope)trail=[category,scope,...(active&&!active.classList.contains('commentary-intro')&&name!==scope?[name]:[])];
   }
   const location=trail.join(' › ');
   if(crumb.textContent!==location)crumb.textContent=location;
   const shortName=footer.dataset.contextSurface==='search'?({'Bible Questions':'Q&A','Bible Topics':'Topics','Lannom Commentary':'Commentary'}[name]||name):name;
-  close.textContent=active?(active.classList.contains('discovery-subtopic-references')?'Close subsection ×':shortName.length>32?'Close section ×':'Close '+shortName+' ×'):(typeof rootCloseLabel==='function'?rootCloseLabel():rootCloseLabel);
-  close.setAttribute('aria-label',active?'Close '+name:(typeof rootCloseAria==='function'?rootCloseAria():rootCloseAria));
+  const closeText=active?(active.classList.contains('discovery-subtopic-references')?'Close subsection ×':shortName.length>32?'Close section ×':'Close '+shortName+' ×'):(typeof rootCloseLabel==='function'?rootCloseLabel():rootCloseLabel);
+  const closeAria=active?'Close '+name:(typeof rootCloseAria==='function'?rootCloseAria():rootCloseAria);
+  if(close.textContent!==closeText)close.textContent=closeText;
+  if(close.getAttribute('aria-label')!==closeAria)close.setAttribute('aria-label',closeAria);
  }
  function schedule(){if(!frame)frame=requestAnimationFrame(update);}
  body.addEventListener('toggle',e=>{if(e.target.matches('details')&&e.target.open)active=e.target;schedule();},true);
