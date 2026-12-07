@@ -614,7 +614,11 @@ body.mobile-beta #readerMoreModal .reader-info-entry:not(.reader-info-target)>su
 body.mobile-beta.beta-light #readerMoreModal .reader-info-entry:not(.reader-info-target)>summary::after{color:#497782}
 body.mobile-beta.beta-light #readerMoreModal .reader-menu-group-title,body.mobile-beta.beta-light #readerMoreModal .reader-commentary-reference>.more-resource:not(.reader-info-target)>summary::after{color:#497782}
 body.mobile-beta #readerMoreModal .modal-head{margin-bottom:0!important}
-body.mobile-beta #readerMoreModal #shareCurrentVerse{border-top:0!important;min-height:44px!important;text-align:left;padding:11px 8px!important;font-size:16px!important}
+/* Share is a verse action, separate from the four study categories. */
+body.mobile-beta.study-open #studyBodyScroll #shareCurrentVerse{
+ background:transparent!important;border:0!important;border-bottom:1px solid #526b75!important;border-radius:0!important;box-shadow:none!important;color:inherit!important;padding:10px 4px!important;margin:20px 0 0!important;min-height:46px!important;flex:0 0 auto;touch-action:manipulation
+}
+body.mobile-beta.beta-light.study-open #studyBodyScroll #shareCurrentVerse{border-bottom-color:#b6cdd4!important;background:transparent!important}
 body.mobile-beta #readerMoreModal #modernThemeButton{min-height:44px!important;padding:11px 8px!important}
 
 body.mobile-beta .commentary-reference-actions{margin-top:16px;padding-top:8px;border-top:1px solid #45616d}
@@ -1213,11 +1217,16 @@ const aboutReaderCaption=document.createElement('span');aboutReaderCaption.textC
 aboutReaderIdentity.append(aboutReaderMark,aboutReaderCaption);/* Reader branding is already present in the main header. */
 const shareVerseAction=document.createElement('button');
 shareVerseAction.type='button';shareVerseAction.id='shareCurrentVerse';
-shareVerseAction.className='more-appearance';
-shareVerseAction.textContent='↗ Share current Scripture verse';
-shareVerseAction.setAttribute('aria-label','Share a link to the selected Scripture verse');
-shareVerseAction.addEventListener('click',()=>readerShare(state.verse));
-readerInfoScroll.append(shareVerseAction);
+shareVerseAction.className='study-launch';
+const shareVerseTitle=document.createElement('strong');shareVerseTitle.textContent='Share Scripture';
+const shareVerseHint=document.createElement('small');shareVerseHint.textContent='Share this verse ↗';
+shareVerseAction.append(shareVerseTitle,shareVerseHint);
+shareVerseAction.setAttribute('aria-label','Share a link to the Scripture verse open in Tools');
+shareVerseAction.addEventListener('click',()=>{
+ const verse=Number(modernStudyVerse);
+ if(Number.isInteger(verse)&&verse>0&&modernSourceVerse(verse))readerShare(verse);
+ else setStatus('Select a Scripture verse in Tools before sharing.',true);
+});
 const appearanceButton=document.createElement('button');appearanceButton.type='button';
 appearanceButton.id='modernThemeButton';appearanceButton.className='more-appearance';
 appearanceButton.setAttribute('aria-label','Switch between light and dark reading mode');
@@ -1681,8 +1690,6 @@ readerInfoScroll.addEventListener('click',event=>{
  event.preventDefault();
  if(item!==readerInfoTarget)openReaderInformationTarget(item,summary);
 });
-shareVerseAction.textContent='Share Scripture';
-shareVerseAction.style.fontSize='0.85rem';
 const ministryFooter=document.createElement('p');ministryFooter.className='modern-panel-desc';ministryFooter.style.textAlign='center';ministryFooter.append(document.createTextNode('Resources and study tools provided freely, without advertisements, by:'),document.createElement('br'),document.createTextNode('Servants of the Way'));readerInfoScroll.append(ministryFooter);moreModal.panel.append(readerInfoNav);
 // Keep attribution nodes in their folder, preserving their existing source-dialog handlers.
 function organizeReaderAttributions(){
@@ -2623,7 +2630,7 @@ editionModal.veil.addEventListener('click',event=>{
  if(event.target===editionModal.veil)event.stopImmediatePropagation();
 },true);
 </script>
-<script src="./study-ux-repair.js?v=20261129-wordlinkparity1"></script>
+<script src="./study-ux-repair.js?v=20261206-sharetools1"></script>
 <script src="./discovery-integrations.js?v=20261206-commentary-modes1"></script>
 <script src="./reader-return.js?v=20261128-finalnav1"></script>
 <script src="./jacob-search.js?v=20261124-jacobsearch6"></script>

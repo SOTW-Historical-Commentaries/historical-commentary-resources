@@ -385,6 +385,7 @@
     betaWordDetail,
     languageButton,
     modernCommentaryMenu,
+    shareVerseAction,
     // Original ASV 1901 printed scans are a niche source reference.
     // Keep the entry available, but put it after the main study tools.
     document.getElementById('asvSourceEntry')
