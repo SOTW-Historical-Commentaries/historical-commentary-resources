@@ -733,6 +733,33 @@ body.mobile-beta.beta-light #studyOverlayBody .commentary-context .historical-pr
  body.mobile-beta.study-open #studyOverlay.is-open>.shared-context-nav{padding-top:4px;padding-bottom:max(4px,env(safe-area-inset-bottom,0px))}
  body.mobile-beta.study-open #studyOverlay.is-open>.shared-context-nav .shared-context-action{min-height:44px;touch-action:manipulation}
 }
+
+/* Compact mobile Scripture chrome; preserve actual safe insets and 44px controls.
+   The measured reading height already excludes the pinned chapter footer. */
+@media (max-width:1099px), (pointer:coarse){
+ body.mobile-beta:not(.desktop-workspace) #modernReaderHeader{
+  padding-top:2px!important;padding-bottom:2px!important;
+ }
+ body.mobile-beta:not(.desktop-workspace) #modernReaderHeader .brand-line{margin-bottom:0!important;min-height:44px}
+ body.mobile-beta:not(.desktop-workspace) #modernReaderHeader .reader-brandmark img{
+  max-height:44px!important;object-fit:contain;object-position:left center;
+ }
+ body.mobile-beta:not(.desktop-workspace) #modernReaderHeader .location-line{min-height:44px}
+ body.mobile-beta:not(.desktop-workspace) #modernReaderHeader #readerLocation{min-height:44px;padding-block:0!important;line-height:1.2}
+ body.mobile-beta:not(.desktop-workspace):not(.study-open) #chapterFooter{
+  height:calc(45px + env(safe-area-inset-bottom,0px));align-items:center;
+  padding-block:0 env(safe-area-inset-bottom,0px);
+ }
+ body.mobile-beta:not(.desktop-workspace) #chapterFooter button{
+  min-height:44px;touch-action:manipulation;-webkit-user-select:none;user-select:none;
+ }
+ body.mobile-beta:not(.desktop-workspace):not(.study-open) main{padding-bottom:0!important}
+ body.mobile-beta:not(.desktop-workspace):not(.study-open).chapter-footer-visible #verses{
+  height:var(--chapter-reading-height,calc(100dvh - 140px))!important;
+  max-height:var(--chapter-reading-height,none)!important;min-height:0!important;
+  padding-top:4px!important;padding-bottom:12px!important;
+ }
+}
 </style>
 </head>
 <body class="mobile-beta">
