@@ -33573,6 +33573,279 @@
           "end": 968
         }
       ]
+    },
+    "92d1cd3e7a1d859537e18ae79380150f943f970a49c478cfc8ac65a1f0039c99": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:2CH.18:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/adam-clarke/2CH/18.json",
+        "chapter_file_sha256": "3ff41e7b8bed526bfc00a2de93006c03ed54f65ac47b05130b7ff828a52c3191",
+        "section_id": "nav:adam-clarke:2CH.18:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:2CH.18.1-1:14:132067:1610",
+        "fragment_sha256": "92d1cd3e7a1d859537e18ae79380150f943f970a49c478cfc8ac65a1f0039c99",
+        "character_span": [
+          33,
+          1610
+        ]
+      },
+      "text_length": 818,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:2CH.18:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Alliance with Ahab and the prophets",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 638
+        },
+        {
+          "id": "nav:adam-clarke:2CH.18:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "Verse 1: wealth and marriage alliance",
+          "heading_kind": "editorial",
+          "start": 638,
+          "end": 818
+        }
+      ]
+    },
+    "2fd7f050f2c8b734a05c3caed1b97bbd9022735b551dc4fadee744cf3212e63e": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:2CH.20:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/adam-clarke/2CH/20.json",
+        "chapter_file_sha256": "7737cafc125711cfafd6aea4731558a06edb6e511c29d6b155ae5cb912d1e739",
+        "section_id": "nav:adam-clarke:2CH.20:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:2CH.20.1-1:14:143337:3364",
+        "fragment_sha256": "2fd7f050f2c8b734a05c3caed1b97bbd9022735b551dc4fadee744cf3212e63e",
+        "character_span": [
+          33,
+          3327
+        ]
+      },
+      "text_length": 2136,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:2CH.20:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Invasion, prayer and Jahaziel's prophecy",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 357
+        },
+        {
+          "id": "nav:adam-clarke:2CH.20:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "Deliverance, thanksgiving and later events",
+          "heading_kind": "editorial",
+          "start": 357,
+          "end": 967
+        },
+        {
+          "id": "nav:adam-clarke:2CH.20:P:chapter-introduction-1-1-introduction:reading:3",
+          "title": "Verse 1: the Ammonites and translation difficulty",
+          "heading_kind": "editorial",
+          "start": 967,
+          "end": 1565
+        },
+        {
+          "id": "nav:adam-clarke:2CH.20:P:chapter-introduction-1-1-introduction:reading:4",
+          "title": "Ancient versions and Clarke's proposed reading",
+          "heading_kind": "editorial",
+          "start": 1565,
+          "end": 2136
+        }
+      ]
+    },
+    "b783de94109a0bb9fa59123e0993f688e147c6fb1eb31b761b142932fe5ca546": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:2CH.21:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/adam-clarke/2CH/21.json",
+        "chapter_file_sha256": "33b3908af89d339e7fbf065457f72b3f7957cb1f6219e2bc72d3fa07d3530700",
+        "section_id": "nav:adam-clarke:2CH.21:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:2CH.21.1-1:14:154273:1522",
+        "fragment_sha256": "b783de94109a0bb9fa59123e0993f688e147c6fb1eb31b761b142932fe5ca546",
+        "character_span": [
+          33,
+          1522
+        ]
+      },
+      "text_length": 855,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:2CH.21:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Jehoram's reign and the covenant with David",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 375
+        },
+        {
+          "id": "nav:adam-clarke:2CH.21:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "Idolatry, Elijah's letter and Jehoram's end",
+          "heading_kind": "editorial",
+          "start": 375,
+          "end": 855
+        }
+      ]
+    },
+    "93f7c5dd58fbc075bc58bddbead9bfba4706648871be376125cebfe49b660cda": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:2CH.24:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/adam-clarke/2CH/24.json",
+        "chapter_file_sha256": "8cda34193c17cebc838c43f9e085ac1be329c9240abff19f56f796be8d991cae",
+        "section_id": "nav:adam-clarke:2CH.24:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:2CH.24.1-1:14:171637:2235",
+        "fragment_sha256": "93f7c5dd58fbc075bc58bddbead9bfba4706648871be376125cebfe49b660cda",
+        "character_span": [
+          33,
+          2235
+        ]
+      },
+      "text_length": 1118,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:2CH.24:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Joash and restoration of the temple",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 448
+        },
+        {
+          "id": "nav:adam-clarke:2CH.24:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "Apostasy, prophetic rebuke and Joash's end",
+          "heading_kind": "editorial",
+          "start": 448,
+          "end": 896
+        },
+        {
+          "id": "nav:adam-clarke:2CH.24:P:chapter-introduction-1-1-introduction:reading:3",
+          "title": "Verse 1: Joash's age",
+          "heading_kind": "editorial",
+          "start": 896,
+          "end": 1118
+        }
+      ]
+    },
+    "cd1069ba3b6094f17f7e3e62254fdac378ca2763c0aa0da42db9659f8465e18a": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:2CH.25:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/adam-clarke/2CH/25.json",
+        "chapter_file_sha256": "479e1b959cdc2540ec73c462770b7a187b35a46027aaa34d9624ac9382f42b2b",
+        "section_id": "nav:adam-clarke:2CH.25:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:2CH.25.1-1:14:179891:2315",
+        "fragment_sha256": "cd1069ba3b6094f17f7e3e62254fdac378ca2763c0aa0da42db9659f8465e18a",
+        "character_span": [
+          33,
+          2315
+        ]
+      },
+      "text_length": 1316,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:2CH.25:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Amaziah's early reign and conflict",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 712
+        },
+        {
+          "id": "nav:adam-clarke:2CH.25:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "Idolatry, challenge and downfall",
+          "heading_kind": "editorial",
+          "start": 712,
+          "end": 1316
+        }
+      ]
+    },
+    "1a6845d97ad4f25a981cf62e17b8e1545f69dc43b41b99e8b7ca0db64073e2df": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:2CH.26:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/adam-clarke/2CH/26.json",
+        "chapter_file_sha256": "bf3d85265b940d5dcce4b6517168ceecbcd03f013ea51913d89576e2e9ab3663",
+        "section_id": "nav:adam-clarke:2CH.26:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:2CH.26.1-1:14:186151:1884",
+        "fragment_sha256": "1a6845d97ad4f25a981cf62e17b8e1545f69dc43b41b99e8b7ca0db64073e2df",
+        "character_span": [
+          33,
+          1884
+        ]
+      },
+      "text_length": 996,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:2CH.26:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Uzziah's prosperity and public works",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 607
+        },
+        {
+          "id": "nav:adam-clarke:2CH.26:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "Presumption, disease, regency and Verse 1",
+          "heading_kind": "editorial",
+          "start": 607,
+          "end": 996
+        }
+      ]
+    },
+    "eb3a3c5af2093c54dfcd025f387700391d300462c178a12fc6da92272fc8205a": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:2CH.28:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/adam-clarke/2CH/28.json",
+        "chapter_file_sha256": "65414c54254a0de9b58d2f39e1e42d393a9f1839e732cd891605ef06d0adc0d0",
+        "section_id": "nav:adam-clarke:2CH.28:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:2CH.28.1-1:14:197093:1738",
+        "fragment_sha256": "eb3a3c5af2093c54dfcd025f387700391d300462c178a12fc6da92272fc8205a",
+        "character_span": [
+          33,
+          1738
+        ]
+      },
+      "text_length": 924,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:2CH.28:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Ahaz's reign, idolatry and defeat",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 472
+        },
+        {
+          "id": "nav:adam-clarke:2CH.28:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "Appeal to Assyria and continued idolatry",
+          "heading_kind": "editorial",
+          "start": 472,
+          "end": 810
+        },
+        {
+          "id": "nav:adam-clarke:2CH.28:P:chapter-introduction-1-1-introduction:reading:3",
+          "title": "Verse 1: chronology",
+          "heading_kind": "editorial",
+          "start": 810,
+          "end": 924
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -41454,6 +41727,123 @@
       ],
       "source_scope_observations": [
         "2 Chronicles 5–12 and 14–16 include indexed Verse 1 material; preserve complete fragments and flag scope. Chapter 6 Chaldee paraphrase and unclosed quotation, 7 sacrifice counts, 8 chronology, 9 Targum place name, 10–14 historical conflict and chronology, 11 marriage terminology, 15 ‘all to people’ and ‘has father’, 16 Usher chronology and interpretation of physicians retained as source wording; raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "79db08ae7b5b2dbea34b842438c4ca09df3818cc",
+      "method": "Checkpoint 161: individually reviewed Adam Clarke 2 Chronicles 17–28; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.18:P:chapter-introduction-1-1-introduction",
+          "hash": "92d1cd3e7a1d859537e18ae79380150f943f970a49c478cfc8ac65a1f0039c99",
+          "sections": 2,
+          "length": 818,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 638
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.20:P:chapter-introduction-1-1-introduction",
+          "hash": "2fd7f050f2c8b734a05c3caed1b97bbd9022735b551dc4fadee744cf3212e63e",
+          "sections": 4,
+          "length": 2136,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 610
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.21:P:chapter-introduction-1-1-introduction",
+          "hash": "b783de94109a0bb9fa59123e0993f688e147c6fb1eb31b761b142932fe5ca546",
+          "sections": 2,
+          "length": 855,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 480
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.24:P:chapter-introduction-1-1-introduction",
+          "hash": "93f7c5dd58fbc075bc58bddbead9bfba4706648871be376125cebfe49b660cda",
+          "sections": 3,
+          "length": 1118,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 448
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.25:P:chapter-introduction-1-1-introduction",
+          "hash": "cd1069ba3b6094f17f7e3e62254fdac378ca2763c0aa0da42db9659f8465e18a",
+          "sections": 2,
+          "length": 1316,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 712
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.26:P:chapter-introduction-1-1-introduction",
+          "hash": "1a6845d97ad4f25a981cf62e17b8e1545f69dc43b41b99e8b7ca0db64073e2df",
+          "sections": 2,
+          "length": 996,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 607
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.28:P:chapter-introduction-1-1-introduction",
+          "hash": "eb3a3c5af2093c54dfcd025f387700391d300462c178a12fc6da92272fc8205a",
+          "sections": 3,
+          "length": 924,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 472
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.17:P:chapter-introduction-1-1-introduction",
+          "hash": "3d33df90de995732fe659d647023d4570006acdec831ec4697b4183d26e985b5",
+          "length": 776,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.19:P:chapter-introduction-1-1-introduction",
+          "hash": "45c18e58a4ec2d4d7a5b529e43c5b918944ae4f0de0fbbcf9fa3bea357950dfa",
+          "length": 539,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.22:P:chapter-introduction-1-1-introduction",
+          "hash": "6e3178ee003e3935c7f042b25baf33ee5687469d911f594ee7aa482340d352cf",
+          "length": 460,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.23:P:chapter-introduction-1-1-introduction",
+          "hash": "7a9c6b97e97c131838ddcbba13ab30d9720f4a9e6a16dacc9113fb56a1fc4fbc",
+          "length": 532,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.27:P:chapter-introduction-1-1-introduction",
+          "hash": "0743fb8ee8590354ca0cc53a32a4464d988416253ac02dfb9f843c181028eff8",
+          "length": 235,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "2 Chronicles 17–20, 22–24, 26 and 28 include indexed Verse 1 material; retain full fragments and flag scope. Chapter 18 marriage alliance and prophetic interpretation, 20 Clarke's Hebrew/Greek/ancient version discussion and proposed textual reading including ‘children of common’, 21–25 ancient violence and historical wording, 22 ‘Ahaziah beans’, 24 chronology of Joash, 25 ‘Syrians’ in outline and historical terminology, 26 ‘this people’ and historical disease terminology, 28 ‘has acts’ and chronology retained and flagged, not independently certified. Raw archive checksum pending."
       ]
     }
   ]
