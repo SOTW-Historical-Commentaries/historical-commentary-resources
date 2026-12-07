@@ -25739,6 +25739,43 @@
           "end": 1481
         }
       ]
+    },
+    "672084fa8d55189f41a0b12e79a66f0a76d9c47c812a8699985ad7b9d9a4c4ec": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JHN.11:P:john-11-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/11.json",
+        "chapter_file_sha256": "cd3c669c6f17d7f87180c8a7140417267c4bd5f6eeec6b0d32a6bb06f635e6ef",
+        "section_id": "nav:matthew-henry:JHN.11:P:john-11-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 3463,
+        "fragment_sha256": "672084fa8d55189f41a0b12e79a66f0a76d9c47c812a8699985ad7b9d9a4c4ec",
+        "character_span": [
+          0,
+          1792
+        ]
+      },
+      "text_length": 1386,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JHN.11:P:john-11-original-chapter-introduction:reading:1",
+          "title": "The significance and recording of Lazarus’s resurrection",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 988
+        },
+        {
+          "id": "nav:matthew-henry:JHN.11:P:john-11-original-chapter-introduction:reading:2",
+          "title": "Lazarus’s illness, raising and the response",
+          "heading_kind": "editorial",
+          "start": 988,
+          "end": 1386
+        }
+      ]
     }
   },
   "migration_audit": {
