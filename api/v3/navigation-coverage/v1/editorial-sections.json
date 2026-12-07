@@ -34021,6 +34021,43 @@
           "end": 1117
         }
       ]
+    },
+    "9028c7b208b2cb9bc620fe01217c3289bef3ca53d0fae728e103f2aa9801c86f": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:NEH.4:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-nehemiah-2026-11-06/authors/adam-clarke/NEH/4.json",
+        "chapter_file_sha256": "cefd42a89cf4dd30f43301b999f570191a9b0f85a003bd3afefe57fdb73b4caa",
+        "section_id": "nav:adam-clarke:NEH.4:P:introduction",
+        "source_entry_id": "sword:clarke:NEH.4.1-1:16:60476:1426",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "9028c7b208b2cb9bc620fe01217c3289bef3ca53d0fae728e103f2aa9801c86f",
+        "character_span": [
+          33,
+          1426
+        ]
+      },
+      "text_length": 826,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:NEH.4:P:introduction:reading:1",
+          "title": "Opposition to rebuilding and prayer",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 316
+        },
+        {
+          "id": "nav:adam-clarke:NEH.4:P:introduction:reading:2",
+          "title": "Defense and continued construction",
+          "heading_kind": "editorial",
+          "start": 316,
+          "end": 826
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -42127,6 +42164,105 @@
       ],
       "source_scope_observations": [
         "2 Chronicles 30–33 and 36 contain indexed Verse 1 material; preserve scope. Clarke's assertions about Hoshea and the golden calves (30), religious reforms (31), chronology and divine intervention (32), upbringing conjecture (33), ancient conflict (35), ‘their temple us destroyed’ and chronology (36) retained and flagged, not independently certified. Ezra 2–5 active navigation fragments consist solely of the heading Introduction; underlying Verse 1 entries contain further outline text. Flag extraction scope/completeness for correction review; do not expand or invent text. Raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "7ca3ee8446cbb3e0ef0463620b8b772a90c33136",
+      "method": "Checkpoint 163: individually reviewed Adam Clarke Ezra 6–10 and Nehemiah 2–8; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:NEH.4:P:introduction",
+          "hash": "9028c7b208b2cb9bc620fe01217c3289bef3ca53d0fae728e103f2aa9801c86f",
+          "sections": 2,
+          "length": 826,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 510
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZR.6:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "short_heading_only_preserve_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZR.7:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "short_heading_only_preserve_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZR.8:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "short_heading_only_preserve_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZR.9:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "short_heading_only_preserve_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZR.10:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "short_heading_only_preserve_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:NEH.2:P:introduction",
+          "hash": "6e30b8e51ec8dc8d16c309a57c4221247690aed3d1d0cd32ea7af01d00f01a2d",
+          "length": 783,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:NEH.3:P:introduction",
+          "hash": "e760e932c58179455bd1db45c1c8d445540aa2b0ad915e3d5ff11cbf94019c07",
+          "length": 115,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:NEH.5:P:introduction",
+          "hash": "e1ef87c37c73d884684006c39d53d547b5490401482659feaab183297858bc23",
+          "length": 412,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:NEH.6:P:introduction",
+          "hash": "b64adabd4ff310eeb5da7d2d176a0022ba4f486dac0c00c2e553b1dacc5772a6",
+          "length": 630,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:NEH.7:P:introduction",
+          "hash": "67ff1314801d10af8970a80936c561ba00de374f0a3bf5a1f1bda97eced6ed8a",
+          "length": 724,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:NEH.8:P:introduction",
+          "hash": "76a9e5af5744c3a850c60203d98b6606d753d9de5da110070de1d79ea59c0b24",
+          "length": 547,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Ezra 6–10 active navigation fragments consist solely of the heading Introduction; underlying source entries have further material. Flag extraction scope/completeness; do not expand indexed fragments. Nehemiah 2 royal commission and opposition, 4 ancient conflict, 5 debts and servitude, 6 allegations and chronology, 7 register and historical terminology, 8 interpretation and observance preserved as Clarke's text, not independently certified. Nehemiah 4 outline ends at verse 22; flag coverage without inventing missing material. Raw archive checksum pending."
       ]
     }
   ]
