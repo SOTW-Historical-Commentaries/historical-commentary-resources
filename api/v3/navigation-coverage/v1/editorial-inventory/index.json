@@ -37177,7 +37177,14 @@
       "indexed_books": [
         "DAN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1064,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "e85fdeb3eb42e07178c9271616aeebbec08c594ddc6f6079bddbe67b2a35bed7"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -37249,7 +37256,8 @@
       "indexed_books": [
         "DAN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -37273,7 +37281,8 @@
       "indexed_books": [
         "DAN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -37297,7 +37306,8 @@
       "indexed_books": [
         "DAN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -37321,7 +37331,8 @@
       "indexed_books": [
         "DAN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -37345,7 +37356,8 @@
       "indexed_books": [
         "DAN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -37369,7 +37381,14 @@
       "indexed_books": [
         "DAN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 773,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "6488b13bb2cc4314c358d0510cd8abd92a42feca993082107cc58472219cffe0"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -37393,7 +37412,8 @@
       "indexed_books": [
         "DAN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -37417,7 +37437,14 @@
       "indexed_books": [
         "DAN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 696,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "4f61ae63e95947361838af88d6e3d4ad614550b11cdd3e55659dac1629be4fb5"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -39341,7 +39368,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 879,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "a093a7b0a169f58dedccc3c87ce6d280cacbd500fe2460c443cdd5db2decadc8"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -39365,7 +39399,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 515,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "f44924fed097fe8a2b67a81fcd2c299004a6fbf46f6b6ee0af17443e537c923e"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -39389,7 +39430,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 797,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "1bff7fe6e7febda2156f867b09718af80d86f8ae243cc0f9b74bac65fa198e13"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -66621,6 +66669,126 @@
       ],
       "source_scope_observations": [
         "Ezekiel 31 Assyrian precedent; 32 conjectured Genesis/Revelation links and Sabbath dates; 33 repentance/apostasy application; 34–37 messianic/typological readings; 38 uncertain Gog/Magog historical identification and incomplete parenthesis; 40 historical reading-age assertion, Lightfoot's spiritual interpretation, apparent 'At the gospel-temple' transcription and skipped outline number; 41 architectural uncertainty retained as Henry's views; no independent historical verification."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "a257e0d34e86835d7da47eab509f159269bbcd2b",
+      "method": "Checkpoint 112: individually reviewed Henry Ezekiel 43–45 and Daniel 2–10; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Daniel 2 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:DAN.2:P:original-chapter-introduction",
+          "hash": "fda2151cece232b6518ad5de80a93f029a3200a5c13a991dcb16381260d47740",
+          "length": 1482,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 758,
+          "prior_sections": 0
+        },
+        {
+          "title": "Daniel 3 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:DAN.3:P:original-chapter-introduction",
+          "hash": "4f9331f27443d81229e91433ff400b9b5f30db4f527e1604087a8a57e4eb7bfc",
+          "length": 1942,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 797,
+          "prior_sections": 0
+        },
+        {
+          "title": "Daniel 4 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:DAN.4:P:original-chapter-introduction",
+          "hash": "0a5626a263164b6b3e404ea42e18240db524049cc06c434e73eb09516655d0fd",
+          "length": 1446,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 823,
+          "prior_sections": 0
+        },
+        {
+          "title": "Daniel 5 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:DAN.5:P:original-chapter-introduction",
+          "hash": "dd7cd541c1376c8e8be860e584c1538e0f8df4b5ace1ff43ff4ff29dae325fe2",
+          "length": 1457,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 844,
+          "prior_sections": 0
+        },
+        {
+          "title": "Daniel 6 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:DAN.6:P:original-chapter-introduction",
+          "hash": "420df52f2255099cbd2aa55b2227fbe199baf49e4c8f19561f709a9a929bdf85",
+          "length": 1777,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1008,
+          "prior_sections": 0
+        },
+        {
+          "title": "Daniel 8 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:DAN.8:P:original-chapter-introduction",
+          "hash": "79faabed99e0d99c8c74d80db4e1f55b1c808c972ec5698a509b7f14870ec99b",
+          "length": 1630,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 642,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Ezekiel 43 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.43:P:original-chapter-introduction",
+          "hash": "a093a7b0a169f58dedccc3c87ce6d280cacbd500fe2460c443cdd5db2decadc8",
+          "length": 879,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Ezekiel 44 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.44:P:original-chapter-introduction",
+          "hash": "f44924fed097fe8a2b67a81fcd2c299004a6fbf46f6b6ee0af17443e537c923e",
+          "length": 515,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Ezekiel 45 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.45:P:original-chapter-introduction",
+          "hash": "1bff7fe6e7febda2156f867b09718af80d86f8ae243cc0f9b74bac65fa198e13",
+          "length": 797,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Daniel 7 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:DAN.7:P:original-chapter-introduction",
+          "hash": "6488b13bb2cc4314c358d0510cd8abd92a42feca993082107cc58472219cffe0",
+          "length": 773,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Daniel 9 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:DAN.9:P:original-chapter-introduction",
+          "hash": "4f61ae63e95947361838af88d6e3d4ad614550b11cdd3e55659dac1629be4fb5",
+          "length": 696,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Daniel 10 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:DAN.10:P:original-chapter-introduction",
+          "hash": "e85fdeb3eb42e07178c9271616aeebbec08c594ddc6f6079bddbe67b2a35bed7",
+          "length": 1064,
+          "reason": "existing_author_outline_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Ezekiel 43 and 45 gospel-temple typology retained. Daniel 2 forgotten-dream and four-monarchies interpretation; 3 possible punctuation anomaly; 4 attribution to Nebuchadnezzar and seven-year interpretation; 5 alternative reign lengths, siege chronology and 'twenty years; provision' punctuation; 7 admitted prophetic uncertainty; 8 language and prophetic chronology and Antiochus identification; 9 messianic interpretation; 10 chronology and identification of the heavenly figure retained as Henry's views; not independently verified."
       ]
     }
   ]

@@ -24300,6 +24300,242 @@
           "end": 1560
         }
       ]
+    },
+    "fda2151cece232b6518ad5de80a93f029a3200a5c13a991dcb16381260d47740": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:DAN.2:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/2.json",
+        "chapter_file_sha256": "df46b5d88f11c7969431fa7bcb60bddc87d59ccaaa1ae2aeec0efead99bcac9a",
+        "section_id": "nav:matthew-henry:DAN.2:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 22639,
+        "fragment_sha256": "fda2151cece232b6518ad5de80a93f029a3200a5c13a991dcb16381260d47740",
+        "character_span": [
+          0,
+          1957
+        ]
+      },
+      "text_length": 1482,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:DAN.2:P:original-chapter-introduction:reading:1",
+          "title": "Daniel's prophetic gift and Nebuchadnezzar's dream",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 724
+        },
+        {
+          "id": "nav:matthew-henry:DAN.2:P:original-chapter-introduction:reading:2",
+          "title": "The king's demand, Daniel's prayer and interpretation",
+          "heading_kind": "editorial",
+          "start": 724,
+          "end": 1482
+        }
+      ]
+    },
+    "4f9331f27443d81229e91433ff400b9b5f30db4f527e1604087a8a57e4eb7bfc": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:DAN.3:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/3.json",
+        "chapter_file_sha256": "4a0c64962fa24152d33055de575579c9a54b522895caaa51bb4a02330db8dd5c",
+        "section_id": "nav:matthew-henry:DAN.3:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 22689,
+        "fragment_sha256": "4f9331f27443d81229e91433ff400b9b5f30db4f527e1604087a8a57e4eb7bfc",
+        "character_span": [
+          0,
+          2467
+        ]
+      },
+      "text_length": 1942,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:DAN.3:P:original-chapter-introduction:reading:1",
+          "title": "The three companions and the nature of their honor",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 797
+        },
+        {
+          "id": "nav:matthew-henry:DAN.3:P:original-chapter-introduction:reading:2",
+          "title": "Faithfulness in suffering and deliverance",
+          "heading_kind": "editorial",
+          "start": 797,
+          "end": 1437
+        },
+        {
+          "id": "nav:matthew-henry:DAN.3:P:original-chapter-introduction:reading:3",
+          "title": "Refusal, the furnace and the king's response",
+          "heading_kind": "editorial",
+          "start": 1437,
+          "end": 1942
+        }
+      ]
+    },
+    "0a5626a263164b6b3e404ea42e18240db524049cc06c434e73eb09516655d0fd": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:DAN.4:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/4.json",
+        "chapter_file_sha256": "a7e956a6425a52531f4ffac76d289d962cd5938d0e6a40ed6ad806f7fee3575c",
+        "section_id": "nav:matthew-henry:DAN.4:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 22720,
+        "fragment_sha256": "0a5626a263164b6b3e404ea42e18240db524049cc06c434e73eb09516655d0fd",
+        "character_span": [
+          0,
+          1870
+        ]
+      },
+      "text_length": 1446,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:DAN.4:P:original-chapter-introduction:reading:1",
+          "title": "Nebuchadnezzar's account and acknowledgment of God",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 623
+        },
+        {
+          "id": "nav:matthew-henry:DAN.4:P:original-chapter-introduction:reading:2",
+          "title": "The dream, its fulfillment and the king's confession",
+          "heading_kind": "editorial",
+          "start": 623,
+          "end": 1446
+        }
+      ]
+    },
+    "dd7cd541c1376c8e8be860e584c1538e0f8df4b5ace1ff43ff4ff29dae325fe2": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:DAN.5:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/5.json",
+        "chapter_file_sha256": "8df2d81f10e602dad92eb7164eee61bb4ff1465ebc0370b354fd129225c4be58",
+        "section_id": "nav:matthew-henry:DAN.5:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 22758,
+        "fragment_sha256": "dd7cd541c1376c8e8be860e584c1538e0f8df4b5ace1ff43ff4ff29dae325fe2",
+        "character_span": [
+          0,
+          1839
+        ]
+      },
+      "text_length": 1457,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:DAN.5:P:original-chapter-introduction:reading:1",
+          "title": "Henry's account of Babylon's fall",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 844
+        },
+        {
+          "id": "nav:matthew-henry:DAN.5:P:original-chapter-introduction:reading:2",
+          "title": "Belshazzar's feast, the handwriting and the judgment",
+          "heading_kind": "editorial",
+          "start": 844,
+          "end": 1457
+        }
+      ]
+    },
+    "420df52f2255099cbd2aa55b2227fbe199baf49e4c8f19561f709a9a929bdf85": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:DAN.6:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/6.json",
+        "chapter_file_sha256": "9aca967e5c6213740eff76729cb4a78816848b3b4f7214b884139e6d7f55e0d2",
+        "section_id": "nav:matthew-henry:DAN.6:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 22790,
+        "fragment_sha256": "420df52f2255099cbd2aa55b2227fbe199baf49e4c8f19561f709a9a929bdf85",
+        "character_span": [
+          0,
+          2381
+        ]
+      },
+      "text_length": 1777,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:DAN.6:P:original-chapter-introduction:reading:1",
+          "title": "Daniel's historical selection and the example of faith",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1008
+        },
+        {
+          "id": "nav:matthew-henry:DAN.6:P:original-chapter-introduction:reading:2",
+          "title": "The decree against prayer and Daniel's deliverance",
+          "heading_kind": "editorial",
+          "start": 1008,
+          "end": 1777
+        }
+      ]
+    },
+    "79faabed99e0d99c8c74d80db4e1f55b1c808c972ec5698a509b7f14870ec99b": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:DAN.8:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-daniel-2026-11-11/authors/matthew-henry/DAN/8.json",
+        "chapter_file_sha256": "b6c844c31009dcfdf69d595ca9af9359c6b13a3571e01185c1476a7889fcd990",
+        "section_id": "nav:matthew-henry:DAN.8:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 22848,
+        "fragment_sha256": "79faabed99e0d99c8c74d80db4e1f55b1c808c972ec5698a509b7f14870ec99b",
+        "character_span": [
+          0,
+          1915
+        ]
+      },
+      "text_length": 1630,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:DAN.8:P:original-chapter-introduction:reading:1",
+          "title": "Henry's historical and language framing",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 642
+        },
+        {
+          "id": "nav:matthew-henry:DAN.8:P:original-chapter-introduction:reading:2",
+          "title": "The vision and its interpretation",
+          "heading_kind": "editorial",
+          "start": 642,
+          "end": 1112
+        },
+        {
+          "id": "nav:matthew-henry:DAN.8:P:original-chapter-introduction:reading:3",
+          "title": "Prophecy and guidance for the Jewish church",
+          "heading_kind": "editorial",
+          "start": 1112,
+          "end": 1630
+        }
+      ]
     }
   },
   "migration_audit": {
