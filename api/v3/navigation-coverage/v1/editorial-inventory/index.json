@@ -6874,7 +6874,8 @@
       "indexed_books": [
         "EST"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -7073,7 +7074,8 @@
       "indexed_books": [
         "EST"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -21080,7 +21082,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -22568,7 +22571,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -22592,7 +22596,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -22856,7 +22861,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -22880,7 +22886,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -23144,7 +23151,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -23168,7 +23176,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -23432,7 +23441,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -23696,7 +23706,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -23960,7 +23971,8 @@
       "indexed_books": [
         "PSA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -74663,6 +74675,108 @@
       ],
       "source_scope_observations": [
         "Nehemiah 9 fasting and covenant, 10 marriage and temple obligations, 11 population distribution, 12 wall dedication, 13 ‘joined opinion with Sanballat’, ethnic separation and marriage terminology preserved as source wording. Esther 2 coercive royal selection and ancient court terminology, 3 planned massacre and payment, 4 royal access and fasting, 5 gallows dimensions, 6 reversal and historical court customs, 7 execution language, 8 ‘kings seal’ and outline skips explicit verse 7 retained and flagged without independent historical certification. Raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "9139938e159ce6ba4672192eefd3c9aa73e4332e",
+      "method": "Checkpoint 165: individually reviewed Adam Clarke Esther 9–10 and Psalms 1–7 (12 distinct records); 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EST.9:P:introduction",
+          "hash": "54514a440b1dd2c7fe0f72d6baaee971b21deeea89e1cfc142efb4c2b28dd670",
+          "sections": 2,
+          "length": 841,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 634
+        },
+        {
+          "title": "ANALYSIS OF THE FIRST PSALM",
+          "section_id": "nav:adam-clarke:PSA.1:P:analysis-of-the-first-psalm",
+          "hash": "06292b982767ecb31663319085c6b3af67e9138e8e1aa95c2a4a986e8c2cb109",
+          "sections": 5,
+          "length": 2425,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 679
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EST.10:P:introduction",
+          "hash": "358e3713b4233956046828da998abb5ecf316bf81bf8492037146405a051b148",
+          "length": 137,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "ANALYSIS OF THE SECOND PSALM",
+          "section_id": "nav:adam-clarke:PSA.2:P:analysis-of-the-second-psalm",
+          "hash": "96385bc79ff72fe635a3a3c55238b9fb2996d550f311338205d01b3a7276355b",
+          "length": 28,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.2:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "ANALYSIS OF THE THIRD PSALM",
+          "section_id": "nav:adam-clarke:PSA.3:P:analysis-of-the-third-psalm",
+          "hash": "6bb61ed84cb5e56ca9fd4ba51db894127b7ffd5e2e96f014acda36acaf693b6c",
+          "length": 27,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.3:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "ANALYSIS OF THE FOURTH PSALM",
+          "section_id": "nav:adam-clarke:PSA.4:P:analysis-of-the-fourth-psalm",
+          "hash": "cf40266025cd1541b862b46f1a2a340f87fcadfc7793b0278a2037f265bd8844",
+          "length": 28,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.4:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.5:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.6:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.7:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        }
+      ],
+      "source_scope_observations": [
+        "Esther 9 historical violence, counts and Purim chronology preserved as source claims; Psalm 1 Greek wording, tree/chaff contrast, variant interpretive statements and appended David's Harp reference retained. Psalms 2–4 separate analysis and introduction headings and Psalms 5–7 introduction headings are heading-only indexed fragments; underlying source entries contain further text. Scope/completeness review pending; no expansion or source changes. Raw archive checksum pending."
       ]
     }
   ]
