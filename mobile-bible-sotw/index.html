@@ -678,6 +678,7 @@ body.mobile-beta.beta-light #studyOverlayBody .commentary-reading-unit+.commenta
 body.mobile-beta #studyOverlayBody .commentary-verse-preview[hidden]{display:none!important}
 body.mobile-beta #studyOverlayBody .commentary-verse-preview{margin:0 0 12px}
 body.mobile-beta #studyOverlayBody .commentary-preview-passage-verse+.commentary-preview-passage-verse{margin-top:.65em}
+body.mobile-beta #studyOverlayBody .jacob-linked-commentary[hidden],body.mobile-beta #studyOverlayBody .jacob-scripture-list .discovery-inline-close[hidden]{display:none!important}
 body.mobile-beta #studyOverlayBody .commentary-preview-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;font:600 13px/1.4 "M PLUS 1p",system-ui,sans-serif;color:#b2cbd4;margin-bottom:7px}
 body.mobile-beta #studyOverlayBody .commentary-preview-close{border:0;background:transparent;color:inherit;min-width:44px;min-height:44px;font:600 23px system-ui;cursor:pointer}
 body.mobile-beta #studyOverlayBody .commentary-context .historical-original-copy{white-space:pre-wrap;overflow-wrap:anywhere}
@@ -875,6 +876,37 @@ function jacobDirectAt(e,verse){const p=parseScope(e.scopeKey);return !!(p&&p.bo
 function matchingJacob(e){return jacobDirectAt(e,state.verse)||jacobChapterIntro(e);}
 /* Expose only references attached to entries in the reconciled, published
    Jacob collection. No draft/coverage/staged source is used to build links. */
+// Reverse commentary relationships point to published commentary, not Scripture text.
+function appendJacobLinkedCommentary(parent,record,routing){
+ const linked=state.jacob.find(e=>e.scopeKey===record.scope&&typeof e.commentary==='string'&&e.commentary.trim());
+ if(!linked)return false;
+ const scope=routing.parse(linked.scopeKey);
+ if(!scope)return false;
+ const kind=linked.scopeType==='CHAPTER_INTRODUCTION'?'Chapter Introduction':linked.scopeType==='BOOK_OVERVIEW'?'Book Overview':scope.hasRange&&scope.endVerse!==scope.verse?'Passage Commentary':'Verse Commentary';
+ const reference=routing.label(linked.scopeKey);
+ const wrapper=document.createElement('div');wrapper.className='discovery-reference-entry';
+ const heading=document.createElement('div');heading.className='discovery-inline-heading';
+ const trigger=document.createElement('button');trigger.type='button';trigger.className='discovery-citation discovery-inline-trigger';
+ trigger.textContent=kind+' · '+reference;trigger.setAttribute('aria-expanded','false');
+ trigger.setAttribute('aria-label','Read Jacob Lannom '+kind.toLowerCase()+' on '+reference);
+ const close=document.createElement('button');close.type='button';close.className='discovery-inline-close';close.textContent='×';close.hidden=true;
+ close.setAttribute('aria-label','Close '+kind.toLowerCase()+' on '+reference);
+ const panel=document.createElement('div');panel.className='discovery-inline-preview jacob-linked-commentary';panel.hidden=true;
+ heading.append(trigger,close);wrapper.append(heading,panel);parent.append(wrapper);
+ let rendered=false;
+ function setOpen(open){
+  if(open&&!rendered){
+   const unit=commentaryReadingUnit(panel,kind,reference);
+   const title=document.createElement('h4');title.textContent=linked.title||kind;unit.append(title);
+   appendVisibleCommentary(unit,linked.commentary);
+   rendered=true;
+  }
+  panel.hidden=!open;close.hidden=!open;trigger.setAttribute('aria-expanded',String(open));
+ }
+ trigger.addEventListener('click',()=>setOpen(panel.hidden));
+ close.addEventListener('click',()=>{setOpen(false);trigger.focus({preventScroll:true});});
+ return true;
+}
 function appendJacobScriptureReferences(parent,entry,showIncoming=true){
  const routing=globalThis.SOTWJacobLinks;
  if(!routing||!entry||!Array.isArray(state.jacob))return;
@@ -894,8 +926,12 @@ function appendJacobScriptureReferences(parent,entry,showIncoming=true){
    a.setAttribute('aria-label','Read '+routing.label(record.scope)+' in '+EDITIONS[state.edition][0]);
    const scope=routing.parse(record.scope);
    const scopes=scope?.hasVerse?Array.from({length:scope.endVerse-scope.verse+1},(_,i)=>scope.book+'.'+scope.chapter+'.'+(scope.verse+i)):scope?.hasChapter?[scope.book+'.'+scope.chapter]:[];
-   const inline=scopes.length&&globalThis.SOTWDiscoveryCore?.renderCitation?.(li,{raw:routing.label(record.scope),scopes});
-   if(!inline)li.append(a);
+   if(reverse){
+    if(!appendJacobLinkedCommentary(li,record,routing))continue;
+   }else{
+    const inline=scopes.length&&globalThis.SOTWDiscoveryCore?.renderCitation?.(li,{raw:routing.label(record.scope),scopes});
+    if(!inline)li.append(a);
+   }
    const type=document.createElement('span');type.className='jacob-relation-type';
    type.textContent=' · '+routing.relationshipName(record.relation);
    li.append(type);
@@ -2555,7 +2591,7 @@ editionModal.veil.addEventListener('click',event=>{
 },true);
 </script>
 <script src="./study-ux-repair.js?v=20261129-wordlinkparity1"></script>
-<script src="./discovery-integrations.js?v=20261206-commentary-scope1"></script>
+<script src="./discovery-integrations.js?v=20261206-commentary-scope2"></script>
 <script src="./reader-return.js?v=20261128-finalnav1"></script>
 <script src="./jacob-search.js?v=20261124-jacobsearch6"></script>
 <script src="./reader-trail.js?v=20261128-finalnav1"></script>

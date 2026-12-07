@@ -709,7 +709,7 @@ function createContextNavigation({pane,body,categoryHeading,closeCategory,catego
   if(footer.dataset.contextSurface==='overlay'&&studyView==='author'){
    const units=[...body.querySelectorAll('.commentary-reading-unit')].filter(node=>node.getClientRects().length&&!node.closest('details:not([open])'));
    const readingY=p.top+Math.min(85,p.height*.25);
-   const unit=units.find(node=>{const r=node.getBoundingClientRect();return r.top<=readingY&&r.bottom>readingY;})
+   const unit=[...units].reverse().find(node=>{const r=node.getBoundingClientRect();return r.top<=readingY&&r.bottom>readingY;})
     ||(active?units.find(node=>active.contains(node)):units.find(node=>{const r=node.getBoundingClientRect();return r.bottom>p.top&&r.top<p.bottom;}));
    const scope=unit?.dataset.commentaryScope||active?.dataset.commentaryScope;
    if(scope)trail=[category,scope,...(active&&!active.classList.contains('commentary-intro')&&name!==scope?[name]:[])];
