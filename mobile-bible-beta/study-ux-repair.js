@@ -385,10 +385,9 @@
     betaWordDetail,
     languageButton,
     modernCommentaryMenu,
-    shareVerseAction,
-    // Original ASV 1901 printed scans are a niche source reference.
-    // Keep the entry available, but put it after the main study tools.
-    document.getElementById('asvSourceEntry')
+    document.getElementById('asvSourceEntry'),
+    // Share Scripture is always the final study action.
+    shareVerseAction
   ];
   for(const node of order){if(node)studyScroll.append(node);}
   // The nested lexical/author/PDF overlay stays fixed within the study panel.
