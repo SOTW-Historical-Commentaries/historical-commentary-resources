@@ -602,6 +602,8 @@ body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-action
 body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-action:active{opacity:.75}
 body.mobile-beta #readerMoreModal .reader-menu-navigation{pointer-events:auto}
 body.mobile-beta #readerMoreModal .reader-menu-scroll{touch-action:pan-y}
+/* End native inertial scrolling before a deliberate navigation reset. */
+body.mobile-beta #readerMoreModal .reader-menu-scroll.reader-scroll-reset{overflow-y:hidden!important;-webkit-overflow-scrolling:auto!important;scroll-behavior:auto!important}
 body.mobile-beta #readerMoreModal .reader-info-link,body.mobile-beta #readerMoreModal .more-resource-links a{min-height:44px;display:inline-flex;align-items:center;touch-action:manipulation;box-sizing:border-box}
 body.mobile-beta #readerMoreModal .reader-info-entry:not(.reader-info-target)>summary{touch-action:manipulation}
 body.mobile-beta #readerMoreModal .more-resource>summary{touch-action:manipulation;min-height:48px;box-sizing:border-box}
@@ -1317,7 +1319,7 @@ function readerInfoName(target){
 // Native click remains available to mouse, keyboard and assistive technology.
 // For a deliberate touch, activate on release and cancel the compatibility
 // click. Do not activate a drag, multitouch, or a cancelled gesture.
-function bindReaderFooterAction(button,action){
+function bindReaderFooterAction(button,action,footer=true){
  let tap=null;
  const clear=()=>{tap=null;};
  button.addEventListener('touchstart',event=>{
@@ -1332,7 +1334,7 @@ function bindReaderFooterAction(button,action){
  button.addEventListener('touchcancel',clear,{passive:true});
  button.addEventListener('touchend',event=>{
   const start=tap;clear();
-  if(!start||event.touches.length||start.target!==readerInfoTarget||readerInfoNav.hidden||button.hidden||!event.cancelable)return;
+  if(!start||event.touches.length||start.target!==readerInfoTarget||!moreModal.veil.classList.contains('is-open')||(footer&&readerInfoNav.hidden)||button.hidden||!event.cancelable)return;
   const point=Array.from(event.changedTouches).find(t=>t.identifier===start.id);
   if(!point||Math.hypot(point.clientX-start.x,point.clientY-start.y)>12)return;
   const rect=button.getBoundingClientRect();
@@ -1341,10 +1343,32 @@ function bindReaderFooterAction(button,action){
  },{passive:false});
  button.addEventListener('click',action);
 }
-bindReaderFooterAction(readerInfoHeadingBack,()=>{
- readerInfoScroll.scrollTop=0;
+// Temporarily remove the scroll container from native momentum scrolling.
+// Keep the same DOM, layout, focus and styles; restore normal scrolling after
+// the reset has been committed across two animation frames.
+let readerScrollResetGeneration=0;
+function stopReaderInfoMomentum(){
+ const pane=readerInfoScroll;
+ const generation=++readerScrollResetGeneration;
+ pane.classList.add('reader-scroll-reset');
+ void pane.offsetHeight;
+ return generation;
+}
+function resetReaderInfoScroll(top,generation=stopReaderInfoMomentum()){
+ const pane=readerInfoScroll;
+ const desired=Math.max(0,Number(top)||0);
+ pane.scrollTop=desired;
  updateReaderInfoContext();
-});
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{
+  if(generation!==readerScrollResetGeneration)return;
+  pane.scrollTop=desired;
+  pane.classList.remove('reader-scroll-reset');
+  void pane.offsetHeight;
+  pane.scrollTop=desired;
+  updateReaderInfoContext();
+ }));
+}
+bindReaderFooterAction(readerInfoHeadingBack,()=>resetReaderInfoScroll(0));
 bindReaderFooterAction(readerInfoSectionClose,readerInfoGoBack);
 function updateReaderInfoContext(){
  readerInfoFrame=0;
@@ -1402,23 +1426,27 @@ function openReaderInformationTarget(target,origin){
   if(readerInfoTarget===target)return true;
   readerInfoTrail.push({target:readerInfoTarget,scroll:panel.scrollTop,origin});
  }else{readerInfoOrigin=origin||null;readerInfoTrail.length=0;}
+ const reset=stopReaderInfoMomentum();
  readerInfoShow(target);
  syncMoreAppearance();moreModal.veil.classList.add('is-open');
- panel.scrollTop=0;
- requestAnimationFrame(()=>{if(readerInfoTarget!==target)return;target.querySelector(':scope > summary')?.focus({preventScroll:true});panel.scrollTop=0;updateReaderInfoContext();});
+ target.querySelector(':scope > summary')?.focus({preventScroll:true});
+ resetReaderInfoScroll(0,reset);
  return true;
 }
 function readerInfoGoBack(){
+ const reset=stopReaderInfoMomentum();
  const previous=readerInfoTrail.pop();
  if(previous){
   readerInfoShow(previous.target);
-  readerInfoScroll.scrollTop=previous.scroll;
-  updateReaderInfoContext();
-  requestAnimationFrame(()=>{if(readerInfoTarget!==previous.target)return;previous.origin?.focus({preventScroll:true});readerInfoScroll.scrollTop=previous.scroll;updateReaderInfoContext();});
+  previous.origin?.focus({preventScroll:true});
+  resetReaderInfoScroll(previous.scroll,reset);
  }
- else moreModal.veil.classList.remove('is-open');
+ else{
+  moreModal.veil.classList.remove('is-open');
+  resetReaderInfoScroll(0,reset);
+ }
 }
-readerInfoBack.addEventListener('click',readerInfoGoBack);
+bindReaderFooterAction(readerInfoBack,readerInfoGoBack,false);
 new MutationObserver(()=>{if(!moreModal.veil.classList.contains('is-open')){const origin=readerInfoOrigin;readerInfoOrigin=null;readerInfoTrail.length=0;readerInfoShow(null);for(const [key,node] of readerLibraryTargets)if(key.startsWith('current-preface/')){node.remove();readerLibraryTargets.delete(key);}readerInfoScroll.scrollTop=0;origin?.focus({preventScroll:true});}}).observe(moreModal.veil,{attributes:true,attributeFilter:['class']});
 document.addEventListener('click',event=>{
  const origin=event.target.closest('button,a');if(!origin)return;
@@ -1576,7 +1604,7 @@ $('readerEdition').addEventListener('click',()=>{
  openModal(editionModal);
 });
 $('modernSearchButton').addEventListener('click',()=>{openModal(searchModal);positionSearchViewport();searchInput.value='';modernSearchRender();searchInput.focus()});
-$('modernMoreButton').addEventListener('click',()=>{syncMoreAppearance();positionSearchViewport();openModal(moreModal);readerInfoScroll.scrollTop=0;moreModal.panel.querySelector('.modal-close')?.focus({preventScroll:true});readerInfoScroll.scrollTop=0});
+$('modernMoreButton').addEventListener('click',()=>{syncMoreAppearance();positionSearchViewport();openModal(moreModal);readerInfoHead.querySelector('.modal-close:not([hidden])')?.focus({preventScroll:true});resetReaderInfoScroll(0)});
 $('modernThemeButton').addEventListener('click',()=>{document.body.classList.toggle('beta-light');betaStore();syncMoreAppearance()});
 function modernUpdateHeader(){
  $('readerLocation').innerHTML='';$('readerLocation').append(document.createTextNode(bookInfo().name+' '+state.chapter));
