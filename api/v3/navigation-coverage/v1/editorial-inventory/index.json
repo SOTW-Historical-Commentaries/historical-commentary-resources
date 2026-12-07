@@ -39965,7 +39965,14 @@
       "indexed_books": [
         "HAB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1123,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "c9a9904f9a94fe116a1615349c551277c9518617b43540fc2b2078f7e1d10382"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -39989,7 +39996,8 @@
       "indexed_books": [
         "HAB"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -40044,7 +40052,14 @@
       "indexed_books": [
         "HAG"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 887,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "e1bea358a7e98f0b05f610c79c29b22bbc683306291cbcbc37a4ceb22147bd83"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -55039,7 +55054,14 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 785,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "77a1cf506649527e156600cb4da830ffb35784976c21e12234bf5a86b3c9e31c"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -55063,7 +55085,14 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1137,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "4746467593a03ec24132d98fe0cd0169adfd84592ad8a809c125c10cd0706720"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -55087,7 +55116,14 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1096,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "0bb789b63806b3cb5066511b558889bc61d5f9ffb934d2e79395f6659659d984"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -55111,7 +55147,8 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -55135,7 +55172,14 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 733,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "66600a0444264c7803b5faebf01e268e0bb719a2a6f3cd4c6e06ee4f40954df6"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -55159,7 +55203,8 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -55183,7 +55228,8 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -55262,7 +55308,14 @@
       "indexed_books": [
         "ZEP"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 707,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "914b2762c7b4cb3578a4a0375e6434f6405bf6d6e0a388d1488fc359c13009f4"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -55286,7 +55339,14 @@
       "indexed_books": [
         "ZEP"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 866,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "b24fd96f3cff5a52c53fafc9421aa3408bee004095d3eed67ab34a2671e5f6f1"
+      }
     }
   ],
   "association_audit": {
@@ -67315,6 +67375,118 @@
       ],
       "source_scope_observations": [
         "Amos 9 and Micah 2, 4–6 messianic and church applications; Jonah 2 leviathan comparison and Jonah 4 conjecture about repentance; Micah 5 skipped outline number and incomplete phrase 'Of the great world by it', Micah 6 possible transcription 'wrong course' and incomplete outline, Nahum 2 conquest chronology and identification retained as Henry’s views and flagged for separate source/scope review."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "8056ce3ea33ca2d997e6a761cebcc8e198c32519",
+      "method": "Checkpoint 116: individually reviewed Henry Habakkuk 2–3, Zephaniah 2–3, Haggai 2 and Zechariah 2–8; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Habakkuk 3 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:HAB.3:P:habakkuk-3-original-chapter-introduction",
+          "hash": "c38b7791e71f69eabf09915918a0735dc1c62893e346b4d4ea556669eed5a326",
+          "length": 1470,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 821,
+          "prior_sections": 0
+        },
+        {
+          "title": "Zechariah 5 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ZEC.5:P:zechariah-5-original-chapter-introduction",
+          "hash": "bb0cd3ea6da6d1e7ca5713336cf92cea76e7b5b3e43c17858d8d0ccd07b6a024",
+          "length": 1447,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 760,
+          "prior_sections": 0
+        },
+        {
+          "title": "Zechariah 7 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ZEC.7:P:zechariah-7-original-chapter-introduction",
+          "hash": "c9380d51da29367172e96c82c4b309c7690d61e7c14b444ade24a5aa7868d839",
+          "length": 1344,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 516,
+          "prior_sections": 0
+        },
+        {
+          "title": "Zechariah 8 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ZEC.8:P:zechariah-8-original-chapter-introduction",
+          "hash": "fae80535949163c0a9816231ff1aaa49c38b6257c6331234d5a6d22927416635",
+          "length": 1288,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 820,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Habakkuk 2 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:HAB.2:P:habakkuk-2-original-chapter-introduction",
+          "hash": "c9a9904f9a94fe116a1615349c551277c9518617b43540fc2b2078f7e1d10382",
+          "length": 1123,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Zephaniah 2 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ZEP.2:P:zephaniah-2-original-chapter-introduction",
+          "hash": "914b2762c7b4cb3578a4a0375e6434f6405bf6d6e0a388d1488fc359c13009f4",
+          "length": 707,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Zephaniah 3 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ZEP.3:P:zephaniah-3-original-chapter-introduction",
+          "hash": "b24fd96f3cff5a52c53fafc9421aa3408bee004095d3eed67ab34a2671e5f6f1",
+          "length": 866,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Haggai 2 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:HAG.2:P:haggai-2-original-chapter-introduction",
+          "hash": "e1bea358a7e98f0b05f610c79c29b22bbc683306291cbcbc37a4ceb22147bd83",
+          "length": 887,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Zechariah 2 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ZEC.2:P:zechariah-2-original-chapter-introduction",
+          "hash": "77a1cf506649527e156600cb4da830ffb35784976c21e12234bf5a86b3c9e31c",
+          "length": 785,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Zechariah 3 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ZEC.3:P:zechariah-3-original-chapter-introduction",
+          "hash": "4746467593a03ec24132d98fe0cd0169adfd84592ad8a809c125c10cd0706720",
+          "length": 1137,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Zechariah 4 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ZEC.4:P:zechariah-4-original-chapter-introduction",
+          "hash": "0bb789b63806b3cb5066511b558889bc61d5f9ffb934d2e79395f6659659d984",
+          "length": 1096,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Zechariah 6 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ZEC.6:P:zechariah-6-original-chapter-introduction",
+          "hash": "66600a0444264c7803b5faebf01e268e0bb719a2a6f3cd4c6e06ee4f40954df6",
+          "length": 733,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Habakkuk 2 Chaldean historical and moral application, Habakkuk 3 conjectured prayer use during captivity, Zephaniah 3 gospel fulfillment, Haggai 2 messianic temple and Zerubbabel application, Zechariah 3 and 6 Christ typology, Zechariah 5 uncertainty about ephah destination and Zechariah 7 conjectured discourse timing/seventy years retained and flagged as Henry’s views; no independent historical or theological certification."
       ]
     }
   ]

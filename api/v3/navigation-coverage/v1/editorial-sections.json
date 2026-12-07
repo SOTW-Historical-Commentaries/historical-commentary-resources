@@ -24823,6 +24823,161 @@
           "end": 1612
         }
       ]
+    },
+    "c38b7791e71f69eabf09915918a0735dc1c62893e346b4d4ea556669eed5a326": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:HAB.3:P:habakkuk-3-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-habakkuk-2026-11-11/authors/matthew-henry/HAB/3.json",
+        "chapter_file_sha256": "ba2be859ec795315759301b4695dc6d49ca84ca1c5ebaa1fcf1bfd06e8fb5b72",
+        "section_id": "nav:matthew-henry:HAB.3:P:habakkuk-3-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 23711,
+        "fragment_sha256": "c38b7791e71f69eabf09915918a0735dc1c62893e346b4d4ea556669eed5a326",
+        "character_span": [
+          0,
+          1986
+        ]
+      },
+      "text_length": 1470,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:HAB.3:P:habakkuk-3-original-chapter-introduction:reading:1",
+          "title": "The prophet's prayer and its setting",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 821
+        },
+        {
+          "id": "nav:matthew-henry:HAB.3:P:habakkuk-3-original-chapter-introduction:reading:2",
+          "title": "Petition, remembered deliverance and hope",
+          "heading_kind": "editorial",
+          "start": 821,
+          "end": 1470
+        }
+      ]
+    },
+    "bb0cd3ea6da6d1e7ca5713336cf92cea76e7b5b3e43c17858d8d0ccd07b6a024": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ZEC.5:P:zechariah-5-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/5.json",
+        "chapter_file_sha256": "6c8dd0b4218b702f01eecaf2ca9b092c678b89e38ef8f60f2742c68f82b0e516",
+        "section_id": "nav:matthew-henry:ZEC.5:P:zechariah-5-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 23892,
+        "fragment_sha256": "bb0cd3ea6da6d1e7ca5713336cf92cea76e7b5b3e43c17858d8d0ccd07b6a024",
+        "character_span": [
+          0,
+          1736
+        ]
+      },
+      "text_length": 1447,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ZEC.5:P:zechariah-5-original-chapter-introduction:reading:1",
+          "title": "From visions of peace to warnings of judgment",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 760
+        },
+        {
+          "id": "nav:matthew-henry:ZEC.5:P:zechariah-5-original-chapter-introduction:reading:2",
+          "title": "The flying roll and the ephah",
+          "heading_kind": "editorial",
+          "start": 760,
+          "end": 1447
+        }
+      ]
+    },
+    "c9380d51da29367172e96c82c4b309c7690d61e7c14b444ade24a5aa7868d839": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ZEC.7:P:zechariah-7-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/7.json",
+        "chapter_file_sha256": "28ee9ebecfeff6d1034a634ce4f70ea65d754f791bd324655c072d0501f52068",
+        "section_id": "nav:matthew-henry:ZEC.7:P:zechariah-7-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 23920,
+        "fragment_sha256": "c9380d51da29367172e96c82c4b309c7690d61e7c14b444ade24a5aa7868d839",
+        "character_span": [
+          0,
+          1743
+        ]
+      },
+      "text_length": 1344,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ZEC.7:P:zechariah-7-original-chapter-introduction:reading:1",
+          "title": "The question about fasting",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 438
+        },
+        {
+          "id": "nav:matthew-henry:ZEC.7:P:zechariah-7-original-chapter-introduction:reading:2",
+          "title": "The structure of the prophetic answer",
+          "heading_kind": "editorial",
+          "start": 438,
+          "end": 828
+        },
+        {
+          "id": "nav:matthew-henry:ZEC.7:P:zechariah-7-original-chapter-introduction:reading:3",
+          "title": "Reproof, reform and coming mercy",
+          "heading_kind": "editorial",
+          "start": 828,
+          "end": 1344
+        }
+      ]
+    },
+    "fae80535949163c0a9816231ff1aaa49c38b6257c6331234d5a6d22927416635": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ZEC.8:P:zechariah-8-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/8.json",
+        "chapter_file_sha256": "f2455302e43372cc97eb3b5741e94c33e9cc0a5fc2976c3197b4b1f1a8750550",
+        "section_id": "nav:matthew-henry:ZEC.8:P:zechariah-8-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 23935,
+        "fragment_sha256": "fae80535949163c0a9816231ff1aaa49c38b6257c6331234d5a6d22927416635",
+        "character_span": [
+          0,
+          1800
+        ]
+      },
+      "text_length": 1288,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ZEC.8:P:zechariah-8-original-chapter-introduction:reading:1",
+          "title": "Encouragement following reproof",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 468
+        },
+        {
+          "id": "nav:matthew-henry:ZEC.8:P:zechariah-8-original-chapter-introduction:reading:2",
+          "title": "The two messages of restoration and mercy",
+          "heading_kind": "editorial",
+          "start": 468,
+          "end": 1288
+        }
+      ]
     }
   },
   "migration_audit": {
