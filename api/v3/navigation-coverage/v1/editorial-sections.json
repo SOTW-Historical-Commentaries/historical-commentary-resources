@@ -31865,6 +31865,195 @@
           "end": 895
         }
       ]
+    },
+    "992c7271b947e413e210e1c60bab6cec4a3a3aa9637abda88a8a44b8357b16f5": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JOS.24:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-joshua-2026-11-04/authors/adam-clarke/JOS/24.json",
+        "chapter_file_sha256": "e85a6691fd8dbbf7d43e1a8816e99b437f692d76306502f472d1f7fdab777e3c",
+        "section_id": "nav:adam-clarke:JOS.24:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:JOS.24.1-1:6:452881:5098",
+        "fragment_sha256": "992c7271b947e413e210e1c60bab6cec4a3a3aa9637abda88a8a44b8357b16f5",
+        "character_span": [
+          0,
+          2857
+        ]
+      },
+      "text_length": 1419,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JOS.24:P:chapter-introduction:reading:1",
+          "title": "God’s dealings with Israel",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 493
+        },
+        {
+          "id": "nav:adam-clarke:JOS.24:P:chapter-introduction:reading:2",
+          "title": "The call to serve Jehovah",
+          "heading_kind": "editorial",
+          "start": 493,
+          "end": 1068
+        },
+        {
+          "id": "nav:adam-clarke:JOS.24:P:chapter-introduction:reading:3",
+          "title": "Covenant and concluding memorials",
+          "heading_kind": "editorial",
+          "start": 1068,
+          "end": 1419
+        }
+      ]
+    },
+    "1dd32280bc41fb4042cf9f3320804d541fbe53c49e030edabb1dd3b9731524c6": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JDG.6:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-judges-2026-11-05/authors/adam-clarke/JDG/6.json",
+        "chapter_file_sha256": "5c6f3b609375bc1ab1d6d26fd1f154676b85387218e02d15c769cefbd6623669",
+        "section_id": "nav:adam-clarke:JDG.6:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:JDG.6.1-1:7:115440:2115",
+        "fragment_sha256": "1dd32280bc41fb4042cf9f3320804d541fbe53c49e030edabb1dd3b9731524c6",
+        "character_span": [
+          32,
+          1648
+        ]
+      },
+      "text_length": 920,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JDG.6:P:chapter-introduction:reading:1",
+          "title": "Oppression and Gideon’s commission",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 500
+        },
+        {
+          "id": "nav:adam-clarke:JDG.6:P:chapter-introduction:reading:2",
+          "title": "The altar and preparations for deliverance",
+          "heading_kind": "editorial",
+          "start": 500,
+          "end": 920
+        }
+      ]
+    },
+    "f328c2d552411a9c8eca0e8ec0b9e8d244aeb811185605b860b4e24aea6000ed": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JDG.7:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-judges-2026-11-05/authors/adam-clarke/JDG/7.json",
+        "chapter_file_sha256": "5a87e355c72b638de050ca11d8bc433e69ba7d3ef093c02548ee61825542c6b4",
+        "section_id": "nav:adam-clarke:JDG.7:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:JDG.7.1-1:7:137710:2234",
+        "fragment_sha256": "f328c2d552411a9c8eca0e8ec0b9e8d244aeb811185605b860b4e24aea6000ed",
+        "character_span": [
+          32,
+          1567
+        ]
+      },
+      "text_length": 978,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JDG.7:P:chapter-introduction:reading:1",
+          "title": "The chosen company and the dream",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 495
+        },
+        {
+          "id": "nav:adam-clarke:JDG.7:P:chapter-introduction:reading:2",
+          "title": "Defeat of the Midianites",
+          "heading_kind": "editorial",
+          "start": 495,
+          "end": 978
+        }
+      ]
+    },
+    "5aca3eed333590695a0eed2651037e16dcef92a0f75bb4c091b97d063dfa5183": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JDG.8:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-judges-2026-11-05/authors/adam-clarke/JDG/8.json",
+        "chapter_file_sha256": "1bdc5fa3d8c38e2acc5d297488deb92dbaef8d43b49b90e41f79308e2a15f051",
+        "section_id": "nav:adam-clarke:JDG.8:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:JDG.8.1-1:7:154393:2451",
+        "fragment_sha256": "5aca3eed333590695a0eed2651037e16dcef92a0f75bb4c091b97d063dfa5183",
+        "character_span": [
+          32,
+          1939
+        ]
+      },
+      "text_length": 1080,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JDG.8:P:chapter-introduction:reading:1",
+          "title": "Pursuit and defeat of the kings",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 635
+        },
+        {
+          "id": "nav:adam-clarke:JDG.8:P:chapter-introduction:reading:2",
+          "title": "Gideon’s refusal and the ephod",
+          "heading_kind": "editorial",
+          "start": 635,
+          "end": 1080
+        }
+      ]
+    },
+    "ebfde9b1af16efc93267dafc7bd2e629fb9a5a786bfeca2d024bc9efc028ec75": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JDG.9:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-judges-2026-11-05/authors/adam-clarke/JDG/9.json",
+        "chapter_file_sha256": "83043791a51b27409156d222ca863a4ff45a533d530439738e8a6688e837dca6",
+        "section_id": "nav:adam-clarke:JDG.9:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:JDG.9.1-1:7:179484:2074",
+        "fragment_sha256": "ebfde9b1af16efc93267dafc7bd2e629fb9a5a786bfeca2d024bc9efc028ec75",
+        "character_span": [
+          32,
+          1661
+        ]
+      },
+      "text_length": 1013,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JDG.9:P:chapter-introduction:reading:1",
+          "title": "Abimelech and Jotham’s parable",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 234
+        },
+        {
+          "id": "nav:adam-clarke:JDG.9:P:chapter-introduction:reading:2",
+          "title": "Shechem’s revolt and destruction",
+          "heading_kind": "editorial",
+          "start": 234,
+          "end": 739
+        },
+        {
+          "id": "nav:adam-clarke:JDG.9:P:chapter-introduction:reading:3",
+          "title": "Abimelech’s downfall",
+          "heading_kind": "editorial",
+          "start": 739,
+          "end": 1013
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -38654,6 +38843,117 @@
       ],
       "source_scope_observations": [
         "Joshua 13 remaining land and tribal allotments; 15 ancient marriage language and conquest; 17 tribute; 21 city counts and fulfillment; 22 altar and national worship; 23 ‘fulfilled own them’ retained as source wording. Ancient historical and theological claims preserved without independent certification; scope and raw archive checksum review pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "46ac10b44b98f3ad6b39ffed8505a26d29305595",
+      "method": "Checkpoint 151: individually reviewed Adam Clarke Joshua 24 and Judges 2–12; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Introduction · Joshua 24",
+          "section_id": "nav:adam-clarke:JOS.24:P:chapter-introduction",
+          "hash": "992c7271b947e413e210e1c60bab6cec4a3a3aa9637abda88a8a44b8357b16f5",
+          "sections": 3,
+          "length": 1419,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 575
+        },
+        {
+          "title": "Judges 6 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.6:P:chapter-introduction",
+          "hash": "1dd32280bc41fb4042cf9f3320804d541fbe53c49e030edabb1dd3b9731524c6",
+          "sections": 2,
+          "length": 920,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 500
+        },
+        {
+          "title": "Judges 7 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.7:P:chapter-introduction",
+          "hash": "f328c2d552411a9c8eca0e8ec0b9e8d244aeb811185605b860b4e24aea6000ed",
+          "sections": 2,
+          "length": 978,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 495
+        },
+        {
+          "title": "Judges 8 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.8:P:chapter-introduction",
+          "hash": "5aca3eed333590695a0eed2651037e16dcef92a0f75bb4c091b97d063dfa5183",
+          "sections": 2,
+          "length": 1080,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 635
+        },
+        {
+          "title": "Judges 9 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.9:P:chapter-introduction",
+          "hash": "ebfde9b1af16efc93267dafc7bd2e629fb9a5a786bfeca2d024bc9efc028ec75",
+          "sections": 3,
+          "length": 1013,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 505
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Judges 2 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.2:P:chapter-introduction",
+          "hash": "fa585110b4b039bf833d25cec8d47c3358b1e7d9580f43a6c92599d0caed8d44",
+          "length": 700,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Judges 3 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.3:P:chapter-introduction",
+          "hash": "a5b45937d5327cb9aff1fa85a95cc0dc35614d74b623d22af7582de5bb2af46f",
+          "length": 656,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Judges 4 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.4:P:chapter-introduction",
+          "hash": "408da550e26d8b5edee4dc3da113745c7038c71c88ec3ba0b2d61b8dab6fd72a",
+          "length": 552,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Judges 5 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.5:P:chapter-introduction",
+          "hash": "0603c1ab34820f2752628684e4dba9ae36ae130d95fbc3dff2974d134507ee8a",
+          "length": 130,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Judges 10 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.10:P:chapter-introduction",
+          "hash": "fb17b7f6b50747fba2149e12d5e5a59e2460b5d04935ef98c5d4cc7ec1b7dce5",
+          "length": 509,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Judges 11 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.11:P:chapter-introduction",
+          "hash": "98a8d39ae89397dfca26ee4eb2a02485e5bf84069bbe086bef876397f1fc6b50",
+          "length": 591,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Judges 12 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.12:P:chapter-introduction",
+          "hash": "e4beb2b8da75691ed05d883a4d3f88a6faeff28806fabd79e3ea541b215f08ea",
+          "length": 645,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Joshua 24 covenant and burial wording; Judges 3 ‘nations that we left’ and outline ends at 30, 4 ‘deliver then’, 8 seventy-one sons, 9 outline gap 5–6 and verse 46–50 range, 11 dedication of Jephthah’s daughter (interpretive wording), 12 ancient conflict and count. Preserve all original wording without endorsement or independent historical/theological certification. Raw archive checksum and scope review pending."
       ]
     }
   ]
