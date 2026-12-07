@@ -43652,6 +43652,101 @@
       "source_scope_observations": [
         "Psalms 104–115 each index only the Introduction heading; underlying entries contain additional introductory material. Preserve indexed fragments and flag extraction scope/completeness. Identical heading hashes do not merge distinct source entry/section identities. Raw archive checksum pending."
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "eb579f65e2ea2e5efffd33778c66e4e3a9984758",
+      "method": "Checkpoint 175: individually checked Adam Clarke Psalms 116–127 (12 distinct indexed introductions); heading-only fragments preserved",
+      "records": [],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.116:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.117:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.118:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.119:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.120:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.121:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.122:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.123:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.124:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.125:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.126:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PSA.127:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        }
+      ],
+      "source_scope_observations": [
+        "Psalms 116–127 each index only the Introduction heading; underlying entries contain additional introductory material. Psalm 118 retains the full entry in reader_content_plain without a separated reader span; flagged rather than reclassified. Preserve historical attribution and captivity conjectures, manuscript comparisons, Psalm 119 acrostic discussion and Psalm 122 'governmentof' wording without correction. Identical heading hashes do not merge distinct source identities. Raw archive checksum pending."
+      ]
     }
   ]
 }
