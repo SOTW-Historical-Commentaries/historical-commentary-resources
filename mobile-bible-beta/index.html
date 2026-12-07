@@ -611,9 +611,20 @@ body.mobile-beta #readerMoreModal .reader-current-preface{display:none!important
 body.mobile-beta #readerMoreModal .reader-current-preface.reader-info-target{display:block!important}
 body.mobile-beta #readerMoreModal .reader-current-preface .historical-original-copy{white-space:pre-wrap;overflow-wrap:anywhere}
 
-/* Commentary information is reachable from study controls, not the main menu. */
-body.mobile-beta #readerMoreModal .reader-commentary-reference{display:none!important}
-body.mobile-beta #readerMoreModal .reader-commentary-reference.reader-info-branch{display:block!important}
+/* Individual commentary profiles, using the existing focused menu navigation. */
+body.mobile-beta #readerMoreModal .reader-commentary-directory:not(.reader-info-target):not(.reader-info-branch){display:none!important}
+body.mobile-beta #readerMoreModal .reader-menu-group-title{font:700 13px/1.45 "M PLUS 1p",system-ui,sans-serif;color:#a9c5cf;letter-spacing:.035em;margin:18px 8px 7px;padding:0}
+body.mobile-beta #readerMoreModal .reader-commentary-reference>.more-resource>summary{padding:11px 30px 11px 8px!important;min-height:44px;position:relative;list-style:none}
+body.mobile-beta #readerMoreModal .reader-commentary-reference>.more-resource:not(.reader-info-target)>summary::after{content:'›'!important;font:700 21px/1 system-ui;color:#a5cbd6;position:absolute;right:10px;top:50%;transform:translateY(-50%)}
+body.mobile-beta #readerMoreModal .reader-commentary-reference>.more-resource>summary::-webkit-details-marker{display:none}
+body.mobile-beta #readerMoreModal .reader-author-profile.reader-info-target>.reader-library-overview{border:0!important;margin:0!important;padding:0!important}
+body.mobile-beta #readerMoreModal .reader-author-profile.reader-info-target>.reader-library-overview>summary{display:none!important}
+body.mobile-beta #readerMoreModal .reader-author-profile.reader-info-target>.reader-library-overview>p{margin:0 0 16px!important}
+body.mobile-beta.beta-light #readerMoreModal .reader-menu-group-title,body.mobile-beta.beta-light #readerMoreModal .reader-commentary-reference>.more-resource:not(.reader-info-target)>summary::after{color:#497782}
+body.mobile-beta #readerMoreModal .modal-head{margin-bottom:0!important}
+body.mobile-beta #readerMoreModal #shareCurrentVerse{border-top:0!important;min-height:44px!important;text-align:left;padding:11px 8px!important;font-size:16px!important}
+body.mobile-beta #readerMoreModal #modernThemeButton{min-height:44px!important;padding:11px 8px!important}
+
 body.mobile-beta .commentary-reference-actions{margin-top:16px;padding-top:8px;border-top:1px solid #45616d}
 body.mobile-beta .commentary-reference-actions .available-author{width:100%}
 body.mobile-beta.beta-light .commentary-reference-actions{border-top-color:#a4b8bf}
@@ -1076,7 +1087,7 @@ const moreModal=modalLayer('readerMoreModal','Reader Menu');
 moreModal.panel.setAttribute('aria-label','About Servants of the Way sources and appearance settings');
 const moreIntro=document.createElement('p');moreIntro.className='modern-panel-desc';
 moreIntro.textContent='Explore the resources available in this reader and learn how to use them.';
-moreModal.panel.append(moreIntro);
+// The root menu is a compact directory; introductory text belongs in resource pages.
 const aboutReaderIdentity=document.createElement('div');aboutReaderIdentity.className='reader-citation-identity';
 const aboutReaderMark=document.createElement('img');aboutReaderMark.src='./icons/cgbc-sotw/icon-192.png';aboutReaderMark.alt='Servants of the Way reader identity';aboutReaderMark.loading='eager';
 const aboutReaderCaption=document.createElement('span');aboutReaderCaption.textContent='Reader: Servants of the Way. Publisher credits for each source are below.';
@@ -1292,6 +1303,10 @@ function readerInfoShow(target){
    if(p!==target)p.classList.add('reader-info-branch');
    if(p.tagName==='DETAILS'&&!p.open){p.open=true;readerInfoOpened.push(p);}
   }
+  if(target.classList.contains('reader-author-profile')){
+   const profile=target.querySelector(':scope > .reader-library-overview');
+   if(profile&&!profile.open){profile.open=true;readerInfoOpened.push(profile);}
+  }
  }
  readerInfoBack.hidden=!readerInfoOrigin&&!readerInfoTrail.length;
 }
@@ -1398,16 +1413,36 @@ function historicalEnhanceMenu(){
  }
 }
 historicalEnhanceMenu();
-// Commentary reference material is available through commentary study, not the root hamburger.
+// The root menu lists each commentator separately. The existing SEO directory
+// remains a focused link target, not a long parent folder of author profiles.
 const commentaryReferenceSection=document.createElement('section');
 commentaryReferenceSection.className='reader-commentary-reference';
-commentaryReferenceSection.setAttribute('aria-label','Commentary library information');
-for(const path of ['commentators/','jacob-lannom/']){
- const item=readerLibraryTargets.get(path);
- if(!item)throw Error('Missing commentary information route: '+path);
+commentaryReferenceSection.setAttribute('aria-label','Commentators');
+const commentaryHeading=document.createElement('h3');
+commentaryHeading.className='reader-menu-group-title';commentaryHeading.textContent='Commentators';
+commentaryReferenceSection.append(commentaryHeading);
+const commentaryDirectory=readerLibraryTargets.get('commentators/');
+if(commentaryDirectory){
+ commentaryDirectory.classList.add('reader-commentary-directory');
+ commentaryDirectory.before(commentaryReferenceSection);
+}else sourcesSection.append(commentaryReferenceSection);
+for(const [path,label] of [
+ ['commentators/matthew-henry/','Matthew Henry'],
+ ['commentators/john-calvin/','John Calvin'],
+ ['commentators/adam-clarke/','Adam Clarke'],
+ ['commentators/jamieson-fausset-brown/','Jamieson, Fausset & Brown'],
+ ['commentators/keil-delitzsch/','Keil & Delitzsch'],
+ ['commentators/john-gill/','John Gill'],
+ ['jacob-lannom/','Jacob Lannom']
+]){
+ const item=readerLibraryTargets.get(path);if(!item)continue;
+ const summary=item.querySelector(':scope > summary');summary.textContent=label;
+ item.classList.add('reader-author-profile');
+ const overview=item.querySelector(':scope > .reader-library-overview');
+ if(overview)summary.after(overview);
  commentaryReferenceSection.append(item);
 }
-moreModal.panel.append(commentaryReferenceSection);
+
 for(const [path,id] of [['study-tools/bible-topics/','historicalTopicsAttribution'],['study-tools/questions-and-answers/','universalSearchAttribution']]){
  const target=readerLibraryTargets.get(path);if(!target)continue;
  const link=document.createElement('button');link.type='button';link.className='reader-info-link';link.textContent='Publisher credits & source license';link.addEventListener('click',()=>{const credits=document.getElementById(id);if(credits){readerLibraryTargets.set('credits/'+id,credits);openReaderInformation('credits/'+id,link);}});const row=document.createElement('p');row.append(link);target.append(row);
