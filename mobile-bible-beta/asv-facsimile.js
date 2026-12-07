@@ -5,7 +5,7 @@ asvScanButton.type='button';asvScanButton.hidden=true;
 const asvButtonName=document.createElement('span');asvButtonName.textContent='Original printed page';asvButtonName.classList.add('asv-tool-heading');
 const asvButtonPage=document.createElement('small');asvButtonPage.textContent='›';
 asvScanButton.append(asvButtonName,asvButtonPage);
-modernStudyCard.before(asvScanButton);
+modernStudyCard.after(asvScanButton);
 let activeAsvScan=null;
 function compareAsvRef(a,b){
  const A=String(a||'').split('.'),B=String(b||'').split('.');
