@@ -25628,6 +25628,117 @@
           "end": 1724
         }
       ]
+    },
+    "4c9a206239c0ac72a81bcef8ad98df496c4f79aef6820ca23c7e5c797b8923e6": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:LUK.12:P:luke-12-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/12.json",
+        "chapter_file_sha256": "772216dd535179b82b2dbd47d988ed4818d11e4e412ef07287e19fab90652ae3",
+        "section_id": "nav:matthew-henry:LUK.12:P:luke-12-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 2375,
+        "fragment_sha256": "4c9a206239c0ac72a81bcef8ad98df496c4f79aef6820ca23c7e5c797b8923e6",
+        "character_span": [
+          0,
+          1976
+        ]
+      },
+      "text_length": 1462,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:LUK.12:P:luke-12-original-chapter-introduction:reading:1",
+          "title": "Repeated teaching, hypocrisy and covetousness",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 875
+        },
+        {
+          "id": "nav:matthew-henry:LUK.12:P:luke-12-original-chapter-introduction:reading:2",
+          "title": "Providence, watchfulness and preparation",
+          "heading_kind": "editorial",
+          "start": 875,
+          "end": 1462
+        }
+      ]
+    },
+    "8918382e66ab8c5d9293e1712df43e5fe475aacc961012ff13e8be17fb0afe6b": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:LUK.15:P:luke-15-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/15.json",
+        "chapter_file_sha256": "e77e70da13886afac36f69c856138f34e2cc96f674bf25026f5a7624f3089c0c",
+        "section_id": "nav:matthew-henry:LUK.15:P:luke-15-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 2507,
+        "fragment_sha256": "8918382e66ab8c5d9293e1712df43e5fe475aacc961012ff13e8be17fb0afe6b",
+        "character_span": [
+          0,
+          1809
+        ]
+      },
+      "text_length": 1407,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:LUK.15:P:luke-15-original-chapter-introduction:reading:1",
+          "title": "The purpose of the three parables",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 625
+        },
+        {
+          "id": "nav:matthew-henry:LUK.15:P:luke-15-original-chapter-introduction:reading:2",
+          "title": "Repentance and joy over the lost",
+          "heading_kind": "editorial",
+          "start": 625,
+          "end": 1407
+        }
+      ]
+    },
+    "b6df1c2d844c58b985f14939c7ff81f326e01252d50578ba768ae35f84cae7aa": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:LUK.16:P:luke-16-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/16.json",
+        "chapter_file_sha256": "311d5b269395b44467202a57a85280e47d3e49de758fbe7c504862ea7b39ff1b",
+        "section_id": "nav:matthew-henry:LUK.16:P:luke-16-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 2540,
+        "fragment_sha256": "b6df1c2d844c58b985f14939c7ff81f326e01252d50578ba768ae35f84cae7aa",
+        "character_span": [
+          0,
+          1883
+        ]
+      },
+      "text_length": 1481,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:LUK.16:P:luke-16-original-chapter-introduction:reading:1",
+          "title": "Stewardship and the use of worldly possessions",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 932
+        },
+        {
+          "id": "nav:matthew-henry:LUK.16:P:luke-16-original-chapter-introduction:reading:2",
+          "title": "The rich man and Lazarus: warning and accountability",
+          "heading_kind": "editorial",
+          "start": 932,
+          "end": 1481
+        }
+      ]
     }
   },
   "migration_audit": {

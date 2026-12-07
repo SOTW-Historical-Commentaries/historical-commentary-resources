@@ -46346,7 +46346,14 @@
       "indexed_books": [
         "LUK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 837,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "5d3e5f447cf11523ab5ec1c31b459d3b7cc92e4d752bfa985d9aba7de1044706"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -46370,7 +46377,8 @@
       "indexed_books": [
         "LUK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -46394,7 +46402,14 @@
       "indexed_books": [
         "LUK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 780,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "13a1b01048f4295791b8e896afbb8ce3e87be22076456b6ebe4f921a9eea4d8b"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -46418,7 +46433,14 @@
       "indexed_books": [
         "LUK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 917,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "75fd3eb5f4c928ee95032c0b3951c693599b1ce229bfe606b1b49475aa479479"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -46442,7 +46464,8 @@
       "indexed_books": [
         "LUK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -46466,7 +46489,8 @@
       "indexed_books": [
         "LUK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -46490,7 +46514,14 @@
       "indexed_books": [
         "LUK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 600,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "1105e265f999ed92fb9f5b8bb75c1f6d403815be2f432421fd8edd6f707a3ac3"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -46514,7 +46545,14 @@
       "indexed_books": [
         "LUK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 717,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "c03b9bde150ed21e0ec12dccb563b6507a2d9cdbf52840c8946f12d4122c1de5"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -46538,7 +46576,14 @@
       "indexed_books": [
         "LUK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 445,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "d4d7a9227ab3fa44b4fcc1714b334544fe06e928181edfd54b4c85123ac89d27"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -46587,7 +46632,14 @@
       "indexed_books": [
         "LUK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 863,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "419a06aabf9d915c978d204a55b799e4d94b42110e0e9cd26a70d67ca9e851f1"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -46611,7 +46663,14 @@
       "indexed_books": [
         "LUK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 727,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "6b7e9b27c0c1be36a78ba915ca9666137324aade44b8fc9a3b50e30863005469"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -46635,7 +46694,14 @@
       "indexed_books": [
         "LUK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 872,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "59d84af17223d11f9327e7444be780ff7249928112e8b76e9dbf8dae0cdde9b5"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -68352,6 +68418,114 @@
       ],
       "source_scope_observations": [
         "Mark 14 Bethany timing, 15 theological wording about forsakenness, 16 Emmaus identification, longer ending and doubled comma retained; Luke 2 skipped outline VII and overlapping ranges, 3 ‘annuls’ and ‘renew out meditations’, 4 spacing ‘2 .’, 8 three-witness analogy, 9 ‘their for him’, 10 historical pastoral interpretation retained and flagged; no independent textual, theological or historical certification."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "fdc88b948fc55f9b6cb1f818b8ef134c82e47bb7",
+      "method": "Checkpoint 122: individually reviewed Henry Luke 11–22; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Luke 12 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:LUK.12:P:luke-12-original-chapter-introduction",
+          "hash": "4c9a206239c0ac72a81bcef8ad98df496c4f79aef6820ca23c7e5c797b8923e6",
+          "length": 1462,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 875,
+          "prior_sections": 0
+        },
+        {
+          "title": "Luke 15 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:LUK.15:P:luke-15-original-chapter-introduction",
+          "hash": "8918382e66ab8c5d9293e1712df43e5fe475aacc961012ff13e8be17fb0afe6b",
+          "length": 1407,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 782,
+          "prior_sections": 0
+        },
+        {
+          "title": "Luke 16 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:LUK.16:P:luke-16-original-chapter-introduction",
+          "hash": "b6df1c2d844c58b985f14939c7ff81f326e01252d50578ba768ae35f84cae7aa",
+          "length": 1481,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 932,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Luke 11 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:LUK.11:P:luke-11-original-chapter-introduction",
+          "hash": "5d3e5f447cf11523ab5ec1c31b459d3b7cc92e4d752bfa985d9aba7de1044706",
+          "length": 837,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Luke 13 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:LUK.13:P:luke-13-original-chapter-introduction",
+          "hash": "13a1b01048f4295791b8e896afbb8ce3e87be22076456b6ebe4f921a9eea4d8b",
+          "length": 780,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Luke 14 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:LUK.14:P:luke-14-original-chapter-introduction",
+          "hash": "75fd3eb5f4c928ee95032c0b3951c693599b1ce229bfe606b1b49475aa479479",
+          "length": 917,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Luke 17 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:LUK.17:P:luke-17-original-chapter-introduction",
+          "hash": "1105e265f999ed92fb9f5b8bb75c1f6d403815be2f432421fd8edd6f707a3ac3",
+          "length": 600,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Luke 18 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:LUK.18:P:luke-18-original-chapter-introduction",
+          "hash": "c03b9bde150ed21e0ec12dccb563b6507a2d9cdbf52840c8946f12d4122c1de5",
+          "length": 717,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Luke 19 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:LUK.19:P:luke-19-original-chapter-introduction",
+          "hash": "d4d7a9227ab3fa44b4fcc1714b334544fe06e928181edfd54b4c85123ac89d27",
+          "length": 445,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Luke 20 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:LUK.20:P:luke-20-original-chapter-introduction",
+          "hash": "419a06aabf9d915c978d204a55b799e4d94b42110e0e9cd26a70d67ca9e851f1",
+          "length": 863,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Luke 21 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:LUK.21:P:luke-21-original-chapter-introduction",
+          "hash": "6b7e9b27c0c1be36a78ba915ca9666137324aade44b8fc9a3b50e30863005469",
+          "length": 727,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Luke 22 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:LUK.22:P:luke-22-original-chapter-introduction",
+          "hash": "59d84af17223d11f9327e7444be780ff7249928112e8b76e9dbf8dae0cdde9b5",
+          "length": 872,
+          "reason": "existing_author_outline_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Luke 11 possible incomplete phrase ‘Pharisees and consciences’, 12 conjecture about repeated discourses, 13 temple setting of Pilate incident, 14 ‘humility gives’ and ‘success of the gospel not foretold’ plus historical rejection interpretation, 16 ‘II. It, instead’ and pastoral interpretation, 21 destruction/second-coming typology and 22 ecclesiastical-court terminology retained and flagged; no independent historical, textual or theological certification."
       ]
     }
   ]
