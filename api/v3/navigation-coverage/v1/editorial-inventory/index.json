@@ -37047,7 +37047,14 @@
       "indexed_books": [
         "AMO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 653,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "0e407796bae31614337196fb6e2e4ecc90f9f1ce1966622406e99ac90b2cdf01"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -45967,7 +45974,8 @@
       "indexed_books": [
         "JON"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -45991,7 +45999,14 @@
       "indexed_books": [
         "JON"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 445,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "46b6fd358d9d7b101576b199d73b06e541a43076b29e820436b40163035d930e"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -46015,7 +46030,8 @@
       "indexed_books": [
         "JON"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -47636,7 +47652,14 @@
       "indexed_books": [
         "MIC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 693,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "06444d2d8cc31e27b6a8da7780f19f890bd37f66a73fe6f9691c1eb52c690d72"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47660,7 +47683,14 @@
       "indexed_books": [
         "MIC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1000,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "c8d493fd6450e076af04d2bfdfdebe930007bd8f78ad573a004365aed892ec33"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47684,7 +47714,14 @@
       "indexed_books": [
         "MIC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1022,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "85e2b4c57291075486a48dc2d0586bbed0e4c89f28f4ef0aafdc450a2e8bb549"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47708,7 +47745,14 @@
       "indexed_books": [
         "MIC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 516,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "d070af2e6294591ff59e5f4cddc846cb8c4c739dc44ec3c9702aa839ab53012f"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47732,7 +47776,14 @@
       "indexed_books": [
         "MIC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 800,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "2bbbec70a1d42a5379fb826e7180457729151c41acf508920792e9326c72d264"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47756,7 +47807,14 @@
       "indexed_books": [
         "MIC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1129,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "3296e4f0ad889e21a546a4b1a92ec5e733211ac670eac2bea4ce5fbb14f7083d"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -48196,7 +48254,14 @@
       "indexed_books": [
         "NAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 892,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "73d4500f3f179beb4c7d353094b082bb29bf35b6a2bfff029e07cdfc67a4b382"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -48220,7 +48285,14 @@
       "indexed_books": [
         "NAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 555,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "da2062bbfd9855d91410dfcf379b7fb5fae149c60663cdc8a4df0f2f34c37889"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -67139,6 +67211,110 @@
       ],
       "source_scope_observations": [
         "Joel 2–3 typological, historical and eschatological applications preserved as Henry’s interpretation, not independently verified; Hosea 14 pastoral application and Amos 5 church-privilege application retained; Amos 7 apparent incomplete opening outline syntax flagged."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "0d67853c3762a8788441f92b4904e8ae8c2c51a6",
+      "method": "Checkpoint 115: individually reviewed Henry Amos 9, Jonah 2–4, Micah 2–7 and Nahum 2–3; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Jonah 2 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:JON.2:P:jonah-2-original-chapter-introduction",
+          "hash": "05bd0c22cfbaead468d0e88efefab26bd2b4331ecfd395799a0ff1a5da6971f9",
+          "length": 1129,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 595,
+          "prior_sections": 0
+        },
+        {
+          "title": "Jonah 4 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:JON.4:P:jonah-4-original-chapter-introduction",
+          "hash": "3bfdc9805aeac056c30c87b9bce4f2db053bbec87522913961ae317b717c0a93",
+          "length": 1612,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 564,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Amos 9 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:AMO.9:P:original-chapter-introduction",
+          "hash": "0e407796bae31614337196fb6e2e4ecc90f9f1ce1966622406e99ac90b2cdf01",
+          "length": 653,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Jonah 3 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:JON.3:P:jonah-3-original-chapter-introduction",
+          "hash": "46b6fd358d9d7b101576b199d73b06e541a43076b29e820436b40163035d930e",
+          "length": 445,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Micah 2 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MIC.2:P:micah-2-original-chapter-introduction",
+          "hash": "06444d2d8cc31e27b6a8da7780f19f890bd37f66a73fe6f9691c1eb52c690d72",
+          "length": 693,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Micah 3 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MIC.3:P:micah-3-original-chapter-introduction",
+          "hash": "c8d493fd6450e076af04d2bfdfdebe930007bd8f78ad573a004365aed892ec33",
+          "length": 1000,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Micah 4 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MIC.4:P:micah-4-original-chapter-introduction",
+          "hash": "85e2b4c57291075486a48dc2d0586bbed0e4c89f28f4ef0aafdc450a2e8bb549",
+          "length": 1022,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Micah 5 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MIC.5:P:micah-5-original-chapter-introduction",
+          "hash": "d070af2e6294591ff59e5f4cddc846cb8c4c739dc44ec3c9702aa839ab53012f",
+          "length": 516,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Micah 6 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MIC.6:P:micah-6-original-chapter-introduction",
+          "hash": "2bbbec70a1d42a5379fb826e7180457729151c41acf508920792e9326c72d264",
+          "length": 800,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Micah 7 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MIC.7:P:micah-7-original-chapter-introduction",
+          "hash": "3296e4f0ad889e21a546a4b1a92ec5e733211ac670eac2bea4ce5fbb14f7083d",
+          "length": 1129,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Nahum 2 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:NAM.2:P:nahum-2-original-chapter-introduction",
+          "hash": "73d4500f3f179beb4c7d353094b082bb29bf35b6a2bfff029e07cdfc67a4b382",
+          "length": 892,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Nahum 3 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:NAM.3:P:nahum-3-original-chapter-introduction",
+          "hash": "da2062bbfd9855d91410dfcf379b7fb5fae149c60663cdc8a4df0f2f34c37889",
+          "length": 555,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Amos 9 and Micah 2, 4–6 messianic and church applications; Jonah 2 leviathan comparison and Jonah 4 conjecture about repentance; Micah 5 skipped outline number and incomplete phrase 'Of the great world by it', Micah 6 possible transcription 'wrong course' and incomplete outline, Nahum 2 conquest chronology and identification retained as Henry’s views and flagged for separate source/scope review."
       ]
     }
   ]

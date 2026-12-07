@@ -24742,6 +24742,87 @@
           "end": 1407
         }
       ]
+    },
+    "05bd0c22cfbaead468d0e88efefab26bd2b4331ecfd395799a0ff1a5da6971f9": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JON.2:P:jonah-2-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jonah-2026-11-11/authors/matthew-henry/JON/2.json",
+        "chapter_file_sha256": "8512d3748b4ad22a42e47bd971e9afe0f5b067c15dd250aea74010ae00bc5d30",
+        "section_id": "nav:matthew-henry:JON.2:P:jonah-2-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 23473,
+        "fragment_sha256": "05bd0c22cfbaead468d0e88efefab26bd2b4331ecfd395799a0ff1a5da6971f9",
+        "character_span": [
+          0,
+          1885
+        ]
+      },
+      "text_length": 1129,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JON.2:P:jonah-2-original-chapter-introduction:reading:1",
+          "title": "Jonah preserved in the fish",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 595
+        },
+        {
+          "id": "nav:matthew-henry:JON.2:P:jonah-2-original-chapter-introduction:reading:2",
+          "title": "The prayer and deliverance",
+          "heading_kind": "editorial",
+          "start": 595,
+          "end": 1129
+        }
+      ]
+    },
+    "3bfdc9805aeac056c30c87b9bce4f2db053bbec87522913961ae317b717c0a93": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JON.4:P:jonah-4-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jonah-2026-11-11/authors/matthew-henry/JON/4.json",
+        "chapter_file_sha256": "3230ae009876fe8a25a762c8c978d25553529917e75c0171e58bc91d52778708",
+        "section_id": "nav:matthew-henry:JON.4:P:jonah-4-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 23495,
+        "fragment_sha256": "3bfdc9805aeac056c30c87b9bce4f2db053bbec87522913961ae317b717c0a93",
+        "character_span": [
+          0,
+          2002
+        ]
+      },
+      "text_length": 1612,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JON.4:P:jonah-4-original-chapter-introduction:reading:1",
+          "title": "Nineveh's repentance and Jonah's anger",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 564
+        },
+        {
+          "id": "nav:matthew-henry:JON.4:P:jonah-4-original-chapter-introduction:reading:2",
+          "title": "Jonah's conduct and God's tenderness",
+          "heading_kind": "editorial",
+          "start": 564,
+          "end": 1063
+        },
+        {
+          "id": "nav:matthew-henry:JON.4:P:jonah-4-original-chapter-introduction:reading:3",
+          "title": "The reproof and lesson of the gourd",
+          "heading_kind": "editorial",
+          "start": 1063,
+          "end": 1612
+        }
+      ]
     }
   },
   "migration_audit": {
