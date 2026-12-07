@@ -618,7 +618,14 @@ body.mobile-beta #readerMoreModal .reader-commentary-reference>.more-resource>su
 body.mobile-beta #readerMoreModal .reader-commentary-reference>.more-resource:not(.reader-info-target)>summary::after{content:'›'!important;font:700 21px/1 system-ui;color:#a5cbd6;position:absolute;right:10px;top:50%;transform:translateY(-50%)}
 body.mobile-beta #readerMoreModal .reader-commentary-reference>.more-resource>summary::-webkit-details-marker{display:none}
 body.mobile-beta #readerMoreModal .reader-info-target>.reader-library-overview{border:0!important;margin:0!important;padding:0!important}
-body.mobile-beta #readerMoreModal .reader-info-target>.reader-library-overview>summary{display:none!important}
+body.mobile-beta #readerMoreModal .reader-info-target:not(.reader-info-category)>.reader-library-overview>summary{display:none!important}
+body.mobile-beta #readerMoreModal .reader-info-category.reader-info-target>.reader-library-overview{border-top:1px solid #53666d!important}
+body.mobile-beta.beta-light #readerMoreModal .reader-info-category.reader-info-target>.reader-library-overview{border-top-color:#a8c2be!important}
+body.mobile-beta #readerMoreModal .modal-head{flex-wrap:wrap}
+body.mobile-beta #readerMoreModal .reader-menu-context{flex:0 0 100%;min-width:0;box-sizing:border-box;margin:0!important;padding:0 0 3px!important;color:#a9c5cf;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.mobile-beta.beta-light #readerMoreModal .reader-menu-context{color:#497782}
+body.mobile-beta #readerMoreModal .modal-head>.modal-close{flex:none;min-height:36px}
+body.mobile-beta #readerMoreModal .modal-content{overflow-anchor:none}
 body.mobile-beta #readerMoreModal .reader-info-target>.reader-library-overview>p{margin:0 0 16px!important}
 body.mobile-beta #readerMoreModal .reader-info-entry:not(.reader-info-target)>summary{position:relative;min-height:44px;padding:11px 30px 11px 8px!important}
 body.mobile-beta #readerMoreModal .reader-info-entry:not(.reader-info-target)>summary::after{content:'›'!important;font:700 21px/1 system-ui;color:#a5cbd6;position:absolute;right:10px;top:50%;transform:translateY(-50%)}
@@ -1319,8 +1326,43 @@ function readerLibraryPath(url){
 let readerInfoOrigin=null,readerInfoTarget=null;
 const readerInfoTrail=[];
 const readerInfoBack=document.createElement('button');readerInfoBack.type='button';readerInfoBack.className='modal-close';readerInfoBack.textContent='‹ Back';readerInfoBack.hidden=true;
-moreModal.panel.querySelector('.modal-head').querySelector('.modal-close').before(readerInfoBack);
+const readerInfoHead=moreModal.panel.querySelector('.modal-head');
+readerInfoHead.querySelector('.modal-close').before(readerInfoBack);
+const readerInfoContext=document.createElement('div');
+readerInfoContext.className='shared-context-crumb reader-menu-context';
+readerInfoContext.hidden=true;readerInfoHead.append(readerInfoContext);
 let readerInfoOpened=[];
+let readerInfoFrame=0;
+function readerInfoName(target){
+ return target?.querySelector(':scope > summary')?.textContent.trim()||'Reader Menu';
+}
+function updateReaderInfoContext(){
+ readerInfoFrame=0;
+ const target=readerInfoTarget;
+ readerInfoContext.hidden=!target;
+ if(!target){readerInfoContext.textContent='';readerInfoBack.removeAttribute('title');readerInfoBack.removeAttribute('aria-label');return;}
+ const prior=readerInfoTrail[readerInfoTrail.length-1];
+ const destination=prior?readerInfoName(prior.target):(readerInfoOrigin?'Study tools':'Reader Menu');
+ readerInfoBack.setAttribute('aria-label','Back to '+destination);
+ readerInfoBack.title='Back to '+destination;
+ const names=['Reader Menu',...readerInfoTrail.filter(x=>x.target).map(x=>readerInfoName(x.target)),readerInfoName(target)];
+ if(moreModal.panel.scrollTop>2){
+  const readingTop=readerInfoHead.getBoundingClientRect().bottom+12;
+  let section='';
+  for(const heading of target.querySelectorAll('.reader-library-content h2,.reader-library-content h3,.historical-preface details[open]>summary')){
+   if(!heading.getClientRects().length)continue;
+   if(heading.getBoundingClientRect().top<=readingTop)section=heading.textContent.trim();
+  }
+  if(section&&section!==names[names.length-1])names.push(section);
+ }
+ const label=names.filter((name,index)=>index===0||name!==names[index-1]).join(' › ');
+ if(readerInfoContext.textContent!==label)readerInfoContext.textContent=label;
+ readerInfoContext.title=label;
+}
+function scheduleReaderInfoContext(){if(!readerInfoFrame)readerInfoFrame=requestAnimationFrame(updateReaderInfoContext);}
+moreModal.panel.addEventListener('scroll',scheduleReaderInfoContext,{passive:true});
+moreModal.panel.addEventListener('toggle',scheduleReaderInfoContext,true);
+window.addEventListener('resize',scheduleReaderInfoContext,{passive:true});
 function readerInfoShow(target){
  const panel=moreModal.panel;
  for(const node of panel.querySelectorAll('.reader-info-target,.reader-info-branch'))node.classList.remove('reader-info-target','reader-info-branch');
@@ -1335,9 +1377,14 @@ function readerInfoShow(target){
    if(p.tagName==='DETAILS'&&!p.open){p.open=true;readerInfoOpened.push(p);}
   }
   const overview=target.querySelector(':scope > .reader-library-overview');
-  if(overview&&!overview.open){overview.open=true;readerInfoOpened.push(overview);}
+  // A category is a navigation list. Only a terminal article auto-opens.
+  if(overview){
+   if(target.classList.contains('reader-info-category'))overview.open=false;
+   else if(!overview.open){overview.open=true;readerInfoOpened.push(overview);}
+  }
  }
  readerInfoBack.hidden=!readerInfoOrigin&&!readerInfoTrail.length;
+ updateReaderInfoContext();
 }
 function openReaderInformation(path,origin){
  const target=readerLibraryTargets.get(path);if(!target||!moreModal.panel.contains(target))return false;
@@ -1348,12 +1395,17 @@ function openReaderInformation(path,origin){
  }else{readerInfoOrigin=origin||null;readerInfoTrail.length=0;}
  readerInfoShow(target);
  syncMoreAppearance();moreModal.veil.classList.add('is-open');
- requestAnimationFrame(()=>{if(readerInfoTarget!==target)return;panel.scrollTop=0;target.querySelector(':scope > summary')?.focus({preventScroll:true});});
+ panel.scrollTop=0;
+ requestAnimationFrame(()=>{if(readerInfoTarget!==target)return;target.querySelector(':scope > summary')?.focus({preventScroll:true});panel.scrollTop=0;updateReaderInfoContext();});
  return true;
 }
 readerInfoBack.addEventListener('click',()=>{
  const previous=readerInfoTrail.pop();
- if(previous){readerInfoShow(previous.target);requestAnimationFrame(()=>{moreModal.panel.scrollTop=previous.scroll;previous.origin?.focus({preventScroll:true});});}
+ if(previous){
+  readerInfoShow(previous.target);
+  moreModal.panel.scrollTop=previous.scroll;
+  requestAnimationFrame(()=>{if(readerInfoTarget!==previous.target)return;previous.origin?.focus({preventScroll:true});moreModal.panel.scrollTop=previous.scroll;updateReaderInfoContext();});
+ }
  else moreModal.veil.classList.remove('is-open');
 });
 new MutationObserver(()=>{if(!moreModal.veil.classList.contains('is-open')){const origin=readerInfoOrigin;readerInfoOrigin=null;readerInfoTrail.length=0;readerInfoShow(null);for(const [key,node] of readerLibraryTargets)if(key.startsWith('current-preface/')){node.remove();readerLibraryTargets.delete(key);}moreModal.panel.scrollTop=0;origin?.focus({preventScroll:true});}}).observe(moreModal.veil,{attributes:true,attributeFilter:['class']});
@@ -1431,11 +1483,13 @@ function historicalEnhanceMenu(){
   const title=item.querySelector(':scope > summary')?.textContent;const links=historicalMenuLinks[title];if(!links)continue;
   const paths=links.filter(([label,path])=>readerLibraryTargets.get(path)===item).map(([label,path])=>path);
   const author=paths.find(p=>/^commentators\/[^/]+\/$/.test(p))?.split('/')[1];
+  const category=!!item.querySelector(':scope > details.more-resource');
+  if(category)item.classList.add('reader-info-category');
   if(author){const summary=item.querySelector(':scope > summary');summary.after(readerOriginalFolder(author,'Original Prefaces',r=>/preface/.test(r.role)),readerOriginalFolder(author,'General Introductions',r=>r.role==='group_introduction'||r.role==='book_or_collection_introduction'||r.role==='book_introduction'),readerOriginalFolder(author,'Original Editions & Other Front Matter',r=>['editorial_edition_notes','title_page','author_dedication','historical_dedication'].includes(r.role)));}
   if(!paths.length)continue;
   const fallback=[...item.querySelectorAll(':scope > p')];
   const overview=document.createElement('details');overview.className='more-resource reader-library-overview';
-  const overviewTitle=document.createElement('summary');overviewTitle.textContent=author?'Life, ministry & commentary history':'Overview & full information';overview.append(overviewTitle);
+  const overviewTitle=document.createElement('summary');overviewTitle.textContent=author?'Life, ministry & commentary history':category?(title==='Bible Translations'?'About these translations':'About these resources'):'Overview & full information';overview.append(overviewTitle);
   for(const p of fallback)overview.append(p);
   const content=document.createElement('div');content.className='reader-library-content';overview.append(content);item.append(overview);
   if(author){overviewTitle.textContent=title+' · Life, ministry & commentary history';readerLibraryTargets.set('author-profile/'+author+'/',overview);}
@@ -1444,7 +1498,7 @@ function historicalEnhanceMenu(){
   async function loadOverview(){
    if(!overview.open||loaded||busy)return;busy=true;content.textContent='Loading library information…';
    try{
-    const fragments=await Promise.all(paths.map(readerLibraryContent));content.replaceChildren(...fragments);for(const p of fallback)p.hidden=true;loaded=true;
+    const fragments=await Promise.all(paths.map(readerLibraryContent));content.replaceChildren(...fragments);for(const p of fallback)p.hidden=true;loaded=true;scheduleReaderInfoContext();
    }catch{
     content.textContent='Full library information temporarily unavailable. ';
     const retry=document.createElement('button');retry.type='button';retry.className='reader-info-link';retry.textContent='Retry';retry.addEventListener('click',loadOverview);content.append(retry);
