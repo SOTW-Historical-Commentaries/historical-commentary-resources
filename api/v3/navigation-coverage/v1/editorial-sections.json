@@ -32054,6 +32054,230 @@
           "end": 1013
         }
       ]
+    },
+    "6d4ba73c85c6a4dca47268415ce37058f12e61122fbd465f2b3d449f240348b1": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JDG.13:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-judges-2026-11-05/authors/adam-clarke/JDG/13.json",
+        "chapter_file_sha256": "14e6340db7e90e5fdfe91f1d77820a9fcb9dd7ee1f71f22763f2950ed20ecd25",
+        "section_id": "nav:adam-clarke:JDG.13:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:JDG.13.1-1:7:265442:2238",
+        "fragment_sha256": "6d4ba73c85c6a4dca47268415ce37058f12e61122fbd465f2b3d449f240348b1",
+        "character_span": [
+          32,
+          1554
+        ]
+      },
+      "text_length": 841,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JDG.13:P:chapter-introduction:reading:1",
+          "title": "Announcement of Samson’s birth",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 380
+        },
+        {
+          "id": "nav:adam-clarke:JDG.13:P:chapter-introduction:reading:2",
+          "title": "Manoah’s prayer and the birth",
+          "heading_kind": "editorial",
+          "start": 380,
+          "end": 841
+        }
+      ]
+    },
+    "b346718b4be401d57b5a619cc7a995b4b7364f4ae79134c501a90946750b01d4": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JDG.15:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-judges-2026-11-05/authors/adam-clarke/JDG/15.json",
+        "chapter_file_sha256": "31af9ee55fb9319aea7cc67b3760cc347dd444f61a26dd53c13203eb6f019f39",
+        "section_id": "nav:adam-clarke:JDG.15:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:JDG.15.1-1:7:296442:1996",
+        "fragment_sha256": "b346718b4be401d57b5a619cc7a995b4b7364f4ae79134c501a90946750b01d4",
+        "character_span": [
+          32,
+          1575
+        ]
+      },
+      "text_length": 822,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JDG.15:P:chapter-introduction:reading:1",
+          "title": "The conflict over Samson’s wife",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 312
+        },
+        {
+          "id": "nav:adam-clarke:JDG.15:P:chapter-introduction:reading:2",
+          "title": "Samson’s deliverance and judgeship",
+          "heading_kind": "editorial",
+          "start": 312,
+          "end": 822
+        }
+      ]
+    },
+    "cbe424c1d0eed31b75dac266ce39ec4396eb8580de49b2144a00d5688af20955": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JDG.16:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-judges-2026-11-05/authors/adam-clarke/JDG/16.json",
+        "chapter_file_sha256": "60c185248804fb27caff753fcf5c8879101398e9cc302d0e7a424875609606e6",
+        "section_id": "nav:adam-clarke:JDG.16:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:JDG.16.1-1:7:315313:2708",
+        "fragment_sha256": "cbe424c1d0eed31b75dac266ce39ec4396eb8580de49b2144a00d5688af20955",
+        "character_span": [
+          32,
+          1577
+        ]
+      },
+      "text_length": 998,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JDG.16:P:chapter-introduction:reading:1",
+          "title": "Samson and Delilah",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 472
+        },
+        {
+          "id": "nav:adam-clarke:JDG.16:P:chapter-introduction:reading:2",
+          "title": "The festival and Samson’s death",
+          "heading_kind": "editorial",
+          "start": 472,
+          "end": 998
+        }
+      ]
+    },
+    "8726957a8cb74ef1ac3f6167c89df494bd48e71c1fba5a40a83b231f8d8a630b": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JDG.18:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-judges-2026-11-05/authors/adam-clarke/JDG/18.json",
+        "chapter_file_sha256": "2131f51ae9ca1948f01c638423102ba23c6f807bc9ae162b71f7930a4c6d2e63",
+        "section_id": "nav:adam-clarke:JDG.18:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:JDG.18.1-1:7:361226:2851",
+        "fragment_sha256": "8726957a8cb74ef1ac3f6167c89df494bd48e71c1fba5a40a83b231f8d8a630b",
+        "character_span": [
+          32,
+          1729
+        ]
+      },
+      "text_length": 923,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JDG.18:P:chapter-introduction:reading:1",
+          "title": "The Danites seek an inheritance",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 472
+        },
+        {
+          "id": "nav:adam-clarke:JDG.18:P:chapter-introduction:reading:2",
+          "title": "The seizure of Micah’s priest and the settlement",
+          "heading_kind": "editorial",
+          "start": 472,
+          "end": 923
+        }
+      ]
+    },
+    "7ce15dc97ff6cba0442fe24bd21bc8a082b4bd8c88541acd04cac5abb425b26e": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JDG.20:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-judges-2026-11-05/authors/adam-clarke/JDG/20.json",
+        "chapter_file_sha256": "68dd0075d17949b592ca62c99d42f2b61a1248701dbc52f52755e68e42978139",
+        "section_id": "nav:adam-clarke:JDG.20:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:JDG.20.1-1:7:387295:3076",
+        "fragment_sha256": "7ce15dc97ff6cba0442fe24bd21bc8a082b4bd8c88541acd04cac5abb425b26e",
+        "character_span": [
+          32,
+          2253
+        ]
+      },
+      "text_length": 1371,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JDG.20:P:chapter-introduction:reading:1",
+          "title": "The assembly and refusal to surrender the offenders",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 491
+        },
+        {
+          "id": "nav:adam-clarke:JDG.20:P:chapter-introduction:reading:2",
+          "title": "The first battles",
+          "heading_kind": "editorial",
+          "start": 491,
+          "end": 867
+        },
+        {
+          "id": "nav:adam-clarke:JDG.20:P:chapter-introduction:reading:3",
+          "title": "Renewed inquiry and the defeat of Benjamin",
+          "heading_kind": "editorial",
+          "start": 867,
+          "end": 1371
+        }
+      ]
+    },
+    "4ae0461d5f5f316e4e62008cbbe820fee1b2b7736cec99de7b391e6904273321": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JDG.21:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-judges-2026-11-05/authors/adam-clarke/JDG/21.json",
+        "chapter_file_sha256": "e095f81418a6916d6e3d0db0efe7cf5fb301abba68260d2383f0c1049f9186ee",
+        "section_id": "nav:adam-clarke:JDG.21:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:JDG.21.1-1:7:402146:1979",
+        "fragment_sha256": "4ae0461d5f5f316e4e62008cbbe820fee1b2b7736cec99de7b391e6904273321",
+        "character_span": [
+          32,
+          1539
+        ]
+      },
+      "text_length": 910,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JDG.21:P:chapter-introduction:reading:1",
+          "title": "Mourning and the oath",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 385
+        },
+        {
+          "id": "nav:adam-clarke:JDG.21:P:chapter-introduction:reading:2",
+          "title": "The events at Jabesh-gilead",
+          "heading_kind": "editorial",
+          "start": 385,
+          "end": 621
+        },
+        {
+          "id": "nav:adam-clarke:JDG.21:P:chapter-introduction:reading:3",
+          "title": "The events at Shiloh",
+          "heading_kind": "editorial",
+          "start": 621,
+          "end": 910
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -38954,6 +39178,120 @@
       ],
       "source_scope_observations": [
         "Joshua 24 covenant and burial wording; Judges 3 ‘nations that we left’ and outline ends at 30, 4 ‘deliver then’, 8 seventy-one sons, 9 outline gap 5–6 and verse 46–50 range, 11 dedication of Jephthah’s daughter (interpretive wording), 12 ancient conflict and count. Preserve all original wording without endorsement or independent historical/theological certification. Raw archive checksum and scope review pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "2dc75e7d8436307386b780e34b7d2ee497dbbf04",
+      "method": "Checkpoint 152: individually reviewed Adam Clarke Judges 13–21 and Ruth 2–4; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Judges 13 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.13:P:chapter-introduction",
+          "hash": "6d4ba73c85c6a4dca47268415ce37058f12e61122fbd465f2b3d449f240348b1",
+          "sections": 2,
+          "length": 841,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 461
+        },
+        {
+          "title": "Judges 15 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.15:P:chapter-introduction",
+          "hash": "b346718b4be401d57b5a619cc7a995b4b7364f4ae79134c501a90946750b01d4",
+          "sections": 2,
+          "length": 822,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 510
+        },
+        {
+          "title": "Judges 16 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.16:P:chapter-introduction",
+          "hash": "cbe424c1d0eed31b75dac266ce39ec4396eb8580de49b2144a00d5688af20955",
+          "sections": 2,
+          "length": 998,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 526
+        },
+        {
+          "title": "Judges 18 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.18:P:chapter-introduction",
+          "hash": "8726957a8cb74ef1ac3f6167c89df494bd48e71c1fba5a40a83b231f8d8a630b",
+          "sections": 2,
+          "length": 923,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 472
+        },
+        {
+          "title": "Judges 20 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.20:P:chapter-introduction",
+          "hash": "7ce15dc97ff6cba0442fe24bd21bc8a082b4bd8c88541acd04cac5abb425b26e",
+          "sections": 3,
+          "length": 1371,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 504
+        },
+        {
+          "title": "Judges 21 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.21:P:chapter-introduction",
+          "hash": "4ae0461d5f5f316e4e62008cbbe820fee1b2b7736cec99de7b391e6904273321",
+          "sections": 3,
+          "length": 910,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 385
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Judges 14 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.14:P:chapter-introduction",
+          "hash": "467285c4ac5785ecd469ea55954cde1ad30792e9a8ab7e57f504d0b278cdb1e0",
+          "length": 508,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Judges 17 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.17:P:chapter-introduction",
+          "hash": "359782d30b845e686f9369ea13684e3119cc9714b170db3179c0d5ce7a5b0e48",
+          "length": 509,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Judges 19 · Introduction",
+          "section_id": "nav:adam-clarke:JDG.19:P:chapter-introduction",
+          "hash": "c855581ca957d08636e2549ebc9175215963f332a6df22f2e804f258ab0def55",
+          "length": 679,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Ruth 2 · Introduction",
+          "section_id": "nav:adam-clarke:RUT.2:P:chapter-introduction",
+          "hash": "02b16b6ab5602b8a8e6136584d1a771d84e4e384ae9363de875039baf516760b",
+          "length": 360,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Ruth 3 · Introduction",
+          "section_id": "nav:adam-clarke:RUT.3:P:chapter-introduction",
+          "hash": "6b6c88500b30102f2b6ffcaecedb8970785c0ee1f626a2dae5df7ea88e2af778",
+          "length": 414,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Ruth 4 · Introduction",
+          "section_id": "nav:adam-clarke:RUT.4:P:chapter-introduction",
+          "hash": "e88e731864dfd5ebec3e444dcded378c120930895720c6426a912528e52a2efc",
+          "length": 767,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Judges 13 ‘abut’ and ‘judicious rejections’, 15–16 historical wording and narrative claims, 18 ‘served to his house’, 19–21 sexual violence, coercion and ancient warfare terminology, 20 historical counts, Ruth 3 marriage/kinsman custom, Ruth 4 ‘relinquishes has right’ and genealogy retained and flagged without endorsement or independent historical/theological certification. Raw archive checksum and scope review pending."
       ]
     }
   ]
