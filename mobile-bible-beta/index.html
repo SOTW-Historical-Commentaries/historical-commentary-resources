@@ -638,6 +638,32 @@ body.mobile-beta #readerMoreModal .historical-preface-label{display:block;font-s
 body.mobile-beta #readerMoreModal .historical-preface-part{margin:0!important}
 body.mobile-beta #readerMoreModal .historical-original-copy{white-space:pre-wrap;overflow-wrap:anywhere}
 
+
+/* Mobile reading menus use the visible viewport, not content-height bottom sheets.
+   Keep the short passage and translation dropdowns anchored to their buttons. */
+@media(max-width:749px){
+ body.mobile-beta :is(#readerMoreModal,#sotwDiscoveryDetail,#sotwTopicAttribution){
+  top:var(--reader-visible-top,0px)!important;bottom:auto!important;
+  height:var(--reader-visible-height,100dvh)!important;
+  align-items:flex-start!important;justify-content:center!important;
+  padding:max(6px,env(safe-area-inset-top,0px)) 0 max(6px,env(safe-area-inset-bottom,0px));
+  box-sizing:border-box;overflow:hidden;overscroll-behavior:contain;
+ }
+ body.mobile-beta :is(#readerMoreModal,#sotwDiscoveryDetail,#sotwTopicAttribution)>.modal-content{
+  box-sizing:border-box!important;width:calc(100% - 12px)!important;max-width:620px!important;
+  height:100%!important;max-height:100%!important;min-height:0!important;
+  border-radius:14px!important;overscroll-behavior:contain;
+ }
+ body.mobile-beta #readerMoreModal>.modal-content{
+  overflow-y:auto!important;overflow-x:hidden!important;padding-top:0!important;
+  -webkit-overflow-scrolling:touch;scroll-padding-top:70px;
+ }
+ body.mobile-beta #readerMoreModal .modal-head{
+  top:0!important;margin:0!important;padding:12px 0!important;
+ }
+ body.mobile-beta #readerMoreModal .reader-info-target>summary{scroll-margin-top:70px}
+}
+
 /* Commentary context: existing reader palette, type, accent bars and disclosure
    conventions. The selected verse opens inline, without reader re-entry. */
 body.mobile-beta #studyOverlayBody .commentary-context{position:relative;padding-top:48px;margin:0 0 14px;border-bottom:1px solid #526b75;min-width:0}
@@ -1039,6 +1065,8 @@ const searchResults=document.createElement('div');searchResults.id='modernSearch
 // leaving the title and active input stationary while the keyboard resizes.
 function positionSearchViewport(){
  const vv=window.visualViewport;
+ document.documentElement.style.setProperty('--reader-visible-top',Math.max(0,Math.round(vv?.offsetTop||0))+'px');
+ document.documentElement.style.setProperty('--reader-visible-height',Math.max(1,Math.round(vv?.height||window.innerHeight))+'px');
  searchModal.veil.style.setProperty('--reader-search-vv-top',Math.max(0,Math.round(vv?.offsetTop||0))+'px');
  searchModal.veil.style.setProperty('--reader-search-vv-height',Math.max(180,Math.round(vv?.height||window.innerHeight))+'px');
 }
@@ -1470,7 +1498,7 @@ $('readerEdition').addEventListener('click',()=>{
  openModal(editionModal);
 });
 $('modernSearchButton').addEventListener('click',()=>{openModal(searchModal);positionSearchViewport();searchInput.value='';modernSearchRender();searchInput.focus()});
-$('modernMoreButton').addEventListener('click',()=>{syncMoreAppearance();openModal(moreModal);appearanceButton.focus()});
+$('modernMoreButton').addEventListener('click',()=>{syncMoreAppearance();positionSearchViewport();openModal(moreModal);moreModal.panel.scrollTop=0;moreModal.panel.querySelector('.modal-close')?.focus({preventScroll:true});moreModal.panel.scrollTop=0});
 $('modernThemeButton').addEventListener('click',()=>{document.body.classList.toggle('beta-light');betaStore();syncMoreAppearance()});
 function modernUpdateHeader(){
  $('readerLocation').innerHTML='';$('readerLocation').append(document.createTextNode(bookInfo().name+' '+state.chapter));

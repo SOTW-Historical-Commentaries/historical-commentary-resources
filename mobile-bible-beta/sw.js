@@ -1,9 +1,9 @@
 /* One brand-owned PWA cache; do not delete the sibling Study Bible app's assets. */
 const PREFIX='sotw-mobile-bible-beta-shell-';
-const CACHE=PREFIX+'v0260';
+const CACHE=PREFIX+'v0261';
 const SHELL=["./chapter-navigation.js","./chapter-navigation.css","./","./index.html","./manifest.webmanifest","./icon.svg","./icons/cgbc-sotw/apple-touch-icon.png","./icons/cgbc-sotw/icon-192.png","./icons/cgbc-sotw/icon-512.png","./icons/cgbc-sotw/icon-maskable-512.png","./study-ux-repair.js","./study-ux-repair.css","./desktop-workspace.css","./desktop-prebeta.js","./discovery-integrations.js","./jacob-scripture-links.js","./reader-return.js","./reader-trail.js","./jacob-search.js","./discovery-integrations.css","./universal-search.js","./universal-search.css","./approved-names-search.js","./search-coordinator.js","./data/universal-search/v1/approved-names.json"];
 self.addEventListener('install',event=>{
- event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
+ event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting()));
 });
 self.addEventListener('activate',event=>{
  event.waitUntil(caches.keys().then(keys=>Promise.all(
@@ -15,7 +15,7 @@ self.addEventListener('fetch',event=>{
  const url=new URL(event.request.url);
  if(url.origin===self.location.origin){
   event.respondWith((async()=>{
-   try{return await fetch(event.request);}
+   try{return await fetch(event.request.mode==='navigate'?new Request(event.request,{cache:'reload'}):event.request);}
    catch{
     const saved=await caches.match(event.request);
     return saved||new Response('Network unavailable. Reconnect and retry.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}});
