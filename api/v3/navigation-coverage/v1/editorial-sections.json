@@ -23934,6 +23934,372 @@
           "end": 1264
         }
       ]
+    },
+    "2e2c292b4cc13291abbf889817984d57f30017553f9f0239b507607ed534b90b": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:EZK.31:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/31.json",
+        "chapter_file_sha256": "b9fcf22c07952990a16520ccfe46fa3c3ffbe78162fa3eefb9955db76ba2ce6f",
+        "section_id": "nav:matthew-henry:EZK.31:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 22091,
+        "fragment_sha256": "2e2c292b4cc13291abbf889817984d57f30017553f9f0239b507607ed534b90b",
+        "character_span": [
+          0,
+          1844
+        ]
+      },
+      "text_length": 1461,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:EZK.31:P:original-chapter-introduction:reading:1",
+          "title": "Pharaoh warned through the Assyrian precedent",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 735
+        },
+        {
+          "id": "nav:matthew-henry:EZK.31:P:original-chapter-introduction:reading:2",
+          "title": "Assyria's greatness, pride, fall and warning",
+          "heading_kind": "editorial",
+          "start": 735,
+          "end": 1461
+        }
+      ]
+    },
+    "3a31484f4d8ca1127eaadfeabc5873a84f435acd6c4e94eecf17789475332955": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:EZK.32:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/32.json",
+        "chapter_file_sha256": "687d9f1b96acfb754c30a3eb1c665ac5aee8005ab15aaae512f8bc9cc189e207",
+        "section_id": "nav:matthew-henry:EZK.32:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 22110,
+        "fragment_sha256": "3a31484f4d8ca1127eaadfeabc5873a84f435acd6c4e94eecf17789475332955",
+        "character_span": [
+          0,
+          2165
+        ]
+      },
+      "text_length": 1784,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:EZK.32:P:original-chapter-introduction:reading:1",
+          "title": "Egypt's oppression and judgment",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 684
+        },
+        {
+          "id": "nav:matthew-henry:EZK.32:P:original-chapter-introduction:reading:2",
+          "title": "Henry's proposed Revelation connection",
+          "heading_kind": "editorial",
+          "start": 684,
+          "end": 1125
+        },
+        {
+          "id": "nav:matthew-henry:EZK.32:P:original-chapter-introduction:reading:3",
+          "title": "The two dated lamentations",
+          "heading_kind": "editorial",
+          "start": 1125,
+          "end": 1784
+        }
+      ]
+    },
+    "e982695ad599d246d6141dad3d19a43757f771258ad3f01258d4f5decb683213": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:EZK.34:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/34.json",
+        "chapter_file_sha256": "b44d6e89588da849f24bd1cd7af7e09c7198d4003cf33b8186448387010f92de",
+        "section_id": "nav:matthew-henry:EZK.34:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 22177,
+        "fragment_sha256": "e982695ad599d246d6141dad3d19a43757f771258ad3f01258d4f5decb683213",
+        "character_span": [
+          0,
+          1650
+        ]
+      },
+      "text_length": 1149,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:EZK.34:P:original-chapter-introduction:reading:1",
+          "title": "The shepherds called to account",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 598
+        },
+        {
+          "id": "nav:matthew-henry:EZK.34:P:original-chapter-introduction:reading:2",
+          "title": "God's care for the flock and the promised Shepherd",
+          "heading_kind": "editorial",
+          "start": 598,
+          "end": 1149
+        }
+      ]
+    },
+    "b2f2fc60297ac9f9569c79264ea9d3b9ef526cdd09d4f952ae1521581b897e6f": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:EZK.36:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/36.json",
+        "chapter_file_sha256": "c23fb5ed5d3c5fb0c48afe82a6889ef60c7d6b5d3d2cb49e91221e3e7712a97b",
+        "section_id": "nav:matthew-henry:EZK.36:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 22225,
+        "fragment_sha256": "b2f2fc60297ac9f9569c79264ea9d3b9ef526cdd09d4f952ae1521581b897e6f",
+        "character_span": [
+          0,
+          1554
+        ]
+      },
+      "text_length": 1148,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:EZK.36:P:original-chapter-introduction:reading:1",
+          "title": "The temporal restoration of Israel",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 663
+        },
+        {
+          "id": "nav:matthew-henry:EZK.36:P:original-chapter-introduction:reading:2",
+          "title": "Spiritual restoration and sanctification",
+          "heading_kind": "editorial",
+          "start": 663,
+          "end": 1148
+        }
+      ]
+    },
+    "0a5e59c8fd01bc6b578cf7fbc6a627cb34888331af279dcfff7d3792610cc07c": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:EZK.37:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/37.json",
+        "chapter_file_sha256": "ed70d2996a8ba5f0586fc39ddbd82e7065f866534c3230c1ffcd066c4630bdb4",
+        "section_id": "nav:matthew-henry:EZK.37:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 22264,
+        "fragment_sha256": "0a5e59c8fd01bc6b578cf7fbc6a627cb34888331af279dcfff7d3792610cc07c",
+        "character_span": [
+          0,
+          2199
+        ]
+      },
+      "text_length": 1794,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:EZK.37:P:original-chapter-introduction:reading:1",
+          "title": "Promises of restoration despite captivity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 442
+        },
+        {
+          "id": "nav:matthew-henry:EZK.37:P:original-chapter-introduction:reading:2",
+          "title": "The vision of the dry bones",
+          "heading_kind": "editorial",
+          "start": 442,
+          "end": 1154
+        },
+        {
+          "id": "nav:matthew-henry:EZK.37:P:original-chapter-introduction:reading:3",
+          "title": "The two sticks and Henry's messianic reading",
+          "heading_kind": "editorial",
+          "start": 1154,
+          "end": 1794
+        }
+      ]
+    },
+    "817db264c4dd4ad7e7ed21c9a1b4874d297558ba43da0d7e2fefcab5c0bb0bf5": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:EZK.38:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/38.json",
+        "chapter_file_sha256": "886d413ee3717ba518ddd2f8e660b284d8bade995bfb115482f6ba0a7c883baf",
+        "section_id": "nav:matthew-henry:EZK.38:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 22293,
+        "fragment_sha256": "817db264c4dd4ad7e7ed21c9a1b4874d297558ba43da0d7e2fefcab5c0bb0bf5",
+        "character_span": [
+          0,
+          3023
+        ]
+      },
+      "text_length": 2391,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:EZK.38:P:original-chapter-introduction:reading:1",
+          "title": "Gog and Magog and uncertain historical fulfillment",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 754
+        },
+        {
+          "id": "nav:matthew-henry:EZK.38:P:original-chapter-introduction:reading:2",
+          "title": "Tribulation despite promises of restoration",
+          "heading_kind": "editorial",
+          "start": 754,
+          "end": 1259
+        },
+        {
+          "id": "nav:matthew-henry:EZK.38:P:original-chapter-introduction:reading:3",
+          "title": "Henry's comparison with Revelation",
+          "heading_kind": "editorial",
+          "start": 1259,
+          "end": 1774
+        },
+        {
+          "id": "nav:matthew-henry:EZK.38:P:original-chapter-introduction:reading:4",
+          "title": "The attack, terror, protection and defeat",
+          "heading_kind": "editorial",
+          "start": 1774,
+          "end": 2391
+        }
+      ]
+    },
+    "56d55bf49a21f3728142aab9df545d2c4b5fda682ed8b6ef6a9b7e1744d4d060": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:EZK.40:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/40.json",
+        "chapter_file_sha256": "b5dd8d35a8a73fb04c306cc3f3dac54b32535110170d58f16920b6383383ad1f",
+        "section_id": "nav:matthew-henry:EZK.40:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 22347,
+        "fragment_sha256": "56d55bf49a21f3728142aab9df545d2c4b5fda682ed8b6ef6a9b7e1744d4d060",
+        "character_span": [
+          0,
+          6256
+        ]
+      },
+      "text_length": 5173,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:EZK.40:P:original-chapter-introduction:reading:1",
+          "title": "The difficult temple vision",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 821
+        },
+        {
+          "id": "nav:matthew-henry:EZK.40:P:original-chapter-introduction:reading:2",
+          "title": "The importance of humble inquiry",
+          "heading_kind": "editorial",
+          "start": 821,
+          "end": 1400
+        },
+        {
+          "id": "nav:matthew-henry:EZK.40:P:original-chapter-introduction:reading:3",
+          "title": "Overview of the temple, land and city",
+          "heading_kind": "editorial",
+          "start": 1400,
+          "end": 2308
+        },
+        {
+          "id": "nav:matthew-henry:EZK.40:P:original-chapter-introduction:reading:4",
+          "title": "Henry's proposed restored-temple interpretation",
+          "heading_kind": "editorial",
+          "start": 2308,
+          "end": 3146
+        },
+        {
+          "id": "nav:matthew-henry:EZK.40:P:original-chapter-introduction:reading:5",
+          "title": "Henry's messianic and spiritual interpretation",
+          "heading_kind": "editorial",
+          "start": 3146,
+          "end": 3839
+        },
+        {
+          "id": "nav:matthew-henry:EZK.40:P:original-chapter-introduction:reading:6",
+          "title": "Spiritual worship and the vision's fulfillment",
+          "heading_kind": "editorial",
+          "start": 3839,
+          "end": 4614
+        },
+        {
+          "id": "nav:matthew-henry:EZK.40:P:original-chapter-introduction:reading:7",
+          "title": "The chapter's architectural outline",
+          "heading_kind": "editorial",
+          "start": 4614,
+          "end": 5173
+        }
+      ]
+    },
+    "368f3a7e630ebf2f77e81ea092e8ffd32cb46ec1fb6fc26eb33a37e0a5e50d19": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:EZK.41:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/41.json",
+        "chapter_file_sha256": "3ba8b32831e7e629c55a4a47975cb124335224a0a4713d466cac2c3e4d4748fe",
+        "section_id": "nav:matthew-henry:EZK.41:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 22397,
+        "fragment_sha256": "368f3a7e630ebf2f77e81ea092e8ffd32cb46ec1fb6fc26eb33a37e0a5e50d19",
+        "character_span": [
+          0,
+          2364
+        ]
+      },
+      "text_length": 1560,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:EZK.41:P:original-chapter-introduction:reading:1",
+          "title": "The temple description and interpretive difficulty",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 248
+        },
+        {
+          "id": "nav:matthew-henry:EZK.41:P:original-chapter-introduction:reading:2",
+          "title": "Dimensions, buildings and ornaments",
+          "heading_kind": "editorial",
+          "start": 248,
+          "end": 990
+        },
+        {
+          "id": "nav:matthew-henry:EZK.41:P:original-chapter-introduction:reading:3",
+          "title": "Architectural terminology and historical uncertainty",
+          "heading_kind": "editorial",
+          "start": 990,
+          "end": 1560
+        }
+      ]
     }
   },
   "migration_audit": {
