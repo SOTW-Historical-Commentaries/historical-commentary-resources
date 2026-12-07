@@ -38549,7 +38549,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 859,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "4760693ad0215b1169a6697ce88287c9da0d583c2ffc599807c84d17c3ac8638"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -38813,7 +38820,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 651,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "b046f45af00530f06171edc3136c628fddc144c7b6384949458573124fdcb1e7"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -39077,7 +39091,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -39245,7 +39260,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 714,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "06b4bdd459ac75bea0f4cc55d1b73aa9a9033f2552f6803f62bc8cfec0d815f3"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -39269,7 +39291,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 404,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "fd3087a04d39b58a76d2a9f79d95a6f828545306d1d49108a000c01926bd0f6d"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43564,7 +43593,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -43588,7 +43618,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 431,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "a708851879a915fc4b7e5a0e9621c59c983fd87c85e3df95bc391b09b21499fa"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -43637,7 +43674,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -45714,7 +45752,14 @@
       "indexed_books": [
         "LAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 536,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "7089d32408229ae8ce8dd891c137b7f767d46f776b13282860a5f54310160e9c"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -45738,7 +45783,8 @@
       "indexed_books": [
         "LAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -45762,7 +45808,14 @@
       "indexed_books": [
         "LAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 819,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "6e29fd73e6324d3c44a498e9319330bd685c5cbe49097b28354249d93913e36a"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -45786,7 +45839,14 @@
       "indexed_books": [
         "LAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 686,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "ec28080d1ed36d0bdbff7d73eb3b458dcc5eef7e00cffc34b73714b16e869079"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -65935,6 +65995,118 @@
       ],
       "source_scope_observations": [
         "Jeremiah 39 eighteen-month siege chronology; Jeremiah 40 comparison with Deuteronomy 28; Jeremiah 41 authorial moral interpretation; Jeremiah 45 probable dating of subsequent prophecies; Jeremiah 46 chronology of the Egyptian campaign retained as Henry's views, not independently certified. Scope review pending."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "a16582a8f0c7821caef9154bec2e8ff0e3513544",
+      "method": "Checkpoint 108: individually reviewed Henry Jeremiah 48–50, Lamentations 2–5 and Ezekiel 2–6; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Jeremiah 48 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.48:P:original-chapter-introduction",
+          "hash": "f26a67b52cd6a96a373832c01fcb963ac9d49cd905f22320105f8b61e16a7d8f",
+          "length": 1592,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 757,
+          "prior_sections": 0
+        },
+        {
+          "title": "Jeremiah 50 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.50:P:original-chapter-introduction",
+          "hash": "f4f43fda6a7bb55df2391653940fa9ab5ac099a20ce05356ab57e670e355e327",
+          "length": 2395,
+          "sections": 4,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 778,
+          "prior_sections": 0
+        },
+        {
+          "title": "Lamentations 3 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:LAM.3:P:original-chapter-introduction",
+          "hash": "dd245abe57f496168db4c5476d39ef968b5758c1b4cb798645876d8e82b35ab8",
+          "length": 1469,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 795,
+          "prior_sections": 0
+        },
+        {
+          "title": "Ezekiel 4 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.4:P:original-chapter-introduction",
+          "hash": "dde3af7f8fbccea74c2853504bdfec6de5d3ff2686831779f20b7661d6c6ba3f",
+          "length": 1281,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 800,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Jeremiah 49 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JER.49:P:original-chapter-introduction",
+          "hash": "a708851879a915fc4b7e5a0e9621c59c983fd87c85e3df95bc391b09b21499fa",
+          "length": 431,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Lamentations 2 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:LAM.2:P:original-chapter-introduction",
+          "hash": "7089d32408229ae8ce8dd891c137b7f767d46f776b13282860a5f54310160e9c",
+          "length": 536,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Lamentations 4 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:LAM.4:P:original-chapter-introduction",
+          "hash": "6e29fd73e6324d3c44a498e9319330bd685c5cbe49097b28354249d93913e36a",
+          "length": 819,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Lamentations 5 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:LAM.5:P:original-chapter-introduction",
+          "hash": "ec28080d1ed36d0bdbff7d73eb3b458dcc5eef7e00cffc34b73714b16e869079",
+          "length": 686,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Ezekiel 2 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.2:P:original-chapter-introduction",
+          "hash": "4760693ad0215b1169a6697ce88287c9da0d583c2ffc599807c84d17c3ac8638",
+          "length": 859,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Ezekiel 3 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.3:P:original-chapter-introduction",
+          "hash": "b046f45af00530f06171edc3136c628fddc144c7b6384949458573124fdcb1e7",
+          "length": 651,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Ezekiel 5 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.5:P:original-chapter-introduction",
+          "hash": "06b4bdd459ac75bea0f4cc55d1b73aa9a9033f2552f6803f62bc8cfec0d815f3",
+          "length": 714,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Ezekiel 6 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.6:P:original-chapter-introduction",
+          "hash": "fd3087a04d39b58a76d2a9f79d95a6f828545306d1d49108a000c01926bd0f6d",
+          "length": 404,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Jeremiah 48 historical campaign chronology, doubled comma and restoration verse reference; Jeremiah 50 typological reading and apocalyptic parallels; Lamentations 3 alternative speakers and Christ typology; Ezekiel 2 christological identification and Ezekiel 4 conjectures about captives and correspondence retained as Henry's views; source scope review pending."
       ]
     }
   ]

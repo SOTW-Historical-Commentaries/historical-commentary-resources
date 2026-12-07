@@ -23566,6 +23566,175 @@
           "end": 1296
         }
       ]
+    },
+    "f26a67b52cd6a96a373832c01fcb963ac9d49cd905f22320105f8b61e16a7d8f": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JER.48:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/48.json",
+        "chapter_file_sha256": "5558a39b8f88abccd5257f75a07ff1e496ce3f37dc1f0daefff07629b3f8b3e7",
+        "section_id": "nav:matthew-henry:JER.48:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 20899,
+        "fragment_sha256": "f26a67b52cd6a96a373832c01fcb963ac9d49cd905f22320105f8b61e16a7d8f",
+        "character_span": [
+          0,
+          2931
+        ]
+      },
+      "text_length": 1592,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JER.48:P:original-chapter-introduction:reading:1",
+          "title": "Moab and the historical setting",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 540
+        },
+        {
+          "id": "nav:matthew-henry:JER.48:P:original-chapter-introduction:reading:2",
+          "title": "The predicted destruction of Moab",
+          "heading_kind": "editorial",
+          "start": 540,
+          "end": 1297
+        },
+        {
+          "id": "nav:matthew-henry:JER.48:P:original-chapter-introduction:reading:3",
+          "title": "Causes of judgment and promised restoration",
+          "heading_kind": "editorial",
+          "start": 1297,
+          "end": 1592
+        }
+      ]
+    },
+    "f4f43fda6a7bb55df2391653940fa9ab5ac099a20ce05356ab57e670e355e327": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JER.50:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/matthew-henry/JER/50.json",
+        "chapter_file_sha256": "a4b6156b17f00cf05c20afa28ae77d8e9ccf228cd14410138aeb0384b0d9379b",
+        "section_id": "nav:matthew-henry:JER.50:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 20987,
+        "fragment_sha256": "f4f43fda6a7bb55df2391653940fa9ab5ac099a20ce05356ab57e670e355e327",
+        "character_span": [
+          0,
+          2908
+        ]
+      },
+      "text_length": 2395,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JER.50:P:original-chapter-introduction:reading:1",
+          "title": "Babylon's downfall foretold",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 715
+        },
+        {
+          "id": "nav:matthew-henry:JER.50:P:original-chapter-introduction:reading:2",
+          "title": "Henry's typological interpretation",
+          "heading_kind": "editorial",
+          "start": 715,
+          "end": 1190
+        },
+        {
+          "id": "nav:matthew-henry:JER.50:P:original-chapter-introduction:reading:3",
+          "title": "The significance of Babylon's fall",
+          "heading_kind": "editorial",
+          "start": 1190,
+          "end": 1968
+        },
+        {
+          "id": "nav:matthew-henry:JER.50:P:original-chapter-introduction:reading:4",
+          "title": "Babylon's ruin and Israel's redemption",
+          "heading_kind": "editorial",
+          "start": 1968,
+          "end": 2395
+        }
+      ]
+    },
+    "dd245abe57f496168db4c5476d39ef968b5758c1b4cb798645876d8e82b35ab8": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:LAM.3:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-lamentations-2026-11-10/authors/matthew-henry/LAM/3.json",
+        "chapter_file_sha256": "17e5e28adf6e1552f8f8d2f0a22e2983946fff3e4e4a981577679d87abeab383",
+        "section_id": "nav:matthew-henry:LAM.3:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 21181,
+        "fragment_sha256": "dd245abe57f496168db4c5476d39ef968b5758c1b4cb798645876d8e82b35ab8",
+        "character_span": [
+          0,
+          1946
+        ]
+      },
+      "text_length": 1469,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:LAM.3:P:original-chapter-introduction:reading:1",
+          "title": "The composition and five-part outline",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 674
+        },
+        {
+          "id": "nav:matthew-henry:LAM.3:P:original-chapter-introduction:reading:2",
+          "title": "Alternative speakers and application",
+          "heading_kind": "editorial",
+          "start": 674,
+          "end": 1469
+        }
+      ]
+    },
+    "dde3af7f8fbccea74c2853504bdfec6de5d3ff2686831779f20b7661d6c6ba3f": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:EZK.4:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/4.json",
+        "chapter_file_sha256": "36553887c172c7f090ca948434287128f0c2733b6bee3b890f858699c2a30a6b",
+        "section_id": "nav:matthew-henry:EZK.4:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 21363,
+        "fragment_sha256": "dde3af7f8fbccea74c2853504bdfec6de5d3ff2686831779f20b7661d6c6ba3f",
+        "character_span": [
+          0,
+          1660
+        ]
+      },
+      "text_length": 1281,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:EZK.4:P:original-chapter-introduction:reading:1",
+          "title": "The captives' expectations and Jerusalem",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 800
+        },
+        {
+          "id": "nav:matthew-henry:EZK.4:P:original-chapter-introduction:reading:2",
+          "title": "The symbolic siege and famine",
+          "heading_kind": "editorial",
+          "start": 800,
+          "end": 1281
+        }
+      ]
     }
   },
   "migration_audit": {
