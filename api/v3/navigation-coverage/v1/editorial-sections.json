@@ -25163,6 +25163,168 @@
           "end": 1105
         }
       ]
+    },
+    "3358f94eb13526ad8187bf851b3b130d4db9267c8d706986c4134e259c561d78": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:MAT.5:P:matthew-5-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/5.json",
+        "chapter_file_sha256": "72361015047d7def77f6c7fb3a29afa96c701ce375f509c6deadc900b44633d4",
+        "section_id": "nav:matthew-henry:MAT.5:P:matthew-5-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 97,
+        "fragment_sha256": "3358f94eb13526ad8187bf851b3b130d4db9267c8d706986c4134e259c561d78",
+        "character_span": [
+          0,
+          2694
+        ]
+      },
+      "text_length": 2000,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:MAT.5:P:matthew-5-original-chapter-introduction:reading:1",
+          "title": "Purpose of the sermon and the Beatitudes",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 940
+        },
+        {
+          "id": "nav:matthew-henry:MAT.5:P:matthew-5-original-chapter-introduction:reading:2",
+          "title": "Discipleship and the moral law",
+          "heading_kind": "editorial",
+          "start": 940,
+          "end": 1630
+        },
+        {
+          "id": "nav:matthew-henry:MAT.5:P:matthew-5-original-chapter-introduction:reading:3",
+          "title": "The commandments and the spiritual law",
+          "heading_kind": "editorial",
+          "start": 1630,
+          "end": 2000
+        }
+      ]
+    },
+    "5630e39cb1a014703bdc2106e9e0fd5db1303ed51907caff20421278416dfda4": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:MAT.9:P:matthew-9-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/9.json",
+        "chapter_file_sha256": "6192a450403ccc71462b7905045ebb94af363f74b865ef4debdab3cfd08f15fc",
+        "section_id": "nav:matthew-henry:MAT.9:P:matthew-9-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 246,
+        "fragment_sha256": "5630e39cb1a014703bdc2106e9e0fd5db1303ed51907caff20421278416dfda4",
+        "character_span": [
+          0,
+          1867
+        ]
+      },
+      "text_length": 1242,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:MAT.9:P:matthew-9-original-chapter-introduction:reading:1",
+          "title": "Christ’s power and pity toward the body",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 568
+        },
+        {
+          "id": "nav:matthew-henry:MAT.9:P:matthew-9-original-chapter-introduction:reading:2",
+          "title": "Christ’s power and pity toward the soul",
+          "heading_kind": "editorial",
+          "start": 568,
+          "end": 1242
+        }
+      ]
+    },
+    "f9162a41f080692fb99102498a6ebc92be53f15df3a31ffc38599693e2182216": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:MAT.10:P:matthew-10-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/10.json",
+        "chapter_file_sha256": "e1bde3dc88d5860d6088b5688c01c6e2e5ac369d7952e58a326a9a2307f21d5c",
+        "section_id": "nav:matthew-henry:MAT.10:P:matthew-10-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 285,
+        "fragment_sha256": "f9162a41f080692fb99102498a6ebc92be53f15df3a31ffc38599693e2182216",
+        "character_span": [
+          0,
+          1681
+        ]
+      },
+      "text_length": 1289,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:MAT.10:P:matthew-10-original-chapter-introduction:reading:1",
+          "title": "Commission and service of the apostles",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 868
+        },
+        {
+          "id": "nav:matthew-henry:MAT.10:P:matthew-10-original-chapter-introduction:reading:2",
+          "title": "Suffering, persecution and encouragement",
+          "heading_kind": "editorial",
+          "start": 868,
+          "end": 1289
+        }
+      ]
+    },
+    "b71f87b31ab6e076a9c8bf21f766a81e391dde5aea70708eab9785fcd14d6d93": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:MAT.13:P:matthew-13-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/13.json",
+        "chapter_file_sha256": "d0e595ecd04c1b147a270f6ec1e8fb29b016daca40090e8be2c4806e878e0363",
+        "section_id": "nav:matthew-henry:MAT.13:P:matthew-13-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 410,
+        "fragment_sha256": "b71f87b31ab6e076a9c8bf21f766a81e391dde5aea70708eab9785fcd14d6d93",
+        "character_span": [
+          0,
+          3102
+        ]
+      },
+      "text_length": 2185,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:MAT.13:P:matthew-13-original-chapter-introduction:reading:1",
+          "title": "Why Christ teaches in parables and the four soils",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 961
+        },
+        {
+          "id": "nav:matthew-henry:MAT.13:P:matthew-13-original-chapter-introduction:reading:2",
+          "title": "Mixture and growth of the kingdom",
+          "heading_kind": "editorial",
+          "start": 961,
+          "end": 1564
+        },
+        {
+          "id": "nav:matthew-henry:MAT.13:P:matthew-13-original-chapter-introduction:reading:3",
+          "title": "Cost, stewardship and rejection",
+          "heading_kind": "editorial",
+          "start": 1564,
+          "end": 2185
+        }
+      ]
     }
   },
   "migration_audit": {

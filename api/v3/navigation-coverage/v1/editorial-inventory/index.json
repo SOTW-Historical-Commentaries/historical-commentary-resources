@@ -47003,7 +47003,8 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -47027,7 +47028,14 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 963,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "b831be488526ef88cd80871a730064d5d435c50d0550358d51d26bb2ba0c2b11"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47051,7 +47059,14 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 744,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "df8d9c0413eefde176abe6c004c59966a6e64b214d950946e485e9b0df96df16"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47075,7 +47090,8 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -47099,7 +47115,14 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 737,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "4def3d900b5e14872f7e88da33218db09286d20d46ad6f3eb2c2023f7f03c732"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47123,7 +47146,14 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 772,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "e005df886d27365190463645c9eedcf2133eec6feb93d29a2fbb62008b42e16e"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47147,7 +47177,14 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 507,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "f7e7f132f12324468b24d6c49ede51a17177f95129efc94ef57394f42b2ce3ad"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47546,7 +47583,8 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -47570,7 +47608,14 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1255,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "83dfd891cf5ebf380955aeda2ab204068aed27c9e494a6f08e6ea9a3fdfa2185"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47594,7 +47639,14 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 770,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "d0e05868f28f2d2e5d848ff6aa971cd065f4787c8dabe300ed4f0d169879df8f"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47618,7 +47670,14 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 518,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "9193e13a6dd6abeac0940ee6f3e3949ee7d8e287a338d5e95e9163a32786e995"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47642,7 +47701,8 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -67657,6 +67717,118 @@
       ],
       "source_scope_observations": [
         "Zechariah 9 messianic and deliverance typology; 11–13 collective judgment and church/remnant interpretations (including historical anti-Jewish polemic), 14 uncertain timing and gospel-kingdom interpretation; Malachi 2 historical pastoral application and 4 Jerusalem destruction/Elijah identification; Matthew 3 gospel chronology and Matthew 4 John/Christ comparison retained as Henry’s views, not independently certified."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "43b300471a5f521faed4e6b8522086371f7b1945",
+      "method": "Checkpoint 118: individually reviewed Henry Matthew 5–16; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Matthew 5 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAT.5:P:matthew-5-original-chapter-introduction",
+          "hash": "3358f94eb13526ad8187bf851b3b130d4db9267c8d706986c4134e259c561d78",
+          "length": 2000,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 940,
+          "prior_sections": 0
+        },
+        {
+          "title": "Matthew 9 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAT.9:P:matthew-9-original-chapter-introduction",
+          "hash": "5630e39cb1a014703bdc2106e9e0fd5db1303ed51907caff20421278416dfda4",
+          "length": 1242,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 674,
+          "prior_sections": 0
+        },
+        {
+          "title": "Matthew 10 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAT.10:P:matthew-10-original-chapter-introduction",
+          "hash": "f9162a41f080692fb99102498a6ebc92be53f15df3a31ffc38599693e2182216",
+          "length": 1289,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 868,
+          "prior_sections": 0
+        },
+        {
+          "title": "Matthew 13 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAT.13:P:matthew-13-original-chapter-introduction",
+          "hash": "b71f87b31ab6e076a9c8bf21f766a81e391dde5aea70708eab9785fcd14d6d93",
+          "length": 2185,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 961,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Matthew 6 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAT.6:P:matthew-6-original-chapter-introduction",
+          "hash": "83dfd891cf5ebf380955aeda2ab204068aed27c9e494a6f08e6ea9a3fdfa2185",
+          "length": 1255,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Matthew 7 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAT.7:P:matthew-7-original-chapter-introduction",
+          "hash": "d0e05868f28f2d2e5d848ff6aa971cd065f4787c8dabe300ed4f0d169879df8f",
+          "length": 770,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Matthew 8 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAT.8:P:matthew-8-original-chapter-introduction",
+          "hash": "9193e13a6dd6abeac0940ee6f3e3949ee7d8e287a338d5e95e9163a32786e995",
+          "length": 518,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Matthew 11 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAT.11:P:matthew-11-original-chapter-introduction",
+          "hash": "b831be488526ef88cd80871a730064d5d435c50d0550358d51d26bb2ba0c2b11",
+          "length": 963,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Matthew 12 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAT.12:P:matthew-12-original-chapter-introduction",
+          "hash": "df8d9c0413eefde176abe6c004c59966a6e64b214d950946e485e9b0df96df16",
+          "length": 744,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Matthew 14 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAT.14:P:matthew-14-original-chapter-introduction",
+          "hash": "4def3d900b5e14872f7e88da33218db09286d20d46ad6f3eb2c2023f7f03c732",
+          "length": 737,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Matthew 15 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAT.15:P:matthew-15-original-chapter-introduction",
+          "hash": "e005df886d27365190463645c9eedcf2133eec6feb93d29a2fbb62008b42e16e",
+          "length": 772,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Matthew 16 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAT.16:P:matthew-16-original-chapter-introduction",
+          "hash": "f7e7f132f12324468b24d6c49ede51a17177f95129efc94ef57394f42b2ce3ad",
+          "length": 507,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Matthew 5 practical emphasis and eight Beatitudes count; 6 historical characterization of scribes and Pharisees; 10 possible transcription anomaly ‘Christ, and will be always to end the world’; 11 ‘No Where’; 13 Henry’s kingdom/church interpretation; 14 walking on waves range 22–23; 16 church built upon Christ retained as Henry’s views and flagged for scope/source review."
       ]
     }
   ]
