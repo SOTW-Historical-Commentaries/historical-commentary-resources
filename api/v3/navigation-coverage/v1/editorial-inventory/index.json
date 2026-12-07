@@ -36157,7 +36157,14 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1222,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "1815fff0997195a3cb4d25bb33f9f0697352a8811ea4010929a12d75ee9432f6"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -36181,7 +36188,14 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 724,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "018c9a38df85413042e4f99c2ce63389b75e98145b21523a157e819dd613aaf4"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -36205,7 +36219,14 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 672,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "26188afab440cce94f48d35b6bfca1cf79bb339e0f5eb2a9412a48fb2f739b85"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -36229,7 +36250,8 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -36253,7 +36275,14 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1217,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "36c229aef9179f1da8fb4a32227cf74ab786bf520f0a8cdb6326d38d42c9161e"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -36277,7 +36306,8 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -36669,7 +36699,8 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -36693,7 +36724,14 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1006,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "e25a7e41c02b7f8fba85c611889d4fa0f442d153ad7931824c3d5fa6518694ff"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -36717,7 +36755,14 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 679,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "36ac96023ce2aba167314fc18b867526adf468d6e5b04a6a7d529f8fda501f09"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -36741,7 +36786,8 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -36765,7 +36811,8 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -36789,7 +36836,14 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1087,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "e0f63d9359de635db9bbb25d05a3d547c37a62c8995a0185864f6c95e528a05b"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -68878,6 +68932,122 @@
       ],
       "source_scope_observations": [
         "John 12 historical church terminology, 13 household analogy, 14 ‘discourse in interlocutory’, 15 supper chronology, 17 mediatorial reading, 18–19 Gospel composition claims and ‘I. he remainder’, 20 ‘Christ’ resurrection’, 21 authorship argument; Acts 2 wind metaphor and ‘that is was’, Acts 3 collective responsibility and pastoral application retained and flagged as source views or potential transcription anomalies; no independent historical, textual or theological certification."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "f9c5975e5017fac5329b728d9a5256cd89e6091a",
+      "method": "Checkpoint 125: individually reviewed Henry Acts 4–15; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Acts 4 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ACT.4:P:acts-4-original-chapter-introduction",
+          "hash": "47a252d26ef78f8e250d95aa2f5ff45d0bd47386b1fe2c45dbe8d217b9672557",
+          "length": 1406,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 739,
+          "prior_sections": 0
+        },
+        {
+          "title": "Acts 7 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ACT.7:P:acts-7-original-chapter-introduction",
+          "hash": "40c836b9f5eadefa0d8233e86bab2175447e438c3457fb835c36b70871a22fc3",
+          "length": 1950,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 843,
+          "prior_sections": 0
+        },
+        {
+          "title": "Acts 8 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ACT.8:P:acts-8-original-chapter-introduction",
+          "hash": "50cb02b486653d5f85d5e818d0c21b7c1fa2085de2df9a7aa9029304406757bb",
+          "length": 1357,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 893,
+          "prior_sections": 0
+        },
+        {
+          "title": "Acts 13 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ACT.13:P:acts-13-original-chapter-introduction",
+          "hash": "f9f7b6e7f75dd33a199a36637367c3d14f6182ef3c109fe6967a477f8d4362d9",
+          "length": 1981,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 682,
+          "prior_sections": 0
+        },
+        {
+          "title": "Acts 15 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ACT.15:P:acts-15-original-chapter-introduction",
+          "hash": "15f22053dc73622fde3790d00e5aaf0c92661d4bdde1c01c1b45bf0bd8121125",
+          "length": 2248,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1124,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Acts 5 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ACT.5:P:acts-5-original-chapter-introduction",
+          "hash": "e25a7e41c02b7f8fba85c611889d4fa0f442d153ad7931824c3d5fa6518694ff",
+          "length": 1006,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Acts 6 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ACT.6:P:acts-6-original-chapter-introduction",
+          "hash": "36ac96023ce2aba167314fc18b867526adf468d6e5b04a6a7d529f8fda501f09",
+          "length": 679,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Acts 9 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ACT.9:P:acts-9-original-chapter-introduction",
+          "hash": "e0f63d9359de635db9bbb25d05a3d547c37a62c8995a0185864f6c95e528a05b",
+          "length": 1087,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Acts 10 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ACT.10:P:acts-10-original-chapter-introduction",
+          "hash": "1815fff0997195a3cb4d25bb33f9f0697352a8811ea4010929a12d75ee9432f6",
+          "length": 1222,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Acts 11 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ACT.11:P:acts-11-original-chapter-introduction",
+          "hash": "018c9a38df85413042e4f99c2ce63389b75e98145b21523a157e819dd613aaf4",
+          "length": 724,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Acts 12 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ACT.12:P:acts-12-original-chapter-introduction",
+          "hash": "26188afab440cce94f48d35b6bfca1cf79bb339e0f5eb2a9412a48fb2f739b85",
+          "length": 672,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Acts 14 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ACT.14:P:acts-14-original-chapter-introduction",
+          "hash": "36c229aef9179f1da8fb4a32227cf74ab786bf520f0a8cdb6326d38d42c9161e",
+          "length": 1217,
+          "reason": "existing_author_outline_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Acts 4 conjecture about initial silence, 5 interpretation of judgment, 6 election/ordination terminology, 7 conversion chronology and historical collective polemic, 8 ‘and the leaves him’ and Ethiopian profession, 9 ‘commenced doctor’, 10 scope of Gentile admission, 12 omitted verse 5 in outline and timing, 13 conjecture about other apostles and historical collective polemic, 14 restoration wording, 15 ecclesiastical synod terminology and pastoral application retained and flagged; no independent historical, textual or theological certification."
       ]
     }
   ]

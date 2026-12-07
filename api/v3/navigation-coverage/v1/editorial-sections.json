@@ -25901,6 +25901,212 @@
           "end": 1431
         }
       ]
+    },
+    "47a252d26ef78f8e250d95aa2f5ff45d0bd47386b1fe2c45dbe8d217b9672557": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ACT.4:P:acts-4-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/4.json",
+        "chapter_file_sha256": "01936b3670c4afe7f411d9cfc2ce0ea4b8d5e92e5fc18e6a92080540a854b7a8",
+        "section_id": "nav:matthew-henry:ACT.4:P:acts-4-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 3977,
+        "fragment_sha256": "47a252d26ef78f8e250d95aa2f5ff45d0bd47386b1fe2c45dbe8d217b9672557",
+        "character_span": [
+          0,
+          1953
+        ]
+      },
+      "text_length": 1406,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ACT.4:P:acts-4-original-chapter-introduction:reading:1",
+          "title": "Opposition and the arrest of Peter and John",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 739
+        },
+        {
+          "id": "nav:matthew-henry:ACT.4:P:acts-4-original-chapter-introduction:reading:2",
+          "title": "The apostles’ testimony, prayer and fellowship",
+          "heading_kind": "editorial",
+          "start": 739,
+          "end": 1406
+        }
+      ]
+    },
+    "40c836b9f5eadefa0d8233e86bab2175447e438c3457fb835c36b70871a22fc3": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ACT.7:P:acts-7-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/7.json",
+        "chapter_file_sha256": "34aa46602fd33e7a88dc18dcd00f682e5679224137439cec58f46f89c36fc1b3",
+        "section_id": "nav:matthew-henry:ACT.7:P:acts-7-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 4074,
+        "fragment_sha256": "40c836b9f5eadefa0d8233e86bab2175447e438c3457fb835c36b70871a22fc3",
+        "character_span": [
+          0,
+          2293
+        ]
+      },
+      "text_length": 1950,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ACT.7:P:acts-7-original-chapter-introduction:reading:1",
+          "title": "Stephen’s martyrdom and its significance",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 732
+        },
+        {
+          "id": "nav:matthew-henry:ACT.7:P:acts-7-original-chapter-introduction:reading:2",
+          "title": "Stephen’s defence and the Old Testament history",
+          "heading_kind": "editorial",
+          "start": 732,
+          "end": 1575
+        },
+        {
+          "id": "nav:matthew-henry:ACT.7:P:acts-7-original-chapter-introduction:reading:3",
+          "title": "Stephen’s rebuke and death",
+          "heading_kind": "editorial",
+          "start": 1575,
+          "end": 1950
+        }
+      ]
+    },
+    "50cb02b486653d5f85d5e818d0c21b7c1fa2085de2df9a7aa9029304406757bb": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ACT.8:P:acts-8-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/8.json",
+        "chapter_file_sha256": "71e1fcf5270a85381cee205deacf9c5f1bebbfdfe94f958248139c9661748f1b",
+        "section_id": "nav:matthew-henry:ACT.8:P:acts-8-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 4135,
+        "fragment_sha256": "50cb02b486653d5f85d5e818d0c21b7c1fa2085de2df9a7aa9029304406757bb",
+        "character_span": [
+          0,
+          2052
+        ]
+      },
+      "text_length": 1357,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ACT.8:P:acts-8-original-chapter-introduction:reading:1",
+          "title": "Persecution and the gospel in Samaria",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 893
+        },
+        {
+          "id": "nav:matthew-henry:ACT.8:P:acts-8-original-chapter-introduction:reading:2",
+          "title": "Philip and the Ethiopian eunuch",
+          "heading_kind": "editorial",
+          "start": 893,
+          "end": 1357
+        }
+      ]
+    },
+    "f9f7b6e7f75dd33a199a36637367c3d14f6182ef3c109fe6967a477f8d4362d9": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ACT.13:P:acts-13-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/13.json",
+        "chapter_file_sha256": "005e4b80f2b83770651cf88bafc6fb6f8b9610b9834fe93da8228c9c474c9724",
+        "section_id": "nav:matthew-henry:ACT.13:P:acts-13-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 4326,
+        "fragment_sha256": "f9f7b6e7f75dd33a199a36637367c3d14f6182ef3c109fe6967a477f8d4362d9",
+        "character_span": [
+          0,
+          2481
+        ]
+      },
+      "text_length": 1981,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ACT.13:P:acts-13-original-chapter-introduction:reading:1",
+          "title": "The opening of the Gentile mission",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 682
+        },
+        {
+          "id": "nav:matthew-henry:ACT.13:P:acts-13-original-chapter-introduction:reading:2",
+          "title": "Barnabas and Saul, Cyprus and Antioch",
+          "heading_kind": "editorial",
+          "start": 682,
+          "end": 1323
+        },
+        {
+          "id": "nav:matthew-henry:ACT.13:P:acts-13-original-chapter-introduction:reading:3",
+          "title": "The Gentile response and further opposition",
+          "heading_kind": "editorial",
+          "start": 1323,
+          "end": 1981
+        }
+      ]
+    },
+    "15f22053dc73622fde3790d00e5aaf0c92661d4bdde1c01c1b45bf0bd8121125": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ACT.15:P:acts-15-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/15.json",
+        "chapter_file_sha256": "ac4ac91a6900065a05ddf02af6c320356dea933ba9980b38f301f831f30fae79",
+        "section_id": "nav:matthew-henry:ACT.15:P:acts-15-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 4408,
+        "fragment_sha256": "15f22053dc73622fde3790d00e5aaf0c92661d4bdde1c01c1b45bf0bd8121125",
+        "character_span": [
+          0,
+          2897
+        ]
+      },
+      "text_length": 2248,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ACT.15:P:acts-15-original-chapter-introduction:reading:1",
+          "title": "Controversy within the growing church",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1124
+        },
+        {
+          "id": "nav:matthew-henry:ACT.15:P:acts-15-original-chapter-introduction:reading:2",
+          "title": "Circumcision and the Jerusalem consultation",
+          "heading_kind": "editorial",
+          "start": 1124,
+          "end": 1751
+        },
+        {
+          "id": "nav:matthew-henry:ACT.15:P:acts-15-original-chapter-introduction:reading:3",
+          "title": "The council’s letter and the next expedition",
+          "heading_kind": "editorial",
+          "start": 1751,
+          "end": 2248
+        }
+      ]
     }
   },
   "migration_audit": {
