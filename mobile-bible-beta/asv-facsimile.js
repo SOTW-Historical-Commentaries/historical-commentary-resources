@@ -93,39 +93,84 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
   if(!context)throw Error('Canvas unavailable');
   await page.render({canvasContext:context,viewport}).promise;
   if(stale())return;
+  holder.replaceChildren(canvas);
+  status.textContent='Original scan ready';
   if(!desktop && matchMedia('(pointer:coarse)').matches){
-   // Keep the native one-finger scroll; intercept only two-finger zoom.
    const w=parseFloat(canvas.style.width),h=parseFloat(canvas.style.height);
-   let zoom=1,pinch=null;
-   holder.style.maxHeight='min(65svh, 720px)';
-   holder.style.overscrollBehavior='contain';
-   holder.style.touchAction='pan-x pan-y';
+   let zoom=1,pinch=null,lastTap=null,tapStart=null,revision=0,timer=0,renderTask=null;
+   const label=document.createElement('span'),fit=document.createElement('button');
+   fit.type='button';fit.textContent='Fit page';
+   fit.style.cssText='font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:8px;padding:8px 12px;min-height:36px';
+   status.replaceChildren(label,fit);status.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:8px';
+   holder.style.overscrollBehavior='contain';holder.style.touchAction='pan-x pan-y';
    canvas.style.boxSizing='border-box';
-   canvas.style.margin='0 auto';
+   function size(){
+    if(stale())return;
+    const bottom=window.visualViewport?window.visualViewport.offsetTop+window.visualViewport.height:window.innerHeight;
+    holder.style.maxHeight=Math.max(120,bottom-holder.getBoundingClientRect().top-status.offsetHeight-28)+'px';
+   }
+   requestAnimationFrame(size);
+   function apply(z,x,y,ax,ay){
+    zoom=Math.max(1,Math.min(5,z));ctx.mobileScanZoom=zoom;
+    canvas.style.width=w*zoom+'px';canvas.style.height=h*zoom+'px';
+    canvas.style.margin=zoom>1?'0':'0 auto';
+    holder.scrollLeft=zoom===1?0:ax*zoom-x;holder.scrollTop=zoom===1?0:ay*zoom-y;
+    label.textContent='Zoom: '+Math.round(zoom*100)+'%';
+    fit.disabled=zoom===1;fit.style.opacity=zoom===1?'.55':'1';
+   }
+   function sharpen(){
+    clearTimeout(timer);const id=++revision;
+    if(renderTask){renderTask.cancel();renderTask=null}
+    timer=setTimeout(async()=>{
+     if(stale()||id!==revision)return;
+     const density=Math.min(factor*zoom,Math.sqrt(6000000/(w*h)),4096/Math.max(w,h));
+     const v=page.getViewport({scale:w/natural.width*density});
+     const buffer=document.createElement('canvas');buffer.width=Math.ceil(v.width);buffer.height=Math.ceil(v.height);
+     try{
+      const task=page.render({canvasContext:buffer.getContext('2d',{alpha:false}),viewport:v});renderTask=task;
+      await task.promise;
+      if(stale()||id!==revision)return;
+      canvas.width=buffer.width;canvas.height=buffer.height;canvas.getContext('2d',{alpha:false}).drawImage(buffer,0,0);
+     }catch(_){/* Keep the existing readable scan on cancellation or memory failure. */}
+     finally{buffer.width=buffer.height=0;if(id===revision)renderTask=null}
+    },180);
+   }
    function geometry(t){
     const r=holder.getBoundingClientRect();
     return {x:(t[0].clientX+t[1].clientX)/2-r.left,y:(t[0].clientY+t[1].clientY)/2-r.top,d:Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY)};
    }
+   function anchor(x,y){
+    const r=canvas.getBoundingClientRect(),a=holder.getBoundingClientRect();
+    return {x:(x+a.left-r.left)/zoom,y:(y+a.top-r.top)/zoom};
+   }
    holder.addEventListener('touchstart',e=>{
+    if(e.touches.length===1){const t=e.touches[0];tapStart={x:t.clientX,y:t.clientY,time:Date.now()};return}
+    tapStart=null;lastTap=null;
     if(e.touches.length!==2)return;
-    e.preventDefault();
-    const g=geometry(e.touches),r=canvas.getBoundingClientRect(),a=holder.getBoundingClientRect();
-    pinch={d:Math.max(1,g.d),z:zoom,x:(g.x+a.left-r.left)/zoom,y:(g.y+a.top-r.top)/zoom};
+    e.preventDefault();const g=geometry(e.touches),a=anchor(g.x,g.y);
+    pinch={d:Math.max(1,g.d),z:zoom,x:a.x,y:a.y};
    },{passive:false});
    holder.addEventListener('touchmove',e=>{
     if(e.touches.length!==2||!pinch)return;
-    e.preventDefault();
-    const g=geometry(e.touches);
-    zoom=Math.max(1,Math.min(5,pinch.z*g.d/pinch.d));
-    canvas.style.width=w*zoom+'px';canvas.style.height=h*zoom+'px';
-    canvas.style.margin=zoom>1?'0':'0 auto';
-    holder.scrollLeft=pinch.x*zoom-g.x;holder.scrollTop=pinch.y*zoom-g.y;
+    e.preventDefault();const g=geometry(e.touches);
+    apply(pinch.z*g.d/pinch.d,g.x,g.y,pinch.x,pinch.y);
    },{passive:false});
-   for(const name of ['touchend','touchcancel'])holder.addEventListener(name,()=>{pinch=null});
+   holder.addEventListener('touchend',e=>{
+    if(pinch){pinch=null;sharpen();return}
+    if(!tapStart||e.touches.length||!e.changedTouches.length)return;
+    const t=e.changedTouches[0],now=Date.now(),s=tapStart;tapStart=null;
+    if(now-s.time>250||Math.hypot(t.clientX-s.x,t.clientY-s.y)>12){lastTap=null;return}
+    if(lastTap&&now-lastTap.time<300&&Math.hypot(t.clientX-lastTap.x,t.clientY-lastTap.y)<30){
+     e.preventDefault();lastTap=null;const r=holder.getBoundingClientRect(),x=t.clientX-r.left,y=t.clientY-r.top,a=anchor(x,y);
+     apply(zoom>1?1:2.5,x,y,a.x,a.y);sharpen();
+    }else lastTap={x:t.clientX,y:t.clientY,time:now};
+   },{passive:false});
+   holder.addEventListener('touchcancel',()=>{if(pinch)sharpen();pinch=null;tapStart=null;lastTap=null});
    for(const name of ['gesturestart','gesturechange'])holder.addEventListener(name,e=>e.preventDefault(),{passive:false});
+   fit.onclick=()=>{apply(1,0,0,0,0);sharpen()};
+   apply(ctx.mobileScanZoom||1,0,0,0,0);
+   if(zoom>1)sharpen();
   }
-  holder.replaceChildren(canvas);
-  status.textContent='Original scan ready';
   if(fallback)fallback.hidden=true;
  }catch(err){
   if(stale())return;
@@ -188,6 +233,7 @@ function renderAsvScanPage(ctx,i){
 asvScanButton.addEventListener('click',()=>{
  if(state.edition!=='ASV1901'||!activeAsvScan)return;
  if(document.body.classList.contains('desktop-workspace')){openDesktopAsv(activeAsvScan);return;}
+ activeAsvScan.mobileScanZoom=1;
  openStudyLayer('facsimile','Original ASV · 1901');
  renderAsvScanPage(activeAsvScan,activeAsvScan.pageIndex);
 });
