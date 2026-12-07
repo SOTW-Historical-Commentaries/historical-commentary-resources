@@ -143,6 +143,26 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
     const r=canvas.getBoundingClientRect(),a=holder.getBoundingClientRect();
     return {x:(x+a.left-r.left)/zoom,y:(y+a.top-r.top)/zoom};
    }
+   // Prefer vertical reading; a clearly horizontal swipe selects the other axis.
+   let drag=null;
+   holder.style.touchAction='none';
+   holder.addEventListener('touchstart',e=>{
+    if(e.touches.length!==1){drag=null;return}
+    const t=e.touches[0];
+    drag={x:t.clientX,y:t.clientY,left:holder.scrollLeft,top:holder.scrollTop,axis:null};
+   },{passive:true});
+   holder.addEventListener('touchmove',e=>{
+    if(e.touches.length!==1||!drag||pinch)return;
+    const t=e.touches[0],dx=t.clientX-drag.x,dy=t.clientY-drag.y;
+    if(!drag.axis){
+     if(Math.hypot(dx,dy)<8)return;
+     drag.axis=zoom>1&&Math.abs(dx)>Math.abs(dy)*1.5?'x':'y';
+    }
+    e.preventDefault();tapStart=null;lastTap=null;
+    if(drag.axis==='x')holder.scrollLeft=drag.left-dx;
+    else holder.scrollTop=drag.top-dy;
+   },{passive:false});
+   for(const name of ['touchend','touchcancel'])holder.addEventListener(name,()=>{drag=null},{passive:true});
    holder.addEventListener('touchstart',e=>{
     if(e.touches.length===1){const t=e.touches[0];tapStart={x:t.clientX,y:t.clientY,time:Date.now()};return}
     tapStart=null;lastTap=null;
