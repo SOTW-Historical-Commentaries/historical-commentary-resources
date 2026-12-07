@@ -23735,6 +23735,94 @@
           "end": 1281
         }
       ]
+    },
+    "aba05406ac2c5476663982124c38c8b27770987e328fa436c317c1286c1f169f": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:EZK.16:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/16.json",
+        "chapter_file_sha256": "96107d0e132c155e2bdfec89f2597d1e8304291c42b2f7baaf197ba7887c34ea",
+        "section_id": "nav:matthew-henry:EZK.16:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 21608,
+        "fragment_sha256": "aba05406ac2c5476663982124c38c8b27770987e328fa436c317c1286c1f169f",
+        "character_span": [
+          0,
+          1819
+        ]
+      },
+      "text_length": 1307,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:EZK.16:P:original-chapter-introduction:reading:1",
+          "title": "Jerusalem's unfaithfulness in the prophetic comparison",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 598
+        },
+        {
+          "id": "nav:matthew-henry:EZK.16:P:original-chapter-introduction:reading:2",
+          "title": "The six-part outline of favor, judgment and mercy",
+          "heading_kind": "editorial",
+          "start": 598,
+          "end": 1307
+        }
+      ]
+    },
+    "010f4774c2f1166c5580426dfe505bac407dcb9e65ca1f50368904bffc5c90d9": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:EZK.18:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/18.json",
+        "chapter_file_sha256": "1a967b13706b9a04b6c40b4ce90ddb3c8a2594896aaa680f98369e0860b0f922",
+        "section_id": "nav:matthew-henry:EZK.18:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 21697,
+        "fragment_sha256": "010f4774c2f1166c5580426dfe505bac407dcb9e65ca1f50368904bffc5c90d9",
+        "character_span": [
+          0,
+          2809
+        ]
+      },
+      "text_length": 1883,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:EZK.18:P:original-chapter-introduction:reading:1",
+          "title": "The relevance of the chapter and the rule of judgment",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 655
+        },
+        {
+          "id": "nav:matthew-henry:EZK.18:P:original-chapter-introduction:reading:2",
+          "title": "The proverb and God's justice",
+          "heading_kind": "editorial",
+          "start": 655,
+          "end": 1086
+        },
+        {
+          "id": "nav:matthew-henry:EZK.18:P:original-chapter-introduction:reading:3",
+          "title": "Individual responsibility across generations",
+          "heading_kind": "editorial",
+          "start": 1086,
+          "end": 1371
+        },
+        {
+          "id": "nav:matthew-henry:EZK.18:P:original-chapter-introduction:reading:4",
+          "title": "Repentance, apostasy and the appeal to turn to God",
+          "heading_kind": "editorial",
+          "start": 1371,
+          "end": 1883
+        }
+      ]
     }
   },
   "migration_audit": {
