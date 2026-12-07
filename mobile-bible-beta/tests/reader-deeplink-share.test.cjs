@@ -19,7 +19,10 @@ for(const dir of ['mobile-bible-beta','mobile-bible-sotw']){
  assert(src.includes("share.className='jacob-share-action'"),dir+' commentary share action');
  assert(src.includes("share.textContent='↗ Share'"),dir+' compact Jacob share label');
  assert(src.includes("label.textContent=description"),dir+' exact published passage reference in header');
- assert(src.includes("appendJacobReferenceShare(body,entry)"),dir+' reference is shown before commentary text');
+ assert(src.includes("commentaryContext(body)"),dir+' selected verse is available above commentary');
+ assert(src.includes("appendJacobReferenceShare(container,entry,showScope)"),dir+' each commentary retains its source-scoped share action');
+ assert(src.includes("if(showScope)line.append(label)"),dir+' redundant reference is not rendered for single verse commentary');
+ assert(src.includes("direct.length>1||entry.scopeType==='BOOK_OVERVIEW'"),dir+' distinct scopes remain visible when needed');
  assert(src.includes("readerShare(parsed?.from||1,entry.scopeKey)"),dir+' each action shares its own published scope');
  assert(src.includes("scope?(scope.chapter||1):state.chapter"),dir+' book overview shares its canonical first chapter');
  assert(src.includes("navigator.share({title:scope?"),dir+' native share with clipboard fallback');

@@ -1876,7 +1876,7 @@ function openAuthorCommentary(author){
    return trimmed||title;
   }
   // Display each verified published scope beside its own compact Share action.
-  function appendJacobReferenceShare(container,entry){
+  function appendJacobReferenceShare(container,entry,showScope){
    const parsed=parseScope(entry.scopeKey);
    const isBook=entry.scopeType==='BOOK_OVERVIEW';
    const isChapter=entry.scopeType==='CHAPTER_INTRODUCTION';
@@ -1892,18 +1892,24 @@ function openAuthorCommentary(author){
    share.setAttribute('aria-label','Share Jacob Lannom commentary on '+description);
    share.style.cssText='flex:none;margin:0;padding:5px 9px;border-radius:8px;border:1px solid #668a90;background:#2d4b54;color:#ecf7f8;font:600 12px system-ui;cursor:pointer';
    share.addEventListener('click',()=>readerShare(parsed?.from||1,entry.scopeKey));
-   line.append(label,share);container.append(line);
+   if(showScope)line.append(label);
+   share.title='Share '+description;
+   line.append(share);if(!showScope)line.style.justifyContent='flex-end';container.append(line);
   }
-  function renderJacobEntry(container,entry){
-   appendJacobReferenceShare(container,entry);
-   const h=document.createElement('h4');h.textContent=jacobDisplayTitle(entry,'Commentary');container.append(h);
+  function renderJacobEntry(container,entry,showScope){
+   const h=document.createElement('h4');h.textContent=jacobDisplayTitle(entry,'Commentary');
+   // The selected verse is already displayed above. Retain distinct scopes
+   // when several entries need disambiguation or this is a book overview.
+   appendJacobReferenceShare(container,entry,showScope);
+   if(!showScope){const row=container.lastElementChild;row.style.justifyContent='space-between';row.prepend(h);h.style.margin='0';}
+   else container.append(h);
    appendJacobDoctrineBadge(container,entry,gen);
    appendVisibleCommentary(container,entry.commentary);
    appendJacobScriptureReferences(container,entry);
   }
   if(intros.length){
    const intro=commentaryIntroControl(ctx,'Chapter Intro');
-   for(const entry of intros)renderJacobEntry(intro.content,entry);
+   for(const entry of intros)renderJacobEntry(intro.content,entry,intros.length>1);
    if(author.chapterOnly||intros.some(e=>e.scopeKey===author.scopeKey))intro.details.open=true;
   }
   if(!direct.length){
@@ -1911,7 +1917,7 @@ function openAuthorCommentary(author){
    note.textContent=intros.length?'No verse commentary is published for this selection. Chapter introduction is available above.':'No Jacob commentary is published for this selection.';
    body.append(note);
   }
-  for(const entry of direct)renderJacobEntry(body,entry);
+  for(const entry of direct)renderJacobEntry(body,entry,direct.length>1||entry.scopeType==='BOOK_OVERVIEW');
   return;
  }
  const inds=state.index?.verse_routes?.[String(modernStudyVerse)]?.[author.id]||[];
@@ -1930,7 +1936,8 @@ function openAuthorCommentary(author){
    const bodyText=content(entry);if(!bodyText)continue;
    const title=document.createElement('h4');
    title.textContent=formatPassageReference(entry.passage_start,entry.passage_end);
-   body.append(title);appendVisibleCommentary(body,bodyText);
+   if(inds.length>1)body.append(title);
+   appendVisibleCommentary(body,bodyText);
   }
  }).catch(()=>{if(gen===state.generation)loading.textContent='Commentary could not be loaded.'});
 }
@@ -2243,7 +2250,7 @@ editionModal.veil.addEventListener('click',event=>{
 <script src="./reader-return.js?v=20261128-finalnav1"></script>
 <script src="./jacob-search.js?v=20261124-jacobsearch6"></script>
 <script src="./reader-trail.js?v=20261128-finalnav1"></script>
-<script src="./universal-search.js?v=20261128-example2"></script>
+<script src="./universal-search.js?v=20261206-questions1"></script>
 <script src="./approved-names-search.js?v=20261128-searchfinish1"></script>
 <script src="./search-coordinator.js?v=20261128-heading1"></script>
 <script src="./desktop-prebeta.js?v=20261125-desk4"></script>

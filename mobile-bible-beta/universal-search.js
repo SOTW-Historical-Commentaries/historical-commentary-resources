@@ -167,7 +167,9 @@ const urls=[
 const linkbox=document.createElement("div");linkbox.className="more-resource-links";
 for(const [label,url] of urls){const a=textNode("a","",label);a.href=url;a.target="_blank";a.rel="noopener noreferrer";linkbox.append(a)}
 sourceDisclosure.append(linkbox);
-sourcesHeading.after(sourceDisclosure);
+// The reader menu no longer has a standalone sourcesHeading.
+// Append to its resource section; the existing attribution organizer moves it into Licenses.
+sourcesSection.append(sourceDisclosure);
 const shared=root.SOTWDiscoveryCore;
 function questionCitations(parent,row){
  for(const target of row[3]||[]){
