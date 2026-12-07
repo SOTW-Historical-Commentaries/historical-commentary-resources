@@ -32425,6 +32425,202 @@
           "end": 884
         }
       ]
+    },
+    "bf4fe7b5839f028ea8ff52b4b22fea09746093cd8e98ddbcb5d79cd7951b8736": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:1SA.14:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/adam-clarke/1SA/14.json",
+        "chapter_file_sha256": "f77d66ec31385736bd6fe443893829df00e9b869611ec00031af7da6b092cec6",
+        "section_id": "nav:adam-clarke:1SA.14:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:1SA.14.1-1:9:232032:3308",
+        "fragment_sha256": "bf4fe7b5839f028ea8ff52b4b22fea09746093cd8e98ddbcb5d79cd7951b8736",
+        "character_span": [
+          33,
+          2565
+        ]
+      },
+      "text_length": 1473,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:1SA.14:P:chapter-introduction:reading:1",
+          "title": "Jonathan’s attack and Israel’s victory",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 523
+        },
+        {
+          "id": "nav:adam-clarke:1SA.14:P:chapter-introduction:reading:2",
+          "title": "Saul’s oath and the distress of the people",
+          "heading_kind": "editorial",
+          "start": 523,
+          "end": 989
+        },
+        {
+          "id": "nav:adam-clarke:1SA.14:P:chapter-introduction:reading:3",
+          "title": "Inquiry, Jonathan’s rescue and Saul’s reign",
+          "heading_kind": "editorial",
+          "start": 989,
+          "end": 1473
+        }
+      ]
+    },
+    "42fc559f5adc8cb2e80e5e5c653f4084f5c2f76b5d7244ba58969e83b6ea463c": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:1SA.17:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/adam-clarke/1SA/17.json",
+        "chapter_file_sha256": "8decab0596e96a4397aefe0386cdf193b5aa06313750a540efac052748fae220",
+        "section_id": "nav:adam-clarke:1SA.17:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:1SA.17.1-1:9:275161:3201",
+        "fragment_sha256": "42fc559f5adc8cb2e80e5e5c653f4084f5c2f76b5d7244ba58969e83b6ea463c",
+        "character_span": [
+          33,
+          2502
+        ]
+      },
+      "text_length": 1549,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:1SA.17:P:chapter-introduction:reading:1",
+          "title": "Goliath’s challenge",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 399
+        },
+        {
+          "id": "nav:adam-clarke:1SA.17:P:chapter-introduction:reading:2",
+          "title": "David’s response and preparation",
+          "heading_kind": "editorial",
+          "start": 399,
+          "end": 1011
+        },
+        {
+          "id": "nav:adam-clarke:1SA.17:P:chapter-introduction:reading:3",
+          "title": "The contest and aftermath",
+          "heading_kind": "editorial",
+          "start": 1011,
+          "end": 1549
+        }
+      ]
+    },
+    "84f163965b61765efd58d3600d0e0ea6ff647a80c29730244dc6b8089ee0b333": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:1SA.20:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/adam-clarke/1SA/20.json",
+        "chapter_file_sha256": "d8dffd39221068e358d9981891b88fc0cb0b342cad6077c78d606aac42317c6e",
+        "section_id": "nav:adam-clarke:1SA.20:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:1SA.20.1-1:9:344640:1711",
+        "fragment_sha256": "84f163965b61765efd58d3600d0e0ea6ff647a80c29730244dc6b8089ee0b333",
+        "character_span": [
+          33,
+          1483
+        ]
+      },
+      "text_length": 851,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:1SA.20:P:chapter-introduction:reading:1",
+          "title": "David and Jonathan’s covenant and plan",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 353
+        },
+        {
+          "id": "nav:adam-clarke:1SA.20:P:chapter-introduction:reading:2",
+          "title": "Saul’s response and the friends’ parting",
+          "heading_kind": "editorial",
+          "start": 353,
+          "end": 851
+        }
+      ]
+    },
+    "54387764141f36a6e3275da7aeb94298bc61cbe38154fe1e6c01eae92b8f1117": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:1SA.23:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/adam-clarke/1SA/23.json",
+        "chapter_file_sha256": "ff2ce1efe135395d98254325b8bccdcb6068a71cfe1b715faa57864c651d77bb",
+        "section_id": "nav:adam-clarke:1SA.23:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:1SA.23.1-1:9:370824:2540",
+        "fragment_sha256": "54387764141f36a6e3275da7aeb94298bc61cbe38154fe1e6c01eae92b8f1117",
+        "character_span": [
+          33,
+          1873
+        ]
+      },
+      "text_length": 1073,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:1SA.23:P:chapter-introduction:reading:1",
+          "title": "Keilah: deliverance and danger",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 399
+        },
+        {
+          "id": "nav:adam-clarke:1SA.23:P:chapter-introduction:reading:2",
+          "title": "David and Jonathan in the wilderness",
+          "heading_kind": "editorial",
+          "start": 399,
+          "end": 609
+        },
+        {
+          "id": "nav:adam-clarke:1SA.23:P:chapter-introduction:reading:3",
+          "title": "Saul’s pursuit and David’s escape",
+          "heading_kind": "editorial",
+          "start": 609,
+          "end": 1073
+        }
+      ]
+    },
+    "6bdf0e65a41a34874cf9319a377bf188cd3a0df93ddd6daf33d81f418b76f509": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:1SA.24:P:chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/adam-clarke/1SA/24.json",
+        "chapter_file_sha256": "eb8fc17095c063fe5f088ad259d8f4af4816b8af76e7a353ff1d55008d6e693b",
+        "section_id": "nav:adam-clarke:1SA.24:P:chapter-introduction",
+        "source_entry_id": "sword:clarke:1SA.24.1-1:9:383500:1692",
+        "fragment_sha256": "6bdf0e65a41a34874cf9319a377bf188cd3a0df93ddd6daf33d81f418b76f509",
+        "character_span": [
+          33,
+          1422
+        ]
+      },
+      "text_length": 827,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:1SA.24:P:chapter-introduction:reading:1",
+          "title": "David spares Saul in the cave",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 336
+        },
+        {
+          "id": "nav:adam-clarke:1SA.24:P:chapter-introduction:reading:2",
+          "title": "David’s appeal and Saul’s acknowledgment",
+          "heading_kind": "editorial",
+          "start": 336,
+          "end": 827
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -39547,6 +39743,117 @@
       ],
       "source_scope_observations": [
         "1 Samuel 3 ‘faithful reunion’ and ‘to him to Shiloh’; 4 ‘beings forth’ and ancient counts; 5 ‘destruction fags’; 6 historical terminology ‘emerods’, ‘milch kine’ and ‘cows shalt’; 7 place spelling ‘Kirjah-jearim’; 11 ancient army count and coercive wording. Preserve source claims and spelling without independent historical/theological certification; raw archive checksum and source scope pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "0636c120f06534e7fd07f78cbc73728c991da592",
+      "method": "Checkpoint 154: individually reviewed Adam Clarke 1 Samuel 14–25; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "1 Samuel 14 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.14:P:chapter-introduction",
+          "hash": "bf4fe7b5839f028ea8ff52b4b22fea09746093cd8e98ddbcb5d79cd7951b8736",
+          "sections": 3,
+          "length": 1473,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 523
+        },
+        {
+          "title": "1 Samuel 17 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.17:P:chapter-introduction",
+          "hash": "42fc559f5adc8cb2e80e5e5c653f4084f5c2f76b5d7244ba58969e83b6ea463c",
+          "sections": 3,
+          "length": 1549,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 612
+        },
+        {
+          "title": "1 Samuel 20 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.20:P:chapter-introduction",
+          "hash": "84f163965b61765efd58d3600d0e0ea6ff647a80c29730244dc6b8089ee0b333",
+          "sections": 2,
+          "length": 851,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 498
+        },
+        {
+          "title": "1 Samuel 23 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.23:P:chapter-introduction",
+          "hash": "54387764141f36a6e3275da7aeb94298bc61cbe38154fe1e6c01eae92b8f1117",
+          "sections": 3,
+          "length": 1073,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 464
+        },
+        {
+          "title": "1 Samuel 24 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.24:P:chapter-introduction",
+          "hash": "6bdf0e65a41a34874cf9319a377bf188cd3a0df93ddd6daf33d81f418b76f509",
+          "sections": 2,
+          "length": 827,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 491
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "1 Samuel 15 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.15:P:chapter-introduction",
+          "hash": "59104e812537a0f904c77a28dde9b767996f6ed28bc27eb476a6a6e2bc55ce91",
+          "length": 713,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "1 Samuel 16 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.16:P:chapter-introduction",
+          "hash": "9c0075587476329a37691716f425b3c8c1f30c9a26b8640ff227b19625c69962",
+          "length": 477,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "1 Samuel 18 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.18:P:chapter-introduction",
+          "hash": "7fb25e6bb773b04b9f1926ba7d3609216975d5cee7273d39aa9622f14d91838e",
+          "length": 701,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "1 Samuel 19 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.19:P:chapter-introduction",
+          "hash": "4d17ca37aeaeaf45222dea11969c3c9028382f1ab5f3d2d0de89caa07c6fac0f",
+          "length": 616,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "1 Samuel 21 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.21:P:chapter-introduction",
+          "hash": "9b6ad9641c841a80dba0364c1c3ae7ed58f38460e24a0e0b25f9006235b1e3e3",
+          "length": 381,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "1 Samuel 22 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.22:P:chapter-introduction",
+          "hash": "89c85495a568356dde4011140e9413b3a40b66427009f54712f5ea46d8ec5d73",
+          "length": 643,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "1 Samuel 25 · Introduction",
+          "section_id": "nav:adam-clarke:1SA.25:P:chapter-introduction",
+          "hash": "c8eab816ca4f6a758d423d10cacf64b28e3cb2545e2449874bbf41aa1b2a868e",
+          "length": 557,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "1 Samuel 14 ‘Saul and has company’; 15, 17–18 and 22 ancient warfare, marriage and casualty terminology; 17 Goliath’s height and verse-reference convention; 19 ‘Spirit of coming upon them’; 23 outline skips 23–24; 24 outline skips 16; 25 missing punctuation after 36–38. Retain without correction or endorsement; raw archive checksum and source scope pending."
       ]
     }
   ]
