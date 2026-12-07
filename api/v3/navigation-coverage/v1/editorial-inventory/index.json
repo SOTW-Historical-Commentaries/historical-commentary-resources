@@ -36397,7 +36397,8 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -36637,7 +36638,14 @@
       "indexed_books": [
         "ACT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 801,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "df05b5ba0a49a9df94bc799e7ef92c027a92f76388e424f2ee893021946d7c71"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44284,7 +44292,8 @@
       "indexed_books": [
         "JHN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -44308,7 +44317,14 @@
       "indexed_books": [
         "JHN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 801,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "bac4d2294bb2b1aca1fd21789edae0cef3802f2c5a096eff1ca0fc3dd6457c71"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44332,7 +44348,8 @@
       "indexed_books": [
         "JHN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -44356,7 +44373,14 @@
       "indexed_books": [
         "JHN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1090,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "cb33cbe1e2997eb1d6cd91309d6a48ec962e3965ba2e858fd06a28e9d69b5a5e"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44380,7 +44404,14 @@
       "indexed_books": [
         "JHN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 858,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "b41241bfbd068ab66bde0737441d0a96d90841e027dfe2f437697db762a1607d"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44404,7 +44435,14 @@
       "indexed_books": [
         "JHN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 892,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "8d2b65ac547afbc99644460b27ab69e5ec007257f6a58aa9002482a8fcaebb62"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44428,7 +44466,14 @@
       "indexed_books": [
         "JHN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 880,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "50a0ac19a4a73deefa0cb15271392784e536db6435c2c25e48202e78eed16c7e"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44452,7 +44497,14 @@
       "indexed_books": [
         "JHN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1168,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "cc8ac60b6d534ff3fee559ede7a3c69e2e3386e295c2ea607357ce5e1b07d738"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44507,7 +44559,14 @@
       "indexed_books": [
         "JHN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 905,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "f0ea37c6c0f09e2cef83d5d3924618432d97971a29418b3476d7e6fa8898ec40"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -44531,7 +44590,14 @@
       "indexed_books": [
         "JHN"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 960,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "35b30eed0f9888e3c3ad99401e38fd758e2f173eaa92ba2f5096e3ce882a2feb"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -68704,6 +68770,114 @@
       ],
       "source_scope_observations": [
         "Luke 24 singular ‘woman’ and visible 36–49 versus OSIS 39–46; John 2 first-fruits and Passover chronology, 4 geographical description and overlapping verse 46, 5 Sanhedrin setting, 7 ‘day of he feast’, 8 received adulterous-woman passage and historical polemic, 9 harmonists’ differing chronology, 11 conjectures about Lazarus and evangelists’ omissions retained and flagged; no independent historical, textual or theological certification."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "69e0eede966a407bde01e02536f7f5e1f65e5540",
+      "method": "Checkpoint 124: individually reviewed Henry John 12–21 and Acts 2–3; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "John 12 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:JHN.12:P:john-12-original-chapter-introduction",
+          "hash": "14421f70552bb58f2645fa20c1d4f52a69a7b27beb29c13e8ab76516058fa811",
+          "length": 1379,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 555,
+          "prior_sections": 0
+        },
+        {
+          "title": "John 14 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:JHN.14:P:john-14-original-chapter-introduction",
+          "hash": "66e11a292a6ba76d6ea80dbd246ab0efb95696d428b711c9486a776b9cd40437",
+          "length": 1371,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 750,
+          "prior_sections": 0
+        },
+        {
+          "title": "Acts 2 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ACT.2:P:acts-2-original-chapter-introduction",
+          "hash": "0881078749f2ba60cfa6ea63183a7fc765a6f8c872d15a13dfbd957469737902",
+          "length": 1431,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 777,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "John 13 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:JHN.13:P:john-13-original-chapter-introduction",
+          "hash": "bac4d2294bb2b1aca1fd21789edae0cef3802f2c5a096eff1ca0fc3dd6457c71",
+          "length": 801,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "John 15 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:JHN.15:P:john-15-original-chapter-introduction",
+          "hash": "cb33cbe1e2997eb1d6cd91309d6a48ec962e3965ba2e858fd06a28e9d69b5a5e",
+          "length": 1090,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "John 16 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:JHN.16:P:john-16-original-chapter-introduction",
+          "hash": "b41241bfbd068ab66bde0737441d0a96d90841e027dfe2f437697db762a1607d",
+          "length": 858,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "John 17 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:JHN.17:P:john-17-original-chapter-introduction",
+          "hash": "8d2b65ac547afbc99644460b27ab69e5ec007257f6a58aa9002482a8fcaebb62",
+          "length": 892,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "John 18 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:JHN.18:P:john-18-original-chapter-introduction",
+          "hash": "50a0ac19a4a73deefa0cb15271392784e536db6435c2c25e48202e78eed16c7e",
+          "length": 880,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "John 19 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:JHN.19:P:john-19-original-chapter-introduction",
+          "hash": "cc8ac60b6d534ff3fee559ede7a3c69e2e3386e295c2ea607357ce5e1b07d738",
+          "length": 1168,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "John 20 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:JHN.20:P:john-20-original-chapter-introduction",
+          "hash": "f0ea37c6c0f09e2cef83d5d3924618432d97971a29418b3476d7e6fa8898ec40",
+          "length": 905,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "John 21 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:JHN.21:P:john-21-original-chapter-introduction",
+          "hash": "35b30eed0f9888e3c3ad99401e38fd758e2f173eaa92ba2f5096e3ce882a2feb",
+          "length": 960,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Acts 3 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ACT.3:P:acts-3-original-chapter-introduction",
+          "hash": "df05b5ba0a49a9df94bc799e7ef92c027a92f76388e424f2ee893021946d7c71",
+          "length": 801,
+          "reason": "existing_author_outline_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "John 12 historical church terminology, 13 household analogy, 14 ‘discourse in interlocutory’, 15 supper chronology, 17 mediatorial reading, 18–19 Gospel composition claims and ‘I. he remainder’, 20 ‘Christ’ resurrection’, 21 authorship argument; Acts 2 wind metaphor and ‘that is was’, Acts 3 collective responsibility and pastoral application retained and flagged as source views or potential transcription anomalies; no independent historical, textual or theological certification."
       ]
     }
   ]

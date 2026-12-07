@@ -25776,6 +25776,131 @@
           "end": 1386
         }
       ]
+    },
+    "14421f70552bb58f2645fa20c1d4f52a69a7b27beb29c13e8ab76516058fa811": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JHN.12:P:john-12-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/12.json",
+        "chapter_file_sha256": "505444dd399209997eca957d0f3e339500c4aa7981f437b661d214a846b89ed5",
+        "section_id": "nav:matthew-henry:JHN.12:P:john-12-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 3521,
+        "fragment_sha256": "14421f70552bb58f2645fa20c1d4f52a69a7b27beb29c13e8ab76516058fa811",
+        "character_span": [
+          0,
+          1947
+        ]
+      },
+      "text_length": 1379,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JHN.12:P:john-12-original-chapter-introduction:reading:1",
+          "title": "Honour amid the Redeemer’s humiliation",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 555
+        },
+        {
+          "id": "nav:matthew-henry:JHN.12:P:john-12-original-chapter-introduction:reading:2",
+          "title": "Mary, the crowds and the Greeks",
+          "heading_kind": "editorial",
+          "start": 555,
+          "end": 864
+        },
+        {
+          "id": "nav:matthew-henry:JHN.12:P:john-12-original-chapter-introduction:reading:3",
+          "title": "The Father’s testimony and Christ’s mission",
+          "heading_kind": "editorial",
+          "start": 864,
+          "end": 1379
+        }
+      ]
+    },
+    "66e11a292a6ba76d6ea80dbd246ab0efb95696d428b711c9486a776b9cd40437": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JHN.14:P:john-14-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-john-2026-11-12/authors/matthew-henry/JHN/14.json",
+        "chapter_file_sha256": "6fce15ec1274a117ee778604c7d9e5c107d92508f178c064e3b17091b6e78590",
+        "section_id": "nav:matthew-henry:JHN.14:P:john-14-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 3611,
+        "fragment_sha256": "66e11a292a6ba76d6ea80dbd246ab0efb95696d428b711c9486a776b9cd40437",
+        "character_span": [
+          0,
+          2022
+        ]
+      },
+      "text_length": 1371,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JHN.14:P:john-14-original-chapter-introduction:reading:1",
+          "title": "The farewell discourse and its purpose",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 750
+        },
+        {
+          "id": "nav:matthew-henry:JHN.14:P:john-14-original-chapter-introduction:reading:2",
+          "title": "Heaven, Christ the way and the Comforter",
+          "heading_kind": "editorial",
+          "start": 750,
+          "end": 991
+        },
+        {
+          "id": "nav:matthew-henry:JHN.14:P:john-14-original-chapter-introduction:reading:3",
+          "title": "Communion, instruction and peace",
+          "heading_kind": "editorial",
+          "start": 991,
+          "end": 1371
+        }
+      ]
+    },
+    "0881078749f2ba60cfa6ea63183a7fc765a6f8c872d15a13dfbd957469737902": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ACT.2:P:acts-2-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/2.json",
+        "chapter_file_sha256": "41b63a0e5406a986049f83d26f6082bd78d426413ab622d8ada71c3d21c5630e",
+        "section_id": "nav:matthew-henry:ACT.2:P:acts-2-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 3902,
+        "fragment_sha256": "0881078749f2ba60cfa6ea63183a7fc765a6f8c872d15a13dfbd957469737902",
+        "character_span": [
+          0,
+          1978
+        ]
+      },
+      "text_length": 1431,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ACT.2:P:acts-2-original-chapter-introduction:reading:1",
+          "title": "The promised Spirit and Pentecost",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 777
+        },
+        {
+          "id": "nav:matthew-henry:ACT.2:P:acts-2-original-chapter-introduction:reading:2",
+          "title": "Peter’s sermon and the early church",
+          "heading_kind": "editorial",
+          "start": 777,
+          "end": 1431
+        }
+      ]
     }
   },
   "migration_audit": {
