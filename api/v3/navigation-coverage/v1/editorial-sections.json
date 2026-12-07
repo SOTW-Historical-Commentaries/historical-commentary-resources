@@ -23823,6 +23823,117 @@
           "end": 1883
         }
       ]
+    },
+    "ee6c7989d66f84f8d5353460db0d21ad6a6341a1b11472759b098da90b823180": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:EZK.25:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/25.json",
+        "chapter_file_sha256": "c3f4edc4866274cbcb96e8aff94a3258eb6767ef95953fa9bef88c212ff9b1ce",
+        "section_id": "nav:matthew-henry:EZK.25:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 21938,
+        "fragment_sha256": "ee6c7989d66f84f8d5353460db0d21ad6a6341a1b11472759b098da90b823180",
+        "character_span": [
+          0,
+          1635
+        ]
+      },
+      "text_length": 1231,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:EZK.25:P:original-chapter-introduction:reading:1",
+          "title": "The transition from Jerusalem to neighboring nations",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 654
+        },
+        {
+          "id": "nav:matthew-henry:EZK.25:P:original-chapter-introduction:reading:2",
+          "title": "Judgments on four nations and encouragement for Israel",
+          "heading_kind": "editorial",
+          "start": 654,
+          "end": 1231
+        }
+      ]
+    },
+    "474cb04c0dd6cae73325716e758ecd9e5915e41d5d3c89e38392fe81b0926887": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:EZK.26:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/26.json",
+        "chapter_file_sha256": "6e7e959c986f58510ad636c13620d380dfa1bb20c5fce67221fa7fd128aa8db1",
+        "section_id": "nav:matthew-henry:EZK.26:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 21956,
+        "fragment_sha256": "474cb04c0dd6cae73325716e758ecd9e5915e41d5d3c89e38392fe81b0926887",
+        "character_span": [
+          0,
+          1925
+        ]
+      },
+      "text_length": 1262,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:EZK.26:P:original-chapter-introduction:reading:1",
+          "title": "The significance of Tyre and the extended prophecy",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 714
+        },
+        {
+          "id": "nav:matthew-henry:EZK.26:P:original-chapter-introduction:reading:2",
+          "title": "Tyre's offense, destruction and the reaction of its neighbors",
+          "heading_kind": "editorial",
+          "start": 714,
+          "end": 1262
+        }
+      ]
+    },
+    "fcb2caee464b663261e448a8865e69c29f4ceb1943c5f8b3c4929c6ecdaa5eff": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:EZK.29:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/matthew-henry/EZK/29.json",
+        "chapter_file_sha256": "e56a1b52decbbabb42e22ccb26088197f5d3212693e70d24ee3461f5cfc21a24",
+        "section_id": "nav:matthew-henry:EZK.29:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 22042,
+        "fragment_sha256": "fcb2caee464b663261e448a8865e69c29f4ceb1943c5f8b3c4929c6ecdaa5eff",
+        "character_span": [
+          0,
+          1961
+        ]
+      },
+      "text_length": 1264,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:EZK.29:P:original-chapter-introduction:reading:1",
+          "title": "Egypt's relationship to Israel and the dates of the prophecies",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 866
+        },
+        {
+          "id": "nav:matthew-henry:EZK.29:P:original-chapter-introduction:reading:2",
+          "title": "The five-part outline of judgment and restoration",
+          "heading_kind": "editorial",
+          "start": 866,
+          "end": 1264
+        }
+      ]
     }
   },
   "migration_audit": {

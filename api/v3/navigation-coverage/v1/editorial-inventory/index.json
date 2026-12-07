@@ -38576,7 +38576,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 975,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "1b2b535771369863f3820b9a4dcb6bb1c2f6df2f4a9c40ecd3906dfd00194f4a"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -38631,7 +38638,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 852,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "f76a7237ecfd2352591999a305a6895f29d2175ac8a072fbbae683932de01166"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -38655,7 +38669,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 735,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "7e8206b434a9b427136a0f5000649a642bebd8884daee2317d59886ec5ed6191"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -38679,7 +38700,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 728,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "38296cf6e1ce7e62820a81ada36b2077c1ef985716515089273f73c4b505e2eb"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -38703,7 +38731,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1041,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "9fece5de693e91934cb7edda4f205bc6954448810281572e8ff8dd38e37b252c"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -38727,7 +38762,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 824,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "620e7d5cfa0db12e4b39cc81b2311319767af9fb497026674509230de53c2586"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -38751,7 +38793,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -38775,7 +38818,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -38799,7 +38843,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 861,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "2823927ee6b6385208d513a093ed3f866f4e58272ca98a3113e03ab18a8ee6c8"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -38823,7 +38874,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 573,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "3086c4b17f4ab1de92a4775db5a95e93cff8aa9c7de73c4f54c5ce63925468d3"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -38847,7 +38905,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -38902,7 +38961,14 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 700,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "e5ab7182f3989a0c3d9ff0dfbf1d20e36684b105bbb66fce3a21cc9511d0830d"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -66283,6 +66349,114 @@
       ],
       "source_scope_observations": [
         "Ezekiel 9 and 10 Henry's providential applications; Ezekiel 11 possible transcription 'later'; Ezekiel 15 conjecture about the prophet's reaction; Ezekiel 17 messianic interpretation; Ezekiel 18 possible transcription 'If though doest well' and Henry's application to everlasting judgment retained and flagged, not independently certified."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "db3b036656e73d5985d3552fa67e5ff4ecb3d7ea",
+      "method": "Checkpoint 110: individually reviewed Henry Ezekiel 19–30; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Ezekiel 25 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.25:P:original-chapter-introduction",
+          "hash": "ee6c7989d66f84f8d5353460db0d21ad6a6341a1b11472759b098da90b823180",
+          "length": 1231,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 654,
+          "prior_sections": 0
+        },
+        {
+          "title": "Ezekiel 26 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.26:P:original-chapter-introduction",
+          "hash": "474cb04c0dd6cae73325716e758ecd9e5915e41d5d3c89e38392fe81b0926887",
+          "length": 1262,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 714,
+          "prior_sections": 0
+        },
+        {
+          "title": "Ezekiel 29 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.29:P:original-chapter-introduction",
+          "hash": "fcb2caee464b663261e448a8865e69c29f4ceb1943c5f8b3c4929c6ecdaa5eff",
+          "length": 1264,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 866,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Ezekiel 19 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.19:P:original-chapter-introduction",
+          "hash": "1b2b535771369863f3820b9a4dcb6bb1c2f6df2f4a9c40ecd3906dfd00194f4a",
+          "length": 975,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Ezekiel 20 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.20:P:original-chapter-introduction",
+          "hash": "f76a7237ecfd2352591999a305a6895f29d2175ac8a072fbbae683932de01166",
+          "length": 852,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Ezekiel 21 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.21:P:original-chapter-introduction",
+          "hash": "7e8206b434a9b427136a0f5000649a642bebd8884daee2317d59886ec5ed6191",
+          "length": 735,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Ezekiel 22 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.22:P:original-chapter-introduction",
+          "hash": "38296cf6e1ce7e62820a81ada36b2077c1ef985716515089273f73c4b505e2eb",
+          "length": 728,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Ezekiel 23 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.23:P:original-chapter-introduction",
+          "hash": "9fece5de693e91934cb7edda4f205bc6954448810281572e8ff8dd38e37b252c",
+          "length": 1041,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Ezekiel 24 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.24:P:original-chapter-introduction",
+          "hash": "620e7d5cfa0db12e4b39cc81b2311319767af9fb497026674509230de53c2586",
+          "length": 824,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Ezekiel 27 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.27:P:original-chapter-introduction",
+          "hash": "2823927ee6b6385208d513a093ed3f866f4e58272ca98a3113e03ab18a8ee6c8",
+          "length": 861,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Ezekiel 28 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.28:P:original-chapter-introduction",
+          "hash": "3086c4b17f4ab1de92a4775db5a95e93cff8aa9c7de73c4f54c5ce63925468d3",
+          "length": 573,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Ezekiel 30 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:EZK.30:P:original-chapter-introduction",
+          "hash": "e5ab7182f3989a0c3d9ff0dfbf1d20e36684b105bbb66fce3a21cc9511d0830d",
+          "length": 700,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Ezekiel 19 royal chronology; Ezekiel 20 possibly anomalous 'God’s grateful dealings', skipped outline item (2.) and verse references; Ezekiel 23 moral application; Ezekiel 24 Sinai/Ebal rhetorical comparison; Ezekiel 26 historical appraisal of Tyre; Ezekiel 28 possible omitted verb in Zidon clause; Ezekiel 29 five dates versus six enumerated prophecies and Egypt chronology retained and flagged as original source wording and Henry's views."
       ]
     }
   ]
