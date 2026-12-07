@@ -33328,6 +33328,132 @@
           "end": 948
         }
       ]
+    },
+    "ff9f57f01544158110166d1b56cbfe59c3d0d676cb6a06a32f20dbc85d7479b0": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:1CH.21:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/adam-clarke/1CH/21.json",
+        "chapter_file_sha256": "44fc23f3a9926b3ea1ee3a3829199e3d4a842ccf695b7cee9ba702bb3c7e71b5",
+        "section_id": "nav:adam-clarke:1CH.21:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:1CH.21.1-1:13:142611:1800",
+        "fragment_sha256": "ff9f57f01544158110166d1b56cbfe59c3d0d676cb6a06a32f20dbc85d7479b0",
+        "character_span": [
+          33,
+          1800
+        ]
+      },
+      "text_length": 912,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:1CH.21:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Census and Joab's objection",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 315
+        },
+        {
+          "id": "nav:adam-clarke:1CH.21:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "Judgment and David's intercession",
+          "heading_kind": "editorial",
+          "start": 315,
+          "end": 806
+        },
+        {
+          "id": "nav:adam-clarke:1CH.21:P:chapter-introduction-1-1-introduction:reading:3",
+          "title": "Verse 1: the parallel account",
+          "heading_kind": "editorial",
+          "start": 806,
+          "end": 912
+        }
+      ]
+    },
+    "d963e67da10da4cbddc5b4f4d1c572cdfce647856156e343c6cdd88982694b92": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:1CH.27:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/adam-clarke/1CH/27.json",
+        "chapter_file_sha256": "7a74bef0a933b1c4ec1606476b0382af339d9226178b1569b4612996d7d98ee4",
+        "section_id": "nav:adam-clarke:1CH.27:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:1CH.27.1-1:13:179209:2696",
+        "fragment_sha256": "d963e67da10da4cbddc5b4f4d1c572cdfce647856156e343c6cdd88982694b92",
+        "character_span": [
+          33,
+          2696
+        ]
+      },
+      "text_length": 1965,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:1CH.27:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Monthly courses and civil offices",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 539
+        },
+        {
+          "id": "nav:adam-clarke:1CH.27:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "Verse 1: civil and ecclesiastical organization",
+          "heading_kind": "editorial",
+          "start": 539,
+          "end": 961
+        },
+        {
+          "id": "nav:adam-clarke:1CH.27:P:chapter-introduction-1-1-introduction:reading:3",
+          "title": "Rotation of the monthly forces",
+          "heading_kind": "editorial",
+          "start": 961,
+          "end": 1231
+        },
+        {
+          "id": "nav:adam-clarke:1CH.27:P:chapter-introduction-1-1-introduction:reading:4",
+          "title": "Clarke's account of the militia",
+          "heading_kind": "editorial",
+          "start": 1231,
+          "end": 1965
+        }
+      ]
+    },
+    "78b5187e26516d76c2513112b0a98c3e9689020bd1c7343e5a3a332048f6aca4": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:2CH.3:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/adam-clarke/2CH/3.json",
+        "chapter_file_sha256": "b6e4ca71ac6de1a9ccccdb4c6469da9db4a5257e843505cbfc6aa1e2ee424377",
+        "section_id": "nav:adam-clarke:2CH.3:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:2CH.3.1-1:14:27682:1433",
+        "fragment_sha256": "78b5187e26516d76c2513112b0a98c3e9689020bd1c7343e5a3a332048f6aca4",
+        "character_span": [
+          33,
+          1433
+        ]
+      },
+      "text_length": 912,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:2CH.3:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Temple construction and dimensions",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 178
+        },
+        {
+          "id": "nav:adam-clarke:2CH.3:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "Verse 1: Mount Moriah and the Targum",
+          "heading_kind": "editorial",
+          "start": 178,
+          "end": 912
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -40999,6 +41125,111 @@
       ],
       "source_scope_observations": [
         "1 Chronicles 9–15 and 17–20 include indexed Verse 1 commentary after the introduction; preserved without reassigning scope. 9 Jarchi/Ezra attribution, 10 repeated ‘has three sons’, 12 historical count, 13 Uzza and ark interpretation, 14 marriage and geographic terminology, 18 conquest and tribute, 19 historical troop counts, 20 conjecture about the compiler's omissions retained and flagged without independent certification. Source scope and raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "262472bfa536b9633ef62850e134c7ecb2a32134",
+      "method": "Checkpoint 159: individually reviewed Adam Clarke 1 Chronicles 21–29 and 2 Chronicles 2–4; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.21:P:chapter-introduction-1-1-introduction",
+          "hash": "ff9f57f01544158110166d1b56cbfe59c3d0d676cb6a06a32f20dbc85d7479b0",
+          "sections": 3,
+          "length": 912,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 491
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.27:P:chapter-introduction-1-1-introduction",
+          "hash": "d963e67da10da4cbddc5b4f4d1c572cdfce647856156e343c6cdd88982694b92",
+          "sections": 4,
+          "length": 1965,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 734
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.3:P:chapter-introduction-1-1-introduction",
+          "hash": "78b5187e26516d76c2513112b0a98c3e9689020bd1c7343e5a3a332048f6aca4",
+          "sections": 2,
+          "length": 912,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 734
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.22:P:chapter-introduction-1-1-introduction",
+          "hash": "cc7bd877bcae48ef95971573b61a954cf894369240b74018f03f8e29792af128",
+          "length": 779,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.23:P:chapter-introduction-1-1-introduction",
+          "hash": "930ae382e377845cf4b66adedc48ed1f8342244bdf4b3e34fe3950c08e30c793",
+          "length": 513,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.24:P:chapter-introduction-1-1-introduction",
+          "hash": "c35916f40c8cb3690f57d8fa871c046a1c314e6541d110e867d72edfcf87f12f",
+          "length": 176,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.25:P:chapter-introduction-1-1-introduction",
+          "hash": "16c557e1eec5a138fa8e325b5cbb4130fed5979ec9a26a237f23cbcbbd95b8f1",
+          "length": 364,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.26:P:chapter-introduction-1-1-introduction",
+          "hash": "06bf406eddee66a1ed4c254fc1e5aa75b029b8db03393d6d447a83dfae6cca99",
+          "length": 780,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.28:P:chapter-introduction-1-1-introduction",
+          "hash": "9de96de100508ec780be12c9339f554025be0eb1adde36eb9e817ce47038c03d",
+          "length": 720,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.29:P:chapter-introduction-1-1-introduction",
+          "hash": "dd4d7d66428cbbdd078ade2e803b4ef35c72c5c222e95e4236e5fd64214e5573",
+          "length": 693,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.2:P:chapter-introduction-1-1-introduction",
+          "hash": "c6eded2c393120c7673f1a09f3aa009beb5a848e2bc95f0f7bf51f86b8670cbe",
+          "length": 557,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.4:P:chapter-introduction-1-1-introduction",
+          "hash": "c12352df37dfd837269cbaac16366bc3e6e0d238ddc0d3ff2f796c288320b55c",
+          "length": 338,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "1 Chronicles 21–23, 25–29 and 2 Chronicles 2–3 contain indexed Verse 1 material; retain full fragments without reassigning scope. 1 Chronicles 21 census and pestilence count, 22 Calmet's conjecture about land, 25 interpretation of prophesying, 26 probable gatekeeper count, 27 Clarke's civil/military calculations, 29 Targum wording and 2 Chronicles 3 Mount Moriah/Targum traditions preserved and flagged; no independent historical certification. Raw archive checksum pending."
       ]
     }
   ]

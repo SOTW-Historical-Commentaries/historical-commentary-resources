@@ -543,7 +543,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -565,7 +566,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -587,7 +589,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -609,7 +612,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -631,7 +635,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -653,7 +658,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -675,7 +681,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -697,7 +704,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -719,7 +727,8 @@
       "indexed_books": [
         "1CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -2826,7 +2835,8 @@
       "indexed_books": [
         "2CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -3068,7 +3078,8 @@
       "indexed_books": [
         "2CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -3244,7 +3255,8 @@
       "indexed_books": [
         "2CH"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -73943,6 +73955,111 @@
       ],
       "source_scope_observations": [
         "1 Chronicles 9–15 and 17–20 include indexed Verse 1 commentary after the introduction; preserved without reassigning scope. 9 Jarchi/Ezra attribution, 10 repeated ‘has three sons’, 12 historical count, 13 Uzza and ark interpretation, 14 marriage and geographic terminology, 18 conquest and tribute, 19 historical troop counts, 20 conjecture about the compiler's omissions retained and flagged without independent certification. Source scope and raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "262472bfa536b9633ef62850e134c7ecb2a32134",
+      "method": "Checkpoint 159: individually reviewed Adam Clarke 1 Chronicles 21–29 and 2 Chronicles 2–4; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.21:P:chapter-introduction-1-1-introduction",
+          "hash": "ff9f57f01544158110166d1b56cbfe59c3d0d676cb6a06a32f20dbc85d7479b0",
+          "sections": 3,
+          "length": 912,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 491
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.27:P:chapter-introduction-1-1-introduction",
+          "hash": "d963e67da10da4cbddc5b4f4d1c572cdfce647856156e343c6cdd88982694b92",
+          "sections": 4,
+          "length": 1965,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 734
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.3:P:chapter-introduction-1-1-introduction",
+          "hash": "78b5187e26516d76c2513112b0a98c3e9689020bd1c7343e5a3a332048f6aca4",
+          "sections": 2,
+          "length": 912,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 734
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.22:P:chapter-introduction-1-1-introduction",
+          "hash": "cc7bd877bcae48ef95971573b61a954cf894369240b74018f03f8e29792af128",
+          "length": 779,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.23:P:chapter-introduction-1-1-introduction",
+          "hash": "930ae382e377845cf4b66adedc48ed1f8342244bdf4b3e34fe3950c08e30c793",
+          "length": 513,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.24:P:chapter-introduction-1-1-introduction",
+          "hash": "c35916f40c8cb3690f57d8fa871c046a1c314e6541d110e867d72edfcf87f12f",
+          "length": 176,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.25:P:chapter-introduction-1-1-introduction",
+          "hash": "16c557e1eec5a138fa8e325b5cbb4130fed5979ec9a26a237f23cbcbbd95b8f1",
+          "length": 364,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.26:P:chapter-introduction-1-1-introduction",
+          "hash": "06bf406eddee66a1ed4c254fc1e5aa75b029b8db03393d6d447a83dfae6cca99",
+          "length": 780,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.28:P:chapter-introduction-1-1-introduction",
+          "hash": "9de96de100508ec780be12c9339f554025be0eb1adde36eb9e817ce47038c03d",
+          "length": 720,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.29:P:chapter-introduction-1-1-introduction",
+          "hash": "dd4d7d66428cbbdd078ade2e803b4ef35c72c5c222e95e4236e5fd64214e5573",
+          "length": 693,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.2:P:chapter-introduction-1-1-introduction",
+          "hash": "c6eded2c393120c7673f1a09f3aa009beb5a848e2bc95f0f7bf51f86b8670cbe",
+          "length": 557,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.4:P:chapter-introduction-1-1-introduction",
+          "hash": "c12352df37dfd837269cbaac16366bc3e6e0d238ddc0d3ff2f796c288320b55c",
+          "length": 338,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "1 Chronicles 21–23, 25–29 and 2 Chronicles 2–3 contain indexed Verse 1 material; retain full fragments without reassigning scope. 1 Chronicles 21 census and pestilence count, 22 Calmet's conjecture about land, 25 interpretation of prophesying, 26 probable gatekeeper count, 27 Clarke's civil/military calculations, 29 Targum wording and 2 Chronicles 3 Mount Moriah/Targum traditions preserved and flagged; no independent historical certification. Raw archive checksum pending."
       ]
     }
   ]
