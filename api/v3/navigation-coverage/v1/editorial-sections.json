@@ -33454,6 +33454,125 @@
           "end": 912
         }
       ]
+    },
+    "37df8ac1f5840262ec22e7018d88002d5a04062626dbedb3b8c91a82cca9f1f5": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:2CH.6:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/adam-clarke/2CH/6.json",
+        "chapter_file_sha256": "45568ebff50558d8f6b361890d7771952ba679e8b4d3f0b68f0e7513108076c1",
+        "section_id": "nav:adam-clarke:2CH.6:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:2CH.6.1-1:14:43511:1363",
+        "fragment_sha256": "37df8ac1f5840262ec22e7018d88002d5a04062626dbedb3b8c91a82cca9f1f5",
+        "character_span": [
+          33,
+          1363
+        ]
+      },
+      "text_length": 827,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:2CH.6:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Dedication prayer and the cloud of glory",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 594
+        },
+        {
+          "id": "nav:adam-clarke:2CH.6:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "The Chaldee paraphrase",
+          "heading_kind": "editorial",
+          "start": 594,
+          "end": 827
+        }
+      ]
+    },
+    "e2de0717fc15567838660c90bdca5bb1775ad9be4e04253f422defc6bf5810da": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:2CH.7:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/adam-clarke/2CH/7.json",
+        "chapter_file_sha256": "fb4095b5e0df83c340c57c064be760d0fffb3d79e90c4d3983554f3fb7cdf823",
+        "section_id": "nav:adam-clarke:2CH.7:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:2CH.7.1-1:14:47567:1748",
+        "fragment_sha256": "e2de0717fc15567838660c90bdca5bb1775ad9be4e04253f422defc6bf5810da",
+        "character_span": [
+          33,
+          1748
+        ]
+      },
+      "text_length": 948,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:2CH.7:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Fire, sacrifice and dedication",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 494
+        },
+        {
+          "id": "nav:adam-clarke:2CH.7:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "The Lord's answer and conditions",
+          "heading_kind": "editorial",
+          "start": 494,
+          "end": 774
+        },
+        {
+          "id": "nav:adam-clarke:2CH.7:P:chapter-introduction-1-1-introduction:reading:3",
+          "title": "Verse 1: the cloud and fire",
+          "heading_kind": "editorial",
+          "start": 774,
+          "end": 948
+        }
+      ]
+    },
+    "61885aacd3124b957d2b0b024b6c51fa4bf0afeed92aa4f6f8e58caabcb61ac4": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:2CH.16:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-second-chronicles-2026-11-06/authors/adam-clarke/2CH/16.json",
+        "chapter_file_sha256": "f90560848a668b05d435a7b585cde97b3e95cc58c4a5e6fdfc8efe95f5f5cc47",
+        "section_id": "nav:adam-clarke:2CH.16:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:2CH.16.1-1:14:114696:1866",
+        "fragment_sha256": "61885aacd3124b957d2b0b024b6c51fa4bf0afeed92aa4f6f8e58caabcb61ac4",
+        "character_span": [
+          33,
+          1866
+        ]
+      },
+      "text_length": 968,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:2CH.16:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Asa's alliance and Ramah",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 358
+        },
+        {
+          "id": "nav:adam-clarke:2CH.16:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "Hanani's rebuke and Asa's final years",
+          "heading_kind": "editorial",
+          "start": 358,
+          "end": 671
+        },
+        {
+          "id": "nav:adam-clarke:2CH.16:P:chapter-introduction-1-1-introduction:reading:3",
+          "title": "Verse 1: chronological interpretation",
+          "heading_kind": "editorial",
+          "start": 671,
+          "end": 968
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -41230,6 +41349,111 @@
       ],
       "source_scope_observations": [
         "1 Chronicles 21–23, 25–29 and 2 Chronicles 2–3 contain indexed Verse 1 material; retain full fragments without reassigning scope. 1 Chronicles 21 census and pestilence count, 22 Calmet's conjecture about land, 25 interpretation of prophesying, 26 probable gatekeeper count, 27 Clarke's civil/military calculations, 29 Targum wording and 2 Chronicles 3 Mount Moriah/Targum traditions preserved and flagged; no independent historical certification. Raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "084de6463f7440a92b0e69a969404848c61fd019",
+      "method": "Checkpoint 160: individually reviewed Adam Clarke 2 Chronicles 5–16; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.6:P:chapter-introduction-1-1-introduction",
+          "hash": "37df8ac1f5840262ec22e7018d88002d5a04062626dbedb3b8c91a82cca9f1f5",
+          "sections": 2,
+          "length": 827,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 594
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.7:P:chapter-introduction-1-1-introduction",
+          "hash": "e2de0717fc15567838660c90bdca5bb1775ad9be4e04253f422defc6bf5810da",
+          "sections": 3,
+          "length": 948,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 494
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.16:P:chapter-introduction-1-1-introduction",
+          "hash": "61885aacd3124b957d2b0b024b6c51fa4bf0afeed92aa4f6f8e58caabcb61ac4",
+          "sections": 3,
+          "length": 968,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 358
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.5:P:chapter-introduction-1-1-introduction",
+          "hash": "4f61b6994d2fde7e8e2b710d67b3ec5458cbd5a455eeed092e3c5dcddd304a7e",
+          "length": 622,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.8:P:chapter-introduction-1-1-introduction",
+          "hash": "0c1145a66f53dbcd9b3ae04abbb66e940c155e050b237b1331a19a1ee84a3426",
+          "length": 480,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.9:P:chapter-introduction-1-1-introduction",
+          "hash": "62b9570ec1ceb339c0b6a527a22375e4224ff217476511853007fb3a272731ba",
+          "length": 711,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.10:P:chapter-introduction-1-1-introduction",
+          "hash": "b7ffa2b1fdaf42b44bc98bf776eb9180160a0c5c2f46302f9bedb55a32cd8c49",
+          "length": 554,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.11:P:chapter-introduction-1-1-introduction",
+          "hash": "70e74752ad59b53be1be365a91cc062e92a2480cab0820a470d285be06974028",
+          "length": 706,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.12:P:chapter-introduction-1-1-introduction",
+          "hash": "4c4edc80be16d6c20fc44cc0e3aa6d3efed50e0a50af0a87b3c41134d6906226",
+          "length": 559,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.13:P:chapter-introduction-1-1-introduction",
+          "hash": "84b8933268824f7ea729f6729c0d3eafb4a8265b66294181e6439589e218607e",
+          "length": 593,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.14:P:chapter-introduction-1-1-introduction",
+          "hash": "118c15553a7173cdb1fb73fb6e561d70422ba8a81f2de367d8353349fd0958e7",
+          "length": 630,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:2CH.15:P:chapter-introduction-1-1-introduction",
+          "hash": "db814a1d7a182555db85235947f7e7cc796d0b52c1a96776ca5f9971e46691b9",
+          "length": 579,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "2 Chronicles 5–12 and 14–16 include indexed Verse 1 material; preserve complete fragments and flag scope. Chapter 6 Chaldee paraphrase and unclosed quotation, 7 sacrifice counts, 8 chronology, 9 Targum place name, 10–14 historical conflict and chronology, 11 marriage terminology, 15 ‘all to people’ and ‘has father’, 16 Usher chronology and interpretation of physicians retained as source wording; raw archive checksum pending."
       ]
     }
   ]
