@@ -33146,6 +33146,188 @@
           "end": 971
         }
       ]
+    },
+    "29d4e230ad4c1c0ec6360bef0f5a4eafe610814bb5d933107af5da2b9ead4dd4": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:1CH.9:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/adam-clarke/1CH/9.json",
+        "chapter_file_sha256": "34334f6303c3f065669b2ee205c21e7064c40fa7582675997b9115022ac7bbc6",
+        "section_id": "nav:adam-clarke:1CH.9:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:1CH.9.1-1:13:80612:1644",
+        "fragment_sha256": "29d4e230ad4c1c0ec6360bef0f5a4eafe610814bb5d933107af5da2b9ead4dd4",
+        "character_span": [
+          33,
+          1644
+        ]
+      },
+      "text_length": 821,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:1CH.9:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Genealogies and Jerusalem’s inhabitants",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 429
+        },
+        {
+          "id": "nav:adam-clarke:1CH.9:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "Verse 1: Jarchi on the genealogical record",
+          "heading_kind": "editorial",
+          "start": 429,
+          "end": 821
+        }
+      ]
+    },
+    "e552c973cfddf7f57b28d022ec2899a76daaf30d2296224e18fa974e029f8e42": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:1CH.10:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/adam-clarke/1CH/10.json",
+        "chapter_file_sha256": "d2a5fd25bf2fee428e4727769fbeb5b8ba297fa1fd76e7fecf6085a484a8114b",
+        "section_id": "nav:adam-clarke:1CH.10:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:1CH.10.1-1:13:88766:1604",
+        "fragment_sha256": "e552c973cfddf7f57b28d022ec2899a76daaf30d2296224e18fa974e029f8e42",
+        "character_span": [
+          33,
+          1604
+        ]
+      },
+      "text_length": 886,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:1CH.10:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Saul’s defeat and the transfer of the kingdom",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 678
+        },
+        {
+          "id": "nav:adam-clarke:1CH.10:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "Verse 1: parallel account in Samuel",
+          "heading_kind": "editorial",
+          "start": 678,
+          "end": 886
+        }
+      ]
+    },
+    "0780369860c8806aba973a106a850796e22e91abb5673f0a7f3910a7f4f8da70": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:1CH.13:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/adam-clarke/1CH/13.json",
+        "chapter_file_sha256": "a9e9812ab7063ba8efc5d219a66242d76d9a8df5f872bde27bf93e91e0d44dc5",
+        "section_id": "nav:adam-clarke:1CH.13:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:1CH.13.1-1:13:108194:1539",
+        "fragment_sha256": "0780369860c8806aba973a106a850796e22e91abb5673f0a7f3910a7f4f8da70",
+        "character_span": [
+          33,
+          1539
+        ]
+      },
+      "text_length": 949,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:1CH.13:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "The journey of the ark and Uzza",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 502
+        },
+        {
+          "id": "nav:adam-clarke:1CH.13:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "Verse 1: David’s preparations and purpose",
+          "heading_kind": "editorial",
+          "start": 502,
+          "end": 949
+        }
+      ]
+    },
+    "88b8449a60b03dd08ae35542c8a5928c73a818b4999bef78f376da5d82b98dfb": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:1CH.19:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/adam-clarke/1CH/19.json",
+        "chapter_file_sha256": "90d8fc13fcb19603581da540a71c8bc7271ee439a2735940d479c732a3eeecb3",
+        "section_id": "nav:adam-clarke:1CH.19:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:1CH.19.1-1:13:134812:1731",
+        "fragment_sha256": "88b8449a60b03dd08ae35542c8a5928c73a818b4999bef78f376da5d82b98dfb",
+        "character_span": [
+          33,
+          1731
+        ]
+      },
+      "text_length": 856,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:1CH.19:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "David’s messengers and the Ammonite response",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 364
+        },
+        {
+          "id": "nav:adam-clarke:1CH.19:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "The battles and separate peace",
+          "heading_kind": "editorial",
+          "start": 364,
+          "end": 757
+        },
+        {
+          "id": "nav:adam-clarke:1CH.19:P:chapter-introduction-1-1-introduction:reading:3",
+          "title": "Verse 1: parallel account in Samuel",
+          "heading_kind": "editorial",
+          "start": 757,
+          "end": 856
+        }
+      ]
+    },
+    "680bfe3c2477a233d50c1df3a00c6dd5c7c85d76a5d5ccb21f2b5e47e23e5ed6": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:1CH.20:P:chapter-introduction-1-1-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/adam-clarke/1CH/20.json",
+        "chapter_file_sha256": "ee15356788fe2881d5e38737adcc01536024e2fb4cb8c9d89c22965de234b0c5",
+        "section_id": "nav:adam-clarke:1CH.20:P:chapter-introduction-1-1-introduction",
+        "source_entry_id": "sword:clarke:1CH.20.1-1:13:138465:1703",
+        "fragment_sha256": "680bfe3c2477a233d50c1df3a00c6dd5c7c85d76a5d5ccb21f2b5e47e23e5ed6",
+        "character_span": [
+          33,
+          1703
+        ]
+      },
+      "text_length": 948,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:1CH.20:P:chapter-introduction-1-1-introduction:reading:1",
+          "title": "Rabbah and the Philistine battles",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 380
+        },
+        {
+          "id": "nav:adam-clarke:1CH.20:P:chapter-introduction-1-1-introduction:reading:2",
+          "title": "Verse 1: the season of warfare and the omitted account",
+          "heading_kind": "editorial",
+          "start": 380,
+          "end": 948
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -40706,6 +40888,117 @@
       ],
       "source_scope_observations": [
         "2 Samuel 20 coercion and ancient violence; 21 famine, Gibeonites and Rizpah; 22 messianic interpretation; 23 ‘of has thirty-seven’; 24 census and judgment counts. 1 Chronicles 2–6 and 8 indexed introductions include actual Verse 1 commentary; retain whole indexed fragments and flag scope for later review. 1 Chronicles 3 Targum/Jarchi attribution, 4 public-register conjecture, 5 birthright interpretation, 6 priestly authorship conjecture preserved without independent certification. Raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "2fb159895f68fecf63724183982e22c83a658658",
+      "method": "Checkpoint 158: individually reviewed Adam Clarke 1 Chronicles 9–20; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.9:P:chapter-introduction-1-1-introduction",
+          "hash": "29d4e230ad4c1c0ec6360bef0f5a4eafe610814bb5d933107af5da2b9ead4dd4",
+          "sections": 2,
+          "length": 821,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 429
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.10:P:chapter-introduction-1-1-introduction",
+          "hash": "e552c973cfddf7f57b28d022ec2899a76daaf30d2296224e18fa974e029f8e42",
+          "sections": 2,
+          "length": 886,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 678
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.13:P:chapter-introduction-1-1-introduction",
+          "hash": "0780369860c8806aba973a106a850796e22e91abb5673f0a7f3910a7f4f8da70",
+          "sections": 2,
+          "length": 949,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 502
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.19:P:chapter-introduction-1-1-introduction",
+          "hash": "88b8449a60b03dd08ae35542c8a5928c73a818b4999bef78f376da5d82b98dfb",
+          "sections": 3,
+          "length": 856,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 393
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.20:P:chapter-introduction-1-1-introduction",
+          "hash": "680bfe3c2477a233d50c1df3a00c6dd5c7c85d76a5d5ccb21f2b5e47e23e5ed6",
+          "sections": 2,
+          "length": 948,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 568
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.11:P:chapter-introduction-1-1-introduction",
+          "hash": "85aab061d7b35d66dbfc1f2aae9d09903732d3fbd7cb1052b9b4da2750b9fa65",
+          "length": 517,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.12:P:chapter-introduction-1-1-introduction",
+          "hash": "8d15dca348415d5e3bf9c55ca43eb600598ba454f3b2c35828889eb692c90e06",
+          "length": 568,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.14:P:chapter-introduction-1-1-introduction",
+          "hash": "442a64dafd2c3d9550528d6526b5f6b34cfb2352a7a7ee4d1187d7dd0a25ec59",
+          "length": 458,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.15:P:chapter-introduction-1-1-introduction",
+          "hash": "3a8156f39bea8704bbd4bc95d9c36c2f3d40427af81d1472848a03d506681c1e",
+          "length": 440,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.16:P:chapter-introduction-1-1-introduction",
+          "hash": "5a32adbf183824cd39c5983a727ed609ce0ce90d0fa49c95bb878a094b83f542",
+          "length": 420,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.17:P:chapter-introduction-1-1-introduction",
+          "hash": "567d1c758ecd344f3e89eaf5718927f7a8d983fefa691b02c212ed99528f5fd7",
+          "length": 418,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:1CH.18:P:chapter-introduction-1-1-introduction",
+          "hash": "8a8a1338423dc8f79010a1055993dfe6440884488654cc6ade151d11b24e4385",
+          "length": 759,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "1 Chronicles 9–15 and 17–20 include indexed Verse 1 commentary after the introduction; preserved without reassigning scope. 9 Jarchi/Ezra attribution, 10 repeated ‘has three sons’, 12 historical count, 13 Uzza and ark interpretation, 14 marriage and geographic terminology, 18 conquest and tribute, 19 historical troop counts, 20 conjecture about the compiler's omissions retained and flagged without independent certification. Source scope and raw archive checksum pending."
       ]
     }
   ]
