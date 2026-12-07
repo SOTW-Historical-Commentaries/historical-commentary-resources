@@ -24624,6 +24624,124 @@
           "end": 1366
         }
       ]
+    },
+    "2b63d5c8c2a54050849952c89309aee8b66669129faee7478e617566d2f50947": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOL.2:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-joel-2026-11-11/authors/matthew-henry/JOL/2.json",
+        "chapter_file_sha256": "06dbb27bad512addbace8e9af862888fe3312e51c70756de8227569ae7d7d7a6",
+        "section_id": "nav:matthew-henry:JOL.2:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 23220,
+        "fragment_sha256": "2b63d5c8c2a54050849952c89309aee8b66669129faee7478e617566d2f50947",
+        "character_span": [
+          0,
+          1605
+        ]
+      },
+      "text_length": 1210,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOL.2:P:original-chapter-introduction:reading:1",
+          "title": "Desolation, repentance and restoration",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 548
+        },
+        {
+          "id": "nav:matthew-henry:JOL.2:P:original-chapter-introduction:reading:2",
+          "title": "The outpouring of the Spirit and Henry’s application",
+          "heading_kind": "editorial",
+          "start": 548,
+          "end": 1210
+        }
+      ]
+    },
+    "b72f81ecc76ed1e4eb3b7214b0506cd9bed44082ff6458311fc01a1f7fa3ea94": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:JOL.3:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-joel-2026-11-11/authors/matthew-henry/JOL/3.json",
+        "chapter_file_sha256": "978da1e24696cbd31df6a51017204e2b2bcb2ca04269faeaa2b2e20fc47746dc",
+        "section_id": "nav:matthew-henry:JOL.3:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 23253,
+        "fragment_sha256": "b72f81ecc76ed1e4eb3b7214b0506cd9bed44082ff6458311fc01a1f7fa3ea94",
+        "character_span": [
+          0,
+          1947
+        ]
+      },
+      "text_length": 1606,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:JOL.3:P:original-chapter-introduction:reading:1",
+          "title": "Historical deliverance and future fulfillment",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 871
+        },
+        {
+          "id": "nav:matthew-henry:JOL.3:P:original-chapter-introduction:reading:2",
+          "title": "Judgment of the enemies and refreshment of God's people",
+          "heading_kind": "editorial",
+          "start": 871,
+          "end": 1606
+        }
+      ]
+    },
+    "b6bba8cde00c0272ae88f3ae12634ae86acc6e0e424876c22f6960ff1c33c890": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:AMO.5:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-amos-2026-11-11/authors/matthew-henry/AMO/5.json",
+        "chapter_file_sha256": "8aa70641fd3a2d2932f35808c8db5635aee1bf61d2818b120bda8b91d75e9fbe",
+        "section_id": "nav:matthew-henry:AMO.5:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 23339,
+        "fragment_sha256": "b6bba8cde00c0272ae88f3ae12634ae86acc6e0e424876c22f6960ff1c33c890",
+        "character_span": [
+          0,
+          2167
+        ]
+      },
+      "text_length": 1407,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:AMO.5:P:original-chapter-introduction:reading:1",
+          "title": "Preparation to meet God",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 327
+        },
+        {
+          "id": "nav:matthew-henry:AMO.5:P:original-chapter-introduction:reading:2",
+          "title": "Reasons to seek the Lord",
+          "heading_kind": "editorial",
+          "start": 327,
+          "end": 767
+        },
+        {
+          "id": "nav:matthew-henry:AMO.5:P:original-chapter-introduction:reading:3",
+          "title": "The failure of false confidences",
+          "heading_kind": "editorial",
+          "start": 767,
+          "end": 1407
+        }
+      ]
     }
   },
   "migration_audit": {

@@ -36836,7 +36836,14 @@
       "indexed_books": [
         "AMO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 678,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "11366bb8383ebeab4c35d70d714039bfcb7bad3fa1aa11c398c242107c19bf96"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -36860,7 +36867,14 @@
       "indexed_books": [
         "AMO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 532,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "8cc960fd63982ddabc1aec58d2640f6bffa0c7cbea44c3fc959f30c7d041ae23"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -36884,7 +36898,14 @@
       "indexed_books": [
         "AMO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 569,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "ce1b65c076b78e75a7a208cc0782052b0ea839ca9c276c3954c1d69638cf8c60"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -36908,7 +36929,8 @@
       "indexed_books": [
         "AMO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -36932,7 +36954,14 @@
       "indexed_books": [
         "AMO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 712,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "d506196c881e22280763157d0fa1a038797848eac4d477031f723ee93b98497b"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -36956,7 +36985,14 @@
       "indexed_books": [
         "AMO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 772,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "d587dd4d5f03048c6a145ba37519b16739aa8a9b581d4cc36294755807c1c455"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -36980,7 +37016,14 @@
       "indexed_books": [
         "AMO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 701,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "a8e3bf198984c132e0f551079677e23126f8a537d49278d42ab58d2c3d18c449"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -40418,7 +40461,14 @@
       "indexed_books": [
         "HOS"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 810,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "9c59376e3d69d90ea9526b525249dc4b91da4f3c4f6146065d9938c0456be69b"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -40442,7 +40492,14 @@
       "indexed_books": [
         "HOS"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1007,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "76b7073c401b2cb56be7844d3c650d53e98bf9ab20dc474df39cedb2c286c2f3"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -40466,7 +40523,14 @@
       "indexed_books": [
         "HOS"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 860,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "c1de0aecb3a99f28d50b5ae4eb73906d4702b8a49d50c57fe85044324b6e3e51"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -45822,7 +45886,8 @@
       "indexed_books": [
         "JOL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -45846,7 +45911,8 @@
       "indexed_books": [
         "JOL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -66965,6 +67031,114 @@
       ],
       "source_scope_observations": [
         "Daniel 11 identification of Gabriel and Antiochus interpretation; Daniel 12 typological application and identification of Christ; Hosea 5 apparent skipped outline numbers 2–4; Hosea 6 alternative chapter boundary; Hosea 8 possible 'now much' transcription, doubled comma in verse list and 'nations,,'; Hosea 9 moral application retained and flagged as original wording and Henry's views, not independently verified."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "efcc3dca340a488ebd0ebf581265b2fbea511d41",
+      "method": "Checkpoint 114: individually reviewed Henry Hosea 12–14, Joel 2–3 and Amos 2–8; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Joel 2 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOL.2:P:original-chapter-introduction",
+          "hash": "2b63d5c8c2a54050849952c89309aee8b66669129faee7478e617566d2f50947",
+          "length": 1210,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 662,
+          "prior_sections": 0
+        },
+        {
+          "title": "Joel 3 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:JOL.3:P:original-chapter-introduction",
+          "hash": "b72f81ecc76ed1e4eb3b7214b0506cd9bed44082ff6458311fc01a1f7fa3ea94",
+          "length": 1606,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 871,
+          "prior_sections": 0
+        },
+        {
+          "title": "Amos 5 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:AMO.5:P:original-chapter-introduction",
+          "hash": "b6bba8cde00c0272ae88f3ae12634ae86acc6e0e424876c22f6960ff1c33c890",
+          "length": 1407,
+          "sections": 3,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 640,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Hosea 12 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:HOS.12:P:original-chapter-introduction",
+          "hash": "9c59376e3d69d90ea9526b525249dc4b91da4f3c4f6146065d9938c0456be69b",
+          "length": 810,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Hosea 13 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:HOS.13:P:original-chapter-introduction",
+          "hash": "76b7073c401b2cb56be7844d3c650d53e98bf9ab20dc474df39cedb2c286c2f3",
+          "length": 1007,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Hosea 14 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:HOS.14:P:original-chapter-introduction",
+          "hash": "c1de0aecb3a99f28d50b5ae4eb73906d4702b8a49d50c57fe85044324b6e3e51",
+          "length": 860,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Amos 2 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:AMO.2:P:original-chapter-introduction",
+          "hash": "11366bb8383ebeab4c35d70d714039bfcb7bad3fa1aa11c398c242107c19bf96",
+          "length": 678,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Amos 3 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:AMO.3:P:original-chapter-introduction",
+          "hash": "8cc960fd63982ddabc1aec58d2640f6bffa0c7cbea44c3fc959f30c7d041ae23",
+          "length": 532,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Amos 4 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:AMO.4:P:original-chapter-introduction",
+          "hash": "ce1b65c076b78e75a7a208cc0782052b0ea839ca9c276c3954c1d69638cf8c60",
+          "length": 569,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Amos 6 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:AMO.6:P:original-chapter-introduction",
+          "hash": "d506196c881e22280763157d0fa1a038797848eac4d477031f723ee93b98497b",
+          "length": 712,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Amos 7 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:AMO.7:P:original-chapter-introduction",
+          "hash": "d587dd4d5f03048c6a145ba37519b16739aa8a9b581d4cc36294755807c1c455",
+          "length": 772,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Amos 8 · Original chapter introduction",
+          "section_id": "nav:matthew-henry:AMO.8:P:original-chapter-introduction",
+          "hash": "a8e3bf198984c132e0f551079677e23126f8a537d49278d42ab58d2c3d18c449",
+          "length": 701,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Joel 2–3 typological, historical and eschatological applications preserved as Henry’s interpretation, not independently verified; Hosea 14 pastoral application and Amos 5 church-privilege application retained; Amos 7 apparent incomplete opening outline syntax flagged."
       ]
     }
   ]
