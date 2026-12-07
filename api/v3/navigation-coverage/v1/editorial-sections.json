@@ -25554,6 +25554,80 @@
           "end": 1502
         }
       ]
+    },
+    "d368c91e736b36b453ddcecec273a78a09a88455df74d017d1f7043d4b2341eb": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:LUK.2:P:luke-2-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/2.json",
+        "chapter_file_sha256": "8d6865f1de1b48a6725eacb1b5621878041f6fb48fc9b2ac1702f09e54f89911",
+        "section_id": "nav:matthew-henry:LUK.2:P:luke-2-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 1879,
+        "fragment_sha256": "d368c91e736b36b453ddcecec273a78a09a88455df74d017d1f7043d4b2341eb",
+        "character_span": [
+          0,
+          1826
+        ]
+      },
+      "text_length": 1237,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:LUK.2:P:luke-2-original-chapter-introduction:reading:1",
+          "title": "Birth of Christ and the shepherds",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 698
+        },
+        {
+          "id": "nav:matthew-henry:LUK.2:P:luke-2-original-chapter-introduction:reading:2",
+          "title": "Christ’s presentation and childhood",
+          "heading_kind": "editorial",
+          "start": 698,
+          "end": 1237
+        }
+      ]
+    },
+    "2a61f6081e9f7d53ae3ba4f95e024020e145cf1b3e1dc20055d38d4cb65b163d": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:LUK.3:P:luke-3-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-luke-2026-11-12/authors/matthew-henry/LUK/3.json",
+        "chapter_file_sha256": "1be9b9d51abaa8583cfddd26fd38063894db28485e953868bc1c0d2b857a744e",
+        "section_id": "nav:matthew-henry:LUK.3:P:luke-3-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 1932,
+        "fragment_sha256": "2a61f6081e9f7d53ae3ba4f95e024020e145cf1b3e1dc20055d38d4cb65b163d",
+        "character_span": [
+          0,
+          2270
+        ]
+      },
+      "text_length": 1724,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:LUK.3:P:luke-3-original-chapter-introduction:reading:1",
+          "title": "The purpose of the Gospel accounts",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1102
+        },
+        {
+          "id": "nav:matthew-henry:LUK.3:P:luke-3-original-chapter-introduction:reading:2",
+          "title": "John’s ministry, Christ’s baptism and genealogy",
+          "heading_kind": "editorial",
+          "start": 1102,
+          "end": 1724
+        }
+      ]
     }
   },
   "migration_audit": {
