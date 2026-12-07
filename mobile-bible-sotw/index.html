@@ -677,6 +677,7 @@ body.mobile-beta #studyOverlayBody .commentary-reading-unit+.commentary-reading-
 body.mobile-beta.beta-light #studyOverlayBody .commentary-reading-unit+.commentary-reading-unit{border-color:#b6cdd4}
 body.mobile-beta #studyOverlayBody .commentary-verse-preview[hidden]{display:none!important}
 body.mobile-beta #studyOverlayBody .commentary-verse-preview{margin:0 0 12px}
+body.mobile-beta #studyOverlayBody .commentary-preview-passage-verse+.commentary-preview-passage-verse{margin-top:.65em}
 body.mobile-beta #studyOverlayBody .commentary-preview-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;font:600 13px/1.4 "M PLUS 1p",system-ui,sans-serif;color:#b2cbd4;margin-bottom:7px}
 body.mobile-beta #studyOverlayBody .commentary-preview-close{border:0;background:transparent;color:inherit;min-width:44px;min-height:44px;font:600 23px system-ui;cursor:pointer}
 body.mobile-beta #studyOverlayBody .commentary-context .historical-original-copy{white-space:pre-wrap;overflow-wrap:anywhere}
@@ -1932,6 +1933,28 @@ function historicalAddOpeningAuthors(seq,book,chapter,launch,count){
  historicalLoadOpening(book,chapter).then(list=>{if(seq!==historicalOpeningSequence||state.book!==book||state.chapter!==chapter||!modernStudyVerse)return;let changed=false;for(const a of list)if(((chapter===1&&a.routes.book.length)||a.routes.chapter.length)&&!availableAuthors.some(x=>x.id===a.id)){availableAuthors.push({id:a.id,name:a.name,kind:a.kind});changed=true;}if(!changed)return;count.textContent=availableAuthors.length+' available  ›';if(!launch.isConnected)modernCommentaryMenu.append(launch);if(studyView==='choices')displayCommentaryChooser();}).catch(()=>{});
 }
 
+// Build the preview from accepted entry bounds, never from an inferred chapter scope.
+function commentaryPreviewRanges(entries,book,chapter,verse){
+ const selected=book+'.'+chapter+'.'+verse;
+ const bounds=value=>{const p=parseScope(value);return p&&p.book===book&&Number.isInteger(p.chapter)&&Number.isInteger(p.from)&&p.from>0&&p.to>=p.from?p:null;};
+ const ranges=[];
+ for(const entry of entries){
+  const a=bounds(entry.start),b=bounds(entry.end||entry.start);
+  if(!a||!b||b.chapter<a.chapter||(a.chapter===b.chapter&&b.to<a.from))continue;
+  ranges.push({start:a.book+'.'+a.chapter+'.'+a.from,end:b.book+'.'+b.chapter+'.'+b.to,a,b});
+ }
+ if(!ranges.length)return [{start:selected,end:selected,a:bounds(selected),b:bounds(selected)}];
+ // Merge overlapping or adjacent intervals only. Disjoint published scopes stay distinct.
+ const ordered=ranges.sort((x,y)=>x.a.chapter-y.a.chapter||x.a.from-y.a.from);
+ const merged=[];
+ for(const range of ordered){
+  const last=merged[merged.length-1];
+  if(last&&(range.a.chapter<last.b.chapter||(range.a.chapter===last.b.chapter&&range.a.from<=last.b.to+1))){
+   if(range.b.chapter>last.b.chapter||(range.b.chapter===last.b.chapter&&range.b.to>last.b.to)){last.end=range.end;last.b=range.b;}
+  }else merged.push({...range});
+ }
+ return merged;
+}
 function commentaryContext(body){
  const book=state.book,chapter=state.chapter,verse=modernStudyVerse,edition=state.edition;
  const root=document.createElement('div');root.className='commentary-context';
@@ -1941,11 +1964,58 @@ function commentaryContext(body){
  const head=document.createElement('div');head.className='commentary-preview-heading';
  const label=document.createElement('span');label.textContent=ref.textContent+' · '+(EDITIONS[edition]?.[0]||edition);
  const close=document.createElement('button');close.type='button';close.className='commentary-preview-close';close.textContent='×';close.setAttribute('aria-label','Close Scripture preview');
- head.append(label,close);const text=document.createElement('div');const selected=modernSourceVerse(verse);text.textContent=selected?displayVerseText(selected):'Verse text is unavailable in this edition.';
+ head.append(label,close);const text=document.createElement('div');
  preview.append(head,text);root.append(ref,preview);body.prepend(root);
- function showPreview(open){preview.hidden=!open;ref.setAttribute('aria-expanded',String(open));}
+ const selectedChapter=state.bible;
+ let ranges=commentaryPreviewRanges([],book,chapter,verse),request=0;
+ async function renderPreview(){
+  const seq=++request;
+  text.textContent='Loading Scripture…';
+  const fragment=document.createDocumentFragment();
+  const chapterCache=new Map([[chapter,Promise.resolve(selectedChapter)]]);
+  const sourceBook=BOOKS.find(b=>b.code===book);
+  const sourceEdition=EDITIONS[edition];
+  function load(c){
+   if(!chapterCache.has(c)){
+    const [,repo,folder]=sourceEdition;
+    const url='https://raw.githubusercontent.com/'+repo+'/main/data/'+folder+'/'+sourceBook.slug+'/chapters/'+String(c).padStart(2,'0')+'.json';
+    chapterCache.set(c,getJson(url));
+   }
+   return chapterCache.get(c);
+  }
+  for(const range of ranges){
+   for(let c=range.a.chapter;c<=range.b.chapter;c++){
+    try{
+     const data=await load(c);
+     if(!data||data.book_code!==book||Number(data.chapter)!==c||data.edition_id!==edition||!Array.isArray(data.verses))throw Error('Scripture source identity mismatch');
+     const from=c===range.a.chapter?range.a.from:1;
+     const to=c===range.b.chapter?range.b.to:Math.max(0,...data.verses.map(v=>Number(v.verse)||0));
+     for(let n=from;n<=to;n++){
+      const v=data.verses.find(row=>Number(row.verse)===n);
+      const row=document.createElement('div');row.className='commentary-preview-passage-verse';
+      const marker=document.createElement('strong');marker.textContent=(range.a.chapter!==range.b.chapter?c+':':'')+n+' ';
+      let value=v?(v.spans||[]).map(part=>part.text||'').join(''):'';
+      if(edition==='ASV1901'&&book==='ACT'&&c===2&&n===34)value=value.replace('himself,The Lord','himself, The Lord');
+      if(ranges.length>1||range.start!==range.end)row.append(marker);
+      row.append(document.createTextNode(value||'Verse text is unavailable in this edition.'));
+      fragment.append(row);
+     }
+    }catch{
+     const note=document.createElement('div');note.textContent=sourceBook.name+' '+c+': Scripture text unavailable in the selected edition.';fragment.append(note);
+    }
+   }
+  }
+  if(seq===request&&root.isConnected&&!preview.hidden)text.replaceChildren(fragment);
+ }
+ function setPreviewScopes(entries){
+  ranges=commentaryPreviewRanges(entries,book,chapter,verse);
+  const title=ranges.map(r=>formatPassageReference(r.start,r.end)).join('; ');
+  ref.textContent=title;label.textContent=title+' · '+(EDITIONS[edition]?.[0]||edition);
+  if(!preview.hidden)renderPreview();
+ }
+ function showPreview(open){preview.hidden=!open;ref.setAttribute('aria-expanded',String(open));if(open)renderPreview();else ++request;}
  ref.addEventListener('click',()=>showPreview(preview.hidden));close.addEventListener('click',()=>{showPreview(false);ref.focus({preventScroll:true});});
- return {root,book,chapter,verse,edition};
+ return {root,book,chapter,verse,edition,setPreviewScopes};
 }
 function commentaryDisclosure(parent,title,cls='commentary-section'){
  const details=document.createElement('details');details.className=cls;
@@ -2056,6 +2126,7 @@ function openAuthorCommentary(author){
   const direct=published.filter(e=>e.scopeType!=='CHAPTER_INTRODUCTION'&&(author.scopeKey?e.scopeKey===author.scopeKey:!author.chapterOnly&&jacobDirectAt(e,modernStudyVerse)));
   const body=createVisibleAuthorCard('Jacob Lannom','Pastoral Commentary');
   const ctx=commentaryContext(body);
+  ctx.setPreviewScopes(direct.filter(e=>e.scopeType!=='BOOK_OVERVIEW').map(e=>({start:e.scopeKey,end:e.scopeKey})));
   // Trim only a leading reference matching this entry's canonical scope.
   function jacobDisplayTitle(entry,fallback){
    const title=String(entry.title||fallback);
@@ -2123,6 +2194,7 @@ function openAuthorCommentary(author){
  getJson(u).then(data=>{
   if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id)return;
   loading.remove();if(data?.author_id!==author.id||data?.canonical_chapter!==verseKey)return;
+  const scopes=[];
   for(const i of inds){
    const entry=data.entries?.[i];
    if(!entry||entry.reader_visible===false)continue;
@@ -2130,7 +2202,9 @@ function openAuthorCommentary(author){
    const reference=formatPassageReference(entry.passage_start,entry.passage_end);
    const unit=commentaryReadingUnit(body,commentaryPassageKind(entry.passage_start,entry.passage_end),reference);
    appendVisibleCommentary(unit,bodyText);
+   scopes.push({start:entry.passage_start,end:entry.passage_end});
   }
+  ctx.setPreviewScopes(scopes);
  }).catch(()=>{if(gen===state.generation)loading.textContent='Commentary could not be loaded.'});
 }
 function appendLexicalLine(container,heading,value){
