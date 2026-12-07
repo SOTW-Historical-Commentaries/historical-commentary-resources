@@ -598,7 +598,8 @@ body.mobile-beta #readerMoreModal .modal-head>.modal-close{flex:none;min-height:
 body.mobile-beta #readerMoreModal .modal-head>.modal-close::before{content:'';position:absolute;inset:-4px 0;background:transparent}
 /* Keep the shared text-only footer and right alignment. Enlarge its real click area,
    without a new button treatment or overlapping invisible pseudo-elements. */
-body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-action{touch-action:manipulation;min-height:50px;min-width:44px;padding-block:10px;padding-inline:12px;box-sizing:border-box}
+body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-action{touch-action:manipulation;min-height:56px;min-width:44px;padding-block:10px;padding-inline:12px;box-sizing:border-box;font-size:14px;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-action:active{opacity:.75}
 body.mobile-beta #readerMoreModal .reader-menu-navigation{pointer-events:auto}
 body.mobile-beta #readerMoreModal .reader-menu-scroll{touch-action:pan-y}
 body.mobile-beta #readerMoreModal .reader-info-link,body.mobile-beta #readerMoreModal .more-resource-links a{min-height:44px;display:inline-flex;align-items:center;touch-action:manipulation;box-sizing:border-box}
@@ -1306,18 +1307,45 @@ const readerInfoContext=document.createElement('div');
 readerInfoContext.className='shared-context-crumb';readerInfoNav.append(readerInfoContext);
 const readerInfoActions=document.createElement('div');readerInfoActions.className='shared-context-actions';readerInfoNav.append(readerInfoActions);
 const readerInfoHeadingBack=document.createElement('button');readerInfoHeadingBack.type='button';readerInfoHeadingBack.className='shared-context-action';readerInfoHeadingBack.textContent='Back to heading ↑';readerInfoActions.append(readerInfoHeadingBack);
-const readerInfoSectionClose=document.createElement('button');readerInfoSectionClose.type='button';readerInfoSectionClose.className='shared-context-action';readerInfoActions.append(readerInfoSectionClose);
+const readerInfoSectionClose=document.createElement('button');readerInfoSectionClose.type='button';readerInfoSectionClose.className='shared-context-action';readerInfoSectionClose.textContent='Close information ×';readerInfoActions.append(readerInfoSectionClose);
 let readerInfoOpened=[];
 let readerInfoFrame=0;
 function readerInfoName(target){
  return target?.querySelector(':scope > summary')?.textContent.trim()||'Menu';
 }
 // Information pages are one reading unit; paragraph headings are not navigation levels.
-readerInfoHeadingBack.addEventListener('click',()=>{
+// Native click remains available to mouse, keyboard and assistive technology.
+// For a deliberate touch, activate on release and cancel the compatibility
+// click. Do not activate a drag, multitouch, or a cancelled gesture.
+function bindReaderFooterAction(button,action){
+ let tap=null;
+ const clear=()=>{tap=null;};
+ button.addEventListener('touchstart',event=>{
+  const point=event.changedTouches[0];
+  tap=event.touches.length===1&&point?{id:point.identifier,x:point.clientX,y:point.clientY,target:readerInfoTarget}:null;
+ },{passive:true});
+ button.addEventListener('touchmove',event=>{
+  if(!tap)return;
+  const point=Array.from(event.changedTouches).find(t=>t.identifier===tap.id);
+  if(event.touches.length!==1||!point||Math.hypot(point.clientX-tap.x,point.clientY-tap.y)>12)clear();
+ },{passive:true});
+ button.addEventListener('touchcancel',clear,{passive:true});
+ button.addEventListener('touchend',event=>{
+  const start=tap;clear();
+  if(!start||event.touches.length||start.target!==readerInfoTarget||readerInfoNav.hidden||button.hidden||!event.cancelable)return;
+  const point=Array.from(event.changedTouches).find(t=>t.identifier===start.id);
+  if(!point||Math.hypot(point.clientX-start.x,point.clientY-start.y)>12)return;
+  const rect=button.getBoundingClientRect();
+  if(point.clientX<rect.left||point.clientX>rect.right||point.clientY<rect.top||point.clientY>rect.bottom)return;
+  event.preventDefault();action();
+ },{passive:false});
+ button.addEventListener('click',action);
+}
+bindReaderFooterAction(readerInfoHeadingBack,()=>{
  readerInfoScroll.scrollTop=0;
  updateReaderInfoContext();
 });
-readerInfoSectionClose.addEventListener('click',readerInfoGoBack);
+bindReaderFooterAction(readerInfoSectionClose,readerInfoGoBack);
 function updateReaderInfoContext(){
  readerInfoFrame=0;
  const target=readerInfoTarget;
@@ -1330,10 +1358,12 @@ function updateReaderInfoContext(){
  const label=names.filter((name,index)=>index===0||name!==names[index-1]).join(' › ');
  if(readerInfoContext.textContent!==label)readerInfoContext.textContent=label;
  readerInfoContext.title=label;
- readerInfoHeadingBack.hidden=readerInfoScroll.scrollTop<=2;
- readerInfoSectionClose.textContent='Close information ×';
- readerInfoSectionClose.setAttribute('aria-label','Back to '+destination);
- readerInfoNav.hidden=!moreModal.veil.classList.contains('is-open')||readerInfoScroll.scrollTop<=2;
+ const atTop=readerInfoScroll.scrollTop<=2;
+ if(readerInfoHeadingBack.hidden!==atTop)readerInfoHeadingBack.hidden=atTop;
+ const closeLabel='Back to '+destination;
+ if(readerInfoSectionClose.getAttribute('aria-label')!==closeLabel)readerInfoSectionClose.setAttribute('aria-label',closeLabel);
+ const hideNav=!moreModal.veil.classList.contains('is-open')||atTop;
+ if(readerInfoNav.hidden!==hideNav)readerInfoNav.hidden=hideNav;
 }
 function scheduleReaderInfoContext(){if(!readerInfoFrame)readerInfoFrame=requestAnimationFrame(updateReaderInfoContext);}
 readerInfoScroll.addEventListener('scroll',scheduleReaderInfoContext,{passive:true});
