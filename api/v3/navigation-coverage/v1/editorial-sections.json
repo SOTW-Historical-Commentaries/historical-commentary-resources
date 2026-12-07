@@ -24978,6 +24978,191 @@
           "end": 1288
         }
       ]
+    },
+    "10c951ed7e7a505e7c62cc7020fefc44a5ab8b476de62f36e8a76f745cfb1383": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ZEC.11:P:zechariah-11-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/11.json",
+        "chapter_file_sha256": "9bb1742f9983f09b2cdd02c1dcab789d3ee38a76b57f9f7cb5107d9b535e68b0",
+        "section_id": "nav:matthew-henry:ZEC.11:P:zechariah-11-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 23990,
+        "fragment_sha256": "10c951ed7e7a505e7c62cc7020fefc44a5ab8b476de62f36e8a76f745cfb1383",
+        "character_span": [
+          0,
+          2203
+        ]
+      },
+      "text_length": 1612,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ZEC.11:P:zechariah-11-original-chapter-introduction:reading:1",
+          "title": "From promise of peace to judgment",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 783
+        },
+        {
+          "id": "nav:matthew-henry:ZEC.11:P:zechariah-11-original-chapter-introduction:reading:2",
+          "title": "Destruction and the rejected shepherd",
+          "heading_kind": "editorial",
+          "start": 783,
+          "end": 1612
+        }
+      ]
+    },
+    "2e4eb65161e365834da8fcf01cde6f28ce652d821db9c65ad61feaded86531ac": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ZEC.12:P:zechariah-12-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/12.json",
+        "chapter_file_sha256": "a8e93fdf29112f9900a6d031e2e4869eeda60c4bdbce65972edbb20d5242f288",
+        "section_id": "nav:matthew-henry:ZEC.12:P:zechariah-12-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 24008,
+        "fragment_sha256": "2e4eb65161e365834da8fcf01cde6f28ce652d821db9c65ad61feaded86531ac",
+        "character_span": [
+          0,
+          2108
+        ]
+      },
+      "text_length": 1586,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ZEC.12:P:zechariah-12-original-chapter-introduction:reading:1",
+          "title": "Henry’s contrast between the two Jerusalems",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 658
+        },
+        {
+          "id": "nav:matthew-henry:ZEC.12:P:zechariah-12-original-chapter-introduction:reading:2",
+          "title": "Protection, repentance and application",
+          "heading_kind": "editorial",
+          "start": 658,
+          "end": 1586
+        }
+      ]
+    },
+    "b47095e180c70f9b4ab761a6220a5f2e55ebcad663c385cf35a9985d0394376d": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:ZEC.14:P:zechariah-14-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/14.json",
+        "chapter_file_sha256": "56387d580f559dacb572ed5f666b598e7e4a9930bc3d7674f7cdbb9300bf3229",
+        "section_id": "nav:matthew-henry:ZEC.14:P:zechariah-14-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 24033,
+        "fragment_sha256": "b47095e180c70f9b4ab761a6220a5f2e55ebcad663c385cf35a9985d0394376d",
+        "character_span": [
+          0,
+          2327
+        ]
+      },
+      "text_length": 1609,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:ZEC.14:P:zechariah-14-original-chapter-introduction:reading:1",
+          "title": "The uncertain day of the Lord",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 845
+        },
+        {
+          "id": "nav:matthew-henry:ZEC.14:P:zechariah-14-original-chapter-introduction:reading:2",
+          "title": "Judgment, deliverance and the gospel kingdom",
+          "heading_kind": "editorial",
+          "start": 845,
+          "end": 1609
+        }
+      ]
+    },
+    "7083765e2649c1eefa969f673600f4f5caea18660370948d63922d2177ae46a5": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:MAL.2:P:malachi-2-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-malachi-2026-11-11/authors/matthew-henry/MAL/2.json",
+        "chapter_file_sha256": "5f0336369fbb335e48babc1bb2534e4cf72bb4c8c154fc31ae758a83bd6a9e2b",
+        "section_id": "nav:matthew-henry:MAL.2:P:malachi-2-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 24071,
+        "fragment_sha256": "7083765e2649c1eefa969f673600f4f5caea18660370948d63922d2177ae46a5",
+        "character_span": [
+          0,
+          1702
+        ]
+      },
+      "text_length": 1175,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:MAL.2:P:malachi-2-original-chapter-introduction:reading:1",
+          "title": "Profanation of the ministry",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 564
+        },
+        {
+          "id": "nav:matthew-henry:MAL.2:P:malachi-2-original-chapter-introduction:reading:2",
+          "title": "Marriage, treachery and warning",
+          "heading_kind": "editorial",
+          "start": 564,
+          "end": 1175
+        }
+      ]
+    },
+    "90c2e416a35964db19f12e6daa219223e27e0bc0b8a4e42df2e03fd91b9fdb87": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:MAT.3:P:matthew-3-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/3.json",
+        "chapter_file_sha256": "e431c587ca8caaf60c76d552d0ac83412189796d4d494b9378ebfda439337a9a",
+        "section_id": "nav:matthew-henry:MAT.3:P:matthew-3-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 53,
+        "fragment_sha256": "90c2e416a35964db19f12e6daa219223e27e0bc0b8a4e42df2e03fd91b9fdb87",
+        "character_span": [
+          0,
+          1795
+        ]
+      },
+      "text_length": 1105,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:MAT.3:P:matthew-3-original-chapter-introduction:reading:1",
+          "title": "John the Baptist and the beginning of the gospel",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 840
+        },
+        {
+          "id": "nav:matthew-henry:MAT.3:P:matthew-3-original-chapter-introduction:reading:2",
+          "title": "Christ’s baptism and heavenly testimony",
+          "heading_kind": "editorial",
+          "start": 840,
+          "end": 1105
+        }
+      ]
     }
   },
   "migration_audit": {

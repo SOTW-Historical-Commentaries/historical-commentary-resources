@@ -46892,7 +46892,8 @@
       "indexed_books": [
         "MAL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -46916,7 +46917,14 @@
       "indexed_books": [
         "MAL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 716,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "d41c6d45b7fee485544f96f6d7e06d2bb8ebf9ea875b75cb4bc7e1d9895a3387"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -46940,7 +46948,14 @@
       "indexed_books": [
         "MAL"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 968,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "0b8c0d792670f4b79399767409690931d8387dcfc67df9ee87b55b3580280ea3"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47228,7 +47243,14 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 589,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "1cf8e382075c7ccdd49e37453891a4495b68c22189f8559bfa88a863975939bb"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -47468,7 +47490,8 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -47492,7 +47515,14 @@
       "indexed_books": [
         "MAT"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 867,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "11657d002fd14751b067a54ea447670e52289dcae3ab06f088b78c3b8e3b0e57"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -54934,7 +54964,14 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 747,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "f9c9e0c29e589ad2964add4a05a3e1ce57d139bdfd5a7fc612dfb9b1a00aad8d"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -54958,7 +54995,8 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -54982,7 +55020,8 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -55006,7 +55045,14 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 525,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "dc66a8459696a24285ef5ade800e7935076c7542d31d8e4fe960ee58e527b32c"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -55030,7 +55076,8 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "matthew-henry",
@@ -55253,7 +55300,14 @@
       "indexed_books": [
         "ZEC"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 1134,
+        "offset_unit": "utf16_code_unit",
+        "reason": "existing_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "93009eb88f992e81ba12d516be8d4364de452629d30684d54e402ac2a878ec24"
+      }
     },
     {
       "author_id": "matthew-henry",
@@ -67487,6 +67541,122 @@
       ],
       "source_scope_observations": [
         "Habakkuk 2 Chaldean historical and moral application, Habakkuk 3 conjectured prayer use during captivity, Zephaniah 3 gospel fulfillment, Haggai 2 messianic temple and Zerubbabel application, Zechariah 3 and 6 Christ typology, Zechariah 5 uncertainty about ephah destination and Zechariah 7 conjectured discourse timing/seventy years retained and flagged as Henry’s views; no independent historical or theological certification."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "baseline_commit": "ed1dd2600d290e0a0be64c72de290e2cd7fc4fbd",
+      "method": "Checkpoint 117: individually reviewed Henry Zechariah 9–14, Malachi 2–4 and Matthew 2–4; 800 evaluation / 1400 mandatory natural subdivision",
+      "records": [
+        {
+          "title": "Zechariah 11 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ZEC.11:P:zechariah-11-original-chapter-introduction",
+          "hash": "10c951ed7e7a505e7c62cc7020fefc44a5ab8b476de62f36e8a76f745cfb1383",
+          "length": 1612,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 829,
+          "prior_sections": 0
+        },
+        {
+          "title": "Zechariah 12 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ZEC.12:P:zechariah-12-original-chapter-introduction",
+          "hash": "2e4eb65161e365834da8fcf01cde6f28ce652d821db9c65ad61feaded86531ac",
+          "length": 1586,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 928,
+          "prior_sections": 0
+        },
+        {
+          "title": "Zechariah 14 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ZEC.14:P:zechariah-14-original-chapter-introduction",
+          "hash": "b47095e180c70f9b4ab761a6220a5f2e55ebcad663c385cf35a9985d0394376d",
+          "length": 1609,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 845,
+          "prior_sections": 0
+        },
+        {
+          "title": "Malachi 2 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAL.2:P:malachi-2-original-chapter-introduction",
+          "hash": "7083765e2649c1eefa969f673600f4f5caea18660370948d63922d2177ae46a5",
+          "length": 1175,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 611,
+          "prior_sections": 0
+        },
+        {
+          "title": "Matthew 3 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAT.3:P:matthew-3-original-chapter-introduction",
+          "hash": "90c2e416a35964db19f12e6daa219223e27e0bc0b8a4e42df2e03fd91b9fdb87",
+          "length": 1105,
+          "sections": 2,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 840,
+          "prior_sections": 0
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Zechariah 9 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ZEC.9:P:zechariah-9-original-chapter-introduction",
+          "hash": "93009eb88f992e81ba12d516be8d4364de452629d30684d54e402ac2a878ec24",
+          "length": 1134,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Zechariah 10 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ZEC.10:P:zechariah-10-original-chapter-introduction",
+          "hash": "f9c9e0c29e589ad2964add4a05a3e1ce57d139bdfd5a7fc612dfb9b1a00aad8d",
+          "length": 747,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Zechariah 13 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:ZEC.13:P:zechariah-13-original-chapter-introduction",
+          "hash": "dc66a8459696a24285ef5ade800e7935076c7542d31d8e4fe960ee58e527b32c",
+          "length": 525,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Malachi 3 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAL.3:P:malachi-3-original-chapter-introduction",
+          "hash": "d41c6d45b7fee485544f96f6d7e06d2bb8ebf9ea875b75cb4bc7e1d9895a3387",
+          "length": 716,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Malachi 4 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAL.4:P:malachi-4-original-chapter-introduction",
+          "hash": "0b8c0d792670f4b79399767409690931d8387dcfc67df9ee87b55b3580280ea3",
+          "length": 968,
+          "reason": "existing_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Matthew 2 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAT.2:P:matthew-2-original-chapter-introduction",
+          "hash": "1cf8e382075c7ccdd49e37453891a4495b68c22189f8559bfa88a863975939bb",
+          "length": 589,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Matthew 4 · Original Chapter Introduction",
+          "section_id": "nav:matthew-henry:MAT.4:P:matthew-4-original-chapter-introduction",
+          "hash": "11657d002fd14751b067a54ea447670e52289dcae3ab06f088b78c3b8e3b0e57",
+          "length": 867,
+          "reason": "existing_author_outline_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Zechariah 9 messianic and deliverance typology; 11–13 collective judgment and church/remnant interpretations (including historical anti-Jewish polemic), 14 uncertain timing and gospel-kingdom interpretation; Malachi 2 historical pastoral application and 4 Jerusalem destruction/Elijah identification; Matthew 3 gospel chronology and Matthew 4 John/Christ comparison retained as Henry’s views, not independently certified."
       ]
     }
   ]
