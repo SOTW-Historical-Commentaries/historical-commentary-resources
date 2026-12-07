@@ -703,7 +703,19 @@ function createContextNavigation({pane,body,categoryHeading,closeCategory,catego
   const parent=active?.parentElement.closest('.discovery-verse-topic');
   const parentName=parent&&parent!==active?parent.querySelector(':scope > summary')?.textContent.trim():null;
   const parents=[];for(let d=active?.parentElement.closest('details[open]');d&&body.contains(d);d=d.parentElement.closest('details[open]')){const title=d.querySelector(':scope > summary')?.textContent.trim();if(title)parents.unshift(title);}
-  crumb.textContent=[category,...parents,...(active?[name]:[])].join(' › ');
+  let trail=[category,...parents,...(active?[name]:[])];
+  // For author commentary, the reading unit identifies the published scope,
+  // not merely the verse that opened the author card. Track the visible unit.
+  if(footer.dataset.contextSurface==='overlay'&&studyView==='author'){
+   const units=[...body.querySelectorAll('.commentary-reading-unit')].filter(node=>node.getClientRects().length&&!node.closest('details:not([open])'));
+   const readingY=p.top+Math.min(85,p.height*.25);
+   const unit=units.find(node=>{const r=node.getBoundingClientRect();return r.top<=readingY&&r.bottom>readingY;})
+    ||(active?units.find(node=>active.contains(node)):units.find(node=>{const r=node.getBoundingClientRect();return r.bottom>p.top&&r.top<p.bottom;}));
+   const scope=unit?.dataset.commentaryScope||active?.dataset.commentaryScope;
+   if(scope)trail=[category,scope,...(active&&!active.classList.contains('commentary-intro')&&name!==scope?[name]:[])];
+  }
+  const location=trail.join(' › ');
+  if(crumb.textContent!==location)crumb.textContent=location;
   const shortName=footer.dataset.contextSurface==='search'?({'Bible Questions':'Q&A','Bible Topics':'Topics','Lannom Commentary':'Commentary'}[name]||name):name;
   close.textContent=active?(active.classList.contains('discovery-subtopic-references')?'Close subsection ×':shortName.length>32?'Close section ×':'Close '+shortName+' ×'):(typeof rootCloseLabel==='function'?rootCloseLabel():rootCloseLabel);
   close.setAttribute('aria-label',active?'Close '+name:(typeof rootCloseAria==='function'?rootCloseAria():rootCloseAria));

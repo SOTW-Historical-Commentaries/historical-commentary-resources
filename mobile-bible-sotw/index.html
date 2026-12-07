@@ -671,6 +671,10 @@ body.mobile-beta #studyOverlayBody .commentary-context :is(.commentary-section,.
 body.mobile-beta #studyOverlayBody .commentary-context :is(.commentary-section,.historical-preface-part)>summary::after{content:'⌄';flex:none;font:700 21px/1 system-ui;color:#a5cbd6}
 body.mobile-beta #studyOverlayBody .commentary-context :is(.commentary-section,.historical-preface-part)[open]>summary::after{content:'⌃'}
 body.mobile-beta #studyOverlayBody .commentary-section-content{overflow-wrap:anywhere}
+body.mobile-beta #studyOverlayBody .commentary-scope-label{font:700 14px/1.4 "M PLUS 1p",system-ui,sans-serif;color:#a5cbd6;margin:0 0 12px}
+body.mobile-beta.beta-light #studyOverlayBody .commentary-scope-label{color:#497782}
+body.mobile-beta #studyOverlayBody .commentary-reading-unit+.commentary-reading-unit{border-top:1px solid #526b75;padding-top:14px;margin-top:16px}
+body.mobile-beta.beta-light #studyOverlayBody .commentary-reading-unit+.commentary-reading-unit{border-color:#b6cdd4}
 body.mobile-beta #studyOverlayBody .commentary-verse-preview[hidden]{display:none!important}
 body.mobile-beta #studyOverlayBody .commentary-verse-preview{margin:0 0 12px}
 body.mobile-beta #studyOverlayBody .commentary-preview-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;font:600 13px/1.4 "M PLUS 1p",system-ui,sans-serif;color:#b2cbd4;margin-bottom:7px}
@@ -1950,7 +1954,20 @@ function commentaryDisclosure(parent,title,cls='commentary-section'){
  details.append(summary,content);parent.append(details);return {details,summary,content};
 }
 function commentaryIntroControl(ctx,title){
- return commentaryDisclosure(ctx.root,title,'commentary-intro');
+ const intro=commentaryDisclosure(ctx.root,title,'commentary-intro');
+ if(title==='Chapter Intro')intro.details.dataset.commentaryScope='Chapter Introduction · '+bookInfo().name+' '+ctx.chapter;
+ if(title==='Book Intro')intro.details.dataset.commentaryScope='Book Introduction · '+bookInfo().name;
+ return intro;
+}
+function commentaryReadingUnit(parent,kind,reference){
+ const unit=document.createElement('section');unit.className='commentary-reading-unit';
+ const label=document.createElement('div');label.className='commentary-scope-label';
+ const description=kind+(reference?' · '+reference:'');
+ label.textContent=description;unit.dataset.commentaryScope=description;
+ unit.append(label);parent.append(unit);return unit;
+}
+function commentaryPassageKind(start,end){
+ return start&&end&&start!==end?'Passage Commentary':'Verse Commentary';
 }
 function historicalOpeningControls(ctx,author,gen){
  const {book,chapter,verse,root}=ctx;
@@ -1965,7 +1982,11 @@ function historicalOpeningControls(ctx,author,gen){
   function loadRecord(record,disclosure){
    let loaded=false,busy=false;
    const load=async()=>{if(!disclosure.details.open||loaded||busy)return;busy=true;disclosure.content.textContent='Loading original source…';
-    try{const item=await historicalReadSection(record);if(!root.isConnected)return;disclosure.content.replaceChildren();historicalSectionContent(disclosure.content,item);loaded=true;}
+    try{const item=await historicalReadSection(record);if(!root.isConnected)return;disclosure.content.replaceChildren();
+     const kind=record.role==='chapter_introduction'?'Chapter Introduction':record.role==='book_introduction'?'Book Introduction':'Original Source Material';
+     const reference=record.role==='chapter_introduction'?bookInfo().name+' '+chapter:record.role==='book_introduction'?bookInfo().name:record.title;
+     const unit=commentaryReadingUnit(disclosure.content,kind,reference);disclosure.details.dataset.commentaryScope=unit.dataset.commentaryScope;
+     historicalSectionContent(unit,item);loaded=true;}
     catch{disclosure.content.textContent='Original section unavailable. Close and reopen to retry.';}
     finally{busy=false;}
    };disclosure.details.addEventListener('toggle',load);load();
@@ -2065,13 +2086,16 @@ function openAuthorCommentary(author){
    share.title='Share '+description;
    line.append(share);if(!showScope)line.style.justifyContent='flex-end';container.append(line);
   }
-  function renderJacobEntry(container,entry,showScope){
+  function renderJacobEntry(parent,entry,showScope){
+   const parsed=parseScope(entry.scopeKey);
+   const kind=entry.scopeType==='CHAPTER_INTRODUCTION'?'Chapter Introduction':entry.scopeType==='BOOK_OVERVIEW'?'Book Overview':parsed?.from!=null&&parsed.to!==parsed.from?'Passage Commentary':'Verse Commentary';
+   const reference=formatScope(entry.scopeKey).replace(/-(\d+)$/, '–$1');
+   const container=commentaryReadingUnit(parent,kind,reference);
    const h=document.createElement('h4');h.textContent=jacobDisplayTitle(entry,'Commentary');
-   // The selected verse is already displayed above. Retain distinct scopes
-   // when several entries need disambiguation or this is a book overview.
-   appendJacobReferenceShare(container,entry,showScope);
-   if(!showScope){const row=container.lastElementChild;row.style.justifyContent='space-between';row.prepend(h);h.style.margin='0';}
-   else container.append(h);
+   // The scope label above identifies the exact entry; keep the title and
+   // Share action on their existing compact row without repeating its reference.
+   appendJacobReferenceShare(container,entry,false);
+   const row=container.lastElementChild;row.style.justifyContent='space-between';row.prepend(h);h.style.margin='0';
    appendJacobDoctrineBadge(container,entry,gen);
    appendVisibleCommentary(container,entry.commentary);
    appendJacobScriptureReferences(container,entry);
@@ -2103,10 +2127,9 @@ function openAuthorCommentary(author){
    const entry=data.entries?.[i];
    if(!entry||entry.reader_visible===false)continue;
    const bodyText=content(entry);if(!bodyText)continue;
-   const title=document.createElement('h4');
-   title.textContent=formatPassageReference(entry.passage_start,entry.passage_end);
-   if(inds.length>1)body.append(title);
-   appendVisibleCommentary(body,bodyText);
+   const reference=formatPassageReference(entry.passage_start,entry.passage_end);
+   const unit=commentaryReadingUnit(body,commentaryPassageKind(entry.passage_start,entry.passage_end),reference);
+   appendVisibleCommentary(unit,bodyText);
   }
  }).catch(()=>{if(gen===state.generation)loading.textContent='Commentary could not be loaded.'});
 }
@@ -2415,7 +2438,7 @@ editionModal.veil.addEventListener('click',event=>{
 },true);
 </script>
 <script src="./study-ux-repair.js?v=20261129-wordlinkparity1"></script>
-<script src="./discovery-integrations.js?v=20261128-lexclear1"></script>
+<script src="./discovery-integrations.js?v=20261206-commentary-scope1"></script>
 <script src="./reader-return.js?v=20261128-finalnav1"></script>
 <script src="./jacob-search.js?v=20261124-jacobsearch6"></script>
 <script src="./reader-trail.js?v=20261128-finalnav1"></script>
