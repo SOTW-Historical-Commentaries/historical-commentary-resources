@@ -25325,6 +25325,235 @@
           "end": 2185
         }
       ]
+    },
+    "142d650d868e76f213fff346546b6909821996132a15ddbafbbd490a6d3bc0a2": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:MAT.21:P:matthew-21-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/21.json",
+        "chapter_file_sha256": "eb4ef03b0a1f321bc3c992baa576a86b626e541013d9d2037370a8b1844903be",
+        "section_id": "nav:matthew-henry:MAT.21:P:matthew-21-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 705,
+        "fragment_sha256": "142d650d868e76f213fff346546b6909821996132a15ddbafbbd490a6d3bc0a2",
+        "character_span": [
+          0,
+          1991
+        ]
+      },
+      "text_length": 1434,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:MAT.21:P:matthew-21-original-chapter-introduction:reading:1",
+          "title": "The passion week and the purpose of Christ’s death",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 716
+        },
+        {
+          "id": "nav:matthew-henry:MAT.21:P:matthew-21-original-chapter-introduction:reading:2",
+          "title": "The entry, temple and authority of Christ",
+          "heading_kind": "editorial",
+          "start": 716,
+          "end": 1434
+        }
+      ]
+    },
+    "b03c724a034dfed26f21af52a59a1a76b8651793e7f30992e8c3e9b3b6ee5507": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:MAT.24:P:matthew-24-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/24.json",
+        "chapter_file_sha256": "3ba22be27467eac178e5bf15b209c7561201a573ee666e7b7716d47ae464a7c8",
+        "section_id": "nav:matthew-henry:MAT.24:P:matthew-24-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 839,
+        "fragment_sha256": "b03c724a034dfed26f21af52a59a1a76b8651793e7f30992e8c3e9b3b6ee5507",
+        "character_span": [
+          0,
+          2001
+        ]
+      },
+      "text_length": 1651,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:MAT.24:P:matthew-24-original-chapter-introduction:reading:1",
+          "title": "Purpose and practical importance of prophecy",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 944
+        },
+        {
+          "id": "nav:matthew-henry:MAT.24:P:matthew-24-original-chapter-introduction:reading:2",
+          "title": "The discourse, its events and practical application",
+          "heading_kind": "editorial",
+          "start": 944,
+          "end": 1651
+        }
+      ]
+    },
+    "733ad2e6236560e7cd2da443aa4268c07239196c6e3b0485912509be8f4b174f": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:MAT.25:P:matthew-25-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/25.json",
+        "chapter_file_sha256": "719dae1c93250f5366a2bc19a57178407cae6bca4da36ab380f095b9a67b0dec",
+        "section_id": "nav:matthew-henry:MAT.25:P:matthew-25-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 891,
+        "fragment_sha256": "733ad2e6236560e7cd2da443aa4268c07239196c6e3b0485912509be8f4b174f",
+        "character_span": [
+          0,
+          1986
+        ]
+      },
+      "text_length": 1456,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:MAT.25:P:matthew-25-original-chapter-introduction:reading:1",
+          "title": "Preparing for Christ’s second coming",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 868
+        },
+        {
+          "id": "nav:matthew-henry:MAT.25:P:matthew-25-original-chapter-introduction:reading:2",
+          "title": "Readiness, stewardship and final judgment",
+          "heading_kind": "editorial",
+          "start": 868,
+          "end": 1456
+        }
+      ]
+    },
+    "1e0b4ece72f17061d8751716f9b8414adeb41154d272b1026dfc02832e8b8497": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:MAT.26:P:matthew-26-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/26.json",
+        "chapter_file_sha256": "102d4f7cdd8da05ca87946452ad8b262ffd60875b3136a07358319204891f9be",
+        "section_id": "nav:matthew-henry:MAT.26:P:matthew-26-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 938,
+        "fragment_sha256": "1e0b4ece72f17061d8751716f9b8414adeb41154d272b1026dfc02832e8b8497",
+        "character_span": [
+          0,
+          2218
+        ]
+      },
+      "text_length": 1410,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:MAT.26:P:matthew-26-original-chapter-introduction:reading:1",
+          "title": "Purpose and prophetic setting of the passion",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 614
+        },
+        {
+          "id": "nav:matthew-henry:MAT.26:P:matthew-26-original-chapter-introduction:reading:2",
+          "title": "Preliminaries to Christ’s sufferings",
+          "heading_kind": "editorial",
+          "start": 614,
+          "end": 1105
+        },
+        {
+          "id": "nav:matthew-henry:MAT.26:P:matthew-26-original-chapter-introduction:reading:3",
+          "title": "The garden, arrest, trial and Peter’s denial",
+          "heading_kind": "editorial",
+          "start": 1105,
+          "end": 1410
+        }
+      ]
+    },
+    "c49a865087c8586a82cbe558c64efb4f373501c10c75ff32a9f47d8107cab9f2": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:MAT.27:P:matthew-27-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/27.json",
+        "chapter_file_sha256": "622a552a38b314619baf5bf700ec867b0d1b6192c791606408891ae7c9129da6",
+        "section_id": "nav:matthew-henry:MAT.27:P:matthew-27-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 1014,
+        "fragment_sha256": "c49a865087c8586a82cbe558c64efb4f373501c10c75ff32a9f47d8107cab9f2",
+        "character_span": [
+          0,
+          1980
+        ]
+      },
+      "text_length": 1209,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:MAT.27:P:matthew-27-original-chapter-introduction:reading:1",
+          "title": "Significance of the cross and the proceedings against Christ",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 846
+        },
+        {
+          "id": "nav:matthew-henry:MAT.27:P:matthew-27-original-chapter-introduction:reading:2",
+          "title": "Crucifixion, death and burial",
+          "heading_kind": "editorial",
+          "start": 846,
+          "end": 1209
+        }
+      ]
+    },
+    "b9b7e916d1fdc7e472af1a89bb1c49b570a137af2418bb3fc735f3534424e854": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:MAT.28:P:matthew-28-original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-matthew-2026-11-11/authors/matthew-henry/MAT/28.json",
+        "chapter_file_sha256": "0a7f31ec4b30e4624c5f4df50957dc3eb27479e269d0b8fa835a2e480551d490",
+        "section_id": "nav:matthew-henry:MAT.28:P:matthew-28-original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 1081,
+        "fragment_sha256": "b9b7e916d1fdc7e472af1a89bb1c49b570a137af2418bb3fc735f3534424e854",
+        "character_span": [
+          0,
+          1988
+        ]
+      },
+      "text_length": 1502,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:MAT.28:P:matthew-28-original-chapter-introduction:reading:1",
+          "title": "Christ’s victory over the powers of darkness",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 873
+        },
+        {
+          "id": "nav:matthew-henry:MAT.28:P:matthew-28-original-chapter-introduction:reading:2",
+          "title": "The resurrection witnesses and commission",
+          "heading_kind": "editorial",
+          "start": 873,
+          "end": 1502
+        }
+      ]
     }
   },
   "migration_audit": {
