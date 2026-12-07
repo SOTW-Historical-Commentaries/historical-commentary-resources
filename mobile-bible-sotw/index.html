@@ -690,6 +690,48 @@ body.mobile-beta.beta-light #studyOverlayBody .commentary-context :is(.commentar
 body.mobile-beta.beta-light #studyOverlayBody .commentary-context :is(.commentary-intro,.commentary-section,.historical-preface-part)>summary::after{color:#497782}
 body.mobile-beta.beta-light #studyOverlayBody .commentary-context :is(.commentary-section,.historical-preface-part)>summary{border-left-color:#347b90;color:#213f49}
 body.mobile-beta.beta-light #studyOverlayBody .commentary-context .historical-preface-mode button[aria-pressed=true]{background:#dcebed;color:#224d5b}
+
+/* Mobile study detail: use Safari's actual visible viewport and one navigation row.
+   Keep the real studyClose control, existing shared styles and desktop workspace. */
+@media (max-width:1099px), (pointer:coarse){
+ body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(#studyOverlay.is-open){
+  inset:auto 0 auto 0!important;top:var(--reader-visible-top,0px)!important;
+  height:var(--reader-visible-height,100dvh)!important;max-height:var(--reader-visible-height,100dvh)!important
+ }
+ body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(#studyOverlay.is-open)>.tools{
+  position:absolute!important;top:calc(4px + env(safe-area-inset-top,0px))!important;right:18px;left:auto!important;
+  width:auto!important;min-height:44px!important;display:flex!important;align-items:center;justify-content:flex-end;
+  margin:0!important;padding:0!important;border:0!important;background:transparent!important;z-index:106!important
+ }
+ body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(#studyOverlay.is-open)>.tools #studyClose{
+  min-height:36px;min-width:98px
+ }
+ body.mobile-beta.study-open #studyOverlay.is-open{
+  inset:0!important;padding:0 18px!important;min-height:0;border-radius:0
+ }
+ body.mobile-beta.study-open #studyOverlay.is-open>#studyOverlayHeader{
+  min-height:52px;box-sizing:border-box;padding:calc(4px + env(safe-area-inset-top,0px)) 108px 4px 0!important;
+  gap:8px;align-items:center
+ }
+ body.mobile-beta.study-open #studyOverlay.is-open #studyOverlayBack{
+  min-height:44px;flex:none;padding-block:6px;touch-action:manipulation
+ }
+ body.mobile-beta.study-open #studyOverlay.is-open #studyOverlayTitle{
+  min-width:0;overflow-wrap:anywhere;line-height:1.25
+ }
+ body.mobile-beta.study-open #studyOverlay.is-open>#studyOverlayBody{
+  padding:6px 0 10px!important;min-height:0
+ }
+ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice>.voice-title{display:none!important}
+ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice .voice-body{padding:0!important}
+ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .commentary-context{padding-top:44px;margin-bottom:8px}
+ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .commentary-scope-label{margin-bottom:6px}
+ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-reference-share{margin-bottom:8px!important;flex-wrap:nowrap!important;align-items:flex-start!important}
+ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-reference-share>h4{flex:1 1 0;min-width:0;overflow-wrap:anywhere}
+ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-reference-share>.jacob-share-action{flex:none;min-height:36px;touch-action:manipulation}
+ body.mobile-beta.study-open #studyOverlay.is-open>.shared-context-nav{padding-top:4px;padding-bottom:max(4px,env(safe-area-inset-bottom,0px))}
+ body.mobile-beta.study-open #studyOverlay.is-open>.shared-context-nav .shared-context-action{min-height:44px;touch-action:manipulation}
+}
 </style>
 </head>
 <body class="mobile-beta">
@@ -1917,11 +1959,12 @@ studyOverlayHeader.append(studyOverlayBack,studyOverlayTitle);studyOverlay.appen
 modernCommentaryMenu.before(studyOverlay);
 studyOverlayBody.append($('voices'));
 function openStudyLayer(view,title){
- studyView=view;studyOverlay.classList.add('is-open');studyOverlayTitle.textContent=title;
+ studyView=view;studyOverlay.dataset.view=view;studyOverlay.classList.add('is-open');studyOverlayTitle.textContent=title;
+ positionSearchViewport();
  studyOverlayBody.scrollTop=0;
  if(view!=='author')studyOverlayBody.replaceChildren($('voices'));
 }
-function hideStudyLayer(){studyView='verse';studyOverlay.classList.remove('is-open');studyOverlayBody.replaceChildren($('voices'))}
+function hideStudyLayer(){studyView='verse';studyOverlay.dataset.view='verse';studyOverlay.classList.remove('is-open');studyOverlayBody.replaceChildren($('voices'))}
 studyOverlayBack.addEventListener('click',()=>{
  if(studyView==='author'){displayCommentaryChooser();return;}
  hideStudyLayer();
