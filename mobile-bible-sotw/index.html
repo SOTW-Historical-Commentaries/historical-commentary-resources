@@ -562,7 +562,7 @@ body.mobile-beta #readerMoreModal .modal-head{gap:8px}
 body.mobile-beta #readerMoreModal .modal-head strong{flex:1;min-width:0}
 
 /* Focused information views retain real menu nodes, never another reader page. */
-body.mobile-beta #readerMoreModal .reader-info-focus > :not(.modal-head):not(.reader-info-branch):not(.reader-info-target):not(.reader-menu-navigation){display:none!important}
+body.mobile-beta #readerMoreModal .reader-info-focus > :not(.reader-info-branch):not(.reader-info-target){display:none!important}
 body.mobile-beta #readerMoreModal .reader-info-branch > :not(.reader-info-branch):not(.reader-info-target){display:none!important}
 body.mobile-beta #readerMoreModal .reader-info-branch,body.mobile-beta #readerMoreModal .reader-info-target{margin:0!important;width:100%!important;max-width:100%!important;min-width:0!important;border:0!important;padding:0!important}
 body.mobile-beta #readerMoreModal .reader-info-target > summary{font-size:21.6px!important;cursor:default;padding:12px 8px 18px!important}
@@ -587,9 +587,12 @@ body.mobile-beta #readerMoreModal .reader-info-target>.reader-library-overview{b
 body.mobile-beta #readerMoreModal .reader-info-target:not(.reader-info-category)>.reader-library-overview>summary{display:none!important}
 body.mobile-beta #readerMoreModal .reader-info-category.reader-info-target>.reader-library-overview{border-top:1px solid #53666d!important}
 body.mobile-beta.beta-light #readerMoreModal .reader-info-category.reader-info-target>.reader-library-overview{border-top-color:#a8c2be!important}
-/* Match Tools' contextual navigation at the bottom of the scrolling information sheet. */
-body.mobile-beta #readerMoreModal .reader-menu-navigation{position:sticky;bottom:0;z-index:9;box-sizing:border-box;margin:12px 0 0;isolation:isolate}
-body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-crumb{white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+/* Same three-part layout as Tools: stationary header, independent scroll body, stationary footer. */
+body.mobile-beta #readerMoreModal>.modal-content{display:flex;flex-direction:column;overflow:hidden!important;padding-bottom:0!important;min-height:0}
+body.mobile-beta #readerMoreModal .modal-head{position:static!important;flex:0 0 auto}
+body.mobile-beta #readerMoreModal .reader-menu-scroll{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;overflow-anchor:none;-webkit-overflow-scrolling:touch;padding-bottom:max(12px,env(safe-area-inset-bottom,0px))}
+body.mobile-beta #readerMoreModal .reader-menu-navigation{position:static;flex:0 0 auto;min-width:0;box-sizing:border-box;margin:0}
+body.mobile-beta #readerMoreModal .reader-menu-navigation .shared-context-crumb{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 body.mobile-beta #readerMoreModal .modal-head>.modal-close{flex:none;min-height:36px}
 body.mobile-beta #readerMoreModal .modal-content{overflow-anchor:none}
 body.mobile-beta #readerMoreModal .reader-info-target>.reader-library-overview>p{margin:0 0 16px!important}
@@ -630,7 +633,7 @@ body.mobile-beta #readerMoreModal .historical-original-copy{white-space:pre-wrap
   border-radius:14px!important;overscroll-behavior:contain;
  }
  body.mobile-beta #readerMoreModal>.modal-content{
-  overflow-y:auto!important;overflow-x:hidden!important;padding-top:0!important;
+  overflow:hidden!important;padding-top:0!important;
   -webkit-overflow-scrolling:touch;scroll-padding-top:70px;
  }
  body.mobile-beta #readerMoreModal .modal-head{
@@ -1087,6 +1090,9 @@ async function readerShare(verse=state.verse,scope=''){
  }
 }
 const moreModal=modalLayer('readerMoreModal','Reader Menu');
+const readerInfoScroll=document.createElement('div');
+readerInfoScroll.className='reader-menu-scroll';
+moreModal.panel.append(readerInfoScroll);
 moreModal.panel.setAttribute('aria-label','About Servants of the Way sources and appearance settings');
 const moreIntro=document.createElement('p');moreIntro.className='modern-panel-desc';
 moreIntro.textContent='Explore the resources available in this reader and learn how to use them.';
@@ -1101,19 +1107,19 @@ shareVerseAction.className='more-appearance';
 shareVerseAction.textContent='↗ Share current Scripture verse';
 shareVerseAction.setAttribute('aria-label','Share a link to the selected Scripture verse');
 shareVerseAction.addEventListener('click',()=>readerShare(state.verse));
-moreModal.panel.append(shareVerseAction);
+readerInfoScroll.append(shareVerseAction);
 const appearanceButton=document.createElement('button');appearanceButton.type='button';
 appearanceButton.id='modernThemeButton';appearanceButton.className='more-appearance';
 appearanceButton.setAttribute('aria-label','Switch between light and dark reading mode');
 const appearanceTitle=document.createElement('span');appearanceTitle.className='more-item-title';appearanceTitle.textContent='☼  Appearance';
 const appearanceState=document.createElement('span');appearanceState.className='more-item-note';
-appearanceButton.append(appearanceTitle,appearanceState);moreModal.panel.append(appearanceButton);
+appearanceButton.append(appearanceTitle,appearanceState);readerInfoScroll.append(appearanceButton);
 // Keep all resource notices inside one explicit hamburger section.
 const sourcesSection=document.createElement('section');
 sourcesSection.id='readerSourcesAttribution';
 sourcesSection.className='more-sources-section';
 sourcesSection.setAttribute('aria-label','Reader resources');
-moreModal.panel.append(sourcesSection);
+readerInfoScroll.append(sourcesSection);
 function syncMoreAppearance(){appearanceState.textContent=document.body.classList.contains('beta-light')?'Light mode · Switch to dark':'Dark mode · Switch to light';}
 function addMoreResource(title,description,links){
  const disclosure=document.createElement('details');disclosure.className='more-resource';
@@ -1267,17 +1273,6 @@ function historicalSectionContent(parent,item){
 }
 
 const historicalMenuLinks={"Bible Translations":[["Translation histories and study methodology","translations/"]],"King James Version (KJV 1769)":[["KJV history and translation","translations/kjv-1769/"]],"American Standard Version (ASV 1901)":[["ASV history and translation heritage","translations/asv-1901/"]],"Webster’s Bible (1833)":[["Noah Webster’s Bible","translations/webster-1833/"]],"Berean Standard Bible (BSB)":[["Berean translation history","translations/berean-standard-bible/"]],"Historical Commentaries & Bibliographies":[["Historical commentary library","commentators/"]],"Matthew Henry (1662–1714)":[["About Matthew Henry","commentators/matthew-henry/"]],"John Calvin (1509–1564)":[["About John Calvin","commentators/john-calvin/"]],"Adam Clarke (1762–1832)":[["About Adam Clarke","commentators/adam-clarke/"]],"Jamieson, Fausset & Brown":[["About Jamieson, Fausset and Brown","commentators/jamieson-fausset-brown/"]],"Carl Friedrich Keil & Franz Delitzsch":[["About Keil and Delitzsch","commentators/keil-delitzsch/"]],"John Gill (1697–1771)":[["About John Gill","commentators/john-gill/"]],"Pastoral Commentary":[["About Jacob Lannom and his pastoral commentary","jacob-lannom/"]],"Original Language Resources":[["Original-language study methodology","original-languages/"],["Strong’s references and lexicons","original-languages/strongs/"],["Hebrew, Aramaic and Greek morphology","original-languages/morphology/"]],"Historical Bible Archive":[["The ASV 1901 historical archive","asv-archive/"]],"Bible Study Tools":[["Integrated Scripture study tools","study-tools/"]],"Webster’s Dictionary (1828)":[["About Webster’s 1828 dictionary","study-tools/websters-dictionary/"]],"Bible Topics":[["Nave and Torrey historical topical study","study-tools/bible-topics/"]],"Word-by-Word Study":[["Strong’s references and lexicons","original-languages/strongs/"],["Original-language morphology","original-languages/morphology/"]],"Bible Questions & Answers":[["About Scripture Questions & Answers","study-tools/questions-and-answers/"]],"About Servants of the Way":[["Scripture Study Library",""]]};
-const historicalPrefaces=[{"author_id":"matthew-henry","role":"volume_preface","title":"Preface · Genesis to Deuteronomy","source":{"chapter_file":"api/v3/snapshots/structured-genesis-2026-11-03/authors/matthew-henry/GEN/1.json","section_id":"nav:matthew-henry:GROUP:GEN-DEU:P:pentateuch-volume"}},{"author_id":"matthew-henry","role":"volume_preface","title":"Preface · Joshua to Esther","source":{"chapter_file":"api/v3/snapshots/structured-joshua-2026-11-04/authors/matthew-henry/JOS/1.json","section_id":"nav:matthew-henry:GROUP:JOS-HISTORICAL:P:joshua-to-esther"}},{"author_id":"john-calvin","role":"translator_preface","title":"Translator’s Preface","source":{"chapter_file":"api/v3/snapshots/structured-genesis-2026-11-03/authors/john-calvin/GEN/1.json","section_id":"nav:john-calvin:GEN:P:translator-preface"}}];
-function historicalPrefaceDisclosure(author){
- const records=historicalPrefaces.filter(r=>r.author_id===author);if(!records.length)return null;
- const wrap=document.createElement('details');wrap.className='more-resource historical-preface';const summary=document.createElement('summary');summary.textContent=author==='john-calvin'?'Translator’s Preface':'Original Preface';wrap.append(summary);
- for(const record of records){
-  const entry=document.createElement('details');entry.className='more-resource';const label=document.createElement('summary');label.textContent=author==='john-calvin'?'Genesis · Translator’s Preface':record.title;const box=document.createElement('div');entry.append(label,box);wrap.append(entry);
-  let loaded=false,busy=false;entry.addEventListener('toggle',async()=>{if(!entry.open||loaded||busy)return;busy=true;box.textContent='Loading original text…';try{const item=await historicalReadSection(record);box.replaceChildren();historicalSectionContent(box,item);loaded=true;}catch{box.textContent='Original text is temporarily unavailable. Close and reopen to retry.';}finally{busy=false;}});
- }
- return wrap;
-}
-
 const readerLibraryTargets=new Map();
 const readerLibraryPages=new Map();
 function readerLibraryPath(url){
@@ -1305,66 +1300,38 @@ const readerInfoHeadingBack=document.createElement('button');readerInfoHeadingBa
 const readerInfoSectionClose=document.createElement('button');readerInfoSectionClose.type='button';readerInfoSectionClose.className='shared-context-action';readerInfoActions.append(readerInfoSectionClose);
 let readerInfoOpened=[];
 let readerInfoFrame=0;
-let readerInfoCurrentHeading=null,readerInfoCurrentDisclosure=null;
 function readerInfoName(target){
  return target?.querySelector(':scope > summary')?.textContent.trim()||'Reader Menu';
 }
-function readerInfoReturnToHeading(heading){
- if(!heading?.isConnected)return;
- const panel=moreModal.panel;
- const offset=heading.getBoundingClientRect().top-readerInfoHead.getBoundingClientRect().bottom-8;
- if(heading.matches('summary,button,a'))heading.focus({preventScroll:true});
- panel.scrollTop=Math.max(0,panel.scrollTop+offset);
+// Information pages are one reading unit; paragraph headings are not navigation levels.
+readerInfoHeadingBack.addEventListener('click',()=>{
+ readerInfoScroll.scrollTop=0;
  scheduleReaderInfoContext();
-}
-readerInfoHeadingBack.addEventListener('click',()=>readerInfoReturnToHeading(readerInfoCurrentHeading));
-readerInfoSectionClose.addEventListener('click',()=>{
- const disclosure=readerInfoCurrentDisclosure;
- if(disclosure?.open){
-  const heading=disclosure.querySelector(':scope > summary');disclosure.open=false;
-  readerInfoReturnToHeading(heading);
- }else readerInfoBack.click();
 });
+readerInfoSectionClose.addEventListener('click',()=>readerInfoBack.click());
 function updateReaderInfoContext(){
  readerInfoFrame=0;
- const target=readerInfoTarget,panel=moreModal.panel;
- readerInfoCurrentHeading=null;readerInfoCurrentDisclosure=null;
+ const target=readerInfoTarget;
  if(!target){readerInfoNav.hidden=true;readerInfoContext.textContent='';readerInfoBack.removeAttribute('title');readerInfoBack.removeAttribute('aria-label');return;}
  const prior=readerInfoTrail[readerInfoTrail.length-1];
  const destination=prior?readerInfoName(prior.target):(readerInfoOrigin?'Study tools':'Reader Menu');
  readerInfoBack.setAttribute('aria-label','Back to '+destination);
  readerInfoBack.title='Back to '+destination;
- const names=['Reader Menu',...readerInfoTrail.filter(x=>x.target).map(x=>readerInfoName(x.target)),readerInfoName(target)];
- const readingTop=readerInfoHead.getBoundingClientRect().bottom+12;
- const visible=node=>!!node?.getClientRects().length&&!node.closest('[hidden]');
- readerInfoCurrentHeading=target.querySelector(':scope > summary');
- const open=[...target.querySelectorAll('details[open]')].filter(d=>{
-  if(readerInfoOpened.includes(d)||!visible(d))return false;
-  const r=d.getBoundingClientRect();return r.top<=readingTop&&r.bottom>readingTop;
- });
- readerInfoCurrentDisclosure=open[open.length-1]||null;
- if(readerInfoCurrentDisclosure)readerInfoCurrentHeading=readerInfoCurrentDisclosure.querySelector(':scope > summary');
- for(const heading of target.querySelectorAll('.reader-library-content h2,.reader-library-content h3,.reader-library-content h4')){
-  if(!visible(heading))continue;
-  const bounds=heading.getBoundingClientRect();
-  if(bounds.top<=readingTop&&(!readerInfoCurrentDisclosure||readerInfoCurrentDisclosure.contains(heading)))readerInfoCurrentHeading=heading;
- }
- const section=readerInfoCurrentHeading?.textContent.trim();
- if(section&&section!==names[names.length-1])names.push(section);
+ const names=[...readerInfoTrail.filter(x=>x.target).map(x=>readerInfoName(x.target)),readerInfoName(target)];
  const label=names.filter((name,index)=>index===0||name!==names[index-1]).join(' › ');
  if(readerInfoContext.textContent!==label)readerInfoContext.textContent=label;
  readerInfoContext.title=label;
- readerInfoHeadingBack.hidden=!readerInfoCurrentHeading||readerInfoCurrentHeading.getBoundingClientRect().top>=readingTop-12;
- readerInfoSectionClose.textContent=readerInfoCurrentDisclosure?'Close subsection ×':'Close information ×';
- readerInfoSectionClose.setAttribute('aria-label',readerInfoCurrentDisclosure?'Close '+readerInfoName(readerInfoCurrentDisclosure):'Back to '+destination);
- readerInfoNav.hidden=!moreModal.veil.classList.contains('is-open')||(panel.scrollTop<=2&&!readerInfoCurrentDisclosure);
+ readerInfoHeadingBack.hidden=readerInfoScroll.scrollTop<=2;
+ readerInfoSectionClose.textContent='Close information ×';
+ readerInfoSectionClose.setAttribute('aria-label','Back to '+destination);
+ readerInfoNav.hidden=!moreModal.veil.classList.contains('is-open')||readerInfoScroll.scrollTop<=2;
 }
 function scheduleReaderInfoContext(){if(!readerInfoFrame)readerInfoFrame=requestAnimationFrame(updateReaderInfoContext);}
-moreModal.panel.addEventListener('scroll',scheduleReaderInfoContext,{passive:true});
-moreModal.panel.addEventListener('toggle',scheduleReaderInfoContext,true);
+readerInfoScroll.addEventListener('scroll',scheduleReaderInfoContext,{passive:true});
+readerInfoScroll.addEventListener('toggle',scheduleReaderInfoContext,true);
 window.addEventListener('resize',scheduleReaderInfoContext,{passive:true});
 function readerInfoShow(target){
- const panel=moreModal.panel;
+ const panel=readerInfoScroll;
  for(const node of panel.querySelectorAll('.reader-info-target,.reader-info-branch'))node.classList.remove('reader-info-target','reader-info-branch');
  for(const node of readerInfoOpened)node.open=false;
  readerInfoOpened=[];
@@ -1387,8 +1354,8 @@ function readerInfoShow(target){
  updateReaderInfoContext();
 }
 function openReaderInformation(path,origin){
- const target=readerLibraryTargets.get(path);if(!target||!moreModal.panel.contains(target))return false;
- const panel=moreModal.panel;
+ const target=readerLibraryTargets.get(path);if(!target||!readerInfoScroll.contains(target))return false;
+ const panel=readerInfoScroll;
  if(moreModal.veil.classList.contains('is-open')){
   if(readerInfoTarget===target)return true;
   readerInfoTrail.push({target:readerInfoTarget,scroll:panel.scrollTop,origin});
@@ -1403,12 +1370,12 @@ readerInfoBack.addEventListener('click',()=>{
  const previous=readerInfoTrail.pop();
  if(previous){
   readerInfoShow(previous.target);
-  moreModal.panel.scrollTop=previous.scroll;
-  requestAnimationFrame(()=>{if(readerInfoTarget!==previous.target)return;previous.origin?.focus({preventScroll:true});moreModal.panel.scrollTop=previous.scroll;updateReaderInfoContext();});
+  readerInfoScroll.scrollTop=previous.scroll;
+  requestAnimationFrame(()=>{if(readerInfoTarget!==previous.target)return;previous.origin?.focus({preventScroll:true});readerInfoScroll.scrollTop=previous.scroll;updateReaderInfoContext();});
  }
  else moreModal.veil.classList.remove('is-open');
 });
-new MutationObserver(()=>{if(!moreModal.veil.classList.contains('is-open')){const origin=readerInfoOrigin;readerInfoOrigin=null;readerInfoTrail.length=0;readerInfoShow(null);for(const [key,node] of readerLibraryTargets)if(key.startsWith('current-preface/')){node.remove();readerLibraryTargets.delete(key);}moreModal.panel.scrollTop=0;origin?.focus({preventScroll:true});}}).observe(moreModal.veil,{attributes:true,attributeFilter:['class']});
+new MutationObserver(()=>{if(!moreModal.veil.classList.contains('is-open')){const origin=readerInfoOrigin;readerInfoOrigin=null;readerInfoTrail.length=0;readerInfoShow(null);for(const [key,node] of readerLibraryTargets)if(key.startsWith('current-preface/')){node.remove();readerLibraryTargets.delete(key);}readerInfoScroll.scrollTop=0;origin?.focus({preventScroll:true});}}).observe(moreModal.veil,{attributes:true,attributeFilter:['class']});
 document.addEventListener('click',event=>{
  const origin=event.target.closest('button,a');if(!origin)return;
  const paths={'About the Nave/Torrey historical source':'study-tools/bible-topics/','About the unfoldingWord source':'study-tools/questions-and-answers/'};
@@ -1445,33 +1412,6 @@ async function readerLibraryContent(path){
  }
  const main=await readerLibraryPages.get(path);const fragment=document.createDocumentFragment();for(const child of main.childNodes){const copy=readerLibraryCopy(child);if(copy)fragment.append(copy);}return fragment;
 }
-let readerOriginalIndex=null;
-function readerOriginalRecords(){
- if(!readerOriginalIndex)readerOriginalIndex=(async()=>{
-  const rows=new Map();const manifest=await getJson('../api/v3/navigation-coverage/v1/manifest.json');
-  for(let i=0;i<manifest.books.length;i+=6){
-   const batch=await Promise.all(manifest.books.slice(i,i+6).map(async book=>{const data=await getJson('../api/v3/navigation-coverage/v1/books/'+book+'.json');if(data.book_id!==book||data.snapshot_id!==BOOKS.find(b=>b.code===book)?.snapshot)throw Error('Coverage identity mismatch');return data;}));
-   for(const data of batch)for(const records of Object.values(data.author_sections||{}))for(const row of records){
-    if(row.status!=='active'||row.content_preserved_in_original_json!==true||!row.source?.section_id||!row.eligible_books?.includes(data.book_id))continue;
-    if(!['book','book_group','work'].includes(row.scope))continue;
-    const key=row.author_id+'|'+row.source.section_id;const existing=rows.get(key);
-    if(existing)existing.eligible_books=[...new Set([...existing.eligible_books,...row.eligible_books])];else rows.set(key,{...row,eligible_books:[...row.eligible_books]});
-   }
-  }return [...rows.values()];
- })().catch(e=>{readerOriginalIndex=null;throw e;});
- return readerOriginalIndex;
-}
-function readerOriginalFolder(author,title,filter){
- const folder=document.createElement('details');folder.className='more-resource historical-preface';const summary=document.createElement('summary');summary.textContent=title;const body=document.createElement('div');folder.append(summary,body);
- let loaded=false,busy=false;folder.addEventListener('toggle',async()=>{if(!folder.open||loaded||busy)return;busy=true;body.textContent='Loading source index…';try{
-  const records=(await readerOriginalRecords()).filter(r=>r.author_id===author&&filter(r));body.replaceChildren();
-  if(!records.length){const p=document.createElement('p');p.textContent='No verified original sections of this type are currently published.';body.append(p);}
-  for(const record of records){const entry=document.createElement('details');entry.className='more-resource';const label=document.createElement('summary');label.textContent=record.title;const box=document.createElement('div');entry.append(label,box);body.append(entry);
-   let done=false,loading=false;entry.addEventListener('toggle',async()=>{if(!entry.open||done||loading)return;loading=true;box.textContent='Loading original text…';try{const item=await historicalReadSection(record);box.replaceChildren();const p=document.createElement('p');p.textContent='Applicable books: '+record.eligible_books.join(', ');box.append(p);historicalSectionContent(box,item);done=true;}catch{box.textContent='Original text unavailable. Close and reopen to retry.';}finally{loading=false;}});
-  }loaded=true;
- }catch{body.textContent='Source index unavailable. Close and reopen to retry.';}finally{busy=false;}});
- return folder;
-}
 function historicalEnhanceMenu(){
 
  const items=[...sourcesSection.querySelectorAll('details.more-resource')];
@@ -1485,7 +1425,6 @@ function historicalEnhanceMenu(){
   const author=paths.find(p=>/^commentators\/[^/]+\/$/.test(p))?.split('/')[1];
   const category=!!item.querySelector(':scope > details.more-resource');
   if(category)item.classList.add('reader-info-category');
-  if(author){const summary=item.querySelector(':scope > summary');summary.after(readerOriginalFolder(author,'Original Prefaces',r=>/preface/.test(r.role)),readerOriginalFolder(author,'General Introductions',r=>r.role==='group_introduction'||r.role==='book_or_collection_introduction'||r.role==='book_introduction'),readerOriginalFolder(author,'Original Editions & Other Front Matter',r=>['editorial_edition_notes','title_page','author_dedication','historical_dedication'].includes(r.role)));}
   if(!paths.length)continue;
   const fallback=[...item.querySelectorAll(':scope > p')];
   const overview=document.createElement('details');overview.className='more-resource reader-library-overview';
@@ -1546,7 +1485,7 @@ for(const [path,id] of [['study-tools/bible-topics/','historicalTopicsAttributio
 const licenseSummary=licenseFolder.querySelector('summary');licenseSummary.textContent='Licenses & Source Information';
 shareVerseAction.textContent='Share Scripture';
 shareVerseAction.style.fontSize='0.85rem';
-const ministryFooter=document.createElement('p');ministryFooter.className='modern-panel-desc';ministryFooter.style.textAlign='center';ministryFooter.append(document.createTextNode('Resources and study tools provided freely, without advertisements, by:'),document.createElement('br'),document.createTextNode('Servants of the Way'));moreModal.panel.append(ministryFooter,readerInfoNav);
+const ministryFooter=document.createElement('p');ministryFooter.className='modern-panel-desc';ministryFooter.style.textAlign='center';ministryFooter.append(document.createTextNode('Resources and study tools provided freely, without advertisements, by:'),document.createElement('br'),document.createTextNode('Servants of the Way'));readerInfoScroll.append(ministryFooter);moreModal.panel.append(readerInfoNav);
 // Keep attribution nodes in their folder, preserving their existing source-dialog handlers.
 function organizeReaderAttributions(){
  for(const id of ['historicalTopicsAttribution','universalSearchAttribution','approvedNameSourceAttribution']){
@@ -1563,7 +1502,7 @@ $('readerEdition').addEventListener('click',()=>{
  openModal(editionModal);
 });
 $('modernSearchButton').addEventListener('click',()=>{openModal(searchModal);positionSearchViewport();searchInput.value='';modernSearchRender();searchInput.focus()});
-$('modernMoreButton').addEventListener('click',()=>{syncMoreAppearance();positionSearchViewport();openModal(moreModal);moreModal.panel.scrollTop=0;moreModal.panel.querySelector('.modal-close')?.focus({preventScroll:true});moreModal.panel.scrollTop=0});
+$('modernMoreButton').addEventListener('click',()=>{syncMoreAppearance();positionSearchViewport();openModal(moreModal);readerInfoScroll.scrollTop=0;moreModal.panel.querySelector('.modal-close')?.focus({preventScroll:true});readerInfoScroll.scrollTop=0});
 $('modernThemeButton').addEventListener('click',()=>{document.body.classList.toggle('beta-light');betaStore();syncMoreAppearance()});
 function modernUpdateHeader(){
  $('readerLocation').innerHTML='';$('readerLocation').append(document.createTextNode(bookInfo().name+' '+state.chapter));
