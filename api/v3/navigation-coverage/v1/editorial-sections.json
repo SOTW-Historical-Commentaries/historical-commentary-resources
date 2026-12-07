@@ -24536,6 +24536,94 @@
           "end": 1630
         }
       ]
+    },
+    "7db2b4001fe50ef4c34207c3578d3f0da5f213a4763ec8766422b2d17b2a3e79": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:HOS.4:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/4.json",
+        "chapter_file_sha256": "9b29a1a3f9f9976af5d18ae22b9c62df1a56d64e718409f30709091a0f683d3f",
+        "section_id": "nav:matthew-henry:HOS.4:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 23029,
+        "fragment_sha256": "7db2b4001fe50ef4c34207c3578d3f0da5f213a4763ec8766422b2d17b2a3e79",
+        "character_span": [
+          0,
+          2593
+        ]
+      },
+      "text_length": 1593,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:HOS.4:P:original-chapter-introduction:reading:1",
+          "title": "The prophet's commission to reprove Israel",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 452
+        },
+        {
+          "id": "nav:matthew-henry:HOS.4:P:original-chapter-introduction:reading:2",
+          "title": "The grounds of God's controversy",
+          "heading_kind": "editorial",
+          "start": 452,
+          "end": 889
+        },
+        {
+          "id": "nav:matthew-henry:HOS.4:P:original-chapter-introduction:reading:3",
+          "title": "Consequences of sin and the warning to Judah",
+          "heading_kind": "editorial",
+          "start": 889,
+          "end": 1593
+        }
+      ]
+    },
+    "b58364e384906dc5afe1ca70b3ab0aae8523cb4606f696372069b31eb496d59c": {
+      "author_id": "matthew-henry",
+      "section_id": "nav:matthew-henry:HOS.8:P:original-chapter-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-hosea-2026-11-11/authors/matthew-henry/HOS/8.json",
+        "chapter_file_sha256": "d45604fd4405f8df020fbc97176d0f5595d325b80e9e9ee14a20a8ffe0079885",
+        "section_id": "nav:matthew-henry:HOS.8:P:original-chapter-introduction",
+        "source_entry_id": null,
+        "source_record_kind": "chapter_marker",
+        "source_marker_index": 23094,
+        "fragment_sha256": "b58364e384906dc5afe1ca70b3ab0aae8523cb4606f696372069b31eb496d59c",
+        "character_span": [
+          0,
+          2294
+        ]
+      },
+      "text_length": 1366,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:matthew-henry:HOS.8:P:original-chapter-introduction:reading:1",
+          "title": "The call to repentance",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 515
+        },
+        {
+          "id": "nav:matthew-henry:HOS.8:P:original-chapter-introduction:reading:2",
+          "title": "Israel's sins and religious profession",
+          "heading_kind": "editorial",
+          "start": 515,
+          "end": 918
+        },
+        {
+          "id": "nav:matthew-henry:HOS.8:P:original-chapter-introduction:reading:3",
+          "title": "Punishment corresponding to sin",
+          "heading_kind": "editorial",
+          "start": 918,
+          "end": 1366
+        }
+      ]
     }
   },
   "migration_audit": {
