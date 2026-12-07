@@ -116,7 +116,7 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
     canvas.style.margin=zoom>1?'0':'0 auto';
     holder.scrollLeft=zoom===1?0:ax*zoom-x;holder.scrollTop=zoom===1?0:ay*zoom-y;
     label.textContent='Zoom: '+Math.round(zoom*100)+'%';
-    fit.disabled=zoom===1;fit.style.opacity=zoom===1?'.55':'1';
+    fit.textContent=zoom>1?'Double Column':'Single Column';
    }
    function sharpen(){
     clearTimeout(timer);const id=++revision;
@@ -143,28 +143,48 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
     const r=canvas.getBoundingClientRect(),a=holder.getBoundingClientRect();
     return {x:(x+a.left-r.left)/zoom,y:(y+a.top-r.top)/zoom};
    }
-   // Prefer vertical reading; a clearly horizontal swipe selects the other axis.
-   let drag=null;
+   // Directional scrolling with short, decaying momentum.
+   let drag=null,frame=0;
+   function stopGlide(){cancelAnimationFrame(frame);frame=0}
    holder.style.touchAction='none';
    holder.addEventListener('touchstart',e=>{
+    stopGlide();
     if(e.touches.length!==1){drag=null;return}
     const t=e.touches[0];
-    drag={x:t.clientX,y:t.clientY,left:holder.scrollLeft,top:holder.scrollTop,axis:null};
+    drag={x:t.clientX,y:t.clientY,left:holder.scrollLeft,top:holder.scrollTop,axis:null,v:0,last:performance.now(),pos:0};
    },{passive:true});
    holder.addEventListener('touchmove',e=>{
     if(e.touches.length!==1||!drag||pinch)return;
     const t=e.touches[0],dx=t.clientX-drag.x,dy=t.clientY-drag.y;
     if(!drag.axis){
-     if(Math.hypot(dx,dy)<8)return;
+     if(Math.hypot(dx,dy)<6)return;
      drag.axis=zoom>1&&Math.abs(dx)>Math.abs(dy)*1.5?'x':'y';
     }
     e.preventDefault();tapStart=null;lastTap=null;
-    if(drag.axis==='x')holder.scrollLeft=drag.left-dx;
-    else holder.scrollTop=drag.top-dy;
+    const pos=drag.axis==='x'?-dx:-dy,now=performance.now(),dt=Math.max(1,now-drag.last);
+    drag.v=.35*drag.v+.65*(pos-drag.pos)/dt;drag.pos=pos;drag.last=now;
+    if(drag.axis==='x')holder.scrollLeft=drag.left+pos;
+    else holder.scrollTop=drag.top+pos;
    },{passive:false});
-   for(const name of ['touchend','touchcancel'])holder.addEventListener(name,()=>{drag=null},{passive:true});
+   holder.addEventListener('touchend',()=>{
+    const d=drag;drag=null;
+    if(!d?.axis||performance.now()-d.last>90||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    let v=Math.max(-2.5,Math.min(2.5,d.v)),last=performance.now();
+    const key=d.axis==='x'?'scrollLeft':'scrollTop';
+    let pos=holder[key];
+    function glide(now){
+     if(stale()||Math.abs(v)<.025){frame=0;return}
+     const dt=Math.min(32,now-last);last=now;pos+=v*dt;
+     const max=d.axis==='x'?holder.scrollWidth-holder.clientWidth:holder.scrollHeight-holder.clientHeight;
+     holder[key]=Math.max(0,Math.min(max,pos));
+     if(pos<=0||pos>=max){frame=0;return}
+     v*=Math.exp(-dt/145);frame=requestAnimationFrame(glide);
+    }
+    frame=requestAnimationFrame(glide);
+   },{passive:true});
+   holder.addEventListener('touchcancel',()=>{drag=null;stopGlide()},{passive:true});
    holder.addEventListener('touchstart',e=>{
-    if(e.touches.length===1){const t=e.touches[0];tapStart={x:t.clientX,y:t.clientY,time:Date.now()};return}
+    if(e.touches.length===1){e.preventDefault();const t=e.touches[0];tapStart={x:t.clientX,y:t.clientY,time:Date.now()};return}
     tapStart=null;lastTap=null;
     if(e.touches.length!==2)return;
     e.preventDefault();const g=geometry(e.touches),a=anchor(g.x,g.y);
@@ -179,15 +199,15 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
     if(pinch){pinch=null;sharpen();return}
     if(!tapStart||e.touches.length||!e.changedTouches.length)return;
     const t=e.changedTouches[0],now=Date.now(),s=tapStart;tapStart=null;
-    if(now-s.time>250||Math.hypot(t.clientX-s.x,t.clientY-s.y)>12){lastTap=null;return}
-    if(lastTap&&now-lastTap.time<300&&Math.hypot(t.clientX-lastTap.x,t.clientY-lastTap.y)<30){
+    if(now-s.time>350||Math.hypot(t.clientX-s.x,t.clientY-s.y)>12){lastTap=null;return}
+    if(lastTap&&now-lastTap.time<420&&Math.hypot(t.clientX-lastTap.x,t.clientY-lastTap.y)<30){
      e.preventDefault();lastTap=null;const r=holder.getBoundingClientRect(),x=t.clientX-r.left,y=t.clientY-r.top,a=anchor(x,y);
      apply(zoom>1?1:2.5,x,y,a.x,a.y);sharpen();
     }else lastTap={x:t.clientX,y:t.clientY,time:now};
    },{passive:false});
    holder.addEventListener('touchcancel',()=>{if(pinch)sharpen();pinch=null;tapStart=null;lastTap=null});
    for(const name of ['gesturestart','gesturechange'])holder.addEventListener(name,e=>e.preventDefault(),{passive:false});
-   fit.onclick=()=>{apply(1,0,0,0,0);sharpen()};
+   fit.onclick=()=>{stopGlide();apply(zoom>1?1:2.5,0,0,0,0);sharpen()};
    apply(ctx.mobileScanZoom||1,0,0,0,0);
    if(zoom>1)sharpen();
   }
