@@ -1,0 +1,1739 @@
+{
+  "schema_version": 1,
+  "gate": "B",
+  "status": "STRUCTURAL_PILOT_VERIFIED_CENSUS_AND_EDITORIAL_REVIEW_PENDING",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "gate_a_checkpoint": "004467f61432efcaff99170cdfa9de583408ad8a",
+  "tokenizer": {
+    "name": "o200k_base",
+    "vocab_sha256": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d",
+    "mirror_repo": "tryAGI/Tiktoken",
+    "mirror_commit": "595bdf69bbbe80e26e430a55e731d565eb5e9507",
+    "mirror_blob": "fbc14c2e1e71f5f666d5513d8a94da81381fe0be",
+    "vocabulary_size": 199998,
+    "implementation": "Ordinary text BPE with official o200k_base Unicode pretokenization pattern (case-insensitive contractions expanded); no chat protocol or special-token overhead.",
+    "test_vectors": [
+      {
+        "text": "hello world",
+        "ids": [
+          24912,
+          2375
+        ]
+      },
+      {
+        "text": "Hello, world!",
+        "ids": [
+          13225,
+          11,
+          2375,
+          0
+        ]
+      },
+      {
+        "text": "2 + 2 = 4",
+        "ids": [
+          17,
+          659,
+          220,
+          17,
+          314,
+          220,
+          19
+        ]
+      },
+      {
+        "text": "お誕生日おめでとう",
+        "ids": [
+          8930,
+          9697,
+          243,
+          128225,
+          8930,
+          17693,
+          4344,
+          48669
+        ]
+      },
+      {
+        "text": "שלום",
+        "ids": [
+          106154
+        ]
+      },
+      {
+        "text": "",
+        "ids": []
+      }
+    ]
+  },
+  "counts": {
+    "cases": 19,
+    "nav": 8,
+    "continuous": 9,
+    "protected": 2,
+    "concept_labels": 43,
+    "sections": 59,
+    "source_utf16": 48186,
+    "source_words": 8860,
+    "source_tokens": 11207,
+    "eligible_exposition_tokens": 8547,
+    "example_request_tokens": 10350,
+    "example_plan_tokens": 3955,
+    "hash_reconstruction_pass": 19,
+    "negative_tests": 10
+  },
+  "timing": {
+    "retrieval_wall_ms": 3220,
+    "tokenizer_hash_and_setup_ms": 3531,
+    "pilot_processing_wall_ms": 392,
+    "sum_entry_validation_and_tokenization_ms": 265,
+    "note": "Connector JS execution wall time; semantic drafting and review not isolated; no API inference usage/billing."
+  },
+  "plans": [
+    {
+      "author": "matthew-henry",
+      "entry_id": "sword:mhc:EST.9.1-19:17:177897:15930",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/9.json",
+      "source_blob_sha": "f70e0d30b8910b33398f68b0bd9892c469c48759",
+      "source_record_sha256": "fd6d2e3910ca2ac5c437171671e7f2b3473dd1c2a84d98935b7b89d7a18757d8",
+      "source_scope": [
+        "EST.9.1",
+        "EST.9.19"
+      ],
+      "scope_type": null,
+      "source_version": null,
+      "collection_revision": null,
+      "reader_text_sha256": "0eab3593ea9059a52c67b4298a6f5b02fd169cfb4a145fbc41a8df0d1a00968f",
+      "utf16": 12552,
+      "words": 2319,
+      "disposition": "PILOT_NAVIGATION",
+      "sections": [
+        {
+          "id": "621f93a7eb343811-s01",
+          "start": 0,
+          "end": 3079,
+          "slice_sha256": "4af81e761b9776d8763caa5612a3e2181cd91acb483274b13bb1ca66c0cd8ec5",
+          "kind": "SCRIPTURE_BLOCK",
+          "label": "Scripture in the original commentary",
+          "label_kind": "EDITORIAL_CONTROL",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        },
+        {
+          "id": "621f93a7eb343811-s02",
+          "start": 3079,
+          "end": 3411,
+          "slice_sha256": "237f852395c894a94cff4d702060924ad2042de6fbbd02ba66f2bb9a45b64027",
+          "kind": "COMMENTARY",
+          "label": "Two royal decrees and a decisive battle",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "621f93a7eb343811-s03",
+          "start": 3411,
+          "end": 4827,
+          "slice_sha256": "a71ddee4a50d2bb0243477d80469241a85920cacd16794dc440f3c73e2a58965",
+          "kind": "COMMENTARY",
+          "label": "Aggression and persistent hostility",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "I.",
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "621f93a7eb343811-s04",
+          "start": 4827,
+          "end": 5171,
+          "slice_sha256": "7b6c44c727fda73e084e85346b94e3f84762c8c926f822cbe0439a3fe23f3b40",
+          "kind": "COMMENTARY",
+          "label": "The day of expected destruction becomes deliverance",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "II.",
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "621f93a7eb343811-s05",
+          "start": 5171,
+          "end": 6191,
+          "slice_sha256": "e302e983a536271c6ff13de7dce4375a72a06032812071afcf1568fde96ac2e6",
+          "kind": "COMMENTARY",
+          "label": "Strength through lawful unity",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "1.",
+          "depth": 1,
+          "navigation": true,
+          "parent_section_id": "621f93a7eb343811-s04"
+        },
+        {
+          "id": "621f93a7eb343811-s06",
+          "start": 6191,
+          "end": 7559,
+          "slice_sha256": "fba6aa071ca8c95a6f3bfedccd975ca3e751bdb37ec17528a620f01b2c5b507d",
+          "kind": "COMMENTARY",
+          "label": "Mordecai's influence and the rulers' support",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "2.",
+          "depth": 1,
+          "navigation": true,
+          "parent_section_id": "621f93a7eb343811-s04"
+        },
+        {
+          "id": "621f93a7eb343811-s07",
+          "start": 7559,
+          "end": 7922,
+          "slice_sha256": "af40d2882e5d5ebc7b54dcdca1426ceec787103ceaaf976e2d2d77ed6f162adc",
+          "kind": "COMMENTARY",
+          "label": "Providential protection",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "3.",
+          "depth": 1,
+          "navigation": true,
+          "parent_section_id": "621f93a7eb343811-s04"
+        },
+        {
+          "id": "621f93a7eb343811-s08",
+          "start": 7922,
+          "end": 10416,
+          "slice_sha256": "feea270f7e550e0a291cb193ef2d9ab5a35e81dd06d27fb2621511e58098b702",
+          "kind": "COMMENTARY",
+          "label": "Defeat in Shushan and the provinces",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "4.",
+          "depth": 1,
+          "navigation": true,
+          "parent_section_id": "621f93a7eb343811-s04"
+        },
+        {
+          "id": "621f93a7eb343811-s09",
+          "start": 10416,
+          "end": 11283,
+          "slice_sha256": "3ee52e9d8120a00a75f0b6d2cc1fa392f3c0705651e91a395597f3eb4ff4a728",
+          "kind": "COMMENTARY",
+          "label": "Why the Jews refused the spoils",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "(4.)",
+          "depth": 2,
+          "navigation": true,
+          "parent_section_id": "621f93a7eb343811-s08"
+        },
+        {
+          "id": "621f93a7eb343811-s10",
+          "start": 11283,
+          "end": 11845,
+          "slice_sha256": "411ec95fdf5ba71a8c472f8c11ae2692740b7cb47a82eafa7fca130cdad2b157",
+          "kind": "COMMENTARY",
+          "label": "Compassion toward enemies' families",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "[3.]",
+          "depth": 3,
+          "navigation": true,
+          "parent_section_id": "621f93a7eb343811-s09"
+        },
+        {
+          "id": "621f93a7eb343811-s11",
+          "start": 11845,
+          "end": 12552,
+          "slice_sha256": "ebabc9069627f0cb6a4d429e68d293825b13e8daedf57201235aafda4cb0452f",
+          "kind": "COMMENTARY",
+          "label": "Prompt thanksgiving for deliverance",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "5.",
+          "depth": 1,
+          "navigation": true,
+          "parent_section_id": "621f93a7eb343811-s04"
+        }
+      ],
+      "quote_ranges": [
+        {
+          "start": 0,
+          "end": 3078,
+          "slice_sha256": "0a649aefcfc975113bed1c43c5ccf21b151c1559a366531c883126a76493690e",
+          "collapsible_candidate": true,
+          "status": "MATCHED_KJV1769_WORDING_NORMALIZED",
+          "proof": {
+            "verse_count": 19,
+            "all_verses_wording_match": true,
+            "per_verse": [
+              {
+                "verse": 1,
+                "match": true,
+                "normalized_sha256": "c4fd7c6762ba7698fb673920dea8c38bcedf87060864ec95229dd8545ceb0a07"
+              },
+              {
+                "verse": 2,
+                "match": true,
+                "normalized_sha256": "5a2b03caf9d0cdc7ac26260866b25e2c6e3bc7d3c21c83079de68fab1cf31cbc"
+              },
+              {
+                "verse": 3,
+                "match": true,
+                "normalized_sha256": "ef418892f88e7673295c7667b5ef2a4ee6c9cdb573820090f0dadc8d47e38b12"
+              },
+              {
+                "verse": 4,
+                "match": true,
+                "normalized_sha256": "3821d9428edfe3cbf871285541c9400c742e6e9efb88507870b9659d550aa4a4"
+              },
+              {
+                "verse": 5,
+                "match": true,
+                "normalized_sha256": "6b6da9ef04fc5dd9551d155afc0b8ac971bccc0f4bb4501fae904ec6e9ce3c0a"
+              },
+              {
+                "verse": 6,
+                "match": true,
+                "normalized_sha256": "1fe94ab6e1b763613a60055bde6ccfcd162ca73a56964cdb907ba437385584bc"
+              },
+              {
+                "verse": 7,
+                "match": true,
+                "normalized_sha256": "edf6f36e50c1bc6458b3262d32f6af269099b48ea3950f6382ecc07d624fbfac"
+              },
+              {
+                "verse": 8,
+                "match": true,
+                "normalized_sha256": "f822862af60b6300d4b062049b9c3c09117f4f51cb9ca05acb5ab4318e54cc86"
+              },
+              {
+                "verse": 9,
+                "match": true,
+                "normalized_sha256": "e6be7bbcef213690e7d0bb37c6017517e7f2f4f82d315c6fefe7174271c51da5"
+              },
+              {
+                "verse": 10,
+                "match": true,
+                "normalized_sha256": "21856f4d066aaf635886e42f1480167c113cc836b10fbfe514670612b541bac0"
+              },
+              {
+                "verse": 11,
+                "match": true,
+                "normalized_sha256": "c746b6969f1fc61adcc4a8d3ba746d916dffd67747a732a25e47d68db286d818"
+              },
+              {
+                "verse": 12,
+                "match": true,
+                "normalized_sha256": "a25b5effbd09feb19a5c3c789b3cdc5d481a7a0f9ae6c6e6212172d9a483be86"
+              },
+              {
+                "verse": 13,
+                "match": true,
+                "normalized_sha256": "f63b5ef7444f409016f5aefa61aa92ef6b78c27d0263e46bc0d2f0c74c41cab8"
+              },
+              {
+                "verse": 14,
+                "match": true,
+                "normalized_sha256": "d6380dfeebcf9337e172dec2ea8b934ab2725113a92f18e24dc28963f0092d4d"
+              },
+              {
+                "verse": 15,
+                "match": true,
+                "normalized_sha256": "ddc1e953634c8639d045183c3a5f6dd7661b0420579f65de44ddd3618bd65d93"
+              },
+              {
+                "verse": 16,
+                "match": true,
+                "normalized_sha256": "56cf331646d922af5d41f12192439646c1dd840f31d49d7d4b26be371dbabf78"
+              },
+              {
+                "verse": 17,
+                "match": true,
+                "normalized_sha256": "3db31288154303fcaa434221d3feb8d3f1119d7a3295ea5e28d47f00b2e21ee3"
+              },
+              {
+                "verse": 18,
+                "match": true,
+                "normalized_sha256": "31eddfa3a04fafc255efe51126ad2411be1b426b40455afa2fbe6abe85c6228b"
+              },
+              {
+                "verse": 19,
+                "match": true,
+                "normalized_sha256": "191d16bdee5ab5f0204d3dd48771abdf32f83dfa2c7e334575d61bd8c269d798"
+              }
+            ],
+            "normalized_source_sha256": "0a649aefcfc975113bed1c43c5ccf21b151c1559a366531c883126a76493690e",
+            "normalized_reference_sha256": "0a649aefcfc975113bed1c43c5ccf21b151c1559a366531c883126a76493690e",
+            "normalization": "Comparison only: remove pilcrow, convert curly apostrophes to ASCII apostrophe, collapse whitespace. Case, spelling, punctuation otherwise exact. Source never rewritten.",
+            "book": "EST",
+            "chapter": 9,
+            "verse_start": 1,
+            "verse_end": 19,
+            "reference_edition": "KJV1769",
+            "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+            "reference_blob": "427ae51fec4961ecc03a3fb7075d36ce8b2c4b3a",
+            "reference_path": "data/kjv1769/esther/chapters/09.json"
+          }
+        }
+      ],
+      "rationale": "Two main arguments and meaningful nested subpoints. Preserve every historical observation without editorial endorsement.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 2944,
+        "eligible_exposition_o200k": 2190,
+        "example_request_o200k": 2300,
+        "example_plan_o200k": 694
+      },
+      "validation_ms": 85
+    },
+    {
+      "author": "matthew-henry",
+      "entry_id": "sword:mhc:EST.9.20-32:17:193827:16242",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/9.json",
+      "source_blob_sha": "f70e0d30b8910b33398f68b0bd9892c469c48759",
+      "source_record_sha256": "a15814ccb9340d70739c09398bf6befe13b6097559b93c7065a79888298af314",
+      "source_scope": [
+        "EST.9.20",
+        "EST.9.32"
+      ],
+      "scope_type": null,
+      "source_version": null,
+      "collection_revision": null,
+      "reader_text_sha256": "4c0786909e8bef24dfaa92bc076ad6be7b31478a662680449b2492f7c4e7fa23",
+      "utf16": 12668,
+      "words": 2351,
+      "disposition": "PILOT_NAVIGATION",
+      "sections": [
+        {
+          "id": "b53e7dfa71d3ccac-s01",
+          "start": 0,
+          "end": 34,
+          "slice_sha256": "1889b2e971ad9d31523f6bcb8de55544b4b3f2dcef99894bf5ccecbb25fb40ec",
+          "kind": "ORIGINAL_TITLE",
+          "label": "The Feast of Purim.",
+          "label_kind": "ORIGINAL_TITLE",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        },
+        {
+          "id": "b53e7dfa71d3ccac-s02",
+          "start": 34,
+          "end": 2393,
+          "slice_sha256": "14a32b78b53216d5c33980be20f7b8be9d17dae0ba265f854ceb3175ac3814b3",
+          "kind": "SCRIPTURE_BLOCK",
+          "label": "Scripture in the original commentary",
+          "label_kind": "EDITORIAL_CONTROL",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        },
+        {
+          "id": "b53e7dfa71d3ccac-s03",
+          "start": 2393,
+          "end": 3000,
+          "slice_sha256": "acd78a0cde0ff1da0a3ce2b7dc85febdba7391fedbaa386fa5519a42540bd1f4",
+          "kind": "COMMENTARY",
+          "label": "Joy and remembrance of deliverance",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "b53e7dfa71d3ccac-s04",
+          "start": 3000,
+          "end": 4771,
+          "slice_sha256": "d8c6d69a5bcdf585cea9cababae5e3c9bf8228a0c46218b9ee6c0c3ca835aba2",
+          "kind": "COMMENTARY",
+          "label": "Written history and expressions of piety",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "I.",
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "b53e7dfa71d3ccac-s05",
+          "start": 4771,
+          "end": 5578,
+          "slice_sha256": "31465b31fe5397b5925c9ee5c9ba6cac576074cbd509cae4d595afdf1397c8fb",
+          "kind": "COMMENTARY",
+          "label": "Purim as a lasting memorial",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "II.",
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "b53e7dfa71d3ccac-s06",
+          "start": 5578,
+          "end": 6679,
+          "slice_sha256": "342aaedda00873f97ceb32ac0839e40f939fbb4dac8c2f5062184157ce609362",
+          "kind": "COMMENTARY",
+          "label": "Days of rest and thanksgiving",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "1.",
+          "depth": 1,
+          "navigation": true,
+          "parent_section_id": "b53e7dfa71d3ccac-s05"
+        },
+        {
+          "id": "b53e7dfa71d3ccac-s07",
+          "start": 6679,
+          "end": 7286,
+          "slice_sha256": "056c5da855d49dbee4d1c29b6ec85650a1ab5dc81f606ba014b54d39611fa528",
+          "kind": "COMMENTARY",
+          "label": "Purim, the lot and God's sovereignty",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "2.",
+          "depth": 1,
+          "navigation": true,
+          "parent_section_id": "b53e7dfa71d3ccac-s05"
+        },
+        {
+          "id": "b53e7dfa71d3ccac-s08",
+          "start": 7286,
+          "end": 8401,
+          "slice_sha256": "7b4bfe2cbb105ca299708b58f27b7ac156e5472857e52b26f16eca7637ee1189",
+          "kind": "COMMENTARY",
+          "label": "Voluntary observance and royal confirmation",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "3.",
+          "depth": 1,
+          "navigation": true,
+          "parent_section_id": "b53e7dfa71d3ccac-s05"
+        },
+        {
+          "id": "b53e7dfa71d3ccac-s09",
+          "start": 8401,
+          "end": 8803,
+          "slice_sha256": "971f8861f5c3cc605cb039e6b2c87d94ead226ade981906f8a92aca9f0fcb879",
+          "kind": "COMMENTARY",
+          "label": "The people and generations who observe it",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "4.",
+          "depth": 1,
+          "navigation": true,
+          "parent_section_id": "b53e7dfa71d3ccac-s05"
+        },
+        {
+          "id": "b53e7dfa71d3ccac-s10",
+          "start": 8803,
+          "end": 10362,
+          "slice_sha256": "1b2b16cff595356d790c43040ee8f93095f55b0d1e8f8ef1fcdc43b03d144e13",
+          "kind": "COMMENTARY",
+          "label": "Remembering danger, Esther's service and answered prayer",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "5.",
+          "depth": 1,
+          "navigation": true,
+          "parent_section_id": "b53e7dfa71d3ccac-s05"
+        },
+        {
+          "id": "b53e7dfa71d3ccac-s11",
+          "start": 10362,
+          "end": 11434,
+          "slice_sha256": "9dd088a7aee3cb434c52cab7d62efa09ec81ccaec87dc4ee623e98d756279589",
+          "kind": "COMMENTARY",
+          "label": "Observance: cheerfulness, generosity and charity",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "6.",
+          "depth": 1,
+          "navigation": true,
+          "parent_section_id": "b53e7dfa71d3ccac-s05"
+        },
+        {
+          "id": "b53e7dfa71d3ccac-s12",
+          "start": 11434,
+          "end": 11888,
+          "slice_sha256": "88ac90dc600ba0368b8cc35777aafa47b3aba32aa0d8b6f4f66528fe1b6cb681",
+          "kind": "COMMENTARY",
+          "label": "Reading the story and prayers of thanksgiving",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "(2.)",
+          "depth": 2,
+          "navigation": true,
+          "parent_section_id": "b53e7dfa71d3ccac-s11"
+        },
+        {
+          "id": "b53e7dfa71d3ccac-s13",
+          "start": 11888,
+          "end": 12668,
+          "slice_sha256": "7295e82e4b9637cd8d8432933dd80d6414049b5f59789316a98768e2c21e4766",
+          "kind": "COMMENTARY",
+          "label": "Henry's criticism of excess in celebration",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": "(3.)",
+          "depth": 2,
+          "navigation": true,
+          "parent_section_id": "b53e7dfa71d3ccac-s11"
+        }
+      ],
+      "quote_ranges": [
+        {
+          "start": 34,
+          "end": 2392,
+          "slice_sha256": "7808572310798a6050b909ee0ac3463f1fb57a98b5c86c6c316ed8435aa3f479",
+          "collapsible_candidate": true,
+          "status": "MATCHED_KJV1769_WORDING_NORMALIZED",
+          "proof": {
+            "verse_count": 13,
+            "all_verses_wording_match": true,
+            "per_verse": [
+              {
+                "verse": 20,
+                "match": true,
+                "normalized_sha256": "81d4be4029d42848a2e856d42a7edd71901f21749af074a6188c84d6b02fd880"
+              },
+              {
+                "verse": 21,
+                "match": true,
+                "normalized_sha256": "c3d8932baf70af17ac36369be0e9d5ce1e7272baa2caa143d68e63b45406a0ef"
+              },
+              {
+                "verse": 22,
+                "match": true,
+                "normalized_sha256": "df6d263094ac12593435a5c6d590190b76b77f3bf5306c880a421f8e762ba328"
+              },
+              {
+                "verse": 23,
+                "match": true,
+                "normalized_sha256": "73b986309a945961f54c8be912384e1051380abc8e0a12fad4306649c0321096"
+              },
+              {
+                "verse": 24,
+                "match": true,
+                "normalized_sha256": "8469957b45af5585497562e0acb31604f3c2c94b801834c64f44b02f51b71596"
+              },
+              {
+                "verse": 25,
+                "match": true,
+                "normalized_sha256": "f51b82f5e6ee19be71e89fdff74f22a0bcf7c0dd27cea1ee02e222054fec0f73"
+              },
+              {
+                "verse": 26,
+                "match": true,
+                "normalized_sha256": "7dc662d59d35af068d7804c11f6b577a9cbbbfc15c233648a6aabad24212396a"
+              },
+              {
+                "verse": 27,
+                "match": true,
+                "normalized_sha256": "7e6c1e35f602d2512a8d2dd69a95d3fee705bd516bea14bdef5f049c9d4d0219"
+              },
+              {
+                "verse": 28,
+                "match": true,
+                "normalized_sha256": "9be0b98f0a45e68dc062817a04d2cac32223e37f61e52ec87f7043a437e75a5d"
+              },
+              {
+                "verse": 29,
+                "match": true,
+                "normalized_sha256": "7c7e2bd4d700c8b825237ecec0a0fb7557ecdd9dc2562ca43f0d897727213d32"
+              },
+              {
+                "verse": 30,
+                "match": true,
+                "normalized_sha256": "8814f0c595f64b07b9310d474032b07ab5a7e01c053be76b9cf190d3532f5ac9"
+              },
+              {
+                "verse": 31,
+                "match": true,
+                "normalized_sha256": "5d4661df42da59cf7a737fe15939ffdb6a46427910475c04c18a494c13fc8bde"
+              },
+              {
+                "verse": 32,
+                "match": true,
+                "normalized_sha256": "275681b24075051b10a5f23589dd4d6be72cee057dc0f63be9275f5172496663"
+              }
+            ],
+            "normalized_source_sha256": "7808572310798a6050b909ee0ac3463f1fb57a98b5c86c6c316ed8435aa3f479",
+            "normalized_reference_sha256": "7808572310798a6050b909ee0ac3463f1fb57a98b5c86c6c316ed8435aa3f479",
+            "normalization": "Comparison only: remove pilcrow, convert curly apostrophes to ASCII apostrophe, collapse whitespace. Case, spelling, punctuation otherwise exact. Source never rewritten.",
+            "book": "EST",
+            "chapter": 9,
+            "verse_start": 20,
+            "verse_end": 32,
+            "reference_edition": "KJV1769",
+            "reference_commit": "bba00aeebafa96b9c02d2c8ddeb92c231ddec8e4",
+            "reference_blob": "427ae51fec4961ecc03a3fb7075d36ce8b2c4b3a",
+            "reference_path": "data/kjv1769/esther/chapters/09.json"
+          }
+        }
+      ],
+      "rationale": "Preserve original title and date outside quotation; expose author's numbered reasoning.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 2934,
+        "eligible_exposition_o200k": 2372,
+        "example_request_o200k": 2482,
+        "example_plan_o200k": 852
+      },
+      "validation_ms": 67
+    },
+    {
+      "author": "john-gill",
+      "entry_id": "helloao:john-gill:EST.9.5:item4",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/john-gill/EST/9.json",
+      "source_blob_sha": "d812fa51b3b7017979b652da1426ffd80d39c39e",
+      "source_record_sha256": "fd8e4e64d1a4db59f00f70c199802f7147358f05e8d1b532d0789356625d5ab5",
+      "source_scope": [
+        "EST.9.5",
+        "EST.9.5"
+      ],
+      "scope_type": null,
+      "source_version": null,
+      "collection_revision": null,
+      "reader_text_sha256": "9cbf47b313172a66766552777c222ef41814785e820fad797716880b287d4e4b",
+      "utf16": 333,
+      "words": 56,
+      "disposition": "PILOT_CONTINUOUS",
+      "sections": [
+        {
+          "id": "ce503aec2ed5c73e-s01",
+          "start": 0,
+          "end": 333,
+          "slice_sha256": "9cbf47b313172a66766552777c222ef41814785e820fad797716880b287d4e4b",
+          "kind": "CONTINUOUS",
+          "label": null,
+          "label_kind": null,
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "Brief coherent interwoven lemma/explanation; no headings or quote collapse.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 73,
+        "eligible_exposition_o200k": 73,
+        "example_request_o200k": 175,
+        "example_plan_o200k": 80
+      },
+      "validation_ms": 2
+    },
+    {
+      "author": "john-gill",
+      "entry_id": "helloao:john-gill:EST.9.22:item18",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/john-gill/EST/9.json",
+      "source_blob_sha": "d812fa51b3b7017979b652da1426ffd80d39c39e",
+      "source_record_sha256": "9594c34de1b902e3f89253fbf96440a9dbe71af11ef8444b2a854491682b140b",
+      "source_scope": [
+        "EST.9.22",
+        "EST.9.22"
+      ],
+      "scope_type": null,
+      "source_version": null,
+      "collection_revision": null,
+      "reader_text_sha256": "6c3ef8ff9fc20546d90332f7b446afab037f33c76611acbcd69bb4ff97586c14",
+      "utf16": 1806,
+      "words": 341,
+      "disposition": "PILOT_NAVIGATION",
+      "sections": [
+        {
+          "id": "37ef56427472f60e-s01",
+          "start": 0,
+          "end": 582,
+          "slice_sha256": "4e9a7a3483433599eb77fd5c5b5b2d424131341e1faa979b1ca7bb263ecebd36",
+          "kind": "COMMENTARY",
+          "label": "Rest from enemies and reversal of sorrow",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "37ef56427472f60e-s02",
+          "start": 582,
+          "end": 1019,
+          "slice_sha256": "27cebda1b1509102a53bbae2c31212ec9df1e5ff7bfe9456cf7f19f692ffe5d0",
+          "kind": "COMMENTARY",
+          "label": "Feasting and Gill's critique of excess",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "37ef56427472f60e-s03",
+          "start": 1019,
+          "end": 1333,
+          "slice_sha256": "add5d6fe432942a92b004f8af5e49d479488aa0636d7bdd02fb38c3f2244ddff",
+          "kind": "COMMENTARY",
+          "label": "Gifts exchanged among friends",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "37ef56427472f60e-s04",
+          "start": 1333,
+          "end": 1614,
+          "slice_sha256": "5fa04e0ac4e5f16880436cfc12c3d0f3ea0ec653cabc5f6993f652e7624e377e",
+          "kind": "COMMENTARY",
+          "label": "Alms and provision for the poor",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "37ef56427472f60e-s05",
+          "start": 1614,
+          "end": 1806,
+          "slice_sha256": "d285e546ad02ae637ac736083568c1269871efa4f1f4e5a880eda24e1407320e",
+          "kind": "SOURCE_APPARATUS",
+          "label": "Source citations",
+          "label_kind": "EDITORIAL_CONTROL",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "Distinct clauses and historically reported practices; keep lemma and explanation together, citation apparatus separate.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 481,
+        "eligible_exposition_o200k": 379,
+        "example_request_o200k": 489,
+        "example_plan_o200k": 288
+      },
+      "validation_ms": 10
+    },
+    {
+      "author": "john-gill",
+      "entry_id": "helloao:john-gill:1CH.14.1:item0",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/john-gill/1CH/14.json",
+      "source_blob_sha": "0557da72816dabb4143333ce091e9bac64928c5d",
+      "source_record_sha256": "54f0d6cea763f9cf58756f10cb6ecabf76bb6f0cccf6eb4f18cf02d85562c76d",
+      "source_scope": [
+        "1CH.14.1",
+        "1CH.14.1"
+      ],
+      "scope_type": null,
+      "source_version": null,
+      "collection_revision": null,
+      "reader_text_sha256": "c8ce3d841df8125a01c380e4d8f5daafe149d33bf1456ba5f43489063f658d97",
+      "utf16": 24,
+      "words": 3,
+      "disposition": "PILOT_CONTINUOUS",
+      "sections": [
+        {
+          "id": "cdf9de22e1b80c7f-s01",
+          "start": 0,
+          "end": 24,
+          "slice_sha256": "c8ce3d841df8125a01c380e4d8f5daafe149d33bf1456ba5f43489063f658d97",
+          "kind": "CONTINUOUS",
+          "label": null,
+          "label_kind": null,
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "Reference-only text; preserve independent Scripture identity and introduction pointer.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 3,
+        "eligible_exposition_o200k": 3,
+        "example_request_o200k": 106,
+        "example_plan_o200k": 83
+      },
+      "validation_ms": 1
+    },
+    {
+      "author": "adam-clarke",
+      "entry_id": "sword:clarke:EST.9.1-1:17:111814:2043",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/adam-clarke/EST/9.json",
+      "source_blob_sha": "7933350c2464ef94acbec2fefa927256126c793b",
+      "source_record_sha256": "4a75d87415149a4b0b1551e2573ba08e9661cfdadae87c157170843799a3f823",
+      "source_scope": [
+        "EST.9.1",
+        "EST.9.1"
+      ],
+      "scope_type": null,
+      "source_version": null,
+      "collection_revision": null,
+      "reader_text_sha256": "04e33bf8692a0e95d8cbb8db2e2b31861d886b082ce7974cd9a2c62b6256141b",
+      "utf16": 1230,
+      "words": 225,
+      "disposition": "PILOT_NAVIGATION",
+      "sections": [
+        {
+          "id": "cb50ac1fae535dee-s01",
+          "start": 0,
+          "end": 713,
+          "slice_sha256": "dd424cc81aefee0c15cf1c0c6e46d4b746a50c5bab57969dd9d870a2b2af9baa",
+          "kind": "COMMENTARY",
+          "label": "Chapter recap: deliverance and Purim",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "cb50ac1fae535dee-s02",
+          "start": 713,
+          "end": 1230,
+          "slice_sha256": "a1ffee32abbd471bf96d48791bf74b836def093ca8861558b2475f0e945da382",
+          "kind": "COMMENTARY",
+          "label": "Clarke on providence through ordinary events",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "Actual reader retains chapter recap; do not reclassify/move introduction.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 299,
+        "eligible_exposition_o200k": 299,
+        "example_request_o200k": 406,
+        "example_plan_o200k": 146
+      },
+      "validation_ms": 6
+    },
+    {
+      "author": "adam-clarke",
+      "entry_id": "sword:clarke:EST.9.26-26:17:118372:640",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/adam-clarke/EST/9.json",
+      "source_blob_sha": "7933350c2464ef94acbec2fefa927256126c793b",
+      "source_record_sha256": "79eebdca521b699e1b09a3337cb0b95010936eaeb449d77d9dd59066f0d60c64",
+      "source_scope": [
+        "EST.9.26",
+        "EST.9.26"
+      ],
+      "scope_type": null,
+      "source_version": null,
+      "collection_revision": null,
+      "reader_text_sha256": "999bb7c4e730e9a1c6bb779d93bc0f69ee12aa32f083938458636da2b3d1034a",
+      "utf16": 404,
+      "words": 79,
+      "disposition": "PILOT_CONTINUOUS",
+      "sections": [
+        {
+          "id": "0344c752c2406433-s01",
+          "start": 0,
+          "end": 404,
+          "slice_sha256": "999bb7c4e730e9a1c6bb779d93bc0f69ee12aa32f083938458636da2b3d1034a",
+          "kind": "CONTINUOUS",
+          "label": null,
+          "label_kind": null,
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "Two brief linked word and letter notes; labels would outweigh benefit.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 101,
+        "eligible_exposition_o200k": 101,
+        "example_request_o200k": 207,
+        "example_plan_o200k": 85
+      },
+      "validation_ms": 2
+    },
+    {
+      "author": "adam-clarke",
+      "entry_id": "sword:clarke:PSA.71.1-1:19:1008520:1499",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/adam-clarke/PSA/71.json",
+      "source_blob_sha": "7992965e1fe35643892f15def66d914110df62dd",
+      "source_record_sha256": "1ad1ce2b30c9b80688058da4907f517db68a0642265a895b30dbb53cfe5dbf3f",
+      "source_scope": [
+        "PSA.71.1",
+        "PSA.71.1"
+      ],
+      "scope_type": null,
+      "source_version": null,
+      "collection_revision": null,
+      "reader_text_sha256": "e1acaced9c07ca2be9b82284bd63c3569bfff3ca946cca00ec6fda8ac8aa3c08",
+      "utf16": 93,
+      "words": 16,
+      "disposition": "PILOT_CONTINUOUS",
+      "sections": [
+        {
+          "id": "0d84d24e0b52722f-s01",
+          "start": 0,
+          "end": 93,
+          "slice_sha256": "e1acaced9c07ca2be9b82284bd63c3569bfff3ca946cca00ec6fda8ac8aa3c08",
+          "kind": "CONTINUOUS",
+          "label": null,
+          "label_kind": null,
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "Recovered exact suffix; existing introduction projection remains intact, reference-only remainder continuous.",
+      "projection_override": "PARTITION_DUPLICATE_INTRO",
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 28,
+        "eligible_exposition_o200k": 28,
+        "example_request_o200k": 139,
+        "example_plan_o200k": 91
+      },
+      "validation_ms": 2
+    },
+    {
+      "author": "jamieson-fausset-brown",
+      "entry_id": "sword:jfb:EST.9.5-16:17:50020:559",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/jamieson-fausset-brown/EST/9.json",
+      "source_blob_sha": "b76cddcb54ae4a8b88bfea606852ccbba55abf2b",
+      "source_record_sha256": "8c21742e25092a6a014267719d84373f67fcf79961cb152c3444f598c0e90778",
+      "source_scope": [
+        "EST.9.5",
+        "EST.9.16"
+      ],
+      "scope_type": null,
+      "source_version": null,
+      "collection_revision": null,
+      "reader_text_sha256": "1cb46f0827651e4811e0126492874493b9c1baa507828c108262d02a4c87e5c4",
+      "utf16": 358,
+      "words": 59,
+      "disposition": "PILOT_CONTINUOUS",
+      "sections": [
+        {
+          "id": "2807c4eefd74e64e-s01",
+          "start": 0,
+          "end": 358,
+          "slice_sha256": "1cb46f0827651e4811e0126492874493b9c1baa507828c108262d02a4c87e5c4",
+          "kind": "CONTINUOUS",
+          "label": null,
+          "label_kind": null,
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "One short coherent argument spanning twelve verses; no repeated copy or navigation.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 74,
+        "eligible_exposition_o200k": 74,
+        "example_request_o200k": 184,
+        "example_plan_o200k": 86
+      },
+      "validation_ms": 2
+    },
+    {
+      "author": "jamieson-fausset-brown",
+      "entry_id": "sword:jfb:EST.9.26-26:17:53876:2151",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/jamieson-fausset-brown/EST/9.json",
+      "source_blob_sha": "b76cddcb54ae4a8b88bfea606852ccbba55abf2b",
+      "source_record_sha256": "7cbbf5828d14365a8fc7b274a9c3cc4a944bc5c69b6782bec14fc7ed3496ad1a",
+      "source_scope": [
+        "EST.9.26",
+        "EST.9.26"
+      ],
+      "scope_type": null,
+      "source_version": null,
+      "collection_revision": null,
+      "reader_text_sha256": "34a0346670a6a36775b4c114bd783923671d573068d41c34cfdd5a76487c0c52",
+      "utf16": 1958,
+      "words": 341,
+      "disposition": "PILOT_NAVIGATION",
+      "sections": [
+        {
+          "id": "533bdae3751e3b14-s01",
+          "start": 0,
+          "end": 234,
+          "slice_sha256": "f645382eb54fbfa569ce34b53376adc318a8c4ce6d8e14bf45682f75f2c8b3fc",
+          "kind": "COMMENTARY",
+          "label": "Meaning of Pur and the lot",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "533bdae3751e3b14-s02",
+          "start": 234,
+          "end": 1198,
+          "slice_sha256": "49de2f0007d03f4622a0dbd3336b75b2c343434070b09a8222e01a40063214e3",
+          "kind": "COMMENTARY",
+          "label": "Deliverance and the two-day festival",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "533bdae3751e3b14-s03",
+          "start": 1198,
+          "end": 1958,
+          "slice_sha256": "efd638b50e156470007910f012bb60385585637163b8efd7e8f0424d3cd8b086",
+          "kind": "COMMENTARY",
+          "label": "JFB's account of Purim observances",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "Three shifts from terminology to institution to historically reported practices.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 423,
+        "eligible_exposition_o200k": 423,
+        "example_request_o200k": 535,
+        "example_plan_o200k": 199
+      },
+      "validation_ms": 9
+    },
+    {
+      "author": "keil-delitzsch",
+      "entry_id": "sword:kd:EST.9.2-3:18:188584:1063",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/keil-delitzsch/EST/9.json",
+      "source_blob_sha": "a72f720ce43ccce0a046ced0a22ffe8e5a7551a1",
+      "source_record_sha256": "7f8e3d716c5a16a65ac42c2164027997d900e0d73d4747704aca978bd53aff32",
+      "source_scope": [
+        "EST.9.2",
+        "EST.9.3"
+      ],
+      "scope_type": null,
+      "source_version": null,
+      "collection_revision": null,
+      "reader_text_sha256": "7635ca7473f38c72f19773062d2b561f6c02c783015234a552d99099d5310d35",
+      "utf16": 675,
+      "words": 130,
+      "disposition": "PILOT_CONTINUOUS",
+      "sections": [
+        {
+          "id": "7940d0309b8db380-s01",
+          "start": 0,
+          "end": 675,
+          "slice_sha256": "7635ca7473f38c72f19773062d2b561f6c02c783015234a552d99099d5310d35",
+          "kind": "CONTINUOUS",
+          "label": null,
+          "label_kind": null,
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "Interwoven Hebrew, translated text and grammar. Keep inline; do not substitute KJV or conceal mixed quotation.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 215,
+        "eligible_exposition_o200k": 215,
+        "example_request_o200k": 323,
+        "example_plan_o200k": 86
+      },
+      "validation_ms": 4
+    },
+    {
+      "author": "keil-delitzsch",
+      "entry_id": "sword:kd:EST.9.6-6:18:190950:180",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/keil-delitzsch/EST/9.json",
+      "source_blob_sha": "a72f720ce43ccce0a046ced0a22ffe8e5a7551a1",
+      "source_record_sha256": "3c0d798ecded2c6267dd2cf1ec41fe10fd7d80be6a39956d60e5ca0dfb796d29",
+      "source_scope": [
+        "EST.9.6",
+        "EST.9.6"
+      ],
+      "scope_type": null,
+      "source_version": null,
+      "collection_revision": null,
+      "reader_text_sha256": "fc6de739ea83d82b59a91c9ae48b48d65a0c039012198b62f30782995042ae88",
+      "utf16": 73,
+      "words": 14,
+      "disposition": "PILOT_CONTINUOUS",
+      "sections": [
+        {
+          "id": "4d6514c1cd2c2e13-s01",
+          "start": 0,
+          "end": 73,
+          "slice_sha256": "fc6de739ea83d82b59a91c9ae48b48d65a0c039012198b62f30782995042ae88",
+          "kind": "CONTINUOUS",
+          "label": null,
+          "label_kind": null,
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "One sentence; no navigation.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 23,
+        "eligible_exposition_o200k": 23,
+        "example_request_o200k": 130,
+        "example_plan_o200k": 88
+      },
+      "validation_ms": 1
+    },
+    {
+      "author": "keil-delitzsch",
+      "entry_id": "sword:kd:EST.9.30-32:18:204500:3196",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/v3/snapshots/structured-esther-2026-11-06/authors/keil-delitzsch/EST/9.json",
+      "source_blob_sha": "a72f720ce43ccce0a046ced0a22ffe8e5a7551a1",
+      "source_record_sha256": "633065c7424e370aa625afe143af0cc30d9f53997cac2be6443b9b25058f7580",
+      "source_scope": [
+        "EST.9.30",
+        "EST.9.32"
+      ],
+      "scope_type": null,
+      "source_version": null,
+      "collection_revision": null,
+      "reader_text_sha256": "f15e070135cd93fdffbb1ab6ac3c8eaf0d8d56ad705e2d885df7848b34a5bbba",
+      "utf16": 2667,
+      "words": 482,
+      "disposition": "PILOT_NAVIGATION",
+      "sections": [
+        {
+          "id": "6a83f4af0e24bd6b-s01",
+          "start": 0,
+          "end": 678,
+          "slice_sha256": "ae50b9500099022ee59c0f2625c63a7f1922a30afffe7faecfdc8022d5428ccd",
+          "kind": "COMMENTARY",
+          "label": "Translation and grammar of the appointed times",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "6a83f4af0e24bd6b-s02",
+          "start": 678,
+          "end": 1309,
+          "slice_sha256": "fcb3f1820102b610097472b84c1974430467e3d4ec3cfec36bebacdde6bbd5c3",
+          "kind": "COMMENTARY",
+          "label": "Confirmation of fasting and lamentation",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "6a83f4af0e24bd6b-s03",
+          "start": 1309,
+          "end": 1552,
+          "slice_sha256": "02138f6b5f06c0ab38202786e8cc94edbc59c65a91054996769d684109ecf408",
+          "kind": "COMMENTARY",
+          "label": "The written source of Esther's decree",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "6a83f4af0e24bd6b-s04",
+          "start": 1552,
+          "end": 2667,
+          "slice_sha256": "96c761ea5ef1f3421e5aa14a9143cd43e8655ad68e9a3b3984341f5a8e1974d4",
+          "kind": "COMMENTARY",
+          "label": "Historical discussion of the date of Esther's fast",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "Distinct translation/grammar, letter, document and historical discussion; Hebrew combining marks retained.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 697,
+        "eligible_exposition_o200k": 697,
+        "example_request_o200k": 805,
+        "example_plan_o200k": 264
+      },
+      "validation_ms": 14
+    },
+    {
+      "author": "john-calvin",
+      "entry_id": "sword:calvincommentaries:ROM.8.2-2:246:833984:5253",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/john-calvin/ROM/8.json",
+      "source_blob_sha": "42f4969b734439252f58b274ab910786e0d4d625",
+      "source_record_sha256": "068c6ec82d7fa568f0093523195c4f2425f600b42e7f81163d7ca9f36bf75933",
+      "source_scope": [
+        "ROM.8.2",
+        "ROM.8.2"
+      ],
+      "scope_type": null,
+      "source_version": null,
+      "collection_revision": null,
+      "reader_text_sha256": "bb638884a118a33e29c2d41e1be1aa8294920cf4f9c5ad40acdada863ae6ccb0",
+      "utf16": 4266,
+      "words": 804,
+      "disposition": "PILOT_NAVIGATION",
+      "sections": [
+        {
+          "id": "0a62950c69247d91-s01",
+          "start": 0,
+          "end": 1372,
+          "slice_sha256": "fce71301512ae7a1f81b0eb52f8a7734ae6bfbe0710c079f2cd6a3a5f5c56538",
+          "kind": "COMMENTARY",
+          "label": "The Spirit of life and the law of sin and death",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "0a62950c69247d91-s02",
+          "start": 1372,
+          "end": 2043,
+          "slice_sha256": "13acb3fa4ecfb7c391c021d3ae28a07733cc5884b58a0caf2b4c25f5f636f245",
+          "kind": "COMMENTARY",
+          "label": "Pardon and regeneration",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "0a62950c69247d91-s03",
+          "start": 2043,
+          "end": 2743,
+          "slice_sha256": "a55f56132683138906cfe68c69de5957675c1ab6b1a7bf6551c53f30b27f9bea",
+          "kind": "COMMENTARY",
+          "label": "Calvin's reasons for his interpretation",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "0a62950c69247d91-s04",
+          "start": 2743,
+          "end": 4266,
+          "slice_sha256": "560d82d0aa1eba9e9b9a65cbd4dba064352111e76bd4815c40b7907d09195ead",
+          "kind": "SOURCE_APPARATUS",
+          "label": "Source-edition comparative note on interpretations",
+          "label_kind": "EDITORIAL_CONTROL",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "Argument turns and objection/reply; later third-person comparative note not attributed to Calvin's speech.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 972,
+        "eligible_exposition_o200k": 614,
+        "example_request_o200k": 722,
+        "example_plan_o200k": 258
+      },
+      "validation_ms": 19
+    },
+    {
+      "author": "john-calvin",
+      "entry_id": "sword:calvincommentaries:ROM.8.8-8:246:879033:2683",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/v3/snapshots/structured-romans-2026-11-12/authors/john-calvin/ROM/8.json",
+      "source_blob_sha": "42f4969b734439252f58b274ab910786e0d4d625",
+      "source_record_sha256": "8c7ec5996b1a95ca493348e585bafebe52b2a67b7787332ccb913dccf6fc5abc",
+      "source_scope": [
+        "ROM.8.8",
+        "ROM.8.8"
+      ],
+      "scope_type": null,
+      "source_version": null,
+      "collection_revision": null,
+      "reader_text_sha256": "2f413edbde3f0cfd16abd608f361887a3feaed22b5ad347ce0a9aa6d5e0b558c",
+      "utf16": 1369,
+      "words": 256,
+      "disposition": "PILOT_CONTINUOUS",
+      "sections": [
+        {
+          "id": "9dcccb8308160766-s01",
+          "start": 0,
+          "end": 1369,
+          "slice_sha256": "2f413edbde3f0cfd16abd608f361887a3feaed22b5ad347ce0a9aa6d5e0b558c",
+          "kind": "CONTINUOUS",
+          "label": null,
+          "label_kind": null,
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [
+        {
+          "start": 433,
+          "end": 1369,
+          "slice_sha256": "ea6698b54357c3409738ffdb58e41181d0613bc6a4e49e15a092133587f8bb52",
+          "collapsible_candidate": false,
+          "status": "KEEP_INLINE_BILINGUAL_EDITION_UNVERIFIED",
+          "reason": "Short exposition followed by alternating English and Latin Scripture; edition unverified and not an opening quotation. Keep inline."
+        }
+      ],
+      "rationale": "Short exposition followed by alternating English and Latin Scripture; edition unverified and not an opening quotation. Keep inline.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 356,
+        "eligible_exposition_o200k": 356,
+        "example_request_o200k": 465,
+        "example_plan_o200k": 111
+      },
+      "validation_ms": 9
+    },
+    {
+      "author": "jacob-lannom",
+      "entry_id": "ACT.4.12",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/jacob-lannom/v1/current-commentary.json",
+      "source_blob_sha": "d5d051f30a3d4d07d1a0b393faec9cd472008d9a",
+      "source_record_sha256": null,
+      "source_scope": "ACT.4.12",
+      "scope_type": "PASSAGE",
+      "source_version": 1,
+      "collection_revision": 9,
+      "reader_text_sha256": "9e42beaf9583b174c010cd824d705f4fd918e0b2381cb78aa7e916b121204336",
+      "utf16": 270,
+      "words": 53,
+      "disposition": "PILOT_CONTINUOUS",
+      "sections": [
+        {
+          "id": "f8707a76ec5b7a96-s01",
+          "start": 0,
+          "end": 270,
+          "slice_sha256": "9e42beaf9583b174c010cd824d705f4fd918e0b2381cb78aa7e916b121204336",
+          "kind": "CONTINUOUS",
+          "label": null,
+          "label_kind": null,
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "One concise paragraph on Christ alone; no navigation.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 58,
+        "eligible_exposition_o200k": 58,
+        "example_request_o200k": 144,
+        "example_plan_o200k": 73
+      },
+      "validation_ms": 1
+    },
+    {
+      "author": "jacob-lannom",
+      "entry_id": "ROM.12.17",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/jacob-lannom/v1/current-commentary.json",
+      "source_blob_sha": "d5d051f30a3d4d07d1a0b393faec9cd472008d9a",
+      "source_record_sha256": null,
+      "source_scope": "ROM.12.17",
+      "scope_type": "PASSAGE",
+      "source_version": 2,
+      "collection_revision": 9,
+      "reader_text_sha256": "c39b61a22ac60479552b8939aab9fc5933ac52b3fa4412e5a4d2d88b3823c146",
+      "utf16": 3221,
+      "words": 563,
+      "disposition": "PILOT_NAVIGATION",
+      "sections": [
+        {
+          "id": "39c973917fe252b7-s01",
+          "start": 0,
+          "end": 402,
+          "slice_sha256": "a5dd98f72d0d20a3ca8993914a1542ac592120a5185ff27da9aed5214f6584b0",
+          "kind": "COMMENTARY",
+          "label": "Do not repay evil for evil",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "39c973917fe252b7-s02",
+          "start": 402,
+          "end": 1029,
+          "slice_sha256": "7dd7ebb400cb0f4b8ff745d07af33e7e2066ce576a7f4f1278d8af06e614af1c",
+          "kind": "COMMENTARY",
+          "label": "Lawful judgment versus private revenge",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "39c973917fe252b7-s03",
+          "start": 1029,
+          "end": 1690,
+          "slice_sha256": "6ce6ca053e88f7675093c33257ea8c1a1e2bb7f58ddcee9ae46f0a531139f88f",
+          "kind": "COMMENTARY",
+          "label": "Joseph, David and Stephen",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "39c973917fe252b7-s04",
+          "start": 1690,
+          "end": 2067,
+          "slice_sha256": "7fd6a90048b3559218406758c51a41c38c780083b47071418c051e6bad452a6b",
+          "kind": "COMMENTARY",
+          "label": "Speech, anger and obedience",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "39c973917fe252b7-s05",
+          "start": 2067,
+          "end": 2632,
+          "slice_sha256": "dcae07c6db973a152081f3c4134b1aafb06ac895a3499eb95dfc83273f774886",
+          "kind": "COMMENTARY",
+          "label": "Honorable conduct and Christian witness",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        },
+        {
+          "id": "39c973917fe252b7-s06",
+          "start": 2632,
+          "end": 3221,
+          "slice_sha256": "0b5a65bfb44e6930e4630c0b405674f42c4e11bc98d360f5b8f3073e5d94397f",
+          "kind": "COMMENTARY",
+          "label": "Grudges, fellowship and overcoming evil",
+          "label_kind": "EDITORIAL_CONCEPT",
+          "original_marker": null,
+          "depth": 0,
+          "navigation": true,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "Accepted version 2; faithful paragraph-start labels distinguish lawful process and retaliation.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 642,
+        "eligible_exposition_o200k": 642,
+        "example_request_o200k": 738,
+        "example_plan_o200k": 330
+      },
+      "validation_ms": 15
+    },
+    {
+      "author": "jacob-lannom",
+      "entry_id": "ROM",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/jacob-lannom/v1/current-commentary.json",
+      "source_blob_sha": "d5d051f30a3d4d07d1a0b393faec9cd472008d9a",
+      "source_record_sha256": null,
+      "source_scope": "ROM",
+      "scope_type": "BOOK_OVERVIEW",
+      "source_version": 2,
+      "collection_revision": 9,
+      "reader_text_sha256": "65628e65d96454c97a6bcac0f2e1a263b28b3f86b13e71f6735ff8b2d73211a3",
+      "utf16": 1804,
+      "words": 329,
+      "disposition": "PROTECTED_EXISTING_INTRO_SCOPE",
+      "sections": [
+        {
+          "id": "897ec1d419c08ec2-s01",
+          "start": 0,
+          "end": 1804,
+          "slice_sha256": "65628e65d96454c97a6bcac0f2e1a263b28b3f86b13e71f6735ff8b2d73211a3",
+          "kind": "PROTECTED_SCOPE",
+          "label": null,
+          "label_kind": null,
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "Existing accepted book overview; scope guard only, no replacement.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 370,
+        "eligible_exposition_o200k": 0,
+        "example_request_o200k": 0,
+        "example_plan_o200k": 69
+      },
+      "validation_ms": 6
+    },
+    {
+      "author": "jacob-lannom",
+      "entry_id": "ROM.12",
+      "plan_version": "0.1.0-pilot",
+      "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+      "source_path": "api/jacob-lannom/v1/current-commentary.json",
+      "source_blob_sha": "d5d051f30a3d4d07d1a0b393faec9cd472008d9a",
+      "source_record_sha256": null,
+      "source_scope": "ROM.12",
+      "scope_type": "CHAPTER_INTRODUCTION",
+      "source_version": 4,
+      "collection_revision": 9,
+      "reader_text_sha256": "17ff12fe3640adb7b34ffb1bcae1b99bde4acd9bb6ae46ddca426d205b4ea2d4",
+      "utf16": 2415,
+      "words": 439,
+      "disposition": "PROTECTED_EXISTING_INTRO_SCOPE",
+      "sections": [
+        {
+          "id": "f71fd4bfe48590c2-s01",
+          "start": 0,
+          "end": 2415,
+          "slice_sha256": "17ff12fe3640adb7b34ffb1bcae1b99bde4acd9bb6ae46ddca426d205b4ea2d4",
+          "kind": "PROTECTED_SCOPE",
+          "label": null,
+          "label_kind": null,
+          "original_marker": null,
+          "depth": 0,
+          "navigation": false,
+          "parent_section_id": null
+        }
+      ],
+      "quote_ranges": [],
+      "rationale": "Existing accepted chapter introduction; scope guard only, no replacement.",
+      "projection_override": null,
+      "editorial_review_status": "REVIEW_REQUIRED",
+      "tokens": {
+        "source_o200k": 514,
+        "eligible_exposition_o200k": 0,
+        "example_request_o200k": 0,
+        "example_plan_o200k": 72
+      },
+      "validation_ms": 10
+    }
+  ],
+  "negative_tests": [
+    {
+      "name": "changed source byte",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "overlap",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "gap",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "duplicate section id",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "modified slice hash",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "missing final section",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "truncated quote",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "unresolved parent",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "ambiguous anchor",
+      "status": "PASS_REJECTED"
+    },
+    {
+      "name": "surrogate pair midpoint",
+      "status": "PASS_REJECTED"
+    }
+  ],
+  "instruction_template": "Return only source-grounded ordered commentary navigation boundaries and brief editorial concept labels. Preserve author text verbatim, original order and attribution. Do not divide coherent short entries or collapse interwoven Scripture. Distinguish original titles and editorial labels; use exact anchors and preserve every character.",
+  "editorial_work_scope": "Bounded pilot only, no source or production changes"
+}
