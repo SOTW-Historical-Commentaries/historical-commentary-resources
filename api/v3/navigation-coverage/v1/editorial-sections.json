@@ -35699,6 +35699,305 @@
           "end": 1523
         }
       ]
+    },
+    "0fed0339d5bf8b5ad69c3f8645e7e0214b09bdb7ad942c39aacb09e2369aee89": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.40:P:isaiah-40-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/40.json",
+        "chapter_file_sha256": "a2c78b2bd90b6924a0fd76d93e10e14830008fa97cf22d8845497b9ff31c555a",
+        "section_id": "nav:adam-clarke:ISA.40:P:isaiah-40-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.40.1-1:23:859962:13619",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "0fed0339d5bf8b5ad69c3f8645e7e0214b09bdb7ad942c39aacb09e2369aee89",
+        "character_span": [
+          33,
+          13418
+        ]
+      },
+      "text_length": 10174,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.40:P:isaiah-40-original-introduction:reading:1",
+          "title": "Comfort, preparation and gospel proclamation",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 975
+        },
+        {
+          "id": "nav:adam-clarke:ISA.40:P:isaiah-40-original-introduction:reading:2",
+          "title": "The Creator's wisdom and power",
+          "heading_kind": "editorial",
+          "start": 975,
+          "end": 1853
+        },
+        {
+          "id": "nav:adam-clarke:ISA.40:P:isaiah-40-original-introduction:reading:3",
+          "title": "Strength for God's people and prophetic setting",
+          "heading_kind": "editorial",
+          "start": 1853,
+          "end": 2888
+        },
+        {
+          "id": "nav:adam-clarke:ISA.40:P:isaiah-40-original-introduction:reading:4",
+          "title": "Restoration and the promised kingdom",
+          "heading_kind": "editorial",
+          "start": 2888,
+          "end": 3925
+        },
+        {
+          "id": "nav:adam-clarke:ISA.40:P:isaiah-40-original-introduction:reading:5",
+          "title": "Preparing the way and the exodus",
+          "heading_kind": "editorial",
+          "start": 3925,
+          "end": 4796
+        },
+        {
+          "id": "nav:adam-clarke:ISA.40:P:isaiah-40-original-introduction:reading:6",
+          "title": "Exodus imagery in the sacred poets",
+          "heading_kind": "editorial",
+          "start": 4796,
+          "end": 5434
+        },
+        {
+          "id": "nav:adam-clarke:ISA.40:P:isaiah-40-original-introduction:reading:7",
+          "title": "Isaiah's imagery of the return from Babylon",
+          "heading_kind": "editorial",
+          "start": 5434,
+          "end": 7233
+        },
+        {
+          "id": "nav:adam-clarke:ISA.40:P:isaiah-40-original-introduction:reading:8",
+          "title": "The wilderness road and the historical setting",
+          "heading_kind": "editorial",
+          "start": 7233,
+          "end": 8124
+        },
+        {
+          "id": "nav:adam-clarke:ISA.40:P:isaiah-40-original-introduction:reading:9",
+          "title": "The literal return and the higher redemption",
+          "heading_kind": "editorial",
+          "start": 8124,
+          "end": 8805
+        },
+        {
+          "id": "nav:adam-clarke:ISA.40:P:isaiah-40-original-introduction:reading:10",
+          "title": "The gospel fulfillment and the double sense",
+          "heading_kind": "editorial",
+          "start": 8805,
+          "end": 10174
+        }
+      ]
+    },
+    "dd145b4c648616a1f04d61bc51fb8b6e1fef8b8dcab415897a083020c3ee0677": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.41:P:isaiah-41-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/41.json",
+        "chapter_file_sha256": "71a0472727329bce9f63dc2872b52a1fb01c42c9b0067c24fc89db4644f70ee2",
+        "section_id": "nav:adam-clarke:ISA.41:P:isaiah-41-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.41.1-1:23:898138:2774",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "dd145b4c648616a1f04d61bc51fb8b6e1fef8b8dcab415897a083020c3ee0677",
+        "character_span": [
+          33,
+          1657
+        ]
+      },
+      "text_length": 1059,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.41:P:isaiah-41-original-introduction:reading:1",
+          "title": "Abraham and deliverance from captivity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 604
+        },
+        {
+          "id": "nav:adam-clarke:ISA.41:P:isaiah-41-original-introduction:reading:2",
+          "title": "Divine foreknowledge and the challenge to idols",
+          "heading_kind": "editorial",
+          "start": 604,
+          "end": 1059
+        }
+      ]
+    },
+    "d6c4a0d240d87d85682f563171ce163988398eae1f3b7f2c03ec15a5abda63a3": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.42:P:isaiah-42-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/42.json",
+        "chapter_file_sha256": "11ea2f80c975383b41fca5ba01d654346266ff8d64a91948f637f0f2a168af50",
+        "section_id": "nav:adam-clarke:ISA.42:P:isaiah-42-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.42.1-1:23:915652:3568",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "d6c4a0d240d87d85682f563171ce163988398eae1f3b7f2c03ec15a5abda63a3",
+        "character_span": [
+          33,
+          2304
+        ]
+      },
+      "text_length": 1723,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.42:P:isaiah-42-original-introduction:reading:1",
+          "title": "Messiah, praise and judgment",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 754
+        },
+        {
+          "id": "nav:adam-clarke:ISA.42:P:isaiah-42-original-introduction:reading:2",
+          "title": "The movement from captivity to redemption",
+          "heading_kind": "editorial",
+          "start": 754,
+          "end": 1723
+        }
+      ]
+    },
+    "3b558fd72500c55cf2ca2ce8dd566398dae9864588e1cde4796b840a9e14aa6e": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.43:P:isaiah-43-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/43.json",
+        "chapter_file_sha256": "0e31a97feead26b48edc7d18ce16ea8ed2e6aeab2b84ca4628a26301f1440880",
+        "section_id": "nav:adam-clarke:ISA.43:P:isaiah-43-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.43.1-1:23:933842:3020",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "3b558fd72500c55cf2ca2ce8dd566398dae9864588e1cde4796b840a9e14aa6e",
+        "character_span": [
+          33,
+          2389
+        ]
+      },
+      "text_length": 1656,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.43:P:isaiah-43-original-introduction:reading:1",
+          "title": "Gathering Israel and divine foreknowledge",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 650
+        },
+        {
+          "id": "nav:adam-clarke:ISA.43:P:isaiah-43-original-introduction:reading:2",
+          "title": "Deliverance and wilderness imagery",
+          "heading_kind": "editorial",
+          "start": 650,
+          "end": 1079
+        },
+        {
+          "id": "nav:adam-clarke:ISA.43:P:isaiah-43-original-introduction:reading:3",
+          "title": "Divine care and Israel's ingratitude",
+          "heading_kind": "editorial",
+          "start": 1079,
+          "end": 1656
+        }
+      ]
+    },
+    "be18959cb66c225dc7dea755ea7f4a5b8ada948f97d87bfc62880ba213a66af3": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.45:P:isaiah-45-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/45.json",
+        "chapter_file_sha256": "a3534407b76cbe6c3ebfb23cde93a8e7787be1681048f1c98e1a14ac6efa2514",
+        "section_id": "nav:adam-clarke:ISA.45:P:isaiah-45-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.45.1-1:23:969175:3267",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "be18959cb66c225dc7dea755ea7f4a5b8ada948f97d87bfc62880ba213a66af3",
+        "character_span": [
+          33,
+          1670
+        ]
+      },
+      "text_length": 1076,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.45:P:isaiah-45-original-introduction:reading:1",
+          "title": "Cyrus and the sovereignty of God",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 618
+        },
+        {
+          "id": "nav:adam-clarke:ISA.45:P:isaiah-45-original-introduction:reading:2",
+          "title": "Providence, idolatry and messianic salvation",
+          "heading_kind": "editorial",
+          "start": 618,
+          "end": 1076
+        }
+      ]
+    },
+    "b2a46cd1d891a2fa645d9c578b6b5ff55532ccff53688a19e2cbaa608a044d94": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.48:P:isaiah-48-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/48.json",
+        "chapter_file_sha256": "be476b259a41eb80e58879ce411a84e7d401654a51697e7243ebf33b929b964f",
+        "section_id": "nav:adam-clarke:ISA.48:P:isaiah-48-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.48.1-1:23:1016476:3548",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "b2a46cd1d891a2fa645d9c578b6b5ff55532ccff53688a19e2cbaa608a044d94",
+        "character_span": [
+          33,
+          2725
+        ]
+      },
+      "text_length": 2034,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.48:P:isaiah-48-original-introduction:reading:1",
+          "title": "Israel's idolatry and God's sovereignty",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 552
+        },
+        {
+          "id": "nav:adam-clarke:ISA.48:P:isaiah-48-original-introduction:reading:2",
+          "title": "Cyrus and God's appeal to Israel",
+          "heading_kind": "editorial",
+          "start": 552,
+          "end": 1060
+        },
+        {
+          "id": "nav:adam-clarke:ISA.48:P:isaiah-48-original-introduction:reading:3",
+          "title": "Departure from Babylon and future restoration",
+          "heading_kind": "editorial",
+          "start": 1060,
+          "end": 1402
+        },
+        {
+          "id": "nav:adam-clarke:ISA.48:P:isaiah-48-original-introduction:reading:4",
+          "title": "A wider prophetic application",
+          "heading_kind": "editorial",
+          "start": 1402,
+          "end": 2034
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -46006,6 +46305,121 @@
       "source_scope_observations": [
         "Isaiah 27–38: preserve Clarke and Lowth's interpretations, proposed historical parallels, chronology and textual conjectures as source views; Isaiah 34 'jot or little', Kimchi's historical assertions and Clarke's response retained; Isaiah 35 Lowth's verse translation preserved in original sequence; Isaiah 36–37 historical accounts preserved. Independent raw archive checksum pending.",
         "No separated reader span in Isaiah 36, 37; scope review pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "d533fa11ad9fcd4d38972443201c7bdd48f8b5ae",
+      "method": "Checkpoint 185: individually reviewed Adam Clarke Isaiah 39–50; natural thematic reading transitions, short coherent outlines retained",
+      "records": [
+        {
+          "title": "Isaiah 40 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.40:P:isaiah-40-original-introduction",
+          "hash": "0fed0339d5bf8b5ad69c3f8645e7e0214b09bdb7ad942c39aacb09e2369aee89",
+          "sections": 10,
+          "length": 10174,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1799
+        },
+        {
+          "title": "Isaiah 41 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.41:P:isaiah-41-original-introduction",
+          "hash": "dd145b4c648616a1f04d61bc51fb8b6e1fef8b8dcab415897a083020c3ee0677",
+          "sections": 2,
+          "length": 1059,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 604
+        },
+        {
+          "title": "Isaiah 42 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.42:P:isaiah-42-original-introduction",
+          "hash": "d6c4a0d240d87d85682f563171ce163988398eae1f3b7f2c03ec15a5abda63a3",
+          "sections": 2,
+          "length": 1723,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 969
+        },
+        {
+          "title": "Isaiah 43 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.43:P:isaiah-43-original-introduction",
+          "hash": "3b558fd72500c55cf2ca2ce8dd566398dae9864588e1cde4796b840a9e14aa6e",
+          "sections": 3,
+          "length": 1656,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 650
+        },
+        {
+          "title": "Isaiah 45 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.45:P:isaiah-45-original-introduction",
+          "hash": "be18959cb66c225dc7dea755ea7f4a5b8ada948f97d87bfc62880ba213a66af3",
+          "sections": 2,
+          "length": 1076,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 618
+        },
+        {
+          "title": "Isaiah 48 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.48:P:isaiah-48-original-introduction",
+          "hash": "b2a46cd1d891a2fa645d9c578b6b5ff55532ccff53688a19e2cbaa608a044d94",
+          "sections": 4,
+          "length": 2034,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 632
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Isaiah 39 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.39:P:isaiah-39-original-introduction",
+          "hash": "829e2281dd1208e6f9d2ecc8062cceb1baedb2eac8cb8aba84a7a24d6211b357",
+          "length": 812,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 44 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.44:P:isaiah-44-original-introduction",
+          "hash": "096b8efe45e6a6cb2f3008e6cfbcb3ec7c4e6e6a047ed9b711c9c0d6054b22d0",
+          "length": 879,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 46 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.46:P:isaiah-46-original-introduction",
+          "hash": "be08f65c511ccb7fe35578b457940ab8559a0e2783a4bc1e949269dd05a9f98e",
+          "length": 873,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 47 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.47:P:isaiah-47-original-introduction",
+          "hash": "39b861524cd306d78fabf06e30c6c5f34917ee0ae866bc6d5a372451647e4f19",
+          "length": 766,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 49 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.49:P:isaiah-49-original-introduction",
+          "hash": "9ff0f0e6a6713b7f2a8b261f3edb7b372c5196baf19ae9166ba0e0c5b4a3dc26",
+          "length": 793,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 50 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.50:P:isaiah-50-original-introduction",
+          "hash": "b03ef295a02ea215e31515524a0ddf2616671e75c8cc329af620fda6555db553",
+          "length": 623,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Isaiah 39 Hebrew textual proposals; Isaiah 40 date conjecture, Babylon and exodus parallels, 'possses', 'return at the Jews', and competing literal/spiritual interpretations; Isaiah 41 'them passage', Isaiah 42 'must powerful', Isaiah 43 'blended nations', 'should remains' and 'apply lo'; Isaiah 44 Cyrus chronology, Isaiah 45 Persian religion characterization, Isaiah 47–48 Babylon typology, Isaiah 49 'reprehended' and Isaiah 50 'unth' retained as source wording and claims, not independently certified. Independent raw archive checksum pending.",
+        "No separated reader span in Isaiah 44; scope review pending."
       ]
     }
   ]
