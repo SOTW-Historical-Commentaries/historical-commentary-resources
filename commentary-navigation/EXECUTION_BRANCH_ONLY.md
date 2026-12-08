@@ -1,0 +1,3 @@
+# Execution-only branch — NEVER MERGE
+
+The existing default-branch registered workflow ID 422947200 is used solely as a dispatch entrypoint. Its branch-local YAML is replaced here with the read-only census workflow, guarded to this exact branch and manual event. The original workflow remains unchanged on main and on the durable checkpoint branch. Do not merge or open a pull request from this branch. The workflow writes artifacts only, no deployment or repository writes. Select this exact branch in the Actions Run workflow dialog: commentary-navigation-census-run-2026-12-08. The existing workflow title may appear in the default-branch Actions list; verify branch before clicking Run workflow.
