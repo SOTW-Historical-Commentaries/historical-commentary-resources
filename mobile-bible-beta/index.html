@@ -803,6 +803,14 @@ body.mobile-beta.beta-light #studyOverlayBody .commentary-context .historical-pr
 body.mobile-beta #studyOverlayBody .commentary-passage-mode[hidden],
 body.mobile-beta #studyOverlayBody .voice-body:has(>.commentary-context>.commentary-intro[open])>.commentary-passage-mode{display:none!important}
 body.mobile-beta #studyOverlayBody .commentary-intro[open]>summary::after{content:'›'}
+/* Two scoped introductions share one compact row beneath the passage reference. */
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .commentary-context.introduction-controls{padding-top:92px}
+body.mobile-beta #studyOverlayBody .commentary-context.introduction-controls>.commentary-context-reference{max-width:100%}
+body.mobile-beta #studyOverlayBody .commentary-context.introduction-controls>.commentary-intro>summary{top:44px;max-width:50%;width:50%;min-height:44px;font-size:13px!important;gap:4px;box-sizing:border-box}
+body.mobile-beta #studyOverlayBody .commentary-context.introduction-controls>.commentary-intro[data-intro-slot="book"]>summary{left:0;right:auto;justify-content:flex-start;text-align:left}
+body.mobile-beta #studyOverlayBody .commentary-context.introduction-controls>.commentary-intro[data-intro-slot="chapter"]>summary{left:auto;right:0;justify-content:flex-end;text-align:right}
+body.mobile-beta #studyOverlayBody .commentary-context.introduction-controls:not(.intro-has-book)>.commentary-intro>summary,body.mobile-beta #studyOverlayBody .commentary-context.introduction-controls:not(.intro-has-chapter)>.commentary-intro>summary{max-width:100%;width:100%}
+
 body.mobile-beta #studyOverlayBody .voice-body .jacob-scripture-group{margin:10px 0 6px!important;padding:7px 0 0!important}
 body.mobile-beta #studyOverlayBody .jacob-scripture-group>h4{margin:0 0 2px!important}
 body.mobile-beta #studyOverlayBody .jacob-scripture-list{margin:0!important;padding:0!important}
@@ -1332,10 +1340,54 @@ const licenseFolder=sourcesSection.lastElementChild;licenseFolder.id='readerLice
 
 const historicalLibraryRoot='https://sotw-historical-commentaries.github.io/historical-commentary-resources/library/';
 function historicalLibraryLink(label,path){const a=document.createElement('button');a.type='button';a.textContent=label;a.setAttribute('aria-haspopup','dialog');a.addEventListener('click',()=>openReaderInformation(path,a));return a;}
+function historicalProjectionNorm(value){return String(value??'').replace(/<[^>]*>/g,'').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&apos;/g,"'").replace(/\s+/g,' ').replace(/\s+([.,;:!?])/g,'$1').replace(/\(\s*/g,'(').replace(/\s*\)/g,')').trim();}
+function historicalLoadProjection(book){
+ return getJson('../api/v3/navigation-coverage/v1/intro-projection/v1/'+book+'.json').then(data=>{
+  if(data?.schema_version!==1||data?.kind!=='historical-introduction-projection'||data?.book_id!==book||!data.author_sections||!data.reader_overrides)throw Error('Invalid introduction projection');
+  return data;
+ });
+}
+function historicalOriginalSection(data,route){
+ const src=route.source,section=data.navigation_sections?.find(s=>s.section_id===src.section_id);
+ if(!section||section.role!==route.role||data.author_id!==route.author_id||typeof section.content_plain!=='string')throw Error('Original section unavailable');
+ const hash=section.source_fragment_sha256??section.source?.fragment_sha256;
+ const entry=section.source_entry_id??section.source?.source_entry_id??null;
+ const span=section.source_character_span??section.source?.character_span??null;
+ const marker=section.source_marker_index??section.source?.source_marker_index??null;
+ if(hash!==src.fragment_sha256||entry!==(src.source_entry_id??null)||JSON.stringify(span)!==JSON.stringify(src.character_span??null)||(src.source_marker_index!=null&&marker!==src.source_marker_index))throw Error('Original section identity mismatch');
+ return section;
+}
+function historicalRecoveredCopy(data,route,entry){
+ const n=historicalOriginalSection(data,route),r=route.recovery,src=route.source;
+ if(!r||!entry||entry.entry_id!==src.source_entry_id||typeof entry.content_plain!=='string'||typeof entry.content_osis!=='string')throw Error('Recovered source entry unavailable');
+ const p=entry.content_plain,o=entry.content_osis,start=src.character_span[0],end=r.source_end,pe=r.plain_end,normalize=historicalProjectionNorm;
+ if(!Number.isInteger(end)||!Number.isInteger(pe)||end<src.character_span[1]||end>o.length||pe<=0||pe>p.length||normalize(o.slice(start,end))!==normalize(p.slice(0,pe))||normalize(p.slice(0,pe))===normalize(n.content_plain))throw Error('Recovered source boundary mismatch');
+ const intro=p.slice(0,pe),suffix=p.slice(pe),reader=normalize(entry.reader_content_plain??entry.content_plain),full=normalize(p),expected=normalize(suffix);
+ if(r.reader_action==='INTRO_ONLY_NO_VERSE_1'){
+  if(pe!==p.length||end!==o.length||!full.includes(reader))throw Error('Introduction-only proof mismatch');
+ }else if(!expected||!(reader===expected||reader===full||reader.endsWith(expected)&&full.includes(reader)))throw Error('Reader suffix proof mismatch');
+ return {intro,suffix};
+}
+function historicalProjectedVerse(data,entry,projection){
+ const route=projection?.reader_overrides?.[entry.entry_id];
+ if(!route||route.author_id!==data.author_id)return content(entry);
+ try{const recovered=historicalRecoveredCopy(data,route,entry);
+  if(route.recovery.reader_action==='INTRO_ONLY_NO_VERSE_1')return '';
+  if(route.recovery.reader_action==='PARTITION_DUPLICATE_INTRO')return recovered.suffix;
+ }catch(e){console.warn('Introduction partition not applied:',e.message);}
+ return content(entry);
+}
+function historicalProjectedParts(route,full,from,to){
+ const p=route.plan;
+ if(!p||p.source_fragment_sha256!==route.source.fragment_sha256||p.text_length!==full.length||!Array.isArray(p.sections))return [];
+ let end=0;for(const s of p.sections){if(!Number.isInteger(s.start)||!Number.isInteger(s.end)||s.start!==end||s.end<=s.start||s.end>full.length)return [];end=s.end;}if(end!==full.length)return [];
+ const parts=p.sections.filter(s=>s.start<to&&s.end>from).map(s=>({id:s.id,label:s.title,original:String(s.heading_kind).startsWith('original'),text:full.slice(Math.max(from,s.start),Math.min(to,s.end))}));
+ return parts.length>1&&parts.map(s=>s.text).join('')===full.slice(from,to)?parts:[];
+}
 function historicalOpeningRoutes(data,author,book,chapter){
- if(data?.book_id!==book||data?.snapshot_id!==BOOKS.find(b=>b.code===book)?.snapshot)return {book:[],chapter:[]};
- const rows=(data.author_sections?.[author]||[]).filter(r=>r.author_id===author&&r.status==='active'&&r.content_preserved_in_original_json===true&&r.eligible_books?.includes(book)&&r.source?.chapter_file&&r.source?.section_id);
- return {book:rows.filter(r=>['book','book_group','work'].includes(r.scope)&&['book_introduction','book_preface','volume_preface','translator_preface','group_introduction','book_or_collection_introduction','author_dedication','historical_dedication','foreword','afterword','additional_front_matter','additional_back_matter'].includes(r.role)),chapter:rows.filter(r=>r.scope==='chapter'&&r.role==='chapter_introduction'&&r.source.chapter_file.endsWith('/'+book+'/'+chapter+'.json')&&(!r.passage_start||r.passage_start===book+'.'+chapter+'.1'))};
+ if(data?.book_id!==book)return {book:[],chapter:[]};
+ const rows=(data.author_sections?.[author]||[]).filter(r=>r.author_id===author&&r.source?.chapter_file&&r.source?.section_id===r.section_id);
+ return {book:rows.filter(r=>r.scope==='book'),chapter:rows.filter(r=>r.scope==='chapter'&&r.chapter===chapter)};
 }
 async function historicalReadSection(route){
  const path=String(route.source?.chapter_file||'');
@@ -1343,9 +1395,17 @@ async function historicalReadSection(route){
  if(!m||m[2]!==route.author_id||!HIST.some(([id])=>id===m[2])||BOOKS.find(b=>b.code===m[3])?.snapshot!==m[1])throw Error('Unrecognized historical source route');
  const data=await getJson('../'+path);
  if(data?.author_id!==route.author_id||data?.canonical_chapter!==m[3]+'.'+Number(m[4]))throw Error('Original source identity mismatch');
- const section=data.navigation_sections?.find(s=>s.section_id===route.source.section_id);
- if(!section||section.role!==route.role||typeof section.content_plain!=='string'||!section.content_plain.trim())throw Error('Original section unavailable');
- return {section,source:data.source,edition:route.role==='translator_preface'?data.navigation_sections?.find(s=>s.role==='title_page')?.content_plain:''};
+ const section=historicalOriginalSection(data,route);
+ let full=section.content_plain,from=0,to=full.length,parts=[];
+ if(route.recovery){const entry=data.entries?.find(e=>e.entry_id===route.source.source_entry_id);full=historicalRecoveredCopy(data,route,entry).intro;to=full.length;}
+ else if(route.plain_range){
+  [from,to]=route.plain_range;
+  if(full.length!==route.original_plain_length||!Number.isInteger(from)||!Number.isInteger(to)||from<0||to>full.length||from>=to)throw Error('Projected reading range mismatch');
+ }
+ if(!route.recovery)parts=historicalProjectedParts(route,full,from,to);
+ const copy=full.slice(from,to);
+ if(!copy.trim())throw Error('Original introduction is empty');
+ return {section:{...section,content_plain:copy,source_fragment_sha256:route.source.fragment_sha256,projectionParts:parts,projectionKey:route.scope+'|'+from+'|'+to},source:data.source,edition:''};
 }
 
 /* Reader-only navigation: published original text remains the authority. */
@@ -1353,6 +1413,7 @@ const historicalPrefacePlans={"eccee10bd47b77e5533e79bc5b2041036c960139c47fbfee4
 const historicalFlattenedPlan={"hash":"4d459178d023356511a6e3bc1342213946979b75cddd4b46d12174a656eab03e","length":43230,"anchors":[[null,"Purpose of the New Testament exposition"],["Now that these writings","Divine origin and harmony of the Testaments"],["Thus evident it is","The law and prophets as witnesses"],["The learned find much satisfaction","Christian apologetics and free inquiry"],["1. I cannot but think that the God","Reason, divine government and human happiness"],["5. I cannot but think that, without some special discovery","Revelation and reconciliation"],["7. I cannot but think that what I find in myself","Natural religion and the gospel"],["8. I cannot but think that the proofs","Evidence for the gospel"],["But while we are thus maintaining the divine origin","The New Testament canon and spurious writings"],["And the propositions are such as these","Controversy over Scripture and grace"],["I am willing to hope that those to whom","The purpose of the exposition and closing appeal"],["We have now before us, I. The New Testament","I. The New Testament"],["II. We have before us The Four Gospels","II. The Four Gospels"],["III. We have before us the Gospel according to St. Matthew","III. The Gospel according to Matthew"]]};
 const historicalPrefacePosition=new Map();
 function historicalPrefaceParts(section){
+ if(Array.isArray(section.projectionParts))return section.projectionParts;
  const text=section.content_plain;
  if(typeof text!=='string'||text.length<4500||!/(preface|introduction)/.test(section.role))return [];
  const paragraphs=[0];for(const m of text.matchAll(/(?:\r?\n[ \t]*){2,}/g))if(m.index+m[0].length<text.length)paragraphs.push(m.index+m[0].length);
@@ -1394,7 +1455,7 @@ function historicalPrefaceDisplay(parent,section){
  toolbar.append(sectionButton,allButton);root.append(toolbar);
  const note=document.createElement('p');note.className='historical-preface-note';root.append(note);
  const content=document.createElement('div');content.className='historical-preface-sections';root.append(content);
- const key=section.section_id+'|'+section.source_fragment_sha256;
+ const key=section.section_id+'|'+section.source_fragment_sha256+'|'+(section.projectionKey||'original');
  const saved=historicalPrefacePosition.get(key)||{mode:'sections',index:null};
  const state={...saved};let generation=0;
  function render(){
@@ -2063,9 +2124,9 @@ studyOverlayBack.addEventListener('click',()=>{
 });
 
 let historicalOpeningSequence=0;
-function historicalLoadOpening(book,chapter){return getJson('../api/v3/navigation-coverage/v1/books/'+book+'.json').then(data=>HIST.map(([id,name])=>({id,name,kind:'Historical Commentary',routes:historicalOpeningRoutes(data,id,book,chapter)})));}
+function historicalLoadOpening(book,chapter){return historicalLoadProjection(book).then(data=>HIST.map(([id,name])=>({id,name,kind:'Historical Commentary',routes:historicalOpeningRoutes(data,id,book,chapter)})));}
 function historicalAddOpeningAuthors(seq,book,chapter,launch,count){
- historicalLoadOpening(book,chapter).then(list=>{if(seq!==historicalOpeningSequence||state.book!==book||state.chapter!==chapter||!modernStudyVerse)return;let changed=false;for(const a of list)if(((chapter===1&&a.routes.book.length)||a.routes.chapter.length)&&!availableAuthors.some(x=>x.id===a.id)){availableAuthors.push({id:a.id,name:a.name,kind:a.kind});changed=true;}if(!changed)return;count.textContent=availableAuthors.length+' available  ›';if(!launch.isConnected)modernCommentaryMenu.append(launch);if(studyView==='choices')displayCommentaryChooser();}).catch(()=>{});
+ historicalLoadOpening(book,chapter).then(list=>{if(seq!==historicalOpeningSequence||state.book!==book||state.chapter!==chapter||!modernStudyVerse)return;let changed=false;for(const a of list)if((a.routes.book.length||a.routes.chapter.length)&&!availableAuthors.some(x=>x.id===a.id)){availableAuthors.push({id:a.id,name:a.name,kind:a.kind});changed=true;}if(!changed)return;count.textContent=availableAuthors.length+' available  ›';if(!launch.isConnected)modernCommentaryMenu.append(launch);if(studyView==='choices')displayCommentaryChooser();}).catch(()=>{});
 }
 
 // Build the preview from accepted entry bounds, never from an inferred chapter scope.
@@ -2160,25 +2221,22 @@ function commentaryDisclosure(parent,title,cls='commentary-section'){
  details.append(summary,content);parent.append(details);return {details,summary,content};
 }
 function commentaryIntroControl(ctx,title){
- const intro=commentaryDisclosure(ctx.root,title,'commentary-intro');
- if(title==='Chapter Intro')intro.details.dataset.commentaryScope='Chapter Introduction · '+bookInfo().name+' '+ctx.chapter;
- if(title==='Book Intro')intro.details.dataset.commentaryScope='Book Introduction · '+bookInfo().name;
- intro.details.dataset.introLabel=title;
- // Both modes retain their own DOM and source data, but only one is visible.
- let lastOpen=false;
+ const intro=commentaryDisclosure(ctx.root,title,'commentary-intro'),slot=title==='Chapter Introduction'?'chapter':'book';
+ intro.details.dataset.commentaryScope=title+' · '+bookInfo().name+(slot==='chapter'?' '+ctx.chapter:'');
+ intro.details.dataset.introLabel=title;intro.details.dataset.introSlot=slot;
+ ctx.root.classList.add('introduction-controls','intro-has-'+slot);
+ const controls=ctx.introControls??(ctx.introControls=[]);controls.push(intro);intro.label=title;
  function syncMode(){
-  const open=intro.details.open;
-  ctx.passage.hidden=open;
-  intro.summary.textContent=open?ctx.returnLabel:title;
-  if(open!==lastOpen){
-   lastOpen=open;ctx.closePreview();studyOverlayBody.scrollTop=0;
-  }
+  if(intro.details.open)for(const other of controls)if(other!==intro&&other.details.open)other.details.open=false;
+  const active=controls.find(c=>c.details.open)||null;
+  ctx.passage.hidden=!!active;
+  for(const c of controls)c.summary.textContent=c===active?ctx.returnLabel:c.label;
+  if(ctx.activeIntro!==active){ctx.activeIntro=active;ctx.closePreview();studyOverlayBody.scrollTop=0;}
  }
  intro.summary.addEventListener('click',event=>{event.preventDefault();intro.details.open=!intro.details.open;syncMode();});
  intro.details.addEventListener('toggle',syncMode);
  intro.setOpen=open=>{intro.details.open=open;syncMode();};
- syncMode();
- return intro;
+ syncMode();return intro;
 }
 function commentaryReadingUnit(parent,kind,reference){
  const unit=document.createElement('section');unit.className='commentary-reading-unit';
@@ -2195,27 +2253,22 @@ function historicalOpeningControls(ctx,author,gen){
  historicalLoadOpening(book,chapter).then(list=>{
   if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id||state.book!==book||state.chapter!==chapter||modernStudyVerse!==verse||!root.isConnected)return;
   const routes=list.find(x=>x.id===author.id)?.routes;
-  const records=[...(chapter===1?routes?.book||[]:[]),...(routes?.chapter||[])];
-  if(!records.length)return;
-  const chapterOnly=records.every(r=>r.role==='chapter_introduction');
-  const bookOnly=records.length===1&&['book_introduction','book_or_collection_introduction'].includes(records[0].role);
-  const intro=commentaryIntroControl(ctx,chapterOnly?'Chapter Intro':bookOnly?'Book Intro':'More');
-  function loadRecord(record,disclosure){
-   let loaded=false,busy=false;
-   const load=async()=>{if(!disclosure.details.open||loaded||busy)return;busy=true;disclosure.content.textContent='Loading original source…';
-    try{const item=await historicalReadSection(record);if(!root.isConnected)return;disclosure.content.replaceChildren();
-     const kind=record.role==='chapter_introduction'?'Chapter Introduction':record.role==='book_introduction'?'Book Introduction':'Original Source Material';
-     const reference=record.role==='chapter_introduction'?bookInfo().name+' '+chapter:record.role==='book_introduction'?bookInfo().name:record.title;
-     const unit=commentaryReadingUnit(disclosure.content,kind,reference);disclosure.details.dataset.commentaryScope=unit.dataset.commentaryScope;
-     historicalSectionContent(unit,item);loaded=true;}
-    catch{disclosure.content.textContent='Original section unavailable. Close and reopen to retry.';}
-    finally{busy=false;}
-   };disclosure.details.addEventListener('toggle',load);load();
-  }
-  if(records.length===1&&(chapterOnly||bookOnly))loadRecord(records[0],intro);
-  else for(const record of records){
-   const section=commentaryDisclosure(intro.content,record.role==='chapter_introduction'&&records.filter(r=>r.role==='chapter_introduction').length===1?'Chapter Intro':record.title);
-   loadRecord(record,section);
+  for(const [scope,title] of [['book','Book Introduction'],['chapter','Chapter Introduction']]){
+   const records=routes?.[scope]||[];if(!records.length)continue;
+   const intro=commentaryIntroControl(ctx,title);let loaded=false,busy=false;
+   async function load(){if(!intro.details.open||loaded||busy)return;busy=true;intro.content.textContent='Loading original source…';
+    try{
+     const items=await Promise.allSettled(records.map(historicalReadSection));if(!root.isConnected||gen!==state.generation)return;
+     intro.content.replaceChildren();let failed=false;
+     for(const result of items){if(result.status!=='fulfilled'){failed=true;continue;}
+      const unit=commentaryReadingUnit(intro.content,title,bookInfo().name+(scope==='chapter'?' '+chapter:''));
+      historicalSectionContent(unit,result.value);
+     }
+     if(failed){const note=document.createElement('p');note.className='modern-panel-desc';note.textContent='Some original sections are unavailable. Close and reopen to retry.';intro.content.append(note);}
+     loaded=!failed;
+    }finally{busy=false;}
+   }
+   intro.details.addEventListener('toggle',load);load();
   }
  }).catch(()=>{});
 }
@@ -2230,7 +2283,8 @@ renderVoices=function(){
  const hasDirect=(state.jacob||[]).some(e=>jacobDirectAt(e,modernStudyVerse)&&e.commentary?.trim());
  // Chapter-level pastoral context is available through the same author chooser.
  const hasChapterIntro=(state.jacob||[]).some(e=>jacobChapterIntro(e)&&e.commentary?.trim());
- if(hasDirect||hasChapterIntro)availableAuthors.push({id:'jacob-lannom',name:'Jacob Lannom',kind:'Pastoral Commentary'});
+ const hasBookIntro=(state.jacob||[]).some(e=>e.scopeType==='BOOK_OVERVIEW'&&parseScope(e.scopeKey)?.book===state.book&&e.commentary?.trim());
+ if(hasDirect||hasChapterIntro||hasBookIntro)availableAuthors.push({id:'jacob-lannom',name:'Jacob Lannom',kind:'Pastoral Commentary'});
  for(const [id,name] of HIST){
   if(state.index.authors?.find(a=>a.author_id===id)?.source_unavailable)continue;
   if(Array.isArray(routes[id])&&routes[id].length)availableAuthors.push({id,name,kind:'Historical Commentary'});
@@ -2274,7 +2328,8 @@ function openAuthorCommentary(author){
  if(author.id==='jacob-lannom'){
   const published=(state.jacob||[]).filter(e=>typeof e.commentary==='string'&&e.commentary.trim());
   const intros=published.filter(e=>jacobChapterIntro(e));
-  const direct=published.filter(e=>e.scopeType!=='CHAPTER_INTRODUCTION'&&(author.scopeKey?e.scopeKey===author.scopeKey:!author.chapterOnly&&jacobDirectAt(e,modernStudyVerse)));
+  const bookIntros=published.filter(e=>e.scopeType==='BOOK_OVERVIEW'&&parseScope(e.scopeKey)?.book===state.book);
+  const direct=published.filter(e=>!['CHAPTER_INTRODUCTION','BOOK_OVERVIEW'].includes(e.scopeType)&&(author.scopeKey?e.scopeKey===author.scopeKey:!author.chapterOnly&&jacobDirectAt(e,modernStudyVerse)));
   const body=createVisibleAuthorCard('Jacob Lannom','Pastoral Commentary');
   const ctx=commentaryContext(body);
   ctx.setPreviewScopes(direct.filter(e=>e.scopeType!=='BOOK_OVERVIEW').map(e=>({start:e.scopeKey,end:e.scopeKey})));
@@ -2323,14 +2378,15 @@ function openAuthorCommentary(author){
    appendVisibleCommentary(container,entry.commentary);
    appendJacobScriptureReferences(container,entry);
   }
-  if(intros.length){
-   const intro=commentaryIntroControl(ctx,'Chapter Intro');
-   for(const entry of intros)renderJacobEntry(intro.content,entry,intros.length>1);
-   if(author.chapterOnly||intros.some(e=>e.scopeKey===author.scopeKey)||!direct.length)intro.setOpen(true);
-  }
+  let bookControl,chapterControl;
+  if(bookIntros.length){bookControl=commentaryIntroControl(ctx,'Book Introduction');for(const entry of bookIntros)renderJacobEntry(bookControl.content,entry,bookIntros.length>1);}
+  if(intros.length){chapterControl=commentaryIntroControl(ctx,'Chapter Introduction');for(const entry of intros)renderJacobEntry(chapterControl.content,entry,intros.length>1);}
+  if(bookControl&&bookIntros.some(e=>e.scopeKey===author.scopeKey))bookControl.setOpen(true);
+  else if(chapterControl&&(author.chapterOnly||intros.some(e=>e.scopeKey===author.scopeKey)||!direct.length))chapterControl.setOpen(true);
+  else if(bookControl&&!direct.length)bookControl.setOpen(true);
   if(!direct.length){
    const note=document.createElement('p');note.className='modern-panel-desc';
-   note.textContent=intros.length?'No verse commentary is published for this selection. Chapter introduction is available above.':'No Jacob commentary is published for this selection.';
+   note.textContent=intros.length||bookIntros.length?'No verse commentary is published for this selection. Available introductions are above.':'No Jacob commentary is published for this selection.';
    ctx.passage.append(note);
   }
   for(const entry of direct)renderJacobEntry(ctx.passage,entry,direct.length>1||entry.scopeType==='BOOK_OVERVIEW');
@@ -2343,14 +2399,14 @@ function openAuthorCommentary(author){
  if(!inds.length){const note=document.createElement('p');note.className='modern-panel-desc';note.textContent='No original verse commentary is indexed at this location. Available introductory material is above.';ctx.passage.append(note);return;}
  const loading=document.createElement('p');loading.className='modern-panel-desc';loading.textContent='Loading commentary…';ctx.passage.append(loading);
  const u=snapshotRoot()+'authors/'+author.id+'/'+state.book+'/'+state.chapter+'.json';
- getJson(u).then(data=>{
+ Promise.all([getJson(u),historicalLoadProjection(ctx.book).catch(()=>null)]).then(([data,projection])=>{
   if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id)return;
   loading.remove();if(data?.author_id!==author.id||data?.canonical_chapter!==verseKey)return;
   const scopes=[];
   for(const i of inds){
    const entry=data.entries?.[i];
    if(!entry||entry.reader_visible===false)continue;
-   const bodyText=content(entry);if(!bodyText)continue;
+   const bodyText=historicalProjectedVerse(data,entry,projection);if(!bodyText.trim())continue;
    const reference=formatPassageReference(entry.passage_start,entry.passage_end);
    const unit=commentaryReadingUnit(ctx.passage,commentaryPassageKind(entry.passage_start,entry.passage_end),reference);
    appendVisibleCommentary(unit,bodyText);
