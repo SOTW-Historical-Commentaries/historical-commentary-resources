@@ -13986,7 +13986,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 812,
+        "offset_unit": "utf16_code_unit",
+        "reason": "coherent_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "119d5c0cc840254cb9eaa473f5db757432a38c653817ce90d42acd8ecdaa1859"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -14010,7 +14017,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 715,
+        "offset_unit": "utf16_code_unit",
+        "reason": "coherent_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "24f79384b88943e6199a9329cb446f91a81d41d0501ccf1984b7c6e190a2b847"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -14034,7 +14048,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 613,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "bb3a8876d0d220e7693e50ea3a76e0ed77c938045bb6b7d5a8b02bfe600e2edc"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -14058,7 +14079,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -14082,7 +14104,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 891,
+        "offset_unit": "utf16_code_unit",
+        "reason": "coherent_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "0d2e41b4729c87230af8fa7687d3f3d44d7db9f43ff351481723124cd5d33e71"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -14106,7 +14135,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 650,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "e75d9dc12ee8f895b797b412859a930c88d8257a73e713f9e7187595a1dc1834"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -14130,7 +14166,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 526,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "003747d37218176dca4270c3358fbda6c938973a5b4020b75cd5ea19cf7624a7"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -14154,7 +14197,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -14178,7 +14222,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 720,
+        "offset_unit": "utf16_code_unit",
+        "reason": "coherent_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "062bd4a878bf38105dcb834dba773435b986a2fcf27d980607f14a94ace8c161"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -14202,7 +14253,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 230,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "581005918f3b76e66db6ecff7305ad974e9152f936eb7acccb1d4a2a4d10aa5a"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -14257,7 +14315,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -14281,7 +14340,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 691,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "6e47e0bd5b0c3591d7e244969c9efd1720efddb1640ee080f104909d3e816e43"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -77796,6 +77862,111 @@
       ],
       "source_scope_observations": [
         "Isaiah 63–66: preserve Clarke/Lowth's prophetic interpretations, historical and polemical terminology, Maccabean and Edomite chronology and longevity assertions without independent certification. Jeremiah 3 'perusal', 5 'cruelly addict' and 'await then', 7 'Mere begins', 8 'neat verse' retained as source wording. No separated reader span in Isaiah 66 and Jeremiah 2; scope review pending. Raw archive checksum not independently recomputed."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "0e0351f54fdf40882e8454143001941edcf4c8ca",
+      "method": "Checkpoint 188: individually reviewed Adam Clarke Jeremiah 10–21; meaningful topic transitions, compact coherent outlines retained",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.13:P:introduction",
+          "hash": "b27f63115ef255c31492e0c1cb478dd633c6e4e030ccfe9920b265decacc287f",
+          "sections": 3,
+          "length": 1097,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 410
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.17:P:introduction",
+          "hash": "339cff22b44e43b30a72441951d9625cc866ce45c61baab98e128ea1e0eedfd4",
+          "sections": 3,
+          "length": 941,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 589
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.20:P:introduction",
+          "hash": "191e410180a00253328e2e66f6e52501f83ddaff71bf0113bfe8cbf1c52e2fbe",
+          "sections": 3,
+          "length": 1318,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 532
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.10:P:introduction",
+          "hash": "119d5c0cc840254cb9eaa473f5db757432a38c653817ce90d42acd8ecdaa1859",
+          "length": 812,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.11:P:introduction",
+          "hash": "24f79384b88943e6199a9329cb446f91a81d41d0501ccf1984b7c6e190a2b847",
+          "length": 715,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.12:P:introduction",
+          "hash": "bb3a8876d0d220e7693e50ea3a76e0ed77c938045bb6b7d5a8b02bfe600e2edc",
+          "length": 613,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.14:P:introduction",
+          "hash": "0d2e41b4729c87230af8fa7687d3f3d44d7db9f43ff351481723124cd5d33e71",
+          "length": 891,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.15:P:introduction",
+          "hash": "e75d9dc12ee8f895b797b412859a930c88d8257a73e713f9e7187595a1dc1834",
+          "length": 650,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.16:P:introduction",
+          "hash": "003747d37218176dca4270c3358fbda6c938973a5b4020b75cd5ea19cf7624a7",
+          "length": 526,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.18:P:introduction",
+          "hash": "062bd4a878bf38105dcb834dba773435b986a2fcf27d980607f14a94ace8c161",
+          "length": 720,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.19:P:introduction",
+          "hash": "581005918f3b76e66db6ecff7305ad974e9152f936eb7acccb1d4a2a4d10aa5a",
+          "length": 230,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.21:P:introduction",
+          "hash": "6e47e0bd5b0c3591d7e244969c9efd1720efddb1640ee080f104909d3e816e43",
+          "length": 691,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Preserve Clarke's historical claims about Chaldean astrology, the Euphrates symbol, the bird comparison in Jeremiah 17, the proposed dislocation of Jeremiah 20:14–18 and his comments on eastern poetry as source interpretations without independent certification. All twelve entries have separated reader spans. Independent raw archive checksum pending."
       ]
     }
   ]
