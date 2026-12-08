@@ -36860,6 +36860,335 @@
           "end": 1318
         }
       ]
+    },
+    "929eb9d52a2c52293cf6ac78f80168759dd1c36660e7e6b1a08434f486b1381e": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.23:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/23.json",
+        "chapter_file_sha256": "dfbb8defdb0bc0352ee13be6f55c162602b59bf5fe01a98e7d2d103855ff3c47",
+        "section_id": "nav:adam-clarke:JER.23:P:introduction",
+        "source_entry_id": "sword:clarke:JER.23.1-1:24:268309:2365",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "929eb9d52a2c52293cf6ac78f80168759dd1c36660e7e6b1a08434f486b1381e",
+        "character_span": [
+          33,
+          2090
+        ]
+      },
+      "text_length": 1494,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.23:P:introduction:reading:1",
+          "title": "Shepherds and the promised righteous Branch",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1064
+        },
+        {
+          "id": "nav:adam-clarke:JER.23:P:introduction:reading:2",
+          "title": "The priests and false prophets",
+          "heading_kind": "editorial",
+          "start": 1064,
+          "end": 1494
+        }
+      ]
+    },
+    "ef60b81d04f3d9944bfcd81e321bf9215b8b87be401b731aa3029493010f653a": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.25:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/25.json",
+        "chapter_file_sha256": "db2cdbdaa5e2405616d2e143aba88be8bd25a7922dca802c8295b14f8a788dd6",
+        "section_id": "nav:adam-clarke:JER.25:P:introduction",
+        "source_entry_id": "sword:clarke:JER.25.1-1:24:294437:2530",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "ef60b81d04f3d9944bfcd81e321bf9215b8b87be401b731aa3029493010f653a",
+        "character_span": [
+          33,
+          1609
+        ]
+      },
+      "text_length": 1043,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.25:P:introduction:reading:1",
+          "title": "Disobedience, captivity, and Babylon's fall",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 572
+        },
+        {
+          "id": "nav:adam-clarke:JER.25:P:introduction:reading:2",
+          "title": "The cup of wrath and prophetic poetry",
+          "heading_kind": "editorial",
+          "start": 572,
+          "end": 1043
+        }
+      ]
+    },
+    "12a7fec008f0d94bfa5163b8dc7bf339633d65740ccc510ac9fd4da8dc7112b9": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.27:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/27.json",
+        "chapter_file_sha256": "94550c25a19aca601211f97783c2425bb92cf12b8e7c2f48da7eddd39a800ba7",
+        "section_id": "nav:adam-clarke:JER.27:P:introduction",
+        "source_entry_id": "sword:clarke:JER.27.1-1:24:310441:2637",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "12a7fec008f0d94bfa5163b8dc7bf339633d65740ccc510ac9fd4da8dc7112b9",
+        "character_span": [
+          33,
+          1938
+        ]
+      },
+      "text_length": 1474,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.27:P:introduction:reading:1",
+          "title": "The yokes and Babylonian rule",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1093
+        },
+        {
+          "id": "nav:adam-clarke:JER.27:P:introduction:reading:2",
+          "title": "Zedekiah and the warning against false prophecy",
+          "heading_kind": "editorial",
+          "start": 1093,
+          "end": 1262
+        },
+        {
+          "id": "nav:adam-clarke:JER.27:P:introduction:reading:3",
+          "title": "The remaining temple vessels",
+          "heading_kind": "editorial",
+          "start": 1262,
+          "end": 1474
+        }
+      ]
+    },
+    "854edb125835faf124c1f602845edfab41709f4bb5a76e4a64bff6ad56302b25": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.29:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/29.json",
+        "chapter_file_sha256": "09104d693ece33631b6e8791822bc089a669546da1e523b1e806863fb0ead1a0",
+        "section_id": "nav:adam-clarke:JER.29:P:introduction",
+        "source_entry_id": "sword:clarke:JER.29.1-1:24:324068:2184",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "854edb125835faf124c1f602845edfab41709f4bb5a76e4a64bff6ad56302b25",
+        "character_span": [
+          33,
+          1380
+        ]
+      },
+      "text_length": 864,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.29:P:introduction:reading:1",
+          "title": "The first letter to the captives",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 358
+        },
+        {
+          "id": "nav:adam-clarke:JER.29:P:introduction:reading:2",
+          "title": "The second letter and false prophets",
+          "heading_kind": "editorial",
+          "start": 358,
+          "end": 864
+        }
+      ]
+    },
+    "bcf3a118f4b70c7c369b696a3ef0c877dcc416954a6f5eb469cb4b004b55f32c": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.30:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/30.json",
+        "chapter_file_sha256": "7a3245fba8fa41098448808a68e25bbab0cb7698b4d935d7bf4c3d652ce06da1",
+        "section_id": "nav:adam-clarke:JER.30:P:introduction",
+        "source_entry_id": "sword:clarke:JER.30.1-1:24:335166:2693",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "bcf3a118f4b70c7c369b696a3ef0c877dcc416954a6f5eb469cb4b004b55f32c",
+        "character_span": [
+          33,
+          1987
+        ]
+      },
+      "text_length": 1356,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.30:P:introduction:reading:1",
+          "title": "The author's interpretation of a future restoration",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 812
+        },
+        {
+          "id": "nav:adam-clarke:JER.30:P:introduction:reading:2",
+          "title": "The prophetic outline and Messiah's reign",
+          "heading_kind": "editorial",
+          "start": 812,
+          "end": 1356
+        }
+      ]
+    },
+    "101f9b2367d0ea9030756c3771bf0fee5e87d14083d7c9654b905d30ce7c894e": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.31:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/31.json",
+        "chapter_file_sha256": "92bd4bdf453d956329243e6d52008258506b1d9728b50837834a022171fed275",
+        "section_id": "nav:adam-clarke:JER.31:P:introduction",
+        "source_entry_id": "sword:clarke:JER.31.1-1:24:346638:12641",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "101f9b2367d0ea9030756c3771bf0fee5e87d14083d7c9654b905d30ce7c894e",
+        "character_span": [
+          33,
+          12124
+        ]
+      },
+      "text_length": 10063,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.31:P:introduction:reading:1",
+          "title": "Restoration and the promise of jubilee",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 677
+        },
+        {
+          "id": "nav:adam-clarke:JER.31:P:introduction:reading:2",
+          "title": "Rachel's lament and consolation",
+          "heading_kind": "editorial",
+          "start": 677,
+          "end": 1127
+        },
+        {
+          "id": "nav:adam-clarke:JER.31:P:introduction:reading:3",
+          "title": "Ephraim's repentance and Israel's return",
+          "heading_kind": "editorial",
+          "start": 1127,
+          "end": 1627
+        },
+        {
+          "id": "nav:adam-clarke:JER.31:P:introduction:reading:4",
+          "title": "The promised restoration and covenant",
+          "heading_kind": "editorial",
+          "start": 1627,
+          "end": 2163
+        },
+        {
+          "id": "nav:adam-clarke:JER.31:P:introduction:reading:5",
+          "title": "Blayney on the restoration of Israel and Judah",
+          "heading_kind": "editorial",
+          "start": 2163,
+          "end": 4790
+        },
+        {
+          "id": "nav:adam-clarke:JER.31:P:introduction:reading:6",
+          "title": "Blayney on the prophecy's timing and relationship to Babylon",
+          "heading_kind": "editorial",
+          "start": 4790,
+          "end": 5710
+        },
+        {
+          "id": "nav:adam-clarke:JER.31:P:introduction:reading:7",
+          "title": "Blayney's first part: chastisement and deliverance",
+          "heading_kind": "editorial",
+          "start": 5710,
+          "end": 6914
+        },
+        {
+          "id": "nav:adam-clarke:JER.31:P:introduction:reading:8",
+          "title": "Blayney's second part: renewed love and return",
+          "heading_kind": "editorial",
+          "start": 6914,
+          "end": 8081
+        },
+        {
+          "id": "nav:adam-clarke:JER.31:P:introduction:reading:9",
+          "title": "Rachel and Ephraim in Blayney's account",
+          "heading_kind": "editorial",
+          "start": 8081,
+          "end": 9374
+        },
+        {
+          "id": "nav:adam-clarke:JER.31:P:introduction:reading:10",
+          "title": "Blayney's third part: covenant and enduring promises",
+          "heading_kind": "editorial",
+          "start": 9374,
+          "end": 10063
+        }
+      ]
+    },
+    "96c92eec81eb2d70eaf48f125705a0efaa417d8068203f60d9c7e95395fb65fa": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.32:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/32.json",
+        "chapter_file_sha256": "07c78195303c7d52011ebf2a60c07cb96dbb0dac40646adb8d35867ebbfe0cbf",
+        "section_id": "nav:adam-clarke:JER.32:P:introduction",
+        "source_entry_id": "sword:clarke:JER.32.1-1:24:382097:2360",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "96c92eec81eb2d70eaf48f125705a0efaa417d8068203f60d9c7e95395fb65fa",
+        "character_span": [
+          33,
+          1868
+        ]
+      },
+      "text_length": 1260,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.32:P:introduction:reading:1",
+          "title": "Jeremiah's confinement and purchase of the field",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 450
+        },
+        {
+          "id": "nav:adam-clarke:JER.32:P:introduction:reading:2",
+          "title": "The purchase as a sign of restoration",
+          "heading_kind": "editorial",
+          "start": 450,
+          "end": 779
+        },
+        {
+          "id": "nav:adam-clarke:JER.32:P:introduction:reading:3",
+          "title": "Jeremiah's prayer and God's covenant promise",
+          "heading_kind": "editorial",
+          "start": 779,
+          "end": 1260
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -47625,6 +47954,123 @@
       ],
       "source_scope_observations": [
         "Preserve Clarke's historical claims about Chaldean astrology, the Euphrates symbol, the bird comparison in Jeremiah 17, the proposed dislocation of Jeremiah 20:14–18 and his comments on eastern poetry as source interpretations without independent certification. All twelve entries have separated reader spans. Independent raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "5bda769d9f0d1bf34917670df80b479c2bdef9fb",
+      "method": "Checkpoint 189: individually reviewed Adam Clarke Jeremiah 22–33; meaningful thematic transitions, distinct quoted Blayney commentary, compact coherent outlines retained",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.23:P:introduction",
+          "hash": "929eb9d52a2c52293cf6ac78f80168759dd1c36660e7e6b1a08434f486b1381e",
+          "sections": 2,
+          "length": 1494,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1064
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.25:P:introduction",
+          "hash": "ef60b81d04f3d9944bfcd81e321bf9215b8b87be401b731aa3029493010f653a",
+          "sections": 2,
+          "length": 1043,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 572
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.27:P:introduction",
+          "hash": "12a7fec008f0d94bfa5163b8dc7bf339633d65740ccc510ac9fd4da8dc7112b9",
+          "sections": 3,
+          "length": 1474,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1093
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.29:P:introduction",
+          "hash": "854edb125835faf124c1f602845edfab41709f4bb5a76e4a64bff6ad56302b25",
+          "sections": 2,
+          "length": 864,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 506
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.30:P:introduction",
+          "hash": "bcf3a118f4b70c7c369b696a3ef0c877dcc416954a6f5eb469cb4b004b55f32c",
+          "sections": 2,
+          "length": 1356,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 812
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.31:P:introduction",
+          "hash": "101f9b2367d0ea9030756c3771bf0fee5e87d14083d7c9654b905d30ce7c894e",
+          "sections": 10,
+          "length": 10063,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 2627
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.32:P:introduction",
+          "hash": "96c92eec81eb2d70eaf48f125705a0efaa417d8068203f60d9c7e95395fb65fa",
+          "sections": 3,
+          "length": 1260,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 481
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.22:P:introduction",
+          "hash": "b9cc0d2fb5d4d247f5dcb40989203f763787e1e7a5c50c3a9009e76deeaea276",
+          "length": 658,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.24:P:introduction",
+          "hash": "3b6dabc1f4a84fe8ed3cdf7fbc8893725707cf6e9e5aad433c4c91f4eb59df02",
+          "length": 335,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.26:P:introduction",
+          "hash": "5a6d929a38b979e85b4c60efe46efd79d2d90b85029ec940c96224d320463223",
+          "length": 538,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.28:P:introduction",
+          "hash": "fe31b09b8739f0a6e3ab8d09696028b9c75d773d76da528fa57b347378336e30",
+          "length": 326,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.33:P:introduction",
+          "hash": "642cc9af1609ef0955e35f932319781982b1899c9cf3577ad3e6689d239604de",
+          "length": 603,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Preserve Clarke's historical and theological interpretations of the seventy years, future restoration, Messiah, and the historical polemical language of Jeremiah 30, including time-bound assertions; Blayney's extended quotation in Jeremiah 31 remains attributed. Apparent source anomalies include Jeremiah 22:14, Jeremiah 26 'commend' and 'hack', Jeremiah 27 'voted', Jeremiah 28 'its the seventh month', Jeremiah 31 'another' and 'Gospel tines', Jeremiah 33 'Thus leads'. These remain unchanged; no independent certification or source corrections. All twelve have separated reader spans. Independent raw archive checksum pending."
       ]
     }
   ]
