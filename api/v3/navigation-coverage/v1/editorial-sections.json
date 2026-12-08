@@ -36276,6 +36276,458 @@
           "end": 2984
         }
       ]
+    },
+    "bed443240839b632e78658d68bfad66e070f537e318e9cf3f967a135320d2d8f": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.63:P:isaiah-63-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/63.json",
+        "chapter_file_sha256": "6275b959c5317c8876e11e0c72bd267a6049418bc017dd3966fc819e2aaa65d2",
+        "section_id": "nav:adam-clarke:ISA.63:P:isaiah-63-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.63.1-1:23:1250097:6335",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "bed443240839b632e78658d68bfad66e070f537e318e9cf3f967a135320d2d8f",
+        "character_span": [
+          33,
+          5415
+        ]
+      },
+      "text_length": 4612,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.63:P:isaiah-63-original-introduction:reading:1",
+          "title": "The deliverer and the winepress",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 922
+        },
+        {
+          "id": "nav:adam-clarke:ISA.63:P:isaiah-63-original-introduction:reading:2",
+          "title": "Israel's confession and the opening prophecy",
+          "heading_kind": "editorial",
+          "start": 922,
+          "end": 1392
+        },
+        {
+          "id": "nav:adam-clarke:ISA.63:P:isaiah-63-original-introduction:reading:3",
+          "title": "The Maccabean interpretation examined",
+          "heading_kind": "editorial",
+          "start": 1392,
+          "end": 2776
+        },
+        {
+          "id": "nav:adam-clarke:ISA.63:P:isaiah-63-original-introduction:reading:4",
+          "title": "Idumea and its historical geography",
+          "heading_kind": "editorial",
+          "start": 2776,
+          "end": 3480
+        },
+        {
+          "id": "nav:adam-clarke:ISA.63:P:isaiah-63-original-introduction:reading:5",
+          "title": "Possible fulfillment and Revelation",
+          "heading_kind": "editorial",
+          "start": 3480,
+          "end": 4612
+        }
+      ]
+    },
+    "c098a212718e5f37136876543f7a4305c445bcb46cfea8800e496967f2bc2ea1": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.65:P:isaiah-65-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/65.json",
+        "chapter_file_sha256": "e24165cc3c4b27c66d8db4a6e7c58682bb42828979a70e1d7d9846b081e4dcbe",
+        "section_id": "nav:adam-clarke:ISA.65:P:isaiah-65-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.65.1-1:23:1283237:5697",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "c098a212718e5f37136876543f7a4305c445bcb46cfea8800e496967f2bc2ea1",
+        "character_span": [
+          33,
+          4156
+        ]
+      },
+      "text_length": 3143,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.65:P:isaiah-65-original-introduction:reading:1",
+          "title": "God's dealings with Israel",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 685
+        },
+        {
+          "id": "nav:adam-clarke:ISA.65:P:isaiah-65-original-introduction:reading:2",
+          "title": "The remnant and threatened judgment",
+          "heading_kind": "editorial",
+          "start": 685,
+          "end": 1398
+        },
+        {
+          "id": "nav:adam-clarke:ISA.65:P:isaiah-65-original-introduction:reading:3",
+          "title": "Restoration and the new creation",
+          "heading_kind": "editorial",
+          "start": 1398,
+          "end": 2468
+        },
+        {
+          "id": "nav:adam-clarke:ISA.65:P:isaiah-65-original-introduction:reading:4",
+          "title": "Lowth's summary of the chapter",
+          "heading_kind": "editorial",
+          "start": 2468,
+          "end": 3143
+        }
+      ]
+    },
+    "34c50fb9c6a5fb848f2edb1877686f2ade85cd2146841283c14cf75b72906a13": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.66:P:isaiah-66-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/66.json",
+        "chapter_file_sha256": "7f6e9efd63ef78b3984f8afde8fbde1535507c4d9ade5b6e79811ef785a61d06",
+        "section_id": "nav:adam-clarke:ISA.66:P:isaiah-66-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.66.1-1:23:1314835:5334",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "34c50fb9c6a5fb848f2edb1877686f2ade85cd2146841283c14cf75b72906a13",
+        "character_span": [
+          33,
+          5334
+        ]
+      },
+      "text_length": 4484,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.66:P:isaiah-66-original-introduction:reading:1",
+          "title": "Worship and the heart",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 375
+        },
+        {
+          "id": "nav:adam-clarke:ISA.66:P:isaiah-66-original-introduction:reading:2",
+          "title": "Judgment and the author's typological interpretation",
+          "heading_kind": "editorial",
+          "start": 375,
+          "end": 1388
+        },
+        {
+          "id": "nav:adam-clarke:ISA.66:P:isaiah-66-original-introduction:reading:3",
+          "title": "The growth of the Church and restoration",
+          "heading_kind": "editorial",
+          "start": 1388,
+          "end": 2471
+        },
+        {
+          "id": "nav:adam-clarke:ISA.66:P:isaiah-66-original-introduction:reading:4",
+          "title": "Eternity and the conclusion of Isaiah",
+          "heading_kind": "editorial",
+          "start": 2471,
+          "end": 2777
+        },
+        {
+          "id": "nav:adam-clarke:ISA.66:P:isaiah-66-original-introduction:reading:5",
+          "title": "Lowth on outward worship and the new economy",
+          "heading_kind": "editorial",
+          "start": 2777,
+          "end": 3863
+        },
+        {
+          "id": "nav:adam-clarke:ISA.66:P:isaiah-66-original-introduction:reading:6",
+          "title": "The mission to the Gentiles",
+          "heading_kind": "editorial",
+          "start": 3863,
+          "end": 4484
+        }
+      ]
+    },
+    "6d967b5d92ffbbfa747e5a1c1ec2682278cbb27e86170dfa45490952887173d7": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.3:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/3.json",
+        "chapter_file_sha256": "1220eeb765679383b74be3dc9a5d19a0bb1bd8f8435492d88529a525fa404a86",
+        "section_id": "nav:adam-clarke:JER.3:P:introduction",
+        "source_entry_id": "sword:clarke:JER.3.1-1:24:50498:2770",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "6d967b5d92ffbbfa747e5a1c1ec2682278cbb27e86170dfa45490952887173d7",
+        "character_span": [
+          33,
+          1701
+        ]
+      },
+      "text_length": 1113,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.3:P:introduction:reading:1",
+          "title": "Repentance and Judah's guilt",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 415
+        },
+        {
+          "id": "nav:adam-clarke:JER.3:P:introduction:reading:2",
+          "title": "Israel's promised restoration",
+          "heading_kind": "editorial",
+          "start": 415,
+          "end": 687
+        },
+        {
+          "id": "nav:adam-clarke:JER.3:P:introduction:reading:3",
+          "title": "Repentance and confession",
+          "heading_kind": "editorial",
+          "start": 687,
+          "end": 1113
+        }
+      ]
+    },
+    "a435e2a1e0e9aaf5fe01f39d9980c8a861ebc40f066611d8e50efa7853a7be9e": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.4:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/4.json",
+        "chapter_file_sha256": "c6d92d5a7c9a5bd8322b7a5aad6f3c71c1b2578650092be992d634ff54db0778",
+        "section_id": "nav:adam-clarke:JER.4:P:introduction",
+        "source_entry_id": "sword:clarke:JER.4.1-1:24:64028:3443",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "a435e2a1e0e9aaf5fe01f39d9980c8a861ebc40f066611d8e50efa7853a7be9e",
+        "character_span": [
+          33,
+          3069
+        ]
+      },
+      "text_length": 2240,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.4:P:introduction:reading:1",
+          "title": "Repentance and the alarm of war",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 550
+        },
+        {
+          "id": "nav:adam-clarke:JER.4:P:introduction:reading:2",
+          "title": "False assurances and impending judgment",
+          "heading_kind": "editorial",
+          "start": 550,
+          "end": 1059
+        },
+        {
+          "id": "nav:adam-clarke:JER.4:P:introduction:reading:3",
+          "title": "Jerusalem's desolation and lament",
+          "heading_kind": "editorial",
+          "start": 1059,
+          "end": 1267
+        },
+        {
+          "id": "nav:adam-clarke:JER.4:P:introduction:reading:4",
+          "title": "The picture of a devastated land",
+          "heading_kind": "editorial",
+          "start": 1267,
+          "end": 2240
+        }
+      ]
+    },
+    "03a8178a8be4df8fd7bef227d7b73953ffe7bf8cbe9dc61f98115f32c4d4f082": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.5:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/5.json",
+        "chapter_file_sha256": "f9d63f931aea50415d07dc64a98336b924316b57f354f818cde80971a90f1042",
+        "section_id": "nav:adam-clarke:JER.5:P:introduction",
+        "source_entry_id": "sword:clarke:JER.5.1-1:24:76824:3083",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "03a8178a8be4df8fd7bef227d7b73953ffe7bf8cbe9dc61f98115f32c4d4f082",
+        "character_span": [
+          33,
+          2233
+        ]
+      },
+      "text_length": 1322,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.5:P:introduction:reading:1",
+          "title": "Hypocrisy and persistent corruption",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 515
+        },
+        {
+          "id": "nav:adam-clarke:JER.5:P:introduction:reading:2",
+          "title": "Judgment and the rejected prophetic word",
+          "heading_kind": "editorial",
+          "start": 515,
+          "end": 886
+        },
+        {
+          "id": "nav:adam-clarke:JER.5:P:introduction:reading:3",
+          "title": "The consequences of apostasy",
+          "heading_kind": "editorial",
+          "start": 886,
+          "end": 1322
+        }
+      ]
+    },
+    "2d8413acdad0e791217b43939ad79e8addf1047e0c025eafac8e72a8a709852d": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.6:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/6.json",
+        "chapter_file_sha256": "74886f84d590dbbfb79638564d8e4ed98438a05734acece9e853d85b72864766",
+        "section_id": "nav:adam-clarke:JER.6:P:introduction",
+        "source_entry_id": "sword:clarke:JER.6.1-1:24:90396:3716",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "2d8413acdad0e791217b43939ad79e8addf1047e0c025eafac8e72a8a709852d",
+        "character_span": [
+          33,
+          2690
+        ]
+      },
+      "text_length": 1769,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.6:P:introduction:reading:1",
+          "title": "The alarm and siege of Jerusalem",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 667
+        },
+        {
+          "id": "nav:adam-clarke:JER.6:P:introduction:reading:2",
+          "title": "The city's guilt and repeated invasions",
+          "heading_kind": "editorial",
+          "start": 667,
+          "end": 1090
+        },
+        {
+          "id": "nav:adam-clarke:JER.6:P:introduction:reading:3",
+          "title": "Warnings rejected and the justice of judgment",
+          "heading_kind": "editorial",
+          "start": 1090,
+          "end": 1411
+        },
+        {
+          "id": "nav:adam-clarke:JER.6:P:introduction:reading:4",
+          "title": "Lament and failed refinement",
+          "heading_kind": "editorial",
+          "start": 1411,
+          "end": 1769
+        }
+      ]
+    },
+    "c05a24d0ab56c42889ac76027037383d98fd16830bf3fdbe1aa3b4d2d208ffae": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.7:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/7.json",
+        "chapter_file_sha256": "5de77021d05e236d58125dd15bc79a3d64f9821507a560af984839a62c8c6dbd",
+        "section_id": "nav:adam-clarke:JER.7:P:introduction",
+        "source_entry_id": "sword:clarke:JER.7.1-1:24:102498:2305",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "c05a24d0ab56c42889ac76027037383d98fd16830bf3fdbe1aa3b4d2d208ffae",
+        "character_span": [
+          33,
+          1896
+        ]
+      },
+      "text_length": 1297,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.7:P:introduction:reading:1",
+          "title": "The temple and the warning from Shiloh",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 453
+        },
+        {
+          "id": "nav:adam-clarke:JER.7:P:introduction:reading:2",
+          "title": "Idolatry and the limits of sacrifice",
+          "heading_kind": "editorial",
+          "start": 453,
+          "end": 790
+        },
+        {
+          "id": "nav:adam-clarke:JER.7:P:introduction:reading:3",
+          "title": "Persistent rebellion and desolation",
+          "heading_kind": "editorial",
+          "start": 790,
+          "end": 1297
+        }
+      ]
+    },
+    "608b460cda27e9eb1ba7ec8ec99d636ef3eb1e9cb811ac5b45743eb9ee79630d": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.8:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/8.json",
+        "chapter_file_sha256": "701d3a843b7ec4cc5665f2d644fd9da8d08732c0cfe7fd1aed73e2ddd3761142",
+        "section_id": "nav:adam-clarke:JER.8:P:introduction",
+        "source_entry_id": "sword:clarke:JER.8.1-1:24:114350:4140",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "608b460cda27e9eb1ba7ec8ec99d636ef3eb1e9cb811ac5b45743eb9ee79630d",
+        "character_span": [
+          33,
+          2025
+        ]
+      },
+      "text_length": 1308,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.8:P:introduction:reading:1",
+          "title": "Judgment and persistent transgression",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 442
+        },
+        {
+          "id": "nav:adam-clarke:JER.8:P:introduction:reading:2",
+          "title": "The invading army and the people's terror",
+          "heading_kind": "editorial",
+          "start": 442,
+          "end": 912
+        },
+        {
+          "id": "nav:adam-clarke:JER.8:P:introduction:reading:3",
+          "title": "The prophet's lament",
+          "heading_kind": "editorial",
+          "start": 912,
+          "end": 1308
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -46813,6 +47265,129 @@
       "source_scope_observations": [
         "Isaiah 51–62: preserve source theological positions, historic terminology and competing prophetic interpretations without independent certification. Isaiah 52 'clear prophet', Isaiah 53 polemical wording and final announcement of remarks from an unknown hand (indexed boundary retained; scope review pending), Isaiah 54 competing addressees, Isaiah 56 Chaldean/Roman hypothesis, Isaiah 57 Lowth translation and flattened verse formatting, Isaiah 59 'Thy chapter', Isaiah 60 'to he applied', Lowman and Lowth views and Clarke's reflection, Isaiah 61 'by to accession' retained exactly. Independent raw archive checksum pending.",
         "No separated reader span in Isaiah 56, 59; scope review pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "180cc08943fac37be81e1c644c541cb1d89906dc",
+      "method": "Checkpoint 187: individually reviewed Adam Clarke Isaiah 63–66 and Jeremiah 2–9; natural thematic transitions and coherent outlines",
+      "records": [
+        {
+          "title": "Isaiah 63 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.63:P:isaiah-63-original-introduction",
+          "hash": "bed443240839b632e78658d68bfad66e070f537e318e9cf3f967a135320d2d8f",
+          "sections": 5,
+          "length": 4612,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1384
+        },
+        {
+          "title": "Isaiah 65 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.65:P:isaiah-65-original-introduction",
+          "hash": "c098a212718e5f37136876543f7a4305c445bcb46cfea8800e496967f2bc2ea1",
+          "sections": 4,
+          "length": 3143,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1070
+        },
+        {
+          "title": "Isaiah 66 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.66:P:isaiah-66-original-introduction",
+          "hash": "34c50fb9c6a5fb848f2edb1877686f2ade85cd2146841283c14cf75b72906a13",
+          "sections": 6,
+          "length": 4484,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1086
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.3:P:introduction",
+          "hash": "6d967b5d92ffbbfa747e5a1c1ec2682278cbb27e86170dfa45490952887173d7",
+          "sections": 3,
+          "length": 1113,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 426
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.4:P:introduction",
+          "hash": "a435e2a1e0e9aaf5fe01f39d9980c8a861ebc40f066611d8e50efa7853a7be9e",
+          "sections": 4,
+          "length": 2240,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 973
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.5:P:introduction",
+          "hash": "03a8178a8be4df8fd7bef227d7b73953ffe7bf8cbe9dc61f98115f32c4d4f082",
+          "sections": 3,
+          "length": 1322,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 515
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.6:P:introduction",
+          "hash": "2d8413acdad0e791217b43939ad79e8addf1047e0c025eafac8e72a8a709852d",
+          "sections": 4,
+          "length": 1769,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 667
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.7:P:introduction",
+          "hash": "c05a24d0ab56c42889ac76027037383d98fd16830bf3fdbe1aa3b4d2d208ffae",
+          "sections": 3,
+          "length": 1297,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 507
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.8:P:introduction",
+          "hash": "608b460cda27e9eb1ba7ec8ec99d636ef3eb1e9cb811ac5b45743eb9ee79630d",
+          "sections": 3,
+          "length": 1308,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 470
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Isaiah 64 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.64:P:isaiah-64-original-introduction",
+          "hash": "7e6918427885f3d3c949dc70e99cc5a253d90991ea198e835b310c1af04c3132",
+          "length": 199,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.2:P:introduction",
+          "hash": "d1573f27d385ae0cebe04978e6d14a58de30eea607e3bebaade54afdbd53afd5",
+          "length": 912,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.9:P:introduction",
+          "hash": "0ef803f684ead39d8ac82805f735edbc7ea198c443ddefe26bf845884fb218c0",
+          "length": 851,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Isaiah 63–66: preserve Clarke/Lowth's prophetic interpretations, historical and polemical terminology, Maccabean and Edomite chronology and longevity assertions without independent certification. Jeremiah 3 'perusal', 5 'cruelly addict' and 'await then', 7 'Mere begins', 8 'neat verse' retained as source wording. No separated reader span in Isaiah 66 and Jeremiah 2; scope review pending. Raw archive checksum not independently recomputed."
       ]
     }
   ]

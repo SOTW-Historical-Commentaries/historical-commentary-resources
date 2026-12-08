@@ -13170,7 +13170,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -13194,7 +13195,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 199,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "7e6918427885f3d3c949dc70e99cc5a253d90991ea198e835b310c1af04c3132"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -13218,7 +13226,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -13242,7 +13251,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -14216,7 +14226,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 912,
+        "offset_unit": "utf16_code_unit",
+        "reason": "coherent_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "d1573f27d385ae0cebe04978e6d14a58de30eea607e3bebaade54afdbd53afd5"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -14480,7 +14497,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -14744,7 +14762,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -15008,7 +15027,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -15104,7 +15124,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -15128,7 +15149,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -15152,7 +15174,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -15176,7 +15199,14 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 851,
+        "offset_unit": "utf16_code_unit",
+        "reason": "coherent_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "0ef803f684ead39d8ac82805f735edbc7ea198c443ddefe26bf845884fb218c0"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -77643,6 +77673,129 @@
       "source_scope_observations": [
         "Isaiah 51–62: preserve source theological positions, historic terminology and competing prophetic interpretations without independent certification. Isaiah 52 'clear prophet', Isaiah 53 polemical wording and final announcement of remarks from an unknown hand (indexed boundary retained; scope review pending), Isaiah 54 competing addressees, Isaiah 56 Chaldean/Roman hypothesis, Isaiah 57 Lowth translation and flattened verse formatting, Isaiah 59 'Thy chapter', Isaiah 60 'to he applied', Lowman and Lowth views and Clarke's reflection, Isaiah 61 'by to accession' retained exactly. Independent raw archive checksum pending.",
         "No separated reader span in Isaiah 56, 59; scope review pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "180cc08943fac37be81e1c644c541cb1d89906dc",
+      "method": "Checkpoint 187: individually reviewed Adam Clarke Isaiah 63–66 and Jeremiah 2–9; natural thematic transitions and coherent outlines",
+      "records": [
+        {
+          "title": "Isaiah 63 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.63:P:isaiah-63-original-introduction",
+          "hash": "bed443240839b632e78658d68bfad66e070f537e318e9cf3f967a135320d2d8f",
+          "sections": 5,
+          "length": 4612,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1384
+        },
+        {
+          "title": "Isaiah 65 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.65:P:isaiah-65-original-introduction",
+          "hash": "c098a212718e5f37136876543f7a4305c445bcb46cfea8800e496967f2bc2ea1",
+          "sections": 4,
+          "length": 3143,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1070
+        },
+        {
+          "title": "Isaiah 66 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.66:P:isaiah-66-original-introduction",
+          "hash": "34c50fb9c6a5fb848f2edb1877686f2ade85cd2146841283c14cf75b72906a13",
+          "sections": 6,
+          "length": 4484,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1086
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.3:P:introduction",
+          "hash": "6d967b5d92ffbbfa747e5a1c1ec2682278cbb27e86170dfa45490952887173d7",
+          "sections": 3,
+          "length": 1113,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 426
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.4:P:introduction",
+          "hash": "a435e2a1e0e9aaf5fe01f39d9980c8a861ebc40f066611d8e50efa7853a7be9e",
+          "sections": 4,
+          "length": 2240,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 973
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.5:P:introduction",
+          "hash": "03a8178a8be4df8fd7bef227d7b73953ffe7bf8cbe9dc61f98115f32c4d4f082",
+          "sections": 3,
+          "length": 1322,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 515
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.6:P:introduction",
+          "hash": "2d8413acdad0e791217b43939ad79e8addf1047e0c025eafac8e72a8a709852d",
+          "sections": 4,
+          "length": 1769,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 667
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.7:P:introduction",
+          "hash": "c05a24d0ab56c42889ac76027037383d98fd16830bf3fdbe1aa3b4d2d208ffae",
+          "sections": 3,
+          "length": 1297,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 507
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.8:P:introduction",
+          "hash": "608b460cda27e9eb1ba7ec8ec99d636ef3eb1e9cb811ac5b45743eb9ee79630d",
+          "sections": 3,
+          "length": 1308,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 470
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Isaiah 64 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.64:P:isaiah-64-original-introduction",
+          "hash": "7e6918427885f3d3c949dc70e99cc5a253d90991ea198e835b310c1af04c3132",
+          "length": 199,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.2:P:introduction",
+          "hash": "d1573f27d385ae0cebe04978e6d14a58de30eea607e3bebaade54afdbd53afd5",
+          "length": 912,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.9:P:introduction",
+          "hash": "0ef803f684ead39d8ac82805f735edbc7ea198c443ddefe26bf845884fb218c0",
+          "length": 851,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Isaiah 63–66: preserve Clarke/Lowth's prophetic interpretations, historical and polemical terminology, Maccabean and Edomite chronology and longevity assertions without independent certification. Jeremiah 3 'perusal', 5 'cruelly addict' and 'await then', 7 'Mere begins', 8 'neat verse' retained as source wording. No separated reader span in Isaiah 66 and Jeremiah 2; scope review pending. Raw archive checksum not independently recomputed."
       ]
     }
   ]
