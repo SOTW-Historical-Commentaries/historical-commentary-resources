@@ -34375,6 +34375,57 @@
           "end": 2425
         }
       ]
+    },
+    "331c466b03be90b0a9cc0c71f0742108155c3a9372a02a29c884665476324b75": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.2:P:isaiah-2-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/2.json",
+        "chapter_file_sha256": "2d2f042693d7b38ba264b693ea0a427e75c0c051f36bd712e0a51b0d1ce9e745",
+        "section_id": "nav:adam-clarke:ISA.2:P:isaiah-2-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.2.1-1:23:141702:2776",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "331c466b03be90b0a9cc0c71f0742108155c3a9372a02a29c884665476324b75",
+        "character_span": [
+          33,
+          2776
+        ]
+      },
+      "text_length": 2115,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.2:P:isaiah-2-original-introduction:reading:1",
+          "title": "Messiah's kingdom and judgment",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 513
+        },
+        {
+          "id": "nav:adam-clarke:ISA.2:P:isaiah-2-original-introduction:reading:2",
+          "title": "The connected prophecy of chapters 2–4",
+          "heading_kind": "editorial",
+          "start": 513,
+          "end": 737
+        },
+        {
+          "id": "nav:adam-clarke:ISA.2:P:isaiah-2-original-introduction:reading:3",
+          "title": "Judgment and restoration",
+          "heading_kind": "editorial",
+          "start": 737,
+          "end": 1424
+        },
+        {
+          "id": "nav:adam-clarke:ISA.2:P:isaiah-2-original-introduction:reading:4",
+          "title": "Proposed date and trade context",
+          "heading_kind": "editorial",
+          "start": 1424,
+          "end": 2115
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -44221,6 +44272,105 @@
       ],
       "source_scope_observations": [
         "All 12 indexed fragments contain only Introduction; underlying entries contain additional outline text. Ecclesiastes 2–8 have no separated reader span; preserve existing source and flag extraction scope/completeness. Proverbs 30–31 attribution and chapter outlines, Ecclesiastes 5 apparent 'over engagements', and historical applications remain Clarke's source wording. Independent raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "ee96784c2083b0a591bb39dd24efc0e9902bad85",
+      "method": "Checkpoint 181: individually reviewed Adam Clarke Ecclesiastes 9–12, Song of Solomon 2–8 and Isaiah 2; natural thematic reading transitions",
+      "records": [
+        {
+          "title": "Isaiah 2 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.2:P:isaiah-2-original-introduction",
+          "hash": "331c466b03be90b0a9cc0c71f0742108155c3a9372a02a29c884665476324b75",
+          "sections": 4,
+          "length": 2115,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 691
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:ECC.9:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:ECC.10:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:ECC.11:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:ECC.12:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:SNG.2:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:SNG.3:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:SNG.4:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:SNG.5:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:SNG.6:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:SNG.7:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:SNG.8:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        }
+      ],
+      "source_scope_observations": [
+        "Ecclesiastes 9–12 and Song of Solomon 2–8 index only Introduction despite further source outline content; no separated reader spans. Isaiah 2 preserves its actual original introduction; no separated reader span in source entry. Ecclesiastes 9 'No men knows', Song of Solomon chapter-boundary and cultural conjectures, Isaiah 2 Messiah interpretation, Jotham/Uzziah chronology and Elath commerce retained as source claims without independent certification. Independent raw archive checksum pending."
       ]
     }
   ]
