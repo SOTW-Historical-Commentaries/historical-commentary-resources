@@ -1,0 +1,85 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "request_id",
+    "reader_text_sha256",
+    "disposition",
+    "reason",
+    "segments"
+  ],
+  "properties": {
+    "request_id": {
+      "type": "string"
+    },
+    "reader_text_sha256": {
+      "type": "string"
+    },
+    "disposition": {
+      "type": "string",
+      "enum": [
+        "NAVIGATION",
+        "CONTINUOUS",
+        "EXCEPTION"
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "start_quote",
+          "label",
+          "kind",
+          "navigation",
+          "original_marker",
+          "depth",
+          "parent_index"
+        ],
+        "properties": {
+          "start_quote": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "label": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "COMMENTARY",
+              "CONTEXT",
+              "ORIGINAL_TITLE",
+              "SOURCE_APPARATUS",
+              "SCRIPTURE_BLOCK"
+            ]
+          },
+          "navigation": {
+            "type": "boolean"
+          },
+          "original_marker": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "depth": {
+            "type": "integer"
+          },
+          "parent_index": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
