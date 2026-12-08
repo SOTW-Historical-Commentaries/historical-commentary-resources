@@ -1,0 +1,579 @@
+[
+  {
+    "author": "matthew-henry",
+    "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/9.json",
+    "id": "sword:mhc:EST.9.1-19:17:177897:15930",
+    "quote": [
+      1,
+      19,
+      null,
+      "We have here a decisive battle"
+    ],
+    "rationale": "Two main arguments and meaningful nested subpoints. Preserve every historical observation without editorial endorsement.",
+    "segments": [
+      {
+        "anchor": null,
+        "label": "Scripture in the original commentary",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "SCRIPTURE_BLOCK",
+        "navigation": false,
+        "parent": null
+      },
+      {
+        "anchor": "We have here a decisive battle",
+        "label": "Two royal decrees and a decisive battle",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "I. The enemies of the Jews were the aggressors",
+        "label": "Aggression and persistent hostility",
+        "depth": 0,
+        "original_marker": "I.",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "II. But the Jews were the conquerors",
+        "label": "The day of expected destruction becomes deliverance",
+        "depth": 0,
+        "original_marker": "II.",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "1. What the Jews did for themselves",
+        "label": "Strength through lawful unity",
+        "depth": 1,
+        "original_marker": "1.",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": 3
+      },
+      {
+        "anchor": "2. What the rulers of the provinces did for them",
+        "label": "Mordecai's influence and the rulers' support",
+        "depth": 1,
+        "original_marker": "2.",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": 3
+      },
+      {
+        "anchor": "3. What God did for them",
+        "label": "Providential protection",
+        "depth": 1,
+        "original_marker": "3.",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": 3
+      },
+      {
+        "anchor": "4. What execution they did hereupon",
+        "label": "Defeat in Shushan and the provinces",
+        "depth": 1,
+        "original_marker": "4.",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": 3
+      },
+      {
+        "anchor": "(4.) In these several executions",
+        "label": "Why the Jews refused the spoils",
+        "depth": 2,
+        "original_marker": "(4.)",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": 7
+      },
+      {
+        "anchor": "[3.] Their commission empowered them",
+        "label": "Compassion toward enemies' families",
+        "depth": 3,
+        "original_marker": "[3.]",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": 8
+      },
+      {
+        "anchor": "5. What a satisfaction they had",
+        "label": "Prompt thanksgiving for deliverance",
+        "depth": 1,
+        "original_marker": "5.",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": 3
+      }
+    ]
+  },
+  {
+    "author": "matthew-henry",
+    "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/9.json",
+    "id": "sword:mhc:EST.9.20-32:17:193827:16242",
+    "quote": [
+      20,
+      32,
+      "20 And Mordecai wrote these things",
+      "We may well imagine how much affected"
+    ],
+    "rationale": "Preserve original title and date outside quotation; expose author's numbered reasoning.",
+    "segments": [
+      {
+        "anchor": null,
+        "label": "The Feast of Purim.",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "ORIGINAL_TITLE",
+        "navigation": false,
+        "parent": null
+      },
+      {
+        "anchor": "20 And Mordecai wrote these things",
+        "label": "Scripture in the original commentary",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "SCRIPTURE_BLOCK",
+        "navigation": false,
+        "parent": null
+      },
+      {
+        "anchor": "We may well imagine how much affected",
+        "label": "Joy and remembrance of deliverance",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "I. The history was written",
+        "label": "Written history and expressions of piety",
+        "depth": 0,
+        "original_marker": "I.",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "II. A festival was instituted",
+        "label": "Purim as a lasting memorial",
+        "depth": 0,
+        "original_marker": "II.",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "1. When it was observed",
+        "label": "Days of rest and thanksgiving",
+        "depth": 1,
+        "original_marker": "1.",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": 4
+      },
+      {
+        "anchor": "2. How it was called",
+        "label": "Purim, the lot and God's sovereignty",
+        "depth": 1,
+        "original_marker": "2.",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": 4
+      },
+      {
+        "anchor": "3. By whom it was instituted",
+        "label": "Voluntary observance and royal confirmation",
+        "depth": 1,
+        "original_marker": "3.",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": 4
+      },
+      {
+        "anchor": "4. By whom it was to be observed",
+        "label": "The people and generations who observe it",
+        "depth": 1,
+        "original_marker": "4.",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": 4
+      },
+      {
+        "anchor": "5. Why it was to be observed",
+        "label": "Remembering danger, Esther's service and answered prayer",
+        "depth": 1,
+        "original_marker": "5.",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": 4
+      },
+      {
+        "anchor": "6. How it was to be observed",
+        "label": "Observance: cheerfulness, generosity and charity",
+        "depth": 1,
+        "original_marker": "6.",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": 4
+      },
+      {
+        "anchor": "(2.) What was added to this",
+        "label": "Reading the story and prayers of thanksgiving",
+        "depth": 2,
+        "original_marker": "(2.)",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": 10
+      },
+      {
+        "anchor": "(3.) What it has since degenerated to",
+        "label": "Henry's criticism of excess in celebration",
+        "depth": 2,
+        "original_marker": "(3.)",
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": 10
+      }
+    ]
+  },
+  {
+    "author": "john-gill",
+    "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/john-gill/EST/9.json",
+    "id": "helloao:john-gill:EST.9.5:item4",
+    "reason": "Brief coherent interwoven lemma/explanation; no headings or quote collapse."
+  },
+  {
+    "author": "john-gill",
+    "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/john-gill/EST/9.json",
+    "id": "helloao:john-gill:EST.9.22:item18",
+    "rationale": "Distinct clauses and historically reported practices; keep lemma and explanation together, citation apparatus separate.",
+    "segments": [
+      {
+        "anchor": null,
+        "label": "Rest from enemies and reversal of sorrow",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "that they should make them days of feasting and joy;",
+        "label": "Feasting and Gill's critique of excess",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "and of sending portions one to another;",
+        "label": "Gifts exchanged among friends",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "and gifts to the poor;",
+        "label": "Alms and provision for the poor",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "(n) T. Bab. Megillah,",
+        "label": "Source citations",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "SOURCE_APPARATUS",
+        "navigation": false,
+        "parent": null
+      }
+    ]
+  },
+  {
+    "author": "john-gill",
+    "path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/john-gill/1CH/14.json",
+    "id": "helloao:john-gill:1CH.14.1:item0",
+    "reason": "Reference-only text; preserve independent Scripture identity and introduction pointer."
+  },
+  {
+    "author": "adam-clarke",
+    "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/adam-clarke/EST/9.json",
+    "id": "sword:clarke:EST.9.1-1:17:111814:2043",
+    "rationale": "Actual reader retains chapter recap; do not reclassify/move introduction.",
+    "segments": [
+      {
+        "anchor": null,
+        "label": "Chapter recap: deliverance and Purim",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "Verse 1 Now in the twelfth month",
+        "label": "Clarke on providence through ordinary events",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      }
+    ]
+  },
+  {
+    "author": "adam-clarke",
+    "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/adam-clarke/EST/9.json",
+    "id": "sword:clarke:EST.9.26-26:17:118372:640",
+    "reason": "Two brief linked word and letter notes; labels would outweigh benefit."
+  },
+  {
+    "author": "adam-clarke",
+    "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/adam-clarke/PSA/71.json",
+    "id": "sword:clarke:PSA.71.1-1:19:1008520:1499",
+    "reason": "Recovered exact suffix; existing introduction projection remains intact, reference-only remainder continuous."
+  },
+  {
+    "author": "jamieson-fausset-brown",
+    "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/jamieson-fausset-brown/EST/9.json",
+    "id": "sword:jfb:EST.9.5-16:17:50020:559",
+    "reason": "One short coherent argument spanning twelve verses; no repeated copy or navigation."
+  },
+  {
+    "author": "jamieson-fausset-brown",
+    "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/jamieson-fausset-brown/EST/9.json",
+    "id": "sword:jfb:EST.9.26-26:17:53876:2151",
+    "rationale": "Three shifts from terminology to institution to historically reported practices.",
+    "segments": [
+      {
+        "anchor": null,
+        "label": "Meaning of Pur and the lot",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "In consequence of the signal national deliverance",
+        "label": "Deliverance and the two-day festival",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "On both days of the feast, the modern Jews",
+        "label": "JFB's account of Purim observances",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      }
+    ]
+  },
+  {
+    "author": "keil-delitzsch",
+    "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/keil-delitzsch/EST/9.json",
+    "id": "sword:kd:EST.9.2-3:18:188584:1063",
+    "reason": "Interwoven Hebrew, translated text and grammar. Keep inline; do not substitute KJV or conceal mixed quotation."
+  },
+  {
+    "author": "keil-delitzsch",
+    "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/keil-delitzsch/EST/9.json",
+    "id": "sword:kd:EST.9.6-6:18:190950:180",
+    "reason": "One sentence; no navigation."
+  },
+  {
+    "author": "keil-delitzsch",
+    "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/keil-delitzsch/EST/9.json",
+    "id": "sword:kd:EST.9.30-32:18:204500:3196",
+    "rationale": "Distinct translation/grammar, letter, document and historical discussion; Hebrew combining marks retained.",
+    "segments": [
+      {
+        "anchor": null,
+        "label": "Translation and grammar of the appointed times",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "The sense of Est 9:29-31 is as follows:",
+        "label": "Confirmation of fasting and lamentation",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "הסּפר, the book in which this decree was written",
+        "label": "The written source of Esther's decree",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "The times when the fasting and lamentation were to take place",
+        "label": "Historical discussion of the date of Esther's fast",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      }
+    ]
+  },
+  {
+    "author": "john-calvin",
+    "path": "api/v3/snapshots/structured-romans-2026-11-12/authors/john-calvin/ROM/8.json",
+    "id": "sword:calvincommentaries:ROM.8.2-2:246:833984:5253",
+    "rationale": "Argument turns and objection/reply; later third-person comparative note not attributed to Calvin's speech.",
+    "segments": [
+      {
+        "anchor": null,
+        "label": "The Spirit of life and the law of sin and death",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "If any one objects and says",
+        "label": "Pardon and regeneration",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "I dare not, with some",
+        "label": "Calvin's reasons for his interpretation",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "Ca1vin has, in his exposition of this verse",
+        "label": "Source-edition comparative note on interpretations",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "SOURCE_APPARATUS",
+        "navigation": false,
+        "parent": null
+      }
+    ]
+  },
+  {
+    "author": "john-calvin",
+    "path": "api/v3/snapshots/structured-romans-2026-11-12/authors/john-calvin/ROM/8.json",
+    "id": "sword:calvincommentaries:ROM.8.8-8:246:879033:2683",
+    "reason": "Short exposition followed by alternating English and Latin Scripture; edition unverified and not an opening quotation. Keep inline.",
+    "inlineCandidate": "Romans 8:9-11 9. But ye are not in the flesh"
+  },
+  {
+    "author": "jacob-lannom",
+    "path": "api/jacob-lannom/v1/current-commentary.json",
+    "id": "ACT.4.12",
+    "reason": "One concise paragraph on Christ alone; no navigation."
+  },
+  {
+    "author": "jacob-lannom",
+    "path": "api/jacob-lannom/v1/current-commentary.json",
+    "id": "ROM.12.17",
+    "rationale": "Accepted version 2; faithful paragraph-start labels distinguish lawful process and retaliation.",
+    "segments": [
+      {
+        "anchor": null,
+        "label": "Do not repay evil for evil",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "Sometimes we reach for the Old Testament statement",
+        "label": "Lawful judgment versus private revenge",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "Scripture gives us living examples of this choice",
+        "label": "Joseph, David and Stephen",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "I know how quickly a sarcastic response",
+        "label": "Speech, anger and obedience",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "Paul also tells us to consider what is honorable",
+        "label": "Honorable conduct and Christian witness",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      },
+      {
+        "anchor": "Ask yourself how easily you take matters",
+        "label": "Grudges, fellowship and overcoming evil",
+        "depth": 0,
+        "original_marker": null,
+        "kind": "COMMENTARY",
+        "navigation": true,
+        "parent": null
+      }
+    ]
+  },
+  {
+    "author": "jacob-lannom",
+    "path": "api/jacob-lannom/v1/current-commentary.json",
+    "id": "ROM",
+    "protected": true,
+    "reason": "Existing accepted book overview; scope guard only, no replacement."
+  },
+  {
+    "author": "jacob-lannom",
+    "path": "api/jacob-lannom/v1/current-commentary.json",
+    "id": "ROM.12",
+    "protected": true,
+    "reason": "Existing accepted chapter introduction; scope guard only, no replacement."
+  }
+]
