@@ -34939,6 +34939,467 @@
           "end": 7628
         }
       ]
+    },
+    "49fb0ba769700178bbba0bd1eec9bf7c595f35e0b06673e307bb17ea933b4731": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.15:P:isaiah-15-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/15.json",
+        "chapter_file_sha256": "80b4aea2fce1b386e5a26e9609b895e08838ba306daa9669ab3dbe308f6d39b4",
+        "section_id": "nav:adam-clarke:ISA.15:P:isaiah-15-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.15.1-1:23:477334:2992",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "49fb0ba769700178bbba0bd1eec9bf7c595f35e0b06673e307bb17ea933b4731",
+        "character_span": [
+          33,
+          1826
+        ]
+      },
+      "text_length": 1335,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.15:P:isaiah-15-original-introduction:reading:1",
+          "title": "Moab's predicted calamity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 95
+        },
+        {
+          "id": "nav:adam-clarke:ISA.15:P:isaiah-15-original-introduction:reading:2",
+          "title": "Dating the prophecy",
+          "heading_kind": "editorial",
+          "start": 95,
+          "end": 972
+        },
+        {
+          "id": "nav:adam-clarke:ISA.15:P:isaiah-15-original-introduction:reading:3",
+          "title": "Jeremiah's related prophecy",
+          "heading_kind": "editorial",
+          "start": 972,
+          "end": 1335
+        }
+      ]
+    },
+    "4bfb425de35213ca3857b96fb41d5b8f8ace74b185081b7e2a5672e3dd4385bd": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.17:P:isaiah-17-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/17.json",
+        "chapter_file_sha256": "d00bddfb79c8fe879baf4a5723ed26e79bb681e3e591590f14d629e5e3ada490",
+        "section_id": "nav:adam-clarke:ISA.17:P:isaiah-17-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.17.1-1:23:504203:3028",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "4bfb425de35213ca3857b96fb41d5b8f8ace74b185081b7e2a5672e3dd4385bd",
+        "character_span": [
+          33,
+          2052
+        ]
+      },
+      "text_length": 1351,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.17:P:isaiah-17-original-introduction:reading:1",
+          "title": "Damascus and Israel",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 320
+        },
+        {
+          "id": "nav:adam-clarke:ISA.17:P:isaiah-17-original-introduction:reading:2",
+          "title": "The detached prophecy",
+          "heading_kind": "editorial",
+          "start": 320,
+          "end": 600
+        },
+        {
+          "id": "nav:adam-clarke:ISA.17:P:isaiah-17-original-introduction:reading:3",
+          "title": "Historical setting and proposed fulfillment",
+          "heading_kind": "editorial",
+          "start": 600,
+          "end": 1351
+        }
+      ]
+    },
+    "e7d342aa98b2e46af5c6e283c2e7769cf25808e5c75840c9ebaa43a95ad7adc1": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.18:P:isaiah-18-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/18.json",
+        "chapter_file_sha256": "594ab902bef6cc33c8a9f7eb83f71fb078ef8438621abc91a55adec9908b2a29",
+        "section_id": "nav:adam-clarke:ISA.18:P:isaiah-18-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.18.1-1:23:515694:5366",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "e7d342aa98b2e46af5c6e283c2e7769cf25808e5c75840c9ebaa43a95ad7adc1",
+        "character_span": [
+          33,
+          1627
+        ]
+      },
+      "text_length": 965,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.18:P:isaiah-18-original-introduction:reading:1",
+          "title": "Outline and possible setting",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 660
+        },
+        {
+          "id": "nav:adam-clarke:ISA.18:P:isaiah-18-original-introduction:reading:2",
+          "title": "Uncertainty of interpretation",
+          "heading_kind": "editorial",
+          "start": 660,
+          "end": 965
+        }
+      ]
+    },
+    "228824f8616fdea4c165a464e49b724b2f82ba374615d6b2c54f45ea3eff9a34": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.19:P:isaiah-19-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/19.json",
+        "chapter_file_sha256": "ee75803fa000b9ddf4838e6a191da09d8e21a07495b60e8b083b3e8181240843",
+        "section_id": "nav:adam-clarke:ISA.19:P:isaiah-19-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.19.1-1:23:532809:3093",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "228824f8616fdea4c165a464e49b724b2f82ba374615d6b2c54f45ea3eff9a34",
+        "character_span": [
+          33,
+          2923
+        ]
+      },
+      "text_length": 2402,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.19:P:isaiah-19-original-introduction:reading:1",
+          "title": "Egypt in the prophecy",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 487
+        },
+        {
+          "id": "nav:adam-clarke:ISA.19:P:isaiah-19-original-introduction:reading:2",
+          "title": "Egyptian political changes",
+          "heading_kind": "editorial",
+          "start": 487,
+          "end": 1100
+        },
+        {
+          "id": "nav:adam-clarke:ISA.19:P:isaiah-19-original-introduction:reading:3",
+          "title": "Conquests and proposed fulfillment",
+          "heading_kind": "editorial",
+          "start": 1100,
+          "end": 1780
+        },
+        {
+          "id": "nav:adam-clarke:ISA.19:P:isaiah-19-original-introduction:reading:4",
+          "title": "Jewish settlement and influence",
+          "heading_kind": "editorial",
+          "start": 1780,
+          "end": 2402
+        }
+      ]
+    },
+    "6417f7e1fca55c5691520bcbb1064bff7605a84dda354a6838f60e471c002ae5": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.20:P:isaiah-20-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/20.json",
+        "chapter_file_sha256": "46c8bc01d350812bfbed89c9add317207f6e86f366a1ed09f52eb306f9916bd3",
+        "section_id": "nav:adam-clarke:ISA.20:P:isaiah-20-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.20.1-1:23:549809:2310",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "6417f7e1fca55c5691520bcbb1064bff7605a84dda354a6838f60e471c002ae5",
+        "character_span": [
+          33,
+          2310
+        ]
+      },
+      "text_length": 1783,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.20:P:isaiah-20-original-introduction:reading:1",
+          "title": "Isaiah's prophetic sign",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 184
+        },
+        {
+          "id": "nav:adam-clarke:ISA.20:P:isaiah-20-original-introduction:reading:2",
+          "title": "Ashdod and the sign",
+          "heading_kind": "editorial",
+          "start": 184,
+          "end": 860
+        },
+        {
+          "id": "nav:adam-clarke:ISA.20:P:isaiah-20-original-introduction:reading:3",
+          "title": "Proposed identities and chronology",
+          "heading_kind": "editorial",
+          "start": 860,
+          "end": 1783
+        }
+      ]
+    },
+    "d27aa5e0fe251eb39ddaa5f97d063310754690b6cdee6fdadcb0d83bdc3ee1e0": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.21:P:isaiah-21-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/21.json",
+        "chapter_file_sha256": "fb5e6f0e1a17daef71ed80ea8b95d87804bab8a43a5e43473a75ca804ae61428",
+        "section_id": "nav:adam-clarke:ISA.21:P:isaiah-21-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.21.1-1:23:554264:5709",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "d27aa5e0fe251eb39ddaa5f97d063310754690b6cdee6fdadcb0d83bdc3ee1e0",
+        "character_span": [
+          33,
+          3179
+        ]
+      },
+      "text_length": 2337,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.21:P:isaiah-21-original-introduction:reading:1",
+          "title": "Overview of the oracles",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 396
+        },
+        {
+          "id": "nav:adam-clarke:ISA.21:P:isaiah-21-original-introduction:reading:2",
+          "title": "Literary character and opening",
+          "heading_kind": "editorial",
+          "start": 396,
+          "end": 988
+        },
+        {
+          "id": "nav:adam-clarke:ISA.21:P:isaiah-21-original-introduction:reading:3",
+          "title": "The surprise and watchman",
+          "heading_kind": "editorial",
+          "start": 988,
+          "end": 1746
+        },
+        {
+          "id": "nav:adam-clarke:ISA.21:P:isaiah-21-original-introduction:reading:4",
+          "title": "Application to Judah",
+          "heading_kind": "editorial",
+          "start": 1746,
+          "end": 2337
+        }
+      ]
+    },
+    "84d696d64ba7139b03904fc44450b7f2a3c5edcf3a65d8513bceeba8cc846f19": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.22:P:isaiah-22-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/22.json",
+        "chapter_file_sha256": "8b9251460271b57936bba4f1459adce41e84f41c842188ad8b2715e74c21706a",
+        "section_id": "nav:adam-clarke:ISA.22:P:isaiah-22-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.22.1-1:23:575100:4729",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "84d696d64ba7139b03904fc44450b7f2a3c5edcf3a65d8513bceeba8cc846f19",
+        "character_span": [
+          33,
+          2699
+        ]
+      },
+      "text_length": 1806,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.22:P:isaiah-22-original-introduction:reading:1",
+          "title": "Jerusalem, Shebna and Eliakim",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 702
+        },
+        {
+          "id": "nav:adam-clarke:ISA.22:P:isaiah-22-original-introduction:reading:2",
+          "title": "The valley of vision",
+          "heading_kind": "editorial",
+          "start": 702,
+          "end": 1266
+        },
+        {
+          "id": "nav:adam-clarke:ISA.22:P:isaiah-22-original-introduction:reading:3",
+          "title": "Alternative invasion settings",
+          "heading_kind": "editorial",
+          "start": 1266,
+          "end": 1806
+        }
+      ]
+    },
+    "23338f4f9bc34b050714af689c671e40a91c69ac0e1636231653398e1f01cc87": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.24:P:isaiah-24-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/24.json",
+        "chapter_file_sha256": "c2fb91b201f5f53864b3511c0af864a9e749f5852b1ed74f646bd9876ec38a28",
+        "section_id": "nav:adam-clarke:ISA.24:P:isaiah-24-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.24.1-1:23:623633:3407",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "23338f4f9bc34b050714af689c671e40a91c69ac0e1636231653398e1f01cc87",
+        "character_span": [
+          33,
+          3407
+        ]
+      },
+      "text_length": 2619,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.24:P:isaiah-24-original-introduction:reading:1",
+          "title": "Judgment, remnant and restoration",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 842
+        },
+        {
+          "id": "nav:adam-clarke:ISA.24:P:isaiah-24-original-introduction:reading:2",
+          "title": "The turn to Judah",
+          "heading_kind": "editorial",
+          "start": 842,
+          "end": 1272
+        },
+        {
+          "id": "nav:adam-clarke:ISA.24:P:isaiah-24-original-introduction:reading:3",
+          "title": "Proposed date and interpretations",
+          "heading_kind": "editorial",
+          "start": 1272,
+          "end": 2129
+        },
+        {
+          "id": "nav:adam-clarke:ISA.24:P:isaiah-24-original-introduction:reading:4",
+          "title": "General images of desolation",
+          "heading_kind": "editorial",
+          "start": 2129,
+          "end": 2619
+        }
+      ]
+    },
+    "f90dc15a544bb75f7b919b04e0fc547c833c48d06bffee354d72021c6c1bab2f": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.25:P:isaiah-25-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/25.json",
+        "chapter_file_sha256": "537e708fc2342a395cbfb4b26ebaf88b3dd8fcddf622c86436675f502d5ce842",
+        "section_id": "nav:adam-clarke:ISA.25:P:isaiah-25-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.25.1-1:23:639404:3015",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "f90dc15a544bb75f7b919b04e0fc547c833c48d06bffee354d72021c6c1bab2f",
+        "character_span": [
+          33,
+          2779
+        ]
+      },
+      "text_length": 2221,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.25:P:isaiah-25-original-introduction:reading:1",
+          "title": "Thanksgiving and future blessings",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 742
+        },
+        {
+          "id": "nav:adam-clarke:ISA.25:P:isaiah-25-original-introduction:reading:2",
+          "title": "Feast, resurrection and hope",
+          "heading_kind": "editorial",
+          "start": 742,
+          "end": 1072
+        },
+        {
+          "id": "nav:adam-clarke:ISA.25:P:isaiah-25-original-introduction:reading:3",
+          "title": "Relationship to preceding prophecies",
+          "heading_kind": "editorial",
+          "start": 1072,
+          "end": 1545
+        },
+        {
+          "id": "nav:adam-clarke:ISA.25:P:isaiah-25-original-introduction:reading:4",
+          "title": "The wider prophetic context",
+          "heading_kind": "editorial",
+          "start": 1545,
+          "end": 2221
+        }
+      ]
+    },
+    "347fc288e351f5aa836437214c3a01a334503964e2ede425f4cdf1b5044b9d95": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.26:P:isaiah-26-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/26.json",
+        "chapter_file_sha256": "d4f2b3bf22fcd471345e352bae7be64031a26b4f910745e9991a304745883ba7",
+        "section_id": "nav:adam-clarke:ISA.26:P:isaiah-26-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.26.1-1:23:657394:3167",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "347fc288e351f5aa836437214c3a01a334503964e2ede425f4cdf1b5044b9d95",
+        "character_span": [
+          33,
+          2531
+        ]
+      },
+      "text_length": 1902,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.26:P:isaiah-26-original-introduction:reading:1",
+          "title": "Character of the hymn",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 515
+        },
+        {
+          "id": "nav:adam-clarke:ISA.26:P:isaiah-26-original-introduction:reading:2",
+          "title": "The chorus and the prophet",
+          "heading_kind": "editorial",
+          "start": 515,
+          "end": 1322
+        },
+        {
+          "id": "nav:adam-clarke:ISA.26:P:isaiah-26-original-introduction:reading:3",
+          "title": "Confession, deliverance and patience",
+          "heading_kind": "editorial",
+          "start": 1322,
+          "end": 1902
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -45004,6 +45465,133 @@
       ],
       "source_scope_observations": [
         "Isaiah 3–14 contain substantive indexed introductions. Isaiah 7, 10 and 11 lack separated reader spans; preserve existing source and flag scope. Retain historical and theological claims as Clarke's source text, including Babylonian and Assyrian chronology, Isaiah 6 'Diving conduct', Isaiah 7 'advises', Isaiah 8 anomalous reference 'Isa 8:9, 23 8:10', Isaiah 12 feast custom and Talmud/Kimchi/Targum discussion, Isaiah 13 apparent 'indicted' and '60 happily', historical warfare and burial customs. No independent certification or source rewrite. Independent raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "f23abaf1efcc22063c1675d7cdc5695c5164a085",
+      "method": "Checkpoint 183: individually reviewed Adam Clarke Isaiah 15–26; natural thematic reading transitions, short coherent outlines retained",
+      "records": [
+        {
+          "title": "Isaiah 15 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.15:P:isaiah-15-original-introduction",
+          "hash": "49fb0ba769700178bbba0bd1eec9bf7c595f35e0b06673e307bb17ea933b4731",
+          "sections": 3,
+          "length": 1335,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 877
+        },
+        {
+          "title": "Isaiah 17 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.17:P:isaiah-17-original-introduction",
+          "hash": "4bfb425de35213ca3857b96fb41d5b8f8ace74b185081b7e2a5672e3dd4385bd",
+          "sections": 3,
+          "length": 1351,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 751
+        },
+        {
+          "title": "Isaiah 18 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.18:P:isaiah-18-original-introduction",
+          "hash": "e7d342aa98b2e46af5c6e283c2e7769cf25808e5c75840c9ebaa43a95ad7adc1",
+          "sections": 2,
+          "length": 965,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 660
+        },
+        {
+          "title": "Isaiah 19 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.19:P:isaiah-19-original-introduction",
+          "hash": "228824f8616fdea4c165a464e49b724b2f82ba374615d6b2c54f45ea3eff9a34",
+          "sections": 4,
+          "length": 2402,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 680
+        },
+        {
+          "title": "Isaiah 20 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.20:P:isaiah-20-original-introduction",
+          "hash": "6417f7e1fca55c5691520bcbb1064bff7605a84dda354a6838f60e471c002ae5",
+          "sections": 3,
+          "length": 1783,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 923
+        },
+        {
+          "title": "Isaiah 21 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.21:P:isaiah-21-original-introduction",
+          "hash": "d27aa5e0fe251eb39ddaa5f97d063310754690b6cdee6fdadcb0d83bdc3ee1e0",
+          "sections": 4,
+          "length": 2337,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 758
+        },
+        {
+          "title": "Isaiah 22 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.22:P:isaiah-22-original-introduction",
+          "hash": "84d696d64ba7139b03904fc44450b7f2a3c5edcf3a65d8513bceeba8cc846f19",
+          "sections": 3,
+          "length": 1806,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 702
+        },
+        {
+          "title": "Isaiah 24 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.24:P:isaiah-24-original-introduction",
+          "hash": "23338f4f9bc34b050714af689c671e40a91c69ac0e1636231653398e1f01cc87",
+          "sections": 4,
+          "length": 2619,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 857
+        },
+        {
+          "title": "Isaiah 25 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.25:P:isaiah-25-original-introduction",
+          "hash": "f90dc15a544bb75f7b919b04e0fc547c833c48d06bffee354d72021c6c1bab2f",
+          "sections": 4,
+          "length": 2221,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 742
+        },
+        {
+          "title": "Isaiah 26 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.26:P:isaiah-26-original-introduction",
+          "hash": "347fc288e351f5aa836437214c3a01a334503964e2ede425f4cdf1b5044b9d95",
+          "sections": 3,
+          "length": 1902,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 807
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Isaiah 16 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.16:P:isaiah-16-original-introduction",
+          "hash": "bbddaa68a490640fc6004e60edb2cdb25c2c740ebd251ee89cfe44dab235590e",
+          "length": 857,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 23 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.23:P:isaiah-23-original-introduction",
+          "hash": "496445b6838693f71bfbcc7799b6d0d05a30496daf85d5420a2e70737b11f760",
+          "length": 724,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Isaiah 15–26: retain Clarke's and quoted Lowth's historical hypotheses and theological interpretations as source views, not independently certified. Isaiah 15–17 Moab/Damascus chronology, Isaiah 18 uncertain identification and 'an indignation', Isaiah 19 Egyptian chronology and population estimates, Isaiah 20 proposed Sargon/Sennacherib identification and uncertainty, Isaiah 22 alternative invasions and Eliakim typology, Isaiah 24 alternative historical referents, Isaiah 25 'various tines' and resurrection interpretation, Isaiah 26 resurrection typology preserved. Independent raw archive checksum pending.",
+        "No separated reader span in Isaiah 20, 24; source scope review pending."
       ]
     }
   ]
