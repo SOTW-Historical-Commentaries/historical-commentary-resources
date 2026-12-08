@@ -1,0 +1,322 @@
+{
+  "version": "c3-assistant-draft-v1",
+  "selection": "All 42 frozen sample records whose C2 evidence contains full text (<=1600 UTF-16); 32 remaining records have only anchor previews and are not semantically adjudicated here.",
+  "nav": {
+    "sword:mhc:PRO.15.12-12:20:619433:1251": [
+      [
+        null,
+        "Opening verse and the scorner's resistance",
+        false
+      ],
+      [
+        "1. He cannot endure the checks",
+        "Resistance to the voice of conscience",
+        true,
+        "1."
+      ],
+      [
+        "2. He cannot endure the advice",
+        "Resistance to wise correction",
+        true,
+        "2."
+      ]
+    ],
+    "sword:mhc:PRO.19.21-21:20:799975:1860": [
+      [
+        null,
+        "Opening verse and context",
+        false
+      ],
+      [
+        "1. Men projecting.",
+        "The many plans of the human heart",
+        true,
+        "1."
+      ],
+      [
+        "2. God overruling.",
+        "God's unchanging counsel over human plans",
+        true,
+        "2."
+      ]
+    ],
+    "sword:mhc:PRO.22.6-6:20:908510:1940": [
+      [
+        null,
+        "Opening verse and context",
+        false
+      ],
+      [
+        "1. A great duty enjoined",
+        "The duty of guiding children",
+        true,
+        "1."
+      ],
+      [
+        "2. A good reason for it",
+        "The lasting value of early instruction",
+        true,
+        "2."
+      ]
+    ],
+    "sword:mhc:PRO.27.2-2:20:1119323:1071": [
+      [
+        null,
+        "Opening verse and context",
+        false
+      ],
+      [
+        "1. We must do that which is commendable",
+        "Living in a commendable way",
+        true,
+        "1."
+      ],
+      [
+        "2. When we have done it",
+        "Avoiding self-praise",
+        true,
+        "2."
+      ]
+    ],
+    "sword:clarke:GEN.49.4-4:1:1324196:2105": [
+      [
+        null,
+        "The meaning of unstable conduct",
+        true
+      ],
+      [
+        "Thou shalt not excel -",
+        "Reuben's loss of eminence",
+        true
+      ],
+      [
+        "Then thou didst defile -",
+        "The defilement of Jacob's couch",
+        true
+      ],
+      [
+        "5. Simeon and Levi, brethren:",
+        "Following verses in the original entry",
+        false
+      ]
+    ],
+    "MAT.28.18-20": [
+      [
+        null,
+        "Christ's authority and the church's mission",
+        true
+      ],
+      [
+        "Sometimes we say numbers do not matter",
+        "Reaching people rather than protecting comfort",
+        true
+      ]
+    ],
+    "PSA.25.4-5": [
+      [
+        null,
+        "David's desire to learn God's ways",
+        true
+      ],
+      [
+        "We cannot hand our responsibility",
+        "Personal and family responsibility to learn Scripture",
+        true
+      ]
+    ],
+    "REV.14.14-16": [
+      [
+        null,
+        "The authority of the Son of Man",
+        true
+      ],
+      [
+        "The picture of the sickle is decisive",
+        "Understanding the first harvest",
+        true
+      ],
+      [
+        "The two scenes in Revelation 14 are different.",
+        "Contrasting the harvests and trusting God's timing",
+        true
+      ]
+    ],
+    "REV.14.9-11": [
+      [
+        null,
+        "The third angel and the cup of judgment",
+        true
+      ],
+      [
+        "Notice the wording of verse 10.",
+        "Full-strength wrath and enduring punishment",
+        true
+      ],
+      [
+        "Our culture has made light of hell",
+        "The danger of trivializing judgment",
+        true
+      ]
+    ],
+    "ROM.5.8": [
+      [
+        null,
+        "God's love demonstrated while we were sinners",
+        true
+      ],
+      [
+        "Trying to clean ourselves up before coming to Christ",
+        "Receiving and extending undeserved love",
+        true
+      ]
+    ],
+    "sword:jfb:2TH.1.3-3:14:9133:1472": [
+      [
+        null,
+        "Thanksgiving for answered prayer",
+        true
+      ],
+      [
+        "\"We are bound\" expresses",
+        "The duty and fittingness of thanksgiving",
+        true
+      ]
+    ],
+    "sword:jfb:LEV.18.18-18:3:143117:1511": [
+      [
+        null,
+        "The marginal reading and polygamy",
+        true
+      ],
+      [
+        "The second interpretation forms the ground",
+        "The question of marriage to a wife's sister",
+        true
+      ]
+    ],
+    "sword:jfb:NUM.2.3-3:4:11028:1295": [
+      [
+        null,
+        "Judah's position and leadership in the camp",
+        true
+      ],
+      [
+        "Nahshon--",
+        "Nahshon and the tribal leaders",
+        true
+      ]
+    ],
+    "sword:jfb:PHP.4.7-7:11:144286:1947": [
+      [
+        null,
+        "God's peace in answer to anxious care",
+        true
+      ],
+      [
+        "shall keep--",
+        "God's peace guarding the heart and thoughts",
+        true
+      ]
+    ],
+    "sword:calvincommentaries:DEU.33.17-17:208:245288:1606": [
+      [
+        null,
+        "Joseph's glory and strength",
+        true
+      ],
+      [
+        "At the end of the verse",
+        "The blessing shared by Ephraim and Manasseh",
+        true
+      ]
+    ],
+    "sword:calvincommentaries:GEN.45.3-3:1:3057680:1605": [
+      [
+        null,
+        "Joseph's kindness toward his fearful brothers",
+        true
+      ],
+      [
+        "By this example we are taught",
+        "Moderation when correcting the repentant",
+        true
+      ]
+    ],
+    "helloao:john-gill:1CH.26.28:item25": [
+      [
+        null,
+        "Spoils dedicated toward the temple",
+        true
+      ],
+      [
+        "and whosoever had dedicated anything,",
+        "Shelomith's responsibility for the treasures",
+        true
+      ]
+    ],
+    "helloao:john-gill:1SA.30.9:item8": [
+      [
+        null,
+        "David's pursuit and the location of Besor",
+        true
+      ],
+      [
+        "where those that were left behind stayed:",
+        "Where the two hundred remained",
+        true
+      ]
+    ],
+    "helloao:john-gill:ACT.5.41:item40": [
+      [
+        null,
+        "The apostles' departure and textual readings",
+        true
+      ],
+      [
+        "the shame they suffered for him was",
+        "Suffering shame as an honor for Christ",
+        true
+      ]
+    ],
+    "helloao:john-gill:LEV.15.13:item12": [
+      [
+        null,
+        "The end of the disorder and seven days of cleansing",
+        true
+      ],
+      [
+        "and wash his clothes,",
+        "Washing, ceremonial cleansing and spiritual application",
+        true
+      ]
+    ]
+  },
+  "scope": {
+    "sword:clarke:1CH.6.1-1:13:63041:1028": "Reader text includes a chapter outline and verse-one exposition. Route/intro overlap must be independently checked; no replacement or suppression.",
+    "sword:clarke:1CH.7.1-1:13:71063:730": "Reader-visible text is a chapter genealogy outline without identifiable verse-one exposition. Protect existing intro projection and route to exception review; do not alter source.",
+    "sword:jfb:GEN.28.1-1:1:305399:780": "Original chapter and passage heading precede verse exposition. Existing introduction projections must be checked before adding navigation.",
+    "sword:kd:PSA.67.1-1:20:1799949:2062": "Harvest Thanksgiving Song reads as a psalm-level overview and stanza analysis. Existing intro scope/verse route must be checked; no replacement."
+  },
+  "continuous": {
+    "sword:clarke:1CH.1.5-5:13:19120:343": "Two brief Targum readings make a single textual note.",
+    "sword:clarke:1KI.6.11-11:11:101520:549": "One compact comparison of the revelation's timing and purpose.",
+    "sword:clarke:JOB.22.14-14:18:568412:242": "One short explanatory statement.",
+    "sword:clarke:NUM.31.3-3:4:482022:699": "One coherent argument about the divine commission; retain the historical author's qualifications.",
+    "DAN.2.20-21": "One cohesive observation about divine sovereignty.",
+    "JER.27.4-7": "One coherent exposition with a necessary qualification about pagan rulers.",
+    "sword:jfb:DEU.33.26-29:5:274560:628": "Two compact related clauses on God's protection, not enough to benefit from separate navigation.",
+    "sword:jfb:ISA.14.6-6:23:319201:461": "Short lexical/translation note, keep citations inline.",
+    "sword:jfb:PSA.37.21-22:19:255386:439": "Single brief contrast of ability and moral disposition.",
+    "sword:calvincommentaries:JER.38.3-3:213:6047520:578": "Single brief explanation of Jeremiah's warning.",
+    "sword:calvincommentaries:JHN.13.4-4:244:1585969:579": "Short garment explanation; preserve source ending as received.",
+    "helloao:john-gill:NUM.19.1:item0": "Chronology explanation plus formula; no artificial second heading.",
+    "helloao:john-gill:NUM.5.30:item29": "Short continuous sequence of ritual clauses; potential lexical navigation not necessary.",
+    "sword:kd:2KI.21.23-25:13:557251:400": "Brief narrative clarification including the Hebrew people-of-the-land expression.",
+    "sword:kd:EXO.1.17-17:2:30142:244": "Single explanatory sentence with Hebrew term.",
+    "sword:kd:ISA.44.23-23:24:2061804:1539": "Borderline: cosmic rejoicing, depths clarification and prophetic-unit closure remain coherent. Optional navigation merits independent review; no forced headings.",
+    "sword:kd:NUM.16.31-33:4:350495:792": "Compact narrative and connected scope/word clarifications; independent reviewer may prefer navigation, but preserve continuous default."
+  },
+  "protected": [
+    "ROM.13"
+  ]
+}

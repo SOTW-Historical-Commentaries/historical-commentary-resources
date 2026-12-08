@@ -4,8 +4,8 @@
   "source_main": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
   "checkpoint_branch": "commentary-navigation-gate-a-2026-12-08",
   "gate": "C",
-  "status": "PASS_C1_HOSTED_REPLAY_HELDOUT_PRESELECTED_NOT_EVALUATED",
-  "prior_checkpoint": "2ea361f6f203ec6889fa80abe70fde342486b5e8",
+  "status": "PASS_C2_TECHNICAL_C3_PARTIAL_ASSISTANT_CALIBRATION",
+  "prior_checkpoint": "15eca98744db626367f0f00a0a717b95585c9f86",
   "verified": {
     "manifest_books": 66,
     "chapter_files": 7134,
@@ -41,14 +41,14 @@
     "under1500_utf16": 59643
   },
   "pending": [
-    "C2-C3 author-aware extraction and independent held-out evaluation",
-    "C4 actual approved model inference, costs/latency",
-    "C5-C6 scalable queue validation and readiness"
+    "C3: 32 long full-text evaluations, independent exact-slice adjudication, source-scope exception decisions and semantic seam/stitch evaluation; freeze v1 outcomes before any tuning.",
+    "C4: approved inference channel, actual model usage/cost/latency and official tokenizer cross-check; no paid API authorization.",
+    "C5/C6: generalize frozen sample runner to corpus queues, validate quarantine/resume, readiness and Henry-first release decision."
   ],
   "editorial_entries_processed": 17,
   "reader_changed": false,
   "source_changed": false,
-  "next_cursor": "C2: author-aware deterministic candidate dispositions on frozen 74 held-out entries, source apparatus/quotation inspection, then independent C3 evaluation and C4 model authorization/benchmark. Reuse Gate A and B, no new census or full corpus editorial work.",
+  "next_cursor": "Read gate-c/c3-assistant-review-v1.json and review-packet-v1.md; 74/74 C2 source identities passed; C3 short full-text assistant calibration 42/74, 20 draft nav, 17 continuous, 4 scope review, 1 protected, 32 pending. Independent adjudication and actual scalable model inference remain blockers. Do not tune on held-out before frozen results independently assessed. No production writes.",
   "execution": {
     "branch": "commentary-navigation-census-run-2026-12-08",
     "commit": "5d6967ccfa73ead8a715602680228675d280951b",
@@ -139,8 +139,175 @@
         "matthew-henry": 10
       },
       "pilot_overlap": 0,
-      "status": "PRESELECTED_NOT_EVALUATED",
+      "status": "ALL_74_TECHNICALLY_TRIAGED_42_ASSISTANT_FULL_TEXT_REVIEWED",
       "artifact_verified": true
+    },
+    "c2": {
+      "status": "PASS_FROZEN_SAMPLE_TECHNICAL_TRIAGE",
+      "rule_commit": "69c8b3694c04dda8a21a47f6b2816b6d81a6eac4",
+      "triage_commit": "15eca98744db626367f0f00a0a717b95585c9f86",
+      "by_author": {
+        "matthew-henry": {
+          "count": 10,
+          "dispositions": {
+            "CANDIDATE": 10
+          },
+          "words": 9649,
+          "utf16": 51142,
+          "short_full_text": 4
+        },
+        "adam-clarke": {
+          "count": 12,
+          "dispositions": {
+            "CANDIDATE": 8,
+            "CONTINUOUS_PROVISIONAL": 4
+          },
+          "words": 3592,
+          "utf16": 20178,
+          "short_full_text": 7
+        },
+        "jacob-lannom": {
+          "count": 9,
+          "dispositions": {
+            "CANDIDATE": 6,
+            "CONTINUOUS_PROVISIONAL": 2,
+            "PROTECTED": 1
+          },
+          "words": 1680,
+          "utf16": 9367,
+          "short_full_text": 8
+        },
+        "jamieson-fausset-brown": {
+          "count": 11,
+          "dispositions": {
+            "CANDIDATE": 7,
+            "CONTINUOUS_PROVISIONAL": 4
+          },
+          "words": 2162,
+          "utf16": 12530,
+          "short_full_text": 8
+        },
+        "john-calvin": {
+          "count": 11,
+          "dispositions": {
+            "CANDIDATE": 9,
+            "CONTINUOUS_PROVISIONAL": 2
+          },
+          "words": 5851,
+          "utf16": 32841,
+          "short_full_text": 4
+        },
+        "john-gill": {
+          "count": 9,
+          "dispositions": {
+            "CANDIDATE": 7,
+            "CONTINUOUS_PROVISIONAL": 2
+          },
+          "words": 2535,
+          "utf16": 13785,
+          "short_full_text": 6
+        },
+        "keil-delitzsch": {
+          "count": 12,
+          "dispositions": {
+            "CANDIDATE": 8,
+            "CONTINUOUS_PROVISIONAL": 4
+          },
+          "words": 28669,
+          "utf16": 160843,
+          "short_full_text": 5
+        }
+      },
+      "dispositions": {
+        "CANDIDATE": 55,
+        "CONTINUOUS_PROVISIONAL": 18,
+        "PROTECTED": 1
+      },
+      "total_words": 54138,
+      "total_utf16": 300686,
+      "short_full_text": 42,
+      "quote_candidate": 11,
+      "actual_notes": 11,
+      "actual_titles": 10,
+      "source_licenses": {
+        "Public Domain": 56,
+        "accepted public collection": 9,
+        "https://creativecommons.org/publicdomain/mark/1.0/": 9
+      },
+      "long_entries": [
+        {
+          "id": "sword:kd:GEN.1.24-31:1:145387:19292",
+          "units": 15971,
+          "words": 2779,
+          "chunks": 3,
+          "first": {
+            "start": 0,
+            "end": 6000,
+            "sha256": "b4d9732bac35c1387f2a29baf6d8503a8d4d0f9f1fb6301aab843e14feeb4349",
+            "context_start": 0,
+            "context_end": 6600,
+            "context_sha256": "afad49d9dbbcb7c90a93855c87734d545207f9c4d9abf1db2b02bf90bfa13004"
+          },
+          "last": {
+            "start": 12001,
+            "end": 15971,
+            "sha256": "ea95a34b7e144d6a0893f4795ba43f4af2429d293d394c500f588d7dc3610c13",
+            "context_start": 11401,
+            "context_end": 15971,
+            "context_sha256": "0959f74c6fc7ca7d113e7a989063b56592a36cc1a9cf988d3008f397b03e9603"
+          },
+          "seams": 2
+        },
+        {
+          "id": "sword:kd:JOB.42.17-17:19:2204280:140314",
+          "units": 112350,
+          "words": 20073,
+          "chunks": 19,
+          "first": {
+            "start": 0,
+            "end": 5998,
+            "sha256": "b85c7b1a837a25e28df062f1189dff84834650499f93586bef8f1c46d53fe8e0",
+            "context_start": 0,
+            "context_end": 6598,
+            "context_sha256": "96f5bc30e5e2cffe206287d296fc4e55d3f07ec9e787f88d03cb35cac0cd0c3e"
+          },
+          "last": {
+            "start": 107955,
+            "end": 112350,
+            "sha256": "7ce68a65d239138266407a26cab4a7a21d6e414ef40d1610aac11b108ecbf583",
+            "context_start": 107355,
+            "context_end": 112350,
+            "context_sha256": "158341227a68ee3ef9ea350f3d47cbeb5812d8375fc084f8bb980b7f6285d59b"
+          },
+          "seams": 18
+        }
+      ],
+      "anchors": 301,
+      "records_with_shared_scope": 17,
+      "exact_replay_each_author": true,
+      "cli_parsed_not_hosted": true
+    },
+    "c3": {
+      "status": "PARTIAL_ASSISTANT_CALIBRATION_NOT_INDEPENDENTLY_ACCEPTED",
+      "counts": {
+        "KEEP_CONTINUOUS": 17,
+        "SCOPE_REVIEW": 4,
+        "FULL_TEXT_REVIEW_PENDING": 32,
+        "DRAFT_NAVIGATION": 20,
+        "PROTECTED": 1
+      },
+      "labels": 43,
+      "sections": 48,
+      "exact_reconstruction": 20,
+      "provisional_candidate_recall": {
+        "retained": 19,
+        "useful": 20,
+        "ratio": 0.95,
+        "scope": "Self-review on full-text short subset only; NOT independent or representative."
+      },
+      "independent_review": false,
+      "semantic_seam_test": false,
+      "actual_inference": false
     }
   }
 }

@@ -1,0 +1,18 @@
+function review(all,spec,sha256,validatePlan,boundary,validBoundary){
+ const cases=[],plans=[];let labels=0,sections=0;const ids=new Set();
+ for(const r of all){let status,reason,plan=null;const a=spec.nav[r.id],s=spec.scope[r.id],c=spec.continuous[r.id];
+ if(r.review_text===null){if(a||s||c||spec.protected.includes(r.id))throw Error("unexpected reviewed long "+r.id);status="FULL_TEXT_REVIEW_PENDING";reason="Long entry: anchor evidence only in saved triage; no semantic label or adjudication asserted."}
+ else {const text=r.review_text;if(sha256(text)!==r.text_sha256||text.length!==r.utf16)throw Error("review text hash mismatch "+r.id);
+ if(a){status="DRAFT_NAVIGATION";reason=r.disposition==="CONTINUOUS_PROVISIONAL"?"Potential missed useful navigation: short clause-based entry. Assistant review only.":"Source-grounded distinct concepts; assistant draft only.";const prefix=sha256(r.author+"|"+r.id+"|"+r.text_sha256+"|"+spec.version).slice(0,16);const starts=a.map(x=>boundary(text,x[0]));const pp=a.map((x,i)=>{const start=starts[i],end=starts[i+1]??text.length;if(!validBoundary(text,start)||!validBoundary(text,end)||start>=end||i===0&&start!==0)throw Error("invalid anchor "+r.id);const slice=text.slice(start,end);if(x[3]&&!slice.startsWith(x[3]))throw Error("original marker mismatch");return{id:prefix+"-s"+String(i+1).padStart(2,"0"),start,end,slice_sha256:sha256(slice),kind:"COMMENTARY",label:x[1],label_kind:x[2]?"EDITORIAL_CONCEPT":"EDITORIAL_CONTROL",original_marker:x[3]??null,depth:0,navigation:x[2],parent_section_id:null}});plan={author:r.author,entry_id:r.id,source_commit:"6cf36613ec7929e477bc3aa7e25c61332bdf9470",source_path:r.path,source_file_sha256:r.file_sha256,source_record_sha256:r.record_sha256,source_scope:r.scope,scope_type:r.scope_type,source_version:r.version,reader_text_sha256:r.text_sha256,utf16:r.utf16,plan_version:spec.version,disposition:"DRAFT_NAVIGATION_NOT_ACCEPTED",sections:pp,quote_ranges:[],quote_policy:"No quotation collapsed; all text remains in the exact source sequence.",editorial_review_status:"ASSISTANT_DRAFT_PENDING_INDEPENDENT_REVIEW"};validatePlan(text,plan);for(const p of pp){if(ids.has(p.id))throw Error("duplicate section id");ids.add(p.id)}labels+=pp.filter(p=>p.navigation).length;sections+=pp.length;plans.push(plan)}
+ else if(s){status="SCOPE_REVIEW";reason=s}
+ else if(c){status="KEEP_CONTINUOUS";reason=c}
+ else if(spec.protected.includes(r.id)&&r.disposition==="PROTECTED"){status="PROTECTED";reason="Accepted Lannom chapter introduction. No replacement plan."}
+ else throw Error("unadjudicated short case "+r.author+"|"+r.id)
+ }
+ cases.push({author:r.author,id:r.id,path:r.path,reader_text_sha256:r.text_sha256,utf16:r.utf16,triage:r.disposition,status,reason,plan_id:plan?plan.sections[0].id.split("-s")[0]:null});
+ }
+ const counts={};for(const x of cases)counts[x.status]=(counts[x.status]??0)+1;const navCases=cases.filter(x=>x.status==="DRAFT_NAVIGATION"),retained=navCases.filter(x=>x.triage==="CANDIDATE").length;
+ if(cases.length!==74||navCases.length!==20||counts.FULL_TEXT_REVIEW_PENDING!==32||counts.PROTECTED!==1||counts.SCOPE_REVIEW!==4||counts.KEEP_CONTINUOUS!==17)throw Error("review count mismatch "+JSON.stringify(counts));
+ return {version:spec.version,status:"PARTIAL_ASSISTANT_CALIBRATION_NOT_INDEPENDENTLY_ACCEPTED",selection:spec.selection,counts,labels,sections,exact_reconstruction:plans.length,provisional_candidate_recall:{retained,useful:navCases.length,ratio:retained/navCases.length,scope:"Self-review on full-text short subset only; NOT independent or representative."},independent_review:false,semantic_inference_benchmark:false,cases,plans};
+}
+export {review};
