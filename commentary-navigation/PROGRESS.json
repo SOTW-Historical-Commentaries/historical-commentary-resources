@@ -5,7 +5,7 @@
   "checkpoint_branch": "commentary-navigation-gate-a-2026-12-08",
   "gate": "C",
   "status": "C4_OFFLINE_REQUESTS_VALIDATED_C3_INDEPENDENT_AND_INFERENCE_BLOCKED",
-  "prior_checkpoint": "b2ff044b96eb6c260cedccf2e48ca05b7359075b",
+  "prior_checkpoint": "ca42252ca762607ed8235b7e09e4fbe005dfe3c7",
   "verified": {
     "manifest_books": 66,
     "chapter_files": 7134,
@@ -48,7 +48,7 @@
   "editorial_entries_processed": 17,
   "reader_changed": false,
   "source_changed": false,
-  "next_cursor": "Checkpoint 09: all 73 eligible frozen-sample requests prepared twice and hash-verified. One protected skip; 8 shards. Run isolated Node/official SDK offline validation when possible, then obtain explicit owner authorization and approved inference channel for bounded 73-case benchmark; C3 independent acceptance and 32 long plan judgments remain pending. Do not redo A/B/C1/C2 or overwrite existing 20 draft plans.",
+  "next_cursor": "Checkpoint 09: launch the single isolated offline verification workflow on commentary-navigation-gate-c4-offline-run-2026-12-08; validate C2/C3 standalone replay, C4 73-request disk resume, official tokenizer SDK parity and synthetic ingest/quarantine. Then owner authorization and approved inference channel for the bounded 73-case benchmark; independent C3 acceptance and long-entry semantic evaluation remain open. No production writes or broad editorial rollout.",
   "execution": {
     "branch": "commentary-navigation-census-run-2026-12-08",
     "commit": "5d6967ccfa73ead8a715602680228675d280951b",
@@ -348,7 +348,16 @@
       "positive_tests": 2,
       "actual_inference": false,
       "official_sdk_crosscheck": false,
-      "cli_parsed_not_executed": true
+      "cli_parsed_not_executed": true,
+      "offline_hosted_verification": {
+        "status": "READY_NOT_RUN",
+        "branch": "commentary-navigation-gate-c4-offline-run-2026-12-08",
+        "commit": "666baf5cd4be28498e20215a85803ed99da1f79c",
+        "never_merge": true,
+        "workflow": "https://github.com/SOTW-Historical-Commentaries/historical-commentary-resources/actions/workflows/reader-discovery-smoke.yml",
+        "manual_dispatch_required": true,
+        "paid_inference": false
+      }
     },
     "c5": {
       "status": "OFFLINE_SHARDS_AND_IDEMPOTENT_INGEST_IMPLEMENTED_RUNTIME_VERIFICATION_PENDING",
