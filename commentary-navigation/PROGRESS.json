@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "source_main": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "checkpoint_branch": "commentary-navigation-gate-a-2026-12-08",
+  "gate": "A",
+  "status": "PARTIAL_NOT_PASSED",
+  "verified": {
+    "manifest_books": 66,
+    "original_records_manifest": 92071,
+    "visible_records_manifest_64_books": 88295,
+    "verse_author_routes_manifest": 143505,
+    "chapter_files": 7134,
+    "chapter_bytes": 743533850,
+    "jacob_unique_scopes": 74,
+    "esther9_sample_entries": 70,
+    "calvin_romans8_sample_entries": 39
+  },
+  "pending": [
+    "all unique routed source entries",
+    "author distributions",
+    "exact reader text variants",
+    "quote boundaries",
+    "token and effort model",
+    "census utility corpus execution"
+  ],
+  "next_cursor": "Obtain clean source checkout at pinned main; run draft census utility, reconcile exception records, validate exact reader variant and complete Gate A before Gate B.",
+  "editorial_entries_processed": 0,
+  "reader_changed": false,
+  "source_changed": false
+}
