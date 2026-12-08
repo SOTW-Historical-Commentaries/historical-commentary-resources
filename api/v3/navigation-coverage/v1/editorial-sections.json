@@ -37921,6 +37921,152 @@
           "end": 1069
         }
       ]
+    },
+    "c9ceaa97ee84e53b89c1ab0ee9daa46762debf0672d26db74d35a2cfdbea20f8": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:EZK.40:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/adam-clarke/EZK/40.json",
+        "chapter_file_sha256": "7adc7d720cc16b9abde2f986984d73b782658094f7f98b14c7817396d3e18b4b",
+        "section_id": "nav:adam-clarke:EZK.40:P:introduction",
+        "source_entry_id": "sword:clarke:EZK.40.1-1:26:484021:7637",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "c9ceaa97ee84e53b89c1ab0ee9daa46762debf0672d26db74d35a2cfdbea20f8",
+        "character_span": [
+          33,
+          3103
+        ]
+      },
+      "text_length": 2165,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:EZK.40:P:introduction:reading:1",
+          "title": "The ruined temple and purpose of the vision",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 775
+        },
+        {
+          "id": "nav:adam-clarke:EZK.40:P:introduction:reading:2",
+          "title": "Messianic and church interpretation of the temple",
+          "heading_kind": "editorial",
+          "start": 775,
+          "end": 1560
+        },
+        {
+          "id": "nav:adam-clarke:EZK.40:P:introduction:reading:3",
+          "title": "The chapter's architectural outline",
+          "heading_kind": "editorial",
+          "start": 1560,
+          "end": 1992
+        },
+        {
+          "id": "nav:adam-clarke:EZK.40:P:introduction:reading:4",
+          "title": "Reference to the temple plan and map",
+          "heading_kind": "editorial",
+          "start": 1992,
+          "end": 2165
+        }
+      ]
+    },
+    "c7f096a597a5dd7f977a43e77e718d4ab439ca1c442769f50ab1663f9ed910b9": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:DAN.2:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-daniel-2026-11-11/authors/adam-clarke/DAN/2.json",
+        "chapter_file_sha256": "8ae83749f8c97d63505eb80dd47a274644e5f61c187ef3d42236d40a9e8ffdd1",
+        "section_id": "nav:adam-clarke:DAN.2:P:introduction",
+        "source_entry_id": "sword:clarke:DAN.2.1-1:27:28929:2919",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "c7f096a597a5dd7f977a43e77e718d4ab439ca1c442769f50ab1663f9ed910b9",
+        "character_span": [
+          33,
+          2236
+        ]
+      },
+      "text_length": 1628,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:DAN.2:P:introduction:reading:1",
+          "title": "The king's dream and the diviners' difficulty",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 451
+        },
+        {
+          "id": "nav:adam-clarke:DAN.2:P:introduction:reading:2",
+          "title": "Daniel receives and interprets the dream",
+          "heading_kind": "editorial",
+          "start": 451,
+          "end": 787
+        },
+        {
+          "id": "nav:adam-clarke:DAN.2:P:introduction:reading:3",
+          "title": "The four monarchies and the kingdom of the Messiah",
+          "heading_kind": "editorial",
+          "start": 787,
+          "end": 1435
+        },
+        {
+          "id": "nav:adam-clarke:DAN.2:P:introduction:reading:4",
+          "title": "Daniel and his companions honored",
+          "heading_kind": "editorial",
+          "start": 1435,
+          "end": 1628
+        }
+      ]
+    },
+    "0437e499f94bd0466fbfeedc1a2cedd714948b5b22bbf94a35e51859bb81c9dc": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:DAN.3:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-daniel-2026-11-11/authors/adam-clarke/DAN/3.json",
+        "chapter_file_sha256": "a70f95b5e40c530c229b2d2ce2cbe636de286b8e7a0957299429ff88c72dae27",
+        "section_id": "nav:adam-clarke:DAN.3:P:introduction",
+        "source_entry_id": "sword:clarke:DAN.3.1-1:27:90203:5039",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "0437e499f94bd0466fbfeedc1a2cedd714948b5b22bbf94a35e51859bb81c9dc",
+        "character_span": [
+          33,
+          2640
+        ]
+      },
+      "text_length": 2001,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:DAN.3:P:introduction:reading:1",
+          "title": "The golden image and the king's decree",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 393
+        },
+        {
+          "id": "nav:adam-clarke:DAN.3:P:introduction:reading:2",
+          "title": "The companions' refusal and the furnace",
+          "heading_kind": "editorial",
+          "start": 393,
+          "end": 1132
+        },
+        {
+          "id": "nav:adam-clarke:DAN.3:P:introduction:reading:3",
+          "title": "Divine preservation and the king's response",
+          "heading_kind": "editorial",
+          "start": 1132,
+          "end": 2001
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -49334,6 +49480,111 @@
       ],
       "source_scope_observations": [
         "Ezekiel 27, 28, 30, 33–35, 38 heading-only indexed fragments; additional original introductory material remains in source entry; no separated reader spans. Clarke's Tyre identification, Herodotus and Egyptian chronology, Mameluke and Carthage claims, theological interpretations of Ezekiel 32, 34, 36–37 and Kennicott manuscript conjecture retained without independent certification. Apparent Ezekiel 29 'plain terns', 'skin of off', 31 'lately painting', 32 'at the. same time' retained. Independent raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "e28bf051533480c31e980b0cc28da7bf47f5da3e",
+      "method": "Checkpoint 195: individual source review, natural thematic transitions, compact coherent and heading-only fragments retained",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.40:P:introduction",
+          "hash": "c9ceaa97ee84e53b89c1ab0ee9daa46762debf0672d26db74d35a2cfdbea20f8",
+          "sections": 4,
+          "length": 2165,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 785
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:DAN.2:P:introduction",
+          "hash": "c7f096a597a5dd7f977a43e77e718d4ab439ca1c442769f50ab1663f9ed910b9",
+          "sections": 4,
+          "length": 1628,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 648
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:DAN.3:P:introduction",
+          "hash": "0437e499f94bd0466fbfeedc1a2cedd714948b5b22bbf94a35e51859bb81c9dc",
+          "sections": 3,
+          "length": 2001,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 869
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.39:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.41:P:introduction",
+          "hash": "6eba1ecbd5cf12d30b21931318c06ac5fad6311b46496ebda95d91fcdaba8a20",
+          "length": 147,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.42:P:introduction",
+          "hash": "bbcfa1339c38e7619da849ead5482814ca0ff79248ff1b6397ce8240e5362b0f",
+          "length": 163,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.43:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.44:P:introduction",
+          "hash": "3ead3a9859a4943a45d2d55c4bfb24028ffc3f5cdba9400587103f9bbd28287b",
+          "length": 302,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.45:P:introduction",
+          "hash": "db2ab1b677079b1cb6d6f954a48c29254c3fb6e2084f2c8449438dfcf5edbc5f",
+          "length": 301,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.46:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.47:P:introduction",
+          "hash": "27b4d03b69499108ba7b08eed0a231f49b93443704a36cb4c8bd3576922f5422",
+          "length": 508,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.48:P:introduction",
+          "hash": "5ca6d235195c1c5b7744a112c9e82e4b3a0f4d80cbb7036c80f8e12493b56ed5",
+          "length": 260,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Ezekiel 39, 43 and 46 heading-only indexed fragments; additional original introductory material remains in source entry; no separated reader spans. Ezekiel 39 apparent Apocalypse reference 'Eze 20:7-10', Ezekiel 40 'its date as' and reference to plan/map in Ezekiel 48, Ezekiel 44 'Eze 44:14' retained; original plan/map availability not certified. Clarke's temple typology, Gog and Israel interpretations, chronology and four-monarchy reading of Daniel 2, and Daniel 3 angel interpretation retained without independent certification. Independent raw archive checksum pending."
       ]
     }
   ]
