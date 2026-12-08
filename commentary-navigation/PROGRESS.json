@@ -4,8 +4,8 @@
   "source_main": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
   "checkpoint_branch": "commentary-navigation-gate-a-2026-12-08",
   "gate": "A",
-  "status": "REPRESENTATIVE_VALIDATED_AWAITING_MANUAL_DISPATCH",
-  "prior_checkpoint": "ab331c87e5bffaceaa7ca271da794222eaf395ff",
+  "status": "PASS_CENSUS_RECONCILED",
+  "prior_checkpoint": "b147c7854a5c6c348ccb4f8343758b7f8d092788",
   "verified": {
     "manifest_books": 66,
     "chapter_files": 7134,
@@ -20,19 +20,33 @@
       "from500_to1499": 48,
       "from1500_to2999": 7,
       "at_least3000": 1
-    }
+    },
+    "run_id": 48131887060,
+    "artifact_id": 16199274717,
+    "artifact_sha256": "d7018f083a372e48fefc76d3d018c6ac38515bbd60e2bc091ee05b7ff28ccc19",
+    "zip_and_manifest_verified": true,
+    "representative_hosted_records": 249,
+    "full_unique_reader_keys": 92016,
+    "historical_reader_keys": 91942,
+    "source_hidden": 116,
+    "intro_only_verified": 7,
+    "empty_marker_only_verified": 6,
+    "raw_exceptions": 21,
+    "resolved_exceptions": 21,
+    "unresolved_exceptions": 0,
+    "full_author_distributions_verified": true,
+    "total_words": 31446572,
+    "total_utf16": 172039643,
+    "at_least3000_utf16": 15099,
+    "under1500_utf16": 59643
   },
   "pending": [
-    "owner manual dispatch selecting execution-only branch",
-    "hosted representative validation and full scan",
-    "verify artifact hashes and reconcile exceptions",
-    "full author distributions",
-    "quote-boundary feasibility and token workload"
+    "Gate B bounded pilot only after owner proceeds; validate semantic quality, exact quote and edition boundaries, selected tokenizer and actual processing throughput. No full editorial processing."
   ],
   "editorial_entries_processed": 0,
   "reader_changed": false,
   "source_changed": false,
-  "next_cursor": "Open registered Actions workflow, select commentary-navigation-census-run-2026-12-08 (not main), click Run workflow. Once run exists, retrieve its logs and artifacts, verify pinned commit and manifest, reconcile exceptions; do not begin editorial processing.",
+  "next_cursor": "Gate A structural census passed. Recommend isolated Gate B pilot, 15–25 representative entries across authors, prioritize Henry Esther 9 and supplement Calvin and K&D difficult cases. Gate B semantic and quote validation is not yet authorized or executed. Read gate-a-results.json, gate-a-reconciliation.json, gate-a-final-assessment.md. Raw artifact retained separately in owner Drive archive and GitHub Actions until expiration.",
   "execution": {
     "branch": "commentary-navigation-census-run-2026-12-08",
     "commit": "5d6967ccfa73ead8a715602680228675d280951b",
@@ -40,9 +54,12 @@
     "registered_workflow_path": ".github/workflows/reader-discovery-smoke.yml",
     "manual_launch_url": "https://github.com/SOTW-Historical-Commentaries/historical-commentary-resources/actions/workflows/reader-discovery-smoke.yml",
     "event": "workflow_dispatch",
-    "run_id": null,
+    "run_id": 48131887060,
     "push_runs": 0,
-    "manual_runs": 0,
-    "never_merge": true
+    "manual_runs": 1,
+    "never_merge": true,
+    "job_id": 147709967729,
+    "conclusion": "success",
+    "artifact_id": 16199274717
   }
 }

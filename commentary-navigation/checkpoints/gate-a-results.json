@@ -1,0 +1,475 @@
+{
+  "schema_version": 1,
+  "gate": "A",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "execution_commit": "5d6967ccfa73ead8a715602680228675d280951b",
+  "run_id": 48131887060,
+  "job_id": 147709967729,
+  "artifact_id": 16199274717,
+  "artifact_bytes": 12581104,
+  "artifact_sha256": "d7018f083a372e48fefc76d3d018c6ac38515bbd60e2bc091ee05b7ff28ccc19",
+  "artifact_url": "https://github.com/SOTW-Historical-Commentaries/historical-commentary-resources/actions/runs/48131887060/artifacts/16199274717",
+  "artifact_expiry": "2026-12-22T18:35:07Z",
+  "verified_files": {
+    "full": [
+      {
+        "name": "summary.json",
+        "bytes": 20623,
+        "sha256": "5129b32bb102e5c6d0d978686685dd38edc8582253073f6b38dce4f9c1dcc77a"
+      },
+      {
+        "name": "exceptions.json",
+        "bytes": 50021,
+        "sha256": "068e529f24d481da67870a570498dc6d9ef8d651d4794ff1c543b5b1d2d4c503"
+      },
+      {
+        "name": "records.json",
+        "bytes": 109565388,
+        "sha256": "0f12b2424205a41408e65de51cdf17960244b54bfba00a948a6dd6e9ff4bb5c2"
+      }
+    ],
+    "representative": [
+      {
+        "name": "summary.json",
+        "bytes": 10566,
+        "sha256": "8202b2fecd7e340ff94afcb6cc41039fa84008c7a33e7b377ae2df30c5a6661e"
+      },
+      {
+        "name": "exceptions.json",
+        "bytes": 407,
+        "sha256": "c344499e27c7b4e7f7df931194fbd72ca720ff236c71a0c12d5a5c08c2f6d515"
+      },
+      {
+        "name": "records.json",
+        "bytes": 256020,
+        "sha256": "8e916c6aa93ea55e97416181e93370f3812bb5636ce58de60d048b6c96b6933f"
+      }
+    ]
+  },
+  "reader_helpers_sha256": "b015b389d4ccf9966cb18d0f0418d1f9277d4e52cd475a5ca84b83cf08a852b0",
+  "audit": {
+    "zip_crc": "PASS",
+    "external_digest": "PASS",
+    "manifest_files": "6/6 PASS",
+    "record_distributions": "independently recomputed all fields",
+    "representative_subset": "249/249 exact record matches",
+    "record_keys": "92016 unique, no duplicated keys",
+    "source_conservation": "92071 = 91942 + 116 + 7 + 6",
+    "associations_conservation": "143506 = 143441 included + 65 excluded (52 hidden, 7 intro-only, 6 marker-only)",
+    "scope": "No semantic or production verification implied"
+  },
+  "measurements": {
+    "chapter_files": 7134,
+    "index_files": 1189,
+    "chapter_payload_bytes": 743533850,
+    "books": 66,
+    "original_historical_records": 92071,
+    "source_visible_historical": 91955,
+    "hidden_source_records": 116,
+    "verified_intro_only": 7,
+    "verified_empty_marker_only": 6,
+    "historical_reader_keys": 91942,
+    "jacob_scopes": 74,
+    "jacob_revision": 9,
+    "unique_reader_keys": 92016,
+    "distinct_historical_author_source_hash_pairs": 91932,
+    "verse_author_routes": 143505,
+    "verse_entry_associations": 143506,
+    "total_utf16": 172039643,
+    "total_words": 31446572,
+    "length_bands": {
+      "under500": 26521,
+      "from500_to1499": 33122,
+      "from1500_to2999": 17274,
+      "at_least3000": 15099
+    },
+    "signals": {
+      "roman_candidate": 5355,
+      "numbered_candidate": 37604,
+      "title_markup_candidate": 4786,
+      "superscript_markup_candidate": 4249,
+      "leading_number_candidate": 23082,
+      "multi_verse": 11460
+    },
+    "long_candidate_utf16": 97853714,
+    "long_candidate_words": 17968677,
+    "medium_plus_candidate_words": 24580833,
+    "esther_entries_by_author": {
+      "john-gill": 164,
+      "adam-clarke": 107,
+      "keil-delitzsch": 96,
+      "jamieson-fausset-brown": 61,
+      "matthew-henry": 21,
+      "john-calvin": 0
+    },
+    "missing_manifest_visible_resolved": {
+      "1KI": 1915,
+      "2KI": 1745
+    }
+  },
+  "per_author": {
+    "adam-clarke": {
+      "entries": 20936,
+      "utf16": {
+        "total": 18021252,
+        "min": 36,
+        "p25": 249,
+        "median": 479,
+        "p75": 942,
+        "p90": 1833,
+        "p99": 5966,
+        "max": 37680
+      },
+      "codepoints": {
+        "total": 18021252,
+        "min": 36,
+        "p25": 249,
+        "median": 479,
+        "p75": 942,
+        "p90": 1833,
+        "p99": 5966,
+        "max": 37680
+      },
+      "words": {
+        "total": 3258714,
+        "min": 7,
+        "p25": 47,
+        "median": 88,
+        "p75": 171,
+        "p90": 329,
+        "p99": 1058,
+        "max": 6574
+      },
+      "length_bands": {
+        "under500": 10821,
+        "from500_to1499": 7248,
+        "from1500_to2999": 1940,
+        "at_least3000": 927
+      },
+      "signals": {
+        "roman_candidate": 252,
+        "numbered_candidate": 1888,
+        "title_markup_candidate": 403,
+        "superscript_markup_candidate": 0,
+        "leading_number_candidate": 0,
+        "multi_verse": 1
+      },
+      "multiple_paragraphs": 3769,
+      "projection_overrides": 26,
+      "words_at_least3000_utf16": 895240,
+      "words_at_least1500_utf16": 1609146
+    },
+    "jacob-lannom": {
+      "entries": 74,
+      "utf16": {
+        "total": 69424,
+        "min": 270,
+        "p25": 518,
+        "median": 833,
+        "p75": 1115,
+        "p90": 1366,
+        "p99": 2527,
+        "max": 3221
+      },
+      "codepoints": {
+        "total": 69424,
+        "min": 270,
+        "p25": 518,
+        "median": 833,
+        "p75": 1115,
+        "p90": 1366,
+        "p99": 2527,
+        "max": 3221
+      },
+      "words": {
+        "total": 12378,
+        "min": 53,
+        "p25": 92,
+        "median": 150,
+        "p75": 203,
+        "p90": 240,
+        "p99": 449,
+        "max": 563
+      },
+      "length_bands": {
+        "under500": 18,
+        "from500_to1499": 48,
+        "from1500_to2999": 7,
+        "at_least3000": 1
+      },
+      "signals": {
+        "roman_candidate": 0,
+        "numbered_candidate": 4,
+        "title_markup_candidate": 0,
+        "superscript_markup_candidate": 0,
+        "leading_number_candidate": 0,
+        "multi_verse": 0
+      },
+      "multiple_paragraphs": 57,
+      "projection_overrides": 0,
+      "words_at_least3000_utf16": 563,
+      "words_at_least1500_utf16": 3128
+    },
+    "jamieson-fausset-brown": {
+      "entries": 16881,
+      "utf16": {
+        "total": 9590502,
+        "min": 14,
+        "p25": 197,
+        "median": 395,
+        "p75": 716,
+        "p90": 1220,
+        "p99": 2923,
+        "max": 10156
+      },
+      "codepoints": {
+        "total": 9590502,
+        "min": 14,
+        "p25": 197,
+        "median": 395,
+        "p75": 716,
+        "p90": 1220,
+        "p99": 2923,
+        "max": 10156
+      },
+      "words": {
+        "total": 1706852,
+        "min": 2,
+        "p25": 35,
+        "median": 70,
+        "p75": 127,
+        "p90": 216,
+        "p99": 519,
+        "max": 1820
+      },
+      "length_bands": {
+        "under500": 10126,
+        "from500_to1499": 5676,
+        "from1500_to2999": 931,
+        "at_least3000": 148
+      },
+      "signals": {
+        "roman_candidate": 43,
+        "numbered_candidate": 14264,
+        "title_markup_candidate": 1192,
+        "superscript_markup_candidate": 0,
+        "leading_number_candidate": 13630,
+        "multi_verse": 2640
+      },
+      "multiple_paragraphs": 718,
+      "projection_overrides": 0,
+      "words_at_least3000_utf16": 106280,
+      "words_at_least1500_utf16": 432135
+    },
+    "john-calvin": {
+      "entries": 11369,
+      "utf16": {
+        "total": 38729205,
+        "min": 107,
+        "p25": 1647,
+        "median": 2712,
+        "p75": 4327,
+        "p90": 6425,
+        "p99": 13420,
+        "max": 45158
+      },
+      "codepoints": {
+        "total": 38729205,
+        "min": 107,
+        "p25": 1647,
+        "median": 2712,
+        "p75": 4327,
+        "p90": 6425,
+        "p99": 13420,
+        "max": 45158
+      },
+      "words": {
+        "total": 6992084,
+        "min": 21,
+        "p25": 297,
+        "median": 489,
+        "p75": 782,
+        "p90": 1160,
+        "p99": 2409,
+        "max": 8140
+      },
+      "length_bands": {
+        "under500": 147,
+        "from500_to1499": 2271,
+        "from1500_to2999": 3913,
+        "at_least3000": 5038
+      },
+      "signals": {
+        "roman_candidate": 294,
+        "numbered_candidate": 8956,
+        "title_markup_candidate": 16,
+        "superscript_markup_candidate": 0,
+        "leading_number_candidate": 7619,
+        "multi_verse": 179
+      },
+      "multiple_paragraphs": 1401,
+      "projection_overrides": 0,
+      "words_at_least3000_utf16": 4975352,
+      "words_at_least1500_utf16": 6540419
+    },
+    "john-gill": {
+      "entries": 29707,
+      "utf16": {
+        "total": 45380260,
+        "min": 24,
+        "p25": 705,
+        "median": 1185,
+        "p75": 1940,
+        "p90": 3064,
+        "p99": 6097,
+        "max": 20687
+      },
+      "codepoints": {
+        "total": 45380260,
+        "min": 24,
+        "p25": 705,
+        "median": 1185,
+        "p75": 1940,
+        "p90": 3064,
+        "p99": 6097,
+        "max": 20687
+      },
+      "words": {
+        "total": 8304481,
+        "min": 3,
+        "p25": 129,
+        "median": 216,
+        "p75": 354,
+        "p90": 562,
+        "p99": 1122,
+        "max": 3800
+      },
+      "length_bands": {
+        "under500": 4079,
+        "from500_to1499": 14565,
+        "from1500_to2999": 7924,
+        "at_least3000": 3139
+      },
+      "signals": {
+        "roman_candidate": 1207,
+        "numbered_candidate": 7097,
+        "title_markup_candidate": 0,
+        "superscript_markup_candidate": 0,
+        "leading_number_candidate": 0,
+        "multi_verse": 0
+      },
+      "multiple_paragraphs": 28302,
+      "projection_overrides": 0,
+      "words_at_least3000_utf16": 2488498,
+      "words_at_least1500_utf16": 5490904
+    },
+    "keil-delitzsch": {
+      "entries": 8800,
+      "utf16": {
+        "total": 22695242,
+        "min": 7,
+        "p25": 762,
+        "median": 1624,
+        "p75": 3168,
+        "p90": 5512,
+        "p99": 15528,
+        "max": 112350
+      },
+      "codepoints": {
+        "total": 22695242,
+        "min": 7,
+        "p25": 762,
+        "median": 1624,
+        "p75": 3168,
+        "p90": 5512,
+        "p99": 15528,
+        "max": 112350
+      },
+      "words": {
+        "total": 4083302,
+        "min": 2,
+        "p25": 137,
+        "median": 293,
+        "p75": 572,
+        "p90": 992,
+        "p99": 2788,
+        "max": 20073
+      },
+      "length_bands": {
+        "under500": 1330,
+        "from500_to1499": 2828,
+        "from1500_to2999": 2308,
+        "at_least3000": 2334
+      },
+      "signals": {
+        "roman_candidate": 436,
+        "numbered_candidate": 1185,
+        "title_markup_candidate": 375,
+        "superscript_markup_candidate": 0,
+        "leading_number_candidate": 3,
+        "multi_verse": 4945
+      },
+      "multiple_paragraphs": 2271,
+      "projection_overrides": 0,
+      "words_at_least3000_utf16": 2616329,
+      "words_at_least1500_utf16": 3516223
+    },
+    "matthew-henry": {
+      "entries": 4249,
+      "utf16": {
+        "total": 37553758,
+        "min": 603,
+        "p25": 4337,
+        "median": 7634,
+        "p75": 11449,
+        "p90": 16580,
+        "p99": 33781,
+        "max": 76104
+      },
+      "codepoints": {
+        "total": 37553758,
+        "min": 603,
+        "p25": 4337,
+        "median": 7634,
+        "p75": 11449,
+        "p90": 16580,
+        "p99": 33781,
+        "max": 76104
+      },
+      "words": {
+        "total": 7088761,
+        "min": 109,
+        "p25": 814,
+        "median": 1442,
+        "p75": 2166,
+        "p90": 3124,
+        "p99": 6374,
+        "max": 14269
+      },
+      "length_bands": {
+        "under500": 0,
+        "from500_to1499": 486,
+        "from1500_to2999": 251,
+        "at_least3000": 3512
+      },
+      "signals": {
+        "roman_candidate": 3123,
+        "numbered_candidate": 4210,
+        "title_markup_candidate": 2800,
+        "superscript_markup_candidate": 4249,
+        "leading_number_candidate": 1830,
+        "multi_verse": 3695
+      },
+      "multiple_paragraphs": 893,
+      "projection_overrides": 0,
+      "words_at_least3000_utf16": 6886415,
+      "words_at_least1500_utf16": 6988878
+    }
+  },
+  "structural_only": true,
+  "editorial_entries_processed": 0,
+  "full_scan_seconds_approx": 4.9,
+  "raw_scanner_status": "REQUIRES_RECONCILIATION",
+  "reviewed_status": "PASS_CENSUS_RECONCILED",
+  "unresolved_exceptions": 0
+}

@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "baseline": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "run_id": 48131887060,
+  "raw_issue_count": 21,
+  "resolved_issue_count": 21,
+  "unresolved_issue_count": 0,
+  "source_modified": false,
+  "dispositions": {
+    "index_route_count_mismatch": [
+      {
+        "book": "1SA",
+        "chapter": 6,
+        "author": "adam-clarke",
+        "expected": 17,
+        "actual": 16,
+        "hidden_id": "sword:clarke:1SA.6.1-1:9:108625:1913",
+        "payload_blob": "d024e045eb8e76a8117a02f5cf9df7937aea95c4",
+        "index_blob": "65053e06f3b5b4f2e3a60bf0eb3690b3af9a5d93",
+        "disposition": "RESOLVED_STALE_SUMMARY_COUNT_ONLY",
+        "proof": "Actual verse_routes arrays valid; exactly one unrouted entry, reader_visible false, verse 1. Retain source and use actual verse_routes."
+      },
+      {
+        "book": "2SA",
+        "chapter": 1,
+        "author": "adam-clarke",
+        "expected": 8,
+        "actual": 7,
+        "hidden_id": "sword:clarke:2SA.1.1-1:10:255:2046",
+        "payload_blob": "a755f984bda7185193fffb05a0972b718cabc2b9",
+        "index_blob": "564aa7863fa729515fb42a11991c10b127aaffc5",
+        "disposition": "RESOLVED_STALE_SUMMARY_COUNT_ONLY",
+        "proof": "Actual verse_routes arrays valid; exactly one unrouted entry, reader_visible false, verse 1. Retain source and use actual verse_routes."
+      },
+      {
+        "book": "2SA",
+        "chapter": 10,
+        "author": "adam-clarke",
+        "expected": 15,
+        "actual": 14,
+        "hidden_id": "sword:clarke:2SA.10.1-1:10:109855:1071",
+        "payload_blob": "ae93c52faa41f92f7d325a5a4aba5a2dd97a6347",
+        "index_blob": "68c81f497263cf242b9cc29f04aa47ddb520aefe",
+        "disposition": "RESOLVED_STALE_SUMMARY_COUNT_ONLY",
+        "proof": "Actual verse_routes arrays valid; exactly one unrouted entry, reader_visible false, verse 1. Retain source and use actual verse_routes."
+      },
+      {
+        "book": "2SA",
+        "chapter": 14,
+        "author": "adam-clarke",
+        "expected": 17,
+        "actual": 16,
+        "hidden_id": "sword:clarke:2SA.14.1-1:10:160649:1148",
+        "payload_blob": "272ff4c25f256976d5c1ebdea1d199720ded7399",
+        "index_blob": "d6289004bbd6ac6fee0d1cb019ab532b62f122d1",
+        "disposition": "RESOLVED_STALE_SUMMARY_COUNT_ONLY",
+        "proof": "Actual verse_routes arrays valid; exactly one unrouted entry, reader_visible false, verse 1. Retain source and use actual verse_routes."
+      },
+      {
+        "book": "2SA",
+        "chapter": 19,
+        "author": "adam-clarke",
+        "expected": 19,
+        "actual": 18,
+        "hidden_id": "sword:clarke:2SA.19.1-1:10:227826:1685",
+        "payload_blob": "fa84aa2ebe70fd6d78b2956872c11933800bce7d",
+        "index_blob": "a4bc49fecd25e5459abdf158b61f4ec595d86e56",
+        "disposition": "RESOLVED_STALE_SUMMARY_COUNT_ONLY",
+        "proof": "Actual verse_routes arrays valid; exactly one unrouted entry, reader_visible false, verse 1. Retain source and use actual verse_routes."
+      }
+    ],
+    "shared_source_hash_distinct_ids": [
+      {
+        "source_record_sha256": "54f0d6cea763f9cf58756f10cb6ecabf76bb6f0cccf6eb4f18cf02d85562c76d",
+        "text_sha256": "c8ce3d841df8125a01c380e4d8f5daafe149d33bf1456ba5f43489063f658d97",
+        "meaning": "Identical chapter-introduction pointer in eight distinct Scripture scopes",
+        "ids": [
+          "helloao:john-gill:1CH.14.1:item0",
+          "helloao:john-gill:1CH.17.1:item0",
+          "helloao:john-gill:1CH.18.1:item0",
+          "helloao:john-gill:1CH.19.1:item0",
+          "helloao:john-gill:1CH.21.1:item0",
+          "helloao:john-gill:2CH.3.1:item0",
+          "helloao:john-gill:2CH.5.1:item0",
+          "helloao:john-gill:2CH.9.1:item0"
+        ],
+        "blobs": [
+          "0557da72816dabb4143333ce091e9bac64928c5d",
+          "04e40b25699f6dbc1158f383908f5be6d0392ad3",
+          "623ea22d99b0b7dfe99e787b31da248cd13bcc15",
+          "5eca1e4171adfa490ee3af0010a4826a8b81fb79",
+          "442fddbe88bc74ec6940aee16a62dbbd465a9790",
+          "b4bb47ddb9f748ce66665ec74042dab378e86c4a",
+          "948a19c3c9c2abf7dd1ca55f6e632cf41f0e2d38",
+          "575a264f54b26686ad24dd36f55a367fd53cc08a"
+        ],
+        "raw_flags": 7,
+        "disposition": "RESOLVED_DISTINCT_SCOPES_RETAIN_ALL",
+        "proof": "Reopened each pinned source entry; confirmed distinct canonical passage IDs, matching trimmed text hashes. No global hash-based dedup of routes; only future computational reuse may be considered."
+      },
+      {
+        "source_record_sha256": "ccb6e58abe5f897f7ee9afd513aba46b6e2d6101ffec3fc6928d1dccc884e123",
+        "text_sha256": "81c8688c45602c19edeb1213a90096b2c0a6ac639d436f40432bf81c52cf43f3",
+        "meaning": "Identical brief repeated reference to Revelation 2:7 in four distinct Scripture scopes",
+        "ids": [
+          "helloao:john-gill:REV.2.29:item28",
+          "helloao:john-gill:REV.3.6:item5",
+          "helloao:john-gill:REV.3.13:item12",
+          "helloao:john-gill:REV.3.22:item21"
+        ],
+        "blobs": [
+          "f3c211d6d1e0401eacff72552b6f22f6598f1d52",
+          "f89fa0d4d0e94f7336bcede344477104c8da7884",
+          "f89fa0d4d0e94f7336bcede344477104c8da7884",
+          "f89fa0d4d0e94f7336bcede344477104c8da7884"
+        ],
+        "raw_flags": 3,
+        "disposition": "RESOLVED_DISTINCT_SCOPES_RETAIN_ALL",
+        "proof": "Reopened each pinned source entry; confirmed distinct canonical passage IDs, matching trimmed text hashes. No global hash-based dedup of routes; only future computational reuse may be considered."
+      }
+    ],
+    "reader_text_unresolved": [
+      {
+        "author": "matthew-henry",
+        "book": "2CH",
+        "chapter": 36,
+        "id": "sword:mhc:2CH.36.24-24:15:0:183",
+        "payload_blob": "ddee2485f8d5a01f3558ed8f319d5db1c3d38047",
+        "source_record_sha256": "57ebb22882dfba8b73d7bfd646c1c3eb480d1f8257ee5f4d48245206465d46e7",
+        "disposition": "RESOLVED_EMPTY_MARKER_ONLY",
+        "proof": "Pinned entry plain text and reader_plain empty; OSIS only div/milestone markers. Exact pinned stripOsis logic evaluated in Chromium 144.0.7559.96 returned empty string. Preserve record, no commentary target."
+      },
+      {
+        "author": "adam-clarke",
+        "book": "2CH",
+        "chapter": 36,
+        "id": "sword:clarke:2CH.36.24-24:15:0:209",
+        "payload_blob": "9ec4f6995c81123ea7dfd966c53a991641a29ca5",
+        "source_record_sha256": "cd10e1252bc98db36a3b5e885f5a3f9f87f40005c1a04d241206d9596cd5c1c3",
+        "disposition": "RESOLVED_EMPTY_MARKER_ONLY",
+        "proof": "Pinned entry plain text and reader_plain empty; OSIS only div/milestone markers. Exact pinned stripOsis logic evaluated in Chromium 144.0.7559.96 returned empty string. Preserve record, no commentary target."
+      },
+      {
+        "author": "jamieson-fausset-brown",
+        "book": "2CH",
+        "chapter": 36,
+        "id": "sword:jfb:2CH.36.24-24:15:0:191",
+        "payload_blob": "c2b37a8a0bef02ff63bee224cb5c132effb4fbbc",
+        "source_record_sha256": "052265451688826f9470307fac2330607f5964fe77296cf7c86e63b145c134b8",
+        "disposition": "RESOLVED_EMPTY_MARKER_ONLY",
+        "proof": "Pinned entry plain text and reader_plain empty; OSIS only div/milestone markers. Exact pinned stripOsis logic evaluated in Chromium 144.0.7559.96 returned empty string. Preserve record, no commentary target."
+      },
+      {
+        "author": "keil-delitzsch",
+        "book": "2CH",
+        "chapter": 36,
+        "id": "sword:kd:2CH.36.24-24:16:0:96",
+        "payload_blob": "1b9cb2bfde1f2f84c26c069ad17c3c2697f34edb",
+        "source_record_sha256": "099637a03c72d3d291e9adca3262a68aa81c89151bc4b3f98f3759602bff4e7f",
+        "disposition": "RESOLVED_EMPTY_MARKER_ONLY",
+        "proof": "Pinned entry plain text and reader_plain empty; OSIS only div/milestone markers. Exact pinned stripOsis logic evaluated in Chromium 144.0.7559.96 returned empty string. Preserve record, no commentary target."
+      },
+      {
+        "author": "keil-delitzsch",
+        "book": "PSA",
+        "chapter": 117,
+        "id": "sword:kd:PSA.117.1-1:20:2843930:32",
+        "payload_blob": "f1b207c75ede02d483251c0ff076e2cfd59747b8",
+        "source_record_sha256": "0c64e809f6d7370152dbf31b74a1e7d9772c9b59650b8405239172bca2798573",
+        "disposition": "RESOLVED_EMPTY_MARKER_ONLY",
+        "proof": "Pinned entry plain text and reader_plain empty; OSIS only div/milestone markers. Exact pinned stripOsis logic evaluated in Chromium 144.0.7559.96 returned empty string. Preserve record, no commentary target."
+      },
+      {
+        "author": "keil-delitzsch",
+        "book": "PSA",
+        "chapter": 131,
+        "id": "sword:kd:PSA.131.1-1:20:3062217:32",
+        "payload_blob": "798ea7f95fe4fe2a4a2d84f4124b47f3012ae387",
+        "source_record_sha256": "07e558bf6d784e3ed1649d76f6ed713f30cc2b70315595a7cdb2733a038762bb",
+        "disposition": "RESOLVED_EMPTY_MARKER_ONLY",
+        "proof": "Pinned entry plain text and reader_plain empty; OSIS only div/milestone markers. Exact pinned stripOsis logic evaluated in Chromium 144.0.7559.96 returned empty string. Preserve record, no commentary target."
+      }
+    ],
+    "source_hidden": {
+      "count": 116,
+      "disposition": "EXCLUDED_BY_EXISTING_READER_CONTRACT",
+      "coverage_associations": 52
+    },
+    "intro_only_verified": {
+      "count": 7,
+      "disposition": "EXCLUDED_BY_EXISTING_PROJECTION_CONTRACT",
+      "ids": [
+        "sword:clarke:EZR.8.1-1:15:111978:1511",
+        "sword:clarke:PSA.118.1-1:19:1647379:4974",
+        "sword:clarke:PSA.128.1-1:19:1799578:1468",
+        "sword:clarke:PSA.146.1-1:19:1930139:1486",
+        "sword:clarke:PRO.3.1-1:20:43352:1583",
+        "sword:clarke:PRO.24.1-1:20:371129:604",
+        "sword:clarke:ECC.6.1-1:21:114419:612"
+      ],
+      "proof": "All seven verified by pinned projection helper; previous sample checks Psalms 118,128,146; current checks Ezra 8, Proverbs 3,24, Ecclesiastes 6, zero unexpected issues."
+    }
+  },
+  "notes": "Original artifact and raw REQUIRES_RECONCILIATION status preserved; separate reviewed dispositions close exceptions without rewriting production data or raw evidence. Six empty entries add zero words and zero reader keys. Ten equal-source-hash flags retain twelve distinct scope entries. Source hidden and introduction-only exclusions are not raw issues."
+}
