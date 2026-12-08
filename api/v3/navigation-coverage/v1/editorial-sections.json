@@ -35998,6 +35998,284 @@
           "end": 2034
         }
       ]
+    },
+    "0dc226ab0777f3669457f3039689714a400dccb00c2406bf47cd75787c56b7c6": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.51:P:isaiah-51-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/51.json",
+        "chapter_file_sha256": "5e73977e3598c7f45eec151f44517966be23079008c9baa8bedc9c103c79b813",
+        "section_id": "nav:adam-clarke:ISA.51:P:isaiah-51-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.51.1-1:23:1066133:2653",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "0dc226ab0777f3669457f3039689714a400dccb00c2406bf47cd75787c56b7c6",
+        "character_span": [
+          33,
+          2185
+        ]
+      },
+      "text_length": 1466,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.51:P:isaiah-51-original-introduction:reading:1",
+          "title": "The lasting salvation promised to Israel and Gentiles",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 508
+        },
+        {
+          "id": "nav:adam-clarke:ISA.51:P:isaiah-51-original-introduction:reading:2",
+          "title": "The prayer of the faithful and God's comfort",
+          "heading_kind": "editorial",
+          "start": 508,
+          "end": 905
+        },
+        {
+          "id": "nav:adam-clarke:ISA.51:P:isaiah-51-original-introduction:reading:3",
+          "title": "Jerusalem and the cup of wrath",
+          "heading_kind": "editorial",
+          "start": 905,
+          "end": 1466
+        }
+      ]
+    },
+    "0efd7a63bf0e3ab2b222a6f4a26e156124e4ebf7e81dc41c08f2efa214996bc7": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.52:P:isaiah-52-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/52.json",
+        "chapter_file_sha256": "a3fc070a25fd8a835b89d86c0c93192dd21499992a9c49cf2502730cee7ff610",
+        "section_id": "nav:adam-clarke:ISA.52:P:isaiah-52-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.52.1-1:23:1081515:3451",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "0efd7a63bf0e3ab2b222a6f4a26e156124e4ebf7e81dc41c08f2efa214996bc7",
+        "character_span": [
+          33,
+          2496
+        ]
+      },
+      "text_length": 1888,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.52:P:isaiah-52-original-introduction:reading:1",
+          "title": "Jerusalem called to rise",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 569
+        },
+        {
+          "id": "nav:adam-clarke:ISA.52:P:isaiah-52-original-introduction:reading:2",
+          "title": "The messenger and the joyful announcement",
+          "heading_kind": "editorial",
+          "start": 569,
+          "end": 1303
+        },
+        {
+          "id": "nav:adam-clarke:ISA.52:P:isaiah-52-original-introduction:reading:3",
+          "title": "Departure from Babylon and God's guidance",
+          "heading_kind": "editorial",
+          "start": 1303,
+          "end": 1541
+        },
+        {
+          "id": "nav:adam-clarke:ISA.52:P:isaiah-52-original-introduction:reading:4",
+          "title": "The suffering and exaltation of Christ",
+          "heading_kind": "editorial",
+          "start": 1541,
+          "end": 1888
+        }
+      ]
+    },
+    "322c002017b16c6231f106b7ad5cd0576e9b688be1484bd71b5206a6309f8dcf": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.53:P:isaiah-53-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/53.json",
+        "chapter_file_sha256": "13387a410221e51468b3f2e28ccc7bb9ffa9f9cefe768772748de9952f3d73da",
+        "section_id": "nav:adam-clarke:ISA.53:P:isaiah-53-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.53.1-1:23:1109146:3292",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "322c002017b16c6231f106b7ad5cd0576e9b688be1484bd71b5206a6309f8dcf",
+        "character_span": [
+          33,
+          2705
+        ]
+      },
+      "text_length": 1817,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.53:P:isaiah-53-original-introduction:reading:1",
+          "title": "Rejection and the suffering Messiah",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 607
+        },
+        {
+          "id": "nav:adam-clarke:ISA.53:P:isaiah-53-original-introduction:reading:2",
+          "title": "Submission, death and the fruit of atonement",
+          "heading_kind": "editorial",
+          "start": 607,
+          "end": 1051
+        },
+        {
+          "id": "nav:adam-clarke:ISA.53:P:isaiah-53-original-introduction:reading:3",
+          "title": "Clarke's interpretation of the passage",
+          "heading_kind": "editorial",
+          "start": 1051,
+          "end": 1817
+        }
+      ]
+    },
+    "bbed02a3c3f839df9f670db14bb02945cab7f54065a930fae3e6ec08e11033cb": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.57:P:isaiah-57-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/57.json",
+        "chapter_file_sha256": "27818a7b56d7f64a5b2c91621aa0dd707dc02d8959c638e589be880529d57f72",
+        "section_id": "nav:adam-clarke:ISA.57:P:isaiah-57-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.57.1-1:23:1161952:3541",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "bbed02a3c3f839df9f670db14bb02945cab7f54065a930fae3e6ec08e11033cb",
+        "character_span": [
+          33,
+          1738
+        ]
+      },
+      "text_length": 1012,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.57:P:isaiah-57-original-introduction:reading:1",
+          "title": "Idolatry, repentance and deliverance",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 587
+        },
+        {
+          "id": "nav:adam-clarke:ISA.57:P:isaiah-57-original-introduction:reading:2",
+          "title": "Lowth's translation of the opening verses",
+          "heading_kind": "editorial",
+          "start": 587,
+          "end": 1012
+        }
+      ]
+    },
+    "aacd088e9e0e5cfcbf703733f83be09a91fa8604f8513a598aa1e2a651b3f562": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.59:P:isaiah-59-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/59.json",
+        "chapter_file_sha256": "50a3e392b91d886e805ffae363ad7aa5a34b96f3ed7f152d7a5d7b98c3e12575",
+        "section_id": "nav:adam-clarke:ISA.59:P:isaiah-59-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.59.1-1:23:1195706:2476",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "aacd088e9e0e5cfcbf703733f83be09a91fa8604f8513a598aa1e2a651b3f562",
+        "character_span": [
+          33,
+          2476
+        ]
+      },
+      "text_length": 1906,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.59:P:isaiah-59-original-introduction:reading:1",
+          "title": "Reproof, confession and promised redemption",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 489
+        },
+        {
+          "id": "nav:adam-clarke:ISA.59:P:isaiah-59-original-introduction:reading:2",
+          "title": "The relation to the preceding chapter",
+          "heading_kind": "editorial",
+          "start": 489,
+          "end": 1130
+        },
+        {
+          "id": "nav:adam-clarke:ISA.59:P:isaiah-59-original-introduction:reading:3",
+          "title": "The promise of the Redeemer and new covenant",
+          "heading_kind": "editorial",
+          "start": 1130,
+          "end": 1480
+        },
+        {
+          "id": "nav:adam-clarke:ISA.59:P:isaiah-59-original-introduction:reading:4",
+          "title": "Poetic structure and composition",
+          "heading_kind": "editorial",
+          "start": 1480,
+          "end": 1906
+        }
+      ]
+    },
+    "ee8b70d3e5e6d18da85573bedf019a20e25091bc44975d3beecedc9634de2d2a": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.60:P:isaiah-60-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/60.json",
+        "chapter_file_sha256": "d42fee5f8c480094fbddc28fd165a31fada1ac49888633be74b2a85dbcdfec94",
+        "section_id": "nav:adam-clarke:ISA.60:P:isaiah-60-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.60.1-1:23:1211938:4311",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "ee8b70d3e5e6d18da85573bedf019a20e25091bc44975d3beecedc9634de2d2a",
+        "character_span": [
+          33,
+          3695
+        ]
+      },
+      "text_length": 2984,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.60:P:isaiah-60-original-introduction:reading:1",
+          "title": "The glorious prospect of the church",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 875
+        },
+        {
+          "id": "nav:adam-clarke:ISA.60:P:isaiah-60-original-introduction:reading:2",
+          "title": "Future fulfillment and prophetic imagery",
+          "heading_kind": "editorial",
+          "start": 875,
+          "end": 1620
+        },
+        {
+          "id": "nav:adam-clarke:ISA.60:P:isaiah-60-original-introduction:reading:3",
+          "title": "Principles for interpreting prophetic imagery",
+          "heading_kind": "editorial",
+          "start": 1620,
+          "end": 2649
+        },
+        {
+          "id": "nav:adam-clarke:ISA.60:P:isaiah-60-original-introduction:reading:4",
+          "title": "Clarke's closing reflection",
+          "heading_kind": "editorial",
+          "start": 2649,
+          "end": 2984
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -46420,6 +46698,121 @@
       "source_scope_observations": [
         "Isaiah 39 Hebrew textual proposals; Isaiah 40 date conjecture, Babylon and exodus parallels, 'possses', 'return at the Jews', and competing literal/spiritual interpretations; Isaiah 41 'them passage', Isaiah 42 'must powerful', Isaiah 43 'blended nations', 'should remains' and 'apply lo'; Isaiah 44 Cyrus chronology, Isaiah 45 Persian religion characterization, Isaiah 47–48 Babylon typology, Isaiah 49 'reprehended' and Isaiah 50 'unth' retained as source wording and claims, not independently certified. Independent raw archive checksum pending.",
         "No separated reader span in Isaiah 44; scope review pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "55d0c72370cc294e216560c9a8bcc5284ffd07d1",
+      "method": "Checkpoint 186: individually reviewed Adam Clarke Isaiah 51–62; natural thematic reading transitions, short coherent outlines retained",
+      "records": [
+        {
+          "title": "Isaiah 51 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.51:P:isaiah-51-original-introduction",
+          "hash": "0dc226ab0777f3669457f3039689714a400dccb00c2406bf47cd75787c56b7c6",
+          "sections": 3,
+          "length": 1466,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 561
+        },
+        {
+          "title": "Isaiah 52 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.52:P:isaiah-52-original-introduction",
+          "hash": "0efd7a63bf0e3ab2b222a6f4a26e156124e4ebf7e81dc41c08f2efa214996bc7",
+          "sections": 4,
+          "length": 1888,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 734
+        },
+        {
+          "title": "Isaiah 53 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.53:P:isaiah-53-original-introduction",
+          "hash": "322c002017b16c6231f106b7ad5cd0576e9b688be1484bd71b5206a6309f8dcf",
+          "sections": 3,
+          "length": 1817,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 766
+        },
+        {
+          "title": "Isaiah 57 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.57:P:isaiah-57-original-introduction",
+          "hash": "bbed02a3c3f839df9f670db14bb02945cab7f54065a930fae3e6ec08e11033cb",
+          "sections": 2,
+          "length": 1012,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 587
+        },
+        {
+          "title": "Isaiah 59 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.59:P:isaiah-59-original-introduction",
+          "hash": "aacd088e9e0e5cfcbf703733f83be09a91fa8604f8513a598aa1e2a651b3f562",
+          "sections": 4,
+          "length": 1906,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 641
+        },
+        {
+          "title": "Isaiah 60 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.60:P:isaiah-60-original-introduction",
+          "hash": "ee8b70d3e5e6d18da85573bedf019a20e25091bc44975d3beecedc9634de2d2a",
+          "sections": 4,
+          "length": 2984,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1029
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Isaiah 54 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.54:P:isaiah-54-original-introduction",
+          "hash": "85120448cba9c3626efb9ebeba0df5f6ec310ff58e1514b5c5b9d1761cb5368d",
+          "length": 577,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 55 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.55:P:isaiah-55-original-introduction",
+          "hash": "4adf9545f22c60ed73af6ad39eb32f6e6377343aed67cb936ccdd9c403035981",
+          "length": 762,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 56 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.56:P:isaiah-56-original-introduction",
+          "hash": "22870fc6b29d4ce884e9b836ce6dd2e84282e0b69b456d0e56042f6446ac2cb8",
+          "length": 665,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 58 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.58:P:isaiah-58-original-introduction",
+          "hash": "2f927d7e8c036320cf518de9f78991552a22c482ca93d974cf08337d00f6d124",
+          "length": 653,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 61 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.61:P:isaiah-61-original-introduction",
+          "hash": "460cf22db2824f2670e213c6244a03d943215a7fe5a10d1b0dbd89d2ed675607",
+          "length": 679,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 62 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.62:P:isaiah-62-original-introduction",
+          "hash": "fe21e290b16e86bc4db459250926bc665566a562a5d8cb27b0dcaabaf3a1f2a2",
+          "length": 685,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Isaiah 51–62: preserve source theological positions, historic terminology and competing prophetic interpretations without independent certification. Isaiah 52 'clear prophet', Isaiah 53 polemical wording and final announcement of remarks from an unknown hand (indexed boundary retained; scope review pending), Isaiah 54 competing addressees, Isaiah 56 Chaldean/Roman hypothesis, Isaiah 57 Lowth translation and flattened verse formatting, Isaiah 59 'Thy chapter', Isaiah 60 'to he applied', Lowman and Lowth views and Clarke's reflection, Isaiah 61 'by to accession' retained exactly. Independent raw archive checksum pending.",
+        "No separated reader span in Isaiah 56, 59; scope review pending."
       ]
     }
   ]
