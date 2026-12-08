@@ -1,0 +1,173 @@
+{
+  "id": "sword:kd:JOB.42.17-17:19:2204280:140314",
+  "reader_text_sha256": "1a06dbd05d7d4cd130145de33ba3aada62cc6600d8519d15975bb2ec3b75c6ee",
+  "status": "PASS_LOCAL_SEAM_CONTEXT_INSPECTION_NOT_SEMANTIC_STITCHING",
+  "method": "Exact reader variant reconstructed from pinned source and frozen transport metadata; assistant read each 240 UTF-16 unit window on either side of 18 boundaries. No complete semantic plan or independent assessment.",
+  "seams": [
+    {
+      "seam": 1,
+      "offset": 5998,
+      "window_start": 5758,
+      "window_end": 6238,
+      "window_sha256": "89abd518c75c17bfd3a21fbadffc8326292b6ae9ffce4f1ac8d688ef03fdcf9d",
+      "observation": "Biblical reference and Hauran geographical argument",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 2,
+      "offset": 11989,
+      "window_start": 11749,
+      "window_end": 12229,
+      "window_sha256": "42e3ff70da282c840eaa4ede751090c5b25a28f886e4965029a615dd5566f2a1",
+      "observation": "Hebrew lexical definition continues",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 3,
+      "offset": 17990,
+      "window_start": 17750,
+      "window_end": 18230,
+      "window_sha256": "44e68f4f21871ab9d98790eeb28c641732049ef04897a08bf10eac3e32aa759e",
+      "observation": "Topographic description continues",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 4,
+      "offset": 23985,
+      "window_start": 23745,
+      "window_end": 24225,
+      "window_sha256": "6891b0eb8e2f9a1d742c6cf7d13d69f30e0bb32584c1bfdb6600e339d8e5ecb0",
+      "observation": "Pilgrimage account continues across possessive",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 5,
+      "offset": 29983,
+      "window_start": 29743,
+      "window_end": 30223,
+      "window_sha256": "3e08c27c4fa1a13ff2201cb844c7b9dec9cb1a0054f2531721cae46ecf40acaf",
+      "observation": "Narrative of attendant and poem continues",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 6,
+      "offset": 35978,
+      "window_start": 35738,
+      "window_end": 36218,
+      "window_sha256": "29eaff96ab4b3b7a097290cade2ebcd618c3f91bc1ee9ab2a2e7d95284d932ee",
+      "observation": "Historical monastery discussion continues",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 7,
+      "offset": 41975,
+      "window_start": 41735,
+      "window_end": 42215,
+      "window_sha256": "ff7678d6f41138956ff2df590e0bc0eb09bf9c9e789a481e3174673185e4bec7",
+      "observation": "Quoted speech continues",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 8,
+      "offset": 47971,
+      "window_start": 47731,
+      "window_end": 48211,
+      "window_sha256": "0869246f34b82996ed77be44ed2ca2c39093aefbec5f3042753993804eaab353",
+      "observation": "Geographical comparison continues",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 9,
+      "offset": 53969,
+      "window_start": 53729,
+      "window_end": 54209,
+      "window_sha256": "f8d6f48b9bed94cbffd6ad9fccb7fef7406fba6d1132a2ce70de29b6d17de0ef",
+      "observation": "Historical quotation continues",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 10,
+      "offset": 59969,
+      "window_start": 59729,
+      "window_end": 60209,
+      "window_sha256": "514e59095be369a45bac188aa2df982e848885d24ccdd432dbe3599332f1840e",
+      "observation": "Place-name lexical apparatus interrupts sentence",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 11,
+      "offset": 65967,
+      "window_start": 65727,
+      "window_end": 66207,
+      "window_sha256": "e3316effc16e615ee8217ac8264855fdbc1545b37e5ce4b2f1776c3e02214e6a",
+      "observation": "Trade route narrative continues",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 12,
+      "offset": 71966,
+      "window_start": 71726,
+      "window_end": 72206,
+      "window_sha256": "63cddcc9ce69edcb509f1d59d555b202abc22a9eeb6b053a7c0ae770e2cff322",
+      "observation": "Greek textual emendation continues",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 13,
+      "offset": 77966,
+      "window_start": 77726,
+      "window_end": 78206,
+      "window_sha256": "5cfd1a3c9d3b33931f45a02018154d2fd8f189bd8f6c2571a9a9a5f200bab88c",
+      "observation": "Chronological calculation continues",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 14,
+      "offset": 83964,
+      "window_start": 83724,
+      "window_end": 84204,
+      "window_sha256": "3f6f624f8be5b7fcc1a9829ab242e304d9f3fd9abccfb2312bd7a530bf11a49a",
+      "observation": "Name and etymological argument continues",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 15,
+      "offset": 89961,
+      "window_start": 89721,
+      "window_end": 90201,
+      "window_sha256": "48f491ab96ef15c90820d0d7a9985f1fb44c6467d1413fe4567e840e20ad259f",
+      "observation": "Historical author comparison continues",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 16,
+      "offset": 95957,
+      "window_start": 95717,
+      "window_end": 96197,
+      "window_sha256": "1d9bec044c925e4af0018b2c1f7ea3e52453bf9d3ce6e576d8061a8e0bf43fe9",
+      "observation": "Genealogical hypothesis continues",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 17,
+      "offset": 101957,
+      "window_start": 101717,
+      "window_end": 102197,
+      "window_sha256": "0bab56ec53ccf3df3942afe30d3d98fcb70834509765e6ec3e41efdf402e0805",
+      "observation": "Quoted edition note and main argument cross seam",
+      "editorial_boundary_approved": false
+    },
+    {
+      "seam": 18,
+      "offset": 107955,
+      "window_start": 107715,
+      "window_end": 108195,
+      "window_sha256": "29e9b381fe4a5aeade4ce6671904f87f076eb0789f6cbbc76109923cbd11087c",
+      "observation": "Bible reference split across seam",
+      "editorial_boundary_approved": false
+    }
+  ],
+  "whole_entry_source_tokens": 28365,
+  "whole_entry_input_tokens": 28967,
+  "decision": "Whole-entry context is default, because each transport seam continues prose, source quotations, a citation or apparatus. Appended geographic/historical discussion needs scope and attribution review. No arbitrary chunk headings."
+}

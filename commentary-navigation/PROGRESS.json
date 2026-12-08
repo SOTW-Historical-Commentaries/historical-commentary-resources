@@ -4,8 +4,8 @@
   "source_main": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
   "checkpoint_branch": "commentary-navigation-gate-a-2026-12-08",
   "gate": "C",
-  "status": "PASS_C2_TECHNICAL_C3_PARTIAL_ASSISTANT_CALIBRATION",
-  "prior_checkpoint": "15eca98744db626367f0f00a0a717b95585c9f86",
+  "status": "C4_OFFLINE_REQUESTS_VALIDATED_C3_INDEPENDENT_AND_INFERENCE_BLOCKED",
+  "prior_checkpoint": "b2ff044b96eb6c260cedccf2e48ca05b7359075b",
   "verified": {
     "manifest_books": 66,
     "chapter_files": 7134,
@@ -41,14 +41,14 @@
     "under1500_utf16": 59643
   },
   "pending": [
-    "C3: 32 long full-text evaluations, independent exact-slice adjudication, source-scope exception decisions and semantic seam/stitch evaluation; freeze v1 outcomes before any tuning.",
-    "C4: approved inference channel, actual model usage/cost/latency and official tokenizer cross-check; no paid API authorization.",
-    "C5/C6: generalize frozen sample runner to corpus queues, validate quarantine/resume, readiness and Henry-first release decision."
+    "C3 independent held-out adjudication; 32 long navigation/continuous judgments and whole-entry semantic/semantic stitch evaluation not accepted.",
+    "C4 approved paid inference channel and bounded benchmark; no external model calls authorized. Hosted CLI/SDK cross-check pending.",
+    "C5/C6 validate hosted disk resume/ingest, generalize beyond held-out sample, review measured inference and reviewer burden; no broad rollout or release."
   ],
   "editorial_entries_processed": 17,
   "reader_changed": false,
   "source_changed": false,
-  "next_cursor": "Read gate-c/c3-assistant-review-v1.json and review-packet-v1.md; 74/74 C2 source identities passed; C3 short full-text assistant calibration 42/74, 20 draft nav, 17 continuous, 4 scope review, 1 protected, 32 pending. Independent adjudication and actual scalable model inference remain blockers. Do not tune on held-out before frozen results independently assessed. No production writes.",
+  "next_cursor": "Checkpoint 09: all 73 eligible frozen-sample requests prepared twice and hash-verified. One protected skip; 8 shards. Run isolated Node/official SDK offline validation when possible, then obtain explicit owner authorization and approved inference channel for bounded 73-case benchmark; C3 independent acceptance and 32 long plan judgments remain pending. Do not redo A/B/C1/C2 or overwrite existing 20 draft plans.",
   "execution": {
     "branch": "commentary-navigation-census-run-2026-12-08",
     "commit": "5d6967ccfa73ead8a715602680228675d280951b",
@@ -307,7 +307,54 @@
       },
       "independent_review": false,
       "semantic_seam_test": false,
-      "actual_inference": false
+      "actual_inference": false,
+      "long_sources_reopened": 32,
+      "long_source_inspection_full": 24,
+      "long_source_preview_only": 8,
+      "new_long_plans": 0,
+      "local_seam_context_inspection": "PASS_18_WINDOWS_NOT_STITCHED"
+    },
+    "c4": {
+      "status": "PASS_OFFLINE_PREPARATION_NOT_SUBMITTED",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "requests": 73,
+      "shards": 8,
+      "protected": 1,
+      "totals": {
+        "source_tokens": 72509,
+        "input_tokens": 116385,
+        "planned_input": 152885,
+        "max_output_tokens": 303104
+      },
+      "pending_32_totals": {
+        "source_tokens": 65112,
+        "input_tokens": 84429,
+        "planned_input": 100429,
+        "max_output_tokens": 135168
+      },
+      "price": {
+        "currency": "USD",
+        "verified_on": "2026-12-08",
+        "model_page": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+        "input_per_million": 0.75,
+        "output_per_million": 4.5,
+        "estimated_standard_max_output_budget_all": 1.478632,
+        "estimated_standard_max_output_budget_pending_32": 0.683578,
+        "assumptions": "Payload ordinary-text token counts plus 500 framing tokens/request; output cap includes reasoning if API bills it within cap. Not a guaranteed spending cap or measured API usage; excludes retries and any regional uplift; no calls made."
+      },
+      "prior_drafts_replayed": 20,
+      "prior_sections_replayed": 48,
+      "negative_tests": 16,
+      "positive_tests": 2,
+      "actual_inference": false,
+      "official_sdk_crosscheck": false,
+      "cli_parsed_not_executed": true
+    },
+    "c5": {
+      "status": "OFFLINE_SHARDS_AND_IDEMPOTENT_INGEST_IMPLEMENTED_RUNTIME_VERIFICATION_PENDING",
+      "broad_corpus_queue": false,
+      "shards": 8,
+      "automatic_retries": false
     }
   }
 }

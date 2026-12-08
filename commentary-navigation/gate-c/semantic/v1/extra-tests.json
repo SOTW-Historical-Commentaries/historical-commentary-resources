@@ -1,0 +1,31 @@
+{
+  "method": "Synthetic structural fixtures executed in connector JS, not actual model responses",
+  "tests": [
+    {
+      "name": "valid nested hierarchy",
+      "pass": true
+    },
+    {
+      "name": "valid continuous fallback",
+      "pass": true
+    },
+    {
+      "name": "ambiguous repeated exact anchor",
+      "pass": true,
+      "rejected": true,
+      "error": "missing or ambiguous anchor"
+    },
+    {
+      "name": "midword boundary",
+      "pass": true,
+      "rejected": true,
+      "error": "anchor starts within word"
+    },
+    {
+      "name": "surrogate pair midpoint",
+      "pass": true,
+      "rejected": true,
+      "error": "anchor starts within word"
+    }
+  ]
+}
