@@ -1,0 +1,132 @@
+{
+  "author": "keil-delitzsch",
+  "id": "sword:kd:JOB.42.17-17:19:2204280:140314",
+  "source_path": "api/v3/snapshots/structured-job-2026-11-06/authors/keil-delitzsch/JOB/42.json",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "source_blob_sha": "ac8cad6be914d366f250e1bec57b3c7c749bc07a",
+  "source_record_sha256": "34025068e5012cdf74d76527e56bd02f0180da1b3be49cc0c7ba8aabb62fb430",
+  "reader_text_sha256": "1a06dbd05d7d4cd130145de33ba3aada62cc6600d8519d15975bb2ec3b75c6ee",
+  "utf16": 112350,
+  "words": 20073,
+  "source_tokens": 28365,
+  "chunks": [
+    {
+      "start": 0,
+      "end": 5998,
+      "sha256": "b85c7b1a837a25e28df062f1189dff84834650499f93586bef8f1c46d53fe8e0",
+      "tokens": 1367
+    },
+    {
+      "start": 5998,
+      "end": 11989,
+      "sha256": "acb33498f8cbe95cb8e9a9d4c0ca8bb089439f4dbd7436336e38df20986952e2",
+      "tokens": 1560
+    },
+    {
+      "start": 11989,
+      "end": 17990,
+      "sha256": "d7b3f1289939dc321606b0485d738a06be5ab43621687f57773d90d083a75e7b",
+      "tokens": 1540
+    },
+    {
+      "start": 17990,
+      "end": 23985,
+      "sha256": "614002e9899491587c6f976949f617587e663ec561aa5d99c70dd035abf88acf",
+      "tokens": 1539
+    },
+    {
+      "start": 23985,
+      "end": 29983,
+      "sha256": "40ca7e13105c8ad43dfa18bd61d2677374b339c778c771d15925e3a552d6cdb2",
+      "tokens": 1397
+    },
+    {
+      "start": 29983,
+      "end": 35978,
+      "sha256": "e0d0095351c11f5020b86bae9fec71a5b6ec5725a4ea786ba6a18ba3bd5fd610",
+      "tokens": 1623
+    },
+    {
+      "start": 35978,
+      "end": 41975,
+      "sha256": "d4abf7688e56fa55a369653c9ab176bbc123bfea2fd48d56a0c171ce6d1b4c23",
+      "tokens": 1574
+    },
+    {
+      "start": 41975,
+      "end": 47971,
+      "sha256": "24f94b816d73a494a20b7f44702ac219a1465bc205ae1e75964ccd364c8b626b",
+      "tokens": 1424
+    },
+    {
+      "start": 47971,
+      "end": 53969,
+      "sha256": "67a7f92d52776c0075a50e1ab959a29b2cf22761e0c2a66886da15b2b2e2ad2e",
+      "tokens": 1446
+    },
+    {
+      "start": 53969,
+      "end": 59969,
+      "sha256": "cdf0f858091b996150deef49dbcbf944a3d38f1609dc97cafe83706b178bbc03",
+      "tokens": 1537
+    },
+    {
+      "start": 59969,
+      "end": 65967,
+      "sha256": "033a4d57d5a772fae94e93c0c23fc1ff269e896ec2fb5822431ebae4368cf271",
+      "tokens": 1417
+    },
+    {
+      "start": 65967,
+      "end": 71966,
+      "sha256": "829a8e4b39c8260021224ae7b58c0d4002a5b58e6c986f6ad261428b49f15b73",
+      "tokens": 1485
+    },
+    {
+      "start": 71966,
+      "end": 77966,
+      "sha256": "40e5f1a98945d28096f5e77299de8315662611912b17e69b035fc9f97d7ee819",
+      "tokens": 1640
+    },
+    {
+      "start": 77966,
+      "end": 83964,
+      "sha256": "10b0b0ddb71bba6d5ae17208f08b55b3aafa8a8ae5a897ce8225ddc9bc1bbcf1",
+      "tokens": 1540
+    },
+    {
+      "start": 83964,
+      "end": 89961,
+      "sha256": "207a153a7a4c7114b43933940f3a1bca93021dad415759fb3fd7f698814d9833",
+      "tokens": 1538
+    },
+    {
+      "start": 89961,
+      "end": 95957,
+      "sha256": "cfca37551f649eff570eff53f22d5dcb951d372b16d8bf021c0290892aa1a262",
+      "tokens": 1455
+    },
+    {
+      "start": 95957,
+      "end": 101957,
+      "sha256": "1e420d5ddd32babc96e4b411c91be0136d81132db56e14af5ca3062c9e2552cb",
+      "tokens": 1706
+    },
+    {
+      "start": 101957,
+      "end": 107955,
+      "sha256": "dcc32a018eb60ee38d2f89baffc9d94e670b642312e84785fc4f0b13e51da85f",
+      "tokens": 1435
+    },
+    {
+      "start": 107955,
+      "end": 112350,
+      "sha256": "7ce68a65d239138266407a26cab4a7a21d6e414ef40d1610aac11b108ecbf583",
+      "tokens": 1162
+    }
+  ],
+  "chunk_token_sum": 28385,
+  "chunking_and_encoding_ms": 307,
+  "status": "STRUCTURAL_STRESS_ONLY_NOT_EDITORIALLY_PROCESSED",
+  "warning": "Bounded transport slices for long-record reconstruction, not editorial headings; no semantic judgment or production integration."
+}
