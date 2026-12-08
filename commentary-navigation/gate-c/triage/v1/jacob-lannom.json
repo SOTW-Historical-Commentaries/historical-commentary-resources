@@ -1,0 +1,505 @@
+{
+  "version": "c2-author-signals-v1",
+  "source": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "author": "jacob-lannom",
+  "identity_digest": "efcce7236a2cb6d2142538eaa560c1f44e532d7fceb3212e03bf86e208e07bfe",
+  "count": 9,
+  "records": [
+    {
+      "author": "jacob-lannom",
+      "id": "DAN.2.20-21",
+      "path": "api/jacob-lannom/v1/current-commentary.json",
+      "scope": "DAN.2.20-21",
+      "scope_type": "PASSAGE",
+      "version": 1,
+      "file_sha256": "3d3150c765e067a001eac8f63bb3ae0ed8a9a6eb04db3bdda975f8f1342b10e5",
+      "record_sha256": null,
+      "text_sha256": "816cc5a186963accf812dfe1a6f533cdcc461ba845e73243aaf69294b57c8b08",
+      "utf16": 312,
+      "words": 54,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_public_current_collection",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Daniel gives the glory to God for wisdom and power. He recognizes that it is God who changes the times and sea",
+          "sha256": "aa87f00528d6f663e59b0d0c14bdac665a76187cec303ffa12f6bc3badf6b570"
+        }
+      ],
+      "transport": [],
+      "review_text": "Daniel gives the glory to God for wisdom and power. He recognizes that it is God who changes the times and seasons, removes kings and establishes kingdoms. God has been in control from the beginning. When we consider those who hold authority, we must remember that no earthly ruler is outside His sovereign rule.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jacob-lannom",
+      "id": "JER.27.4-7",
+      "path": "api/jacob-lannom/v1/current-commentary.json",
+      "scope": "JER.27.4-7",
+      "scope_type": "PASSAGE",
+      "version": 1,
+      "file_sha256": "3d3150c765e067a001eac8f63bb3ae0ed8a9a6eb04db3bdda975f8f1342b10e5",
+      "record_sha256": null,
+      "text_sha256": "265382ea4524aad229313f8605db97e72560e156d69948f5d2b2d267ae78dc8f",
+      "utf16": 447,
+      "words": 82,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_public_current_collection",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Consider what God says about Nebuchadnezzar. Babylon was a pagan nation, yet God calls its king His servant in",
+          "sha256": "ffeccb38a1859ced5bd71e475cf79d8e5be8d57c89144a83ae73d6a3599ee899"
+        }
+      ],
+      "transport": [],
+      "review_text": "Consider what God says about Nebuchadnezzar. Babylon was a pagan nation, yet God calls its king His servant in the work He had appointed for him. The God who made the earth gives these lands into Nebuchadnezzar's hand, and He also establishes the limit of that dominion. Babylon's power is not independent of God. The point is not that every deed of a pagan king is righteous, but that God is in control even when the ruler does not belong to Him.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jacob-lannom",
+      "id": "MAT.28.18-20",
+      "path": "api/jacob-lannom/v1/current-commentary.json",
+      "scope": "MAT.28.18-20",
+      "scope_type": "PASSAGE",
+      "version": 1,
+      "file_sha256": "3d3150c765e067a001eac8f63bb3ae0ed8a9a6eb04db3bdda975f8f1342b10e5",
+      "record_sha256": null,
+      "text_sha256": "ff175fad4ca42a33754235deb62050463b4f7fcd8618099a77e8e1e89f50e471",
+      "utf16": 967,
+      "words": 175,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 2,
+        "substantive_paragraphs": 2,
+        "markers": [],
+        "rights": {
+          "status": "existing_public_current_collection",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "The Great Commission is grounded in the authority of Jesus Christ. The risen Lord sends His disciples to make ",
+          "sha256": "1714c6e38f9f5ea51754d9fa15aae09be0d228c04d7cdb20043c996e34162dde"
+        },
+        {
+          "start": 398,
+          "preview": "Sometimes we say numbers do not matter when we talk about the church, although we pay close attention to numbe",
+          "sha256": "7828bcf9ddb5fb9a7a04e85984d3b955a0c660151e8a2ada1a1c0d42871c80ca"
+        }
+      ],
+      "transport": [],
+      "review_text": "The Great Commission is grounded in the authority of Jesus Christ. The risen Lord sends His disciples to make disciples of all nations, baptizing them and teaching them to obey what He has commanded, with the promise that He is with them. This is the mission we must continually be about as a church. We cannot become so comfortable with what we have that we stop reaching people who need Christ.\n\nSometimes we say numbers do not matter when we talk about the church, although we pay close attention to numbers in other areas of life. The number of people in a building is not proof that a church is doing God's will, and a small church is not necessarily out of His will. But every person who comes to know Christ is someone who can share the gospel with others. We should care about reaching the lost, not about protecting our own comfort or influence. Let us love others, grow in our knowledge of God, intentionally share Jesus, and continually lead others to Him.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jacob-lannom",
+      "id": "PSA.25.4-5",
+      "path": "api/jacob-lannom/v1/current-commentary.json",
+      "scope": "PSA.25.4-5",
+      "scope_type": "PASSAGE",
+      "version": 1,
+      "file_sha256": "3d3150c765e067a001eac8f63bb3ae0ed8a9a6eb04db3bdda975f8f1342b10e5",
+      "record_sha256": null,
+      "text_sha256": "0e44b9bab67c3c479074c70b17d4038892329f5e759df0ee27dbc929a153c3fd",
+      "utf16": 912,
+      "words": 171,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 2,
+        "substantive_paragraphs": 2,
+        "markers": [],
+        "rights": {
+          "status": "existing_public_current_collection",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "David asks the Lord to show him His ways, lead him in truth, and teach him. There is a personal hunger for God",
+          "sha256": "c81213a169faa97cca7161729872718768873333b7f343f93b2a1ac8da4b4c94"
+        },
+        {
+          "start": 290,
+          "preview": "We cannot hand our responsibility to learn God's Word over to a pastor or a Sunday school teacher and expect t",
+          "sha256": "c774df858b91a3bf8f73e831eb6257a7179bc99f7a44dd3a982f66b000d822ac"
+        }
+      ],
+      "transport": [],
+      "review_text": "David asks the Lord to show him His ways, lead him in truth, and teach him. There is a personal hunger for God in this prayer. He is looking to the God of his salvation for direction, not merely trying to collect more information. When was the last time we asked God to teach us His ways?\n\nWe cannot hand our responsibility to learn God's Word over to a pastor or a Sunday school teacher and expect to grow on what we receive for a few hours each week. The church should be diligent in teaching Scripture, but it comes alongside us in a responsibility that is also ours. Parents, what are our children learning about God from us at home? We cannot live forever on what we learned as children, or believe something simply because someone we admire told us to believe it. Go to God's Word. Learn from Him. A thriving church is made up of people who hunger for His truth and are increasingly growing in their faith.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jacob-lannom",
+      "id": "REV.14.14-16",
+      "path": "api/jacob-lannom/v1/current-commentary.json",
+      "scope": "REV.14.14-16",
+      "scope_type": "PASSAGE",
+      "version": 1,
+      "file_sha256": "3d3150c765e067a001eac8f63bb3ae0ed8a9a6eb04db3bdda975f8f1342b10e5",
+      "record_sha256": null,
+      "text_sha256": "43438ae36265a34354f35cbf0da6e8d98f8c4689b95be46c4596970eb2f00ecb",
+      "utf16": 1313,
+      "words": 230,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 3,
+        "substantive_paragraphs": 3,
+        "markers": [],
+        "rights": {
+          "status": "existing_public_current_collection",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "John sees one like the Son of Man seated on a white cloud, wearing a golden crown and holding a sharp sickle. ",
+          "sha256": "4bad92cf0ab9296fd97198901e61201c4f4da9ec768479558dee83e770c050b4"
+        },
+        {
+          "start": 426,
+          "preview": "The picture of the sickle is decisive: when the appointed time comes, the earth is reaped. I understand this f",
+          "sha256": "d2f5e34efb70fdc1fd39d3777c4fe9f260f0789c34eaff8660bc37347fa2903f"
+        },
+        {
+          "start": 914,
+          "preview": "The two scenes in Revelation 14 are different. The first shows the crowned Son of Man reaping; the next descri",
+          "sha256": "4c6419b2e41a249981b740be0ae1b2297413fa24bc8eed06eb0fc223eb93d8d0"
+        }
+      ],
+      "transport": [],
+      "review_text": "John sees one like the Son of Man seated on a white cloud, wearing a golden crown and holding a sharp sickle. We have already seen that Christ is in control. The one who gathers the harvest is not another created ruler struggling for authority. Jesus Christ is eternal, and when Scripture calls Him the firstborn over creation, that speaks to His supremacy, not to His having been created. He is Lord over the earth He made.\n\nThe picture of the sickle is decisive: when the appointed time comes, the earth is reaped. I understand this first harvest as Christ gathering His people. Paul describes the Lord descending, the dead in Christ rising first, and living believers being caught up together with them to meet Him. The timing of the rapture in relation to the tribulation has been debated, and I have discussed those views, but we must not lose the promise itself. Christ will gather those who belong to Him.\n\nThe two scenes in Revelation 14 are different. The first shows the crowned Son of Man reaping; the next describes grapes being thrown into the winepress of God's wrath. We should pay attention to that contrast without trying to turn the order of ancient farming seasons into an exact prophetic calendar. The Lord will act at His appointed time, and His people can rest in His power and faithfulness.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jacob-lannom",
+      "id": "REV.14.9-11",
+      "path": "api/jacob-lannom/v1/current-commentary.json",
+      "scope": "REV.14.9-11",
+      "scope_type": "PASSAGE",
+      "version": 2,
+      "file_sha256": "3d3150c765e067a001eac8f63bb3ae0ed8a9a6eb04db3bdda975f8f1342b10e5",
+      "record_sha256": null,
+      "text_sha256": "c0d7b1c653135ec06a4dae59dc5c7ea4d5932ae92093a9e27d3f5449d5c95e74",
+      "utf16": 1545,
+      "words": 271,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 2,
+        "substantive_paragraphs": 2,
+        "markers": [
+          {
+            "start": 283,
+            "marker": "10.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_public_current_collection",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "The third angel tells us what awaits those who worship the beast and receive his mark. They will experience th",
+          "sha256": "34a78cc1eeb3efa6a978adf860f91e4c7d21b0ae073c5b153901cce5e43e7b55"
+        },
+        {
+          "start": 283,
+          "preview": "10. The Greek word for prepared or mixed is kekerasmenou (κεκερασμένου, from kerannymi, Strong’s G2767), and a",
+          "sha256": "05785291e3c6b1e17d9d21fba2c785766988b02942ecb1eeb2f25e95b54e924f"
+        },
+        {
+          "start": 1057,
+          "preview": "Our culture has made light of hell to the point that people talk about it as though it were a tailgate party w",
+          "sha256": "6a4b8780db51698c651717421f96e18611353463b3f9223f9c08341749097e03"
+        }
+      ],
+      "transport": [],
+      "review_text": "The third angel tells us what awaits those who worship the beast and receive his mark. They will experience the full strength of God's wrath, without relief. Those who have drunk of the seductive wine of Babylon will now drink the wine of God's judgment. Notice the wording of verse 10. The Greek word for prepared or mixed is kekerasmenou (κεκερασμένου, from kerannymi, Strong’s G2767), and akratou (ἀκράτου, from akratos, G194) means undiluted. Wine was commonly diluted with water, but this cup is prepared at full strength. Jeremiah 25:15–17 gives us the background for this imagery: God gives the prophet a cup of wrath for the nations, representing the judgment He will bring upon them. There is nothing in this cup to lessen the severity of the judgment that awaits the worshipers of the beast. Notice the language John uses: torment, fire and brimstone, smoke that continues forever, and no rest day or night. When we take this together with the rest of Scripture, we see three things about hell. It is eternal, it is conscious, and it is torment.\n\nOur culture has made light of hell to the point that people talk about it as though it were a tailgate party with their friends. That is not what God describes. No one else can answer for our lives before God, and there is no comfort in facing His judgment alongside others. We should not imagine the nature of that judgment merely in terms of what happens to a physical body in an ordinary fire. Revelation describes the punishment itself and makes clear that it does not come to an end.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jacob-lannom",
+      "id": "ROM.12.18",
+      "path": "api/jacob-lannom/v1/current-commentary.json",
+      "scope": "ROM.12.18",
+      "scope_type": "PASSAGE",
+      "version": 1,
+      "file_sha256": "3d3150c765e067a001eac8f63bb3ae0ed8a9a6eb04db3bdda975f8f1342b10e5",
+      "record_sha256": null,
+      "text_sha256": "173aaee5c1df16cd0a62383a261e975d4bd2d1916eadd97a301ddea8ccd9e772",
+      "utf16": 2175,
+      "words": 393,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 4,
+        "substantive_paragraphs": 4,
+        "markers": [],
+        "rights": {
+          "status": "existing_public_current_collection",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Paul's instruction is clear: if it is possible, as far as it depends on us, we are to live at peace with every",
+          "sha256": "4dda1d86f0a2c16edff1cb15f119eed524074967581338becb8b37abb8b12be1"
+        },
+        {
+          "start": 485,
+          "preview": "This command comes right after Paul's charge not to repay evil for evil. When somebody wrongs us, it doesn't s",
+          "sha256": "df604dd76972f44968eff094b911eb3eabf0fde243d6aed28783777c9d8cd475"
+        },
+        {
+          "start": 909,
+          "preview": "At the same time, peace does not mean surrendering what God has spoken. There will be occasions when another p",
+          "sha256": "0ff7087f7f0b7801814c3031af2874b444ed044e52d614aa9ec57ea6adf5b044"
+        },
+        {
+          "start": 1511,
+          "preview": "Now bring the verse home. Where are we causing needless tension in a family, a friendship, a workplace, or a c",
+          "sha256": "717fce26400f034329e8ece8db656cf7546fbe89191c3139e45c6f8fe914d368"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jacob-lannom",
+      "id": "ROM.13",
+      "path": "api/jacob-lannom/v1/current-commentary.json",
+      "scope": "ROM.13",
+      "scope_type": "CHAPTER_INTRODUCTION",
+      "version": 1,
+      "file_sha256": "3d3150c765e067a001eac8f63bb3ae0ed8a9a6eb04db3bdda975f8f1342b10e5",
+      "record_sha256": null,
+      "text_sha256": "445fb20f8e9941bc46756b3dbd22012841a78741a7428df7b73618a618e7ed39",
+      "utf16": 833,
+      "words": 146,
+      "projection_override": null,
+      "disposition": "PROTECTED",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 2,
+        "substantive_paragraphs": 2,
+        "markers": [],
+        "rights": {
+          "status": "existing_public_current_collection",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "The gospel has an impact on every area of our lives, and our relationship to government is no exception. We be",
+          "sha256": "0fbdd20b5a5f0d4b00e0405ffe90a1aa51146d26725bd75636d044226cc44cf4"
+        },
+        {
+          "start": 389,
+          "preview": "As we begin chapter 13, Paul directs every believer to be subject to the governing authorities. The reason is ",
+          "sha256": "63976f623c6f6cc1c0b22d1b9c0b787df3986fdc5d2648e35856bb77e43839ef"
+        }
+      ],
+      "transport": [],
+      "review_text": "The gospel has an impact on every area of our lives, and our relationship to government is no exception. We belong to Christ, and our citizenship is in heaven, yet we live under earthly governing authorities. How are we to handle the tension between those two realities? We cannot allow our political preferences to determine what Scripture means or how we respond to those in authority.\n\nAs we begin chapter 13, Paul directs every believer to be subject to the governing authorities. The reason is that authority ultimately comes from God. Our responsibility is not dependent on whether the people in power share our faith or our opinions. That does not mean we obey man instead of God when a command would require us to sin. As we study this passage, we must examine our motives and remember that our hope and joy belong to Christ.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jacob-lannom",
+      "id": "ROM.5.8",
+      "path": "api/jacob-lannom/v1/current-commentary.json",
+      "scope": "ROM.5.8",
+      "scope_type": "PASSAGE",
+      "version": 1,
+      "file_sha256": "3d3150c765e067a001eac8f63bb3ae0ed8a9a6eb04db3bdda975f8f1342b10e5",
+      "record_sha256": null,
+      "text_sha256": "59149b57ee92fabca844cf9aab662e5c53a05a6873e99213573277750472ff7a",
+      "utf16": 863,
+      "words": 158,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 2,
+        "substantive_paragraphs": 2,
+        "markers": [],
+        "rights": {
+          "status": "existing_public_current_collection",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Paul reminds us that God's love was demonstrated while we were still sinners. The word translated sinners, ham",
+          "sha256": "b29094c0b00275db3a70bde13bddf2d47e82cdf8a8a00b2e16c652b9bbe85481"
+        },
+        {
+          "start": 420,
+          "preview": "Trying to clean ourselves up before coming to Christ makes about as much sense as cleaning ourselves before ta",
+          "sha256": "e507dfd21fb704a779cdb84aa882ea038ec6651725b8453fa0e52db9cc764495"
+        }
+      ],
+      "transport": [],
+      "review_text": "Paul reminds us that God's love was demonstrated while we were still sinners. The word translated sinners, hamartōlos (G268), describes someone who is sinful. It speaks not only to who we were apart from Christ but also to the way we lived. We can become so accustomed to being saved that we forget the condition in which Jesus found us. He did not wait until we had cleaned up our lives before giving His life for us.\n\nTrying to clean ourselves up before coming to Christ makes about as much sense as cleaning ourselves before taking a shower. We cannot balance enough good deeds against our sin and make ourselves righteous before God. We need Jesus. That truth ought to change the way we welcome people. If we tell people to come as they are, we must not recoil when they actually do. Remember how God loved us, even in our sin, and extend that love to others.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    }
+  ]
+}

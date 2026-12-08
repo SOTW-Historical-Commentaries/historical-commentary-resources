@@ -1,0 +1,662 @@
+{
+  "version": "c2-author-signals-v1",
+  "source": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "author": "john-gill",
+  "identity_digest": "1e8c4eb1e723bf90dd47ccf0a9f613f9c065e6e49d4c340ab7b46afe4cda8758",
+  "count": 9,
+  "records": [
+    {
+      "author": "john-gill",
+      "id": "helloao:john-gill:1CH.26.28:item25",
+      "path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/john-gill/1CH/26.json",
+      "scope": [
+        "1CH.26.28",
+        "1CH.26.28"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "aeb79f6ad48b903b152fcc5689e996c77a3313eac62766e73c2ace72990d86e5",
+      "record_sha256": "59a5b1628387f2fc0d4f79b208b4b43da90cc189778d8d1e086035a66ee414c3",
+      "text_sha256": "06ab061a18c9a96420dcdee4a5ccf1fd878fda1670637f1f0d44ee8dd5229656",
+      "utf16": 894,
+      "words": 166,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 6,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "And all that Samuel the seer,.... Or prophet, won in battle with the Philistines:\n\nand Saul the son of Kish; i",
+          "sha256": "70a5eec752c2b8c5a56fa0a3e54769daf03fcb957b954c4d728e934062121b79"
+        },
+        {
+          "start": 83,
+          "preview": "and Saul the son of Kish; in his wars with the Moabites, Edomites, Amalekites, and Philistines:\n\nand Abner the",
+          "sha256": "0e801217317f580f82af33a3b06619559ac19c7737b6fad44a963ec27f589569"
+        },
+        {
+          "start": 180,
+          "preview": "and Abner the son of Ner: the general of his army, who as such had his share in the spoils:\n\nand Joab the son ",
+          "sha256": "3b986aba3eceb5e78a8f44c00c5335096578e3e458fe4118d224640dbef4db42"
+        },
+        {
+          "start": 273,
+          "preview": "and Joab the son of Zeruiah; the general of David's army, who fought with the Ammonites, Syrians, and others; ",
+          "sha256": "0bc932b92e04babc240abc90af3620cc0ee9ac012bda2d23d324b136f6679f70"
+        },
+        {
+          "start": 396,
+          "preview": "had dedicated more or less towards the building of the temple, and the support of it, it being known by them a",
+          "sha256": "fe5cf84aa90a842a38008ca4e8a14b61ff8b3da7e6cb6d281b4a3c420cf84836"
+        },
+        {
+          "start": 558,
+          "preview": "and whosoever had dedicated anything, it was under the hand of Shelomith, and of his brethren: this man had a ",
+          "sha256": "c69aaef4499abe19f94e01c3497efcf8c5a98bc0289c401fe51fe08a30a16d73"
+        }
+      ],
+      "transport": [],
+      "review_text": "And all that Samuel the seer,.... Or prophet, won in battle with the Philistines:\n\nand Saul the son of Kish; in his wars with the Moabites, Edomites, Amalekites, and Philistines:\n\nand Abner the son of Ner: the general of his army, who as such had his share in the spoils:\n\nand Joab the son of Zeruiah; the general of David's army, who fought with the Ammonites, Syrians, and others; all of whom\n\nhad dedicated more or less towards the building of the temple, and the support of it, it being known by them all that God would have a place to put his name in:\n\nand whosoever had dedicated anything, it was under the hand of Shelomith, and of his brethren: this man had a great trust committed to him, with his brethren; some, before mentioned, are said to be over the treasures, some over one part, and some over another; but this man was over all of them, he had the superintendency of the whole.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-gill",
+      "id": "helloao:john-gill:1SA.30.9:item8",
+      "path": "api/v3/snapshots/structured-first-samuel-2026-11-05/authors/john-gill/1SA/30.json",
+      "scope": [
+        "1SA.30.9",
+        "1SA.30.9"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "2fa53fc889e55947f569a5ec4dedf31ec12024254788911b93fec6a584323a71",
+      "record_sha256": "37175e0fb47d9a21b85d626f84b72e0c421a1b0c6b9c0ba7e102c39f61ff3a92",
+      "text_sha256": "a42208eafb58588e7f87f14e899f07c1da2b9b36253b3a9dc80f7dad4157cb51",
+      "utf16": 810,
+      "words": 155,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "multiple_substantive_paragraphs"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 4,
+        "substantive_paragraphs": 2,
+        "markers": [
+          {
+            "start": 789,
+            "marker": "72.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "So David went, he and the six hundred men that were with him,.... Encouraged by the oracle of the Lord:\n\nand c",
+          "sha256": "da2b05d182ad80e94e4b6e8ddc029200409d62c0e3f704d0538d959506e434e8"
+        },
+        {
+          "start": 105,
+          "preview": "and came to the brook Besor; which Adrichomius (q) places in the tribe of Simeon; it is thought to be near Gaz",
+          "sha256": "771f3731d9a4a0da4cd141a031d95a6e9f5e441bd87f1724edca0fa90a8514f4"
+        },
+        {
+          "start": 402,
+          "preview": "where those that were left behind stayed: or a part of them were left, as the Targum; all the six hundred came",
+          "sha256": "2b3697d133915867f3248ca37582471c079a2065495ae1394845f3817a525626"
+        },
+        {
+          "start": 744,
+          "preview": "(q) Theatrum Terrae Sanct. p. 133. (r) Hist. 72. Interpret. p. 41.",
+          "sha256": "98eec4cfca5ed949c9040c9089bdb75172c0151488fd389f709d4a9d18fab929"
+        },
+        {
+          "start": 789,
+          "preview": "72. Interpret. p. 41.",
+          "sha256": "72476eeee2313cffc67bb00adb2c6c9b5af7824c626e585563e5a64fa9970d6e"
+        }
+      ],
+      "transport": [],
+      "review_text": "So David went, he and the six hundred men that were with him,.... Encouraged by the oracle of the Lord:\n\nand came to the brook Besor; which Adrichomius (q) places in the tribe of Simeon; it is thought to be near Gaza. Aristaeus (r) speaks of brooks that flowed by Gaza and Ashdod, places that belonged to the Philistines; some take it to be the river of the wilderness in Amos; see Gill on Amos 6:14,\n\nwhere those that were left behind stayed: or a part of them were left, as the Targum; all the six hundred came to this brook, but two hundred of them were left here, 1 Samuel 30:10 shows, and stayed here till the rest returned; for this is not to be understood of any that were left behind at Ziklag, for all came from thence to this brook.\n\n(q) Theatrum Terrae Sanct. p. 133. (r) Hist. 72. Interpret. p. 41.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-gill",
+      "id": "helloao:john-gill:2CO.6.2:item1",
+      "path": "api/v3/snapshots/structured-second-corinthians-2026-11-12/authors/john-gill/2CO/6.json",
+      "scope": [
+        "2CO.6.2",
+        "2CO.6.2"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "b10d020946534fc32e0f267f4b4aac2c4574c64cf40c8c506dab35af5e36be4c",
+      "record_sha256": "1c26bf04110042b2d76971aceb48b52cc7a0d95ecda29ae146fcdc1956ea1caa",
+      "text_sha256": "ef2abc755f4979831b1d277aca0a62a9f9f9fe887cae7ae8956b785e67b5b513",
+      "utf16": 4807,
+      "words": 891,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 4,
+        "substantive_paragraphs": 4,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "For he saith, I have heard thee in a time accepted,.... These words are a citation from Isaiah 49:8 and are sp",
+          "sha256": "f244941d78d6680985ad691f9ff508b710610c75114ca12320092c9135ac4170"
+        },
+        {
+          "start": 2199,
+          "preview": "And in the day of salvation have I succoured thee. These words are still spoken to Christ, who whilst he was i",
+          "sha256": "f129ba68a25317cd1d65b04241504d8034da98cdade6553bdd98360b64374138"
+        },
+        {
+          "start": 2874,
+          "preview": "Behold, now is the accepted time; behold, now is the day of salvation. These are the words of the apostle, app",
+          "sha256": "b9aadc861f7f1bc8989d5dcfb45085348e89f3ca5bb48e5e70dc669ccebfd905"
+        },
+        {
+          "start": 3176,
+          "preview": "now is the accepted time; not that the Gospel dispensation is a milder dispensation of things, in which God wi",
+          "sha256": "c31b7f57d8cbdc3ad2ab4f58efbc0041cdf0a5c4de04d7d9f78031ce5e9af728"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-gill",
+      "id": "helloao:john-gill:ACT.5.41:item40",
+      "path": "api/v3/snapshots/structured-acts-2026-11-12/authors/john-gill/ACT/5.json",
+      "scope": [
+        "ACT.5.41",
+        "ACT.5.41"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "0c756bfa0154b868cc2dfc6a65114a5c220badff7c90b51611576dca4846d494",
+      "record_sha256": "113bdd3067ff8f9479b36e444ac8ec586b20c89616fc9ef9ee2a7c9d4a84db09",
+      "text_sha256": "de779d4c8e60a9d6e4f56dac32c39274f5e19f1b49611ca2d2f6e7b46d4703cd",
+      "utf16": 1291,
+      "words": 229,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 3,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 1277,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "And they departed from the presence of the council,.... Having been threatened and beaten by them:\n\nrejoicing ",
+          "sha256": "8d94db7cac760e9b2f546204d202048a5a97ce93a753f5de0625f954d9ff1fc6"
+        },
+        {
+          "start": 100,
+          "preview": "rejoicing that they were counted worthy to suffer shame for his name; Beza's ancient copy, and others; the Vul",
+          "sha256": "d5bcf14979d062ab8142f6bbc8e077c28185abd3d96b043f13a693e238c26d9c"
+        },
+        {
+          "start": 1256,
+          "preview": "(y) Misn. Maccot, c. 3. sect. 1-10.",
+          "sha256": "57a487b5ea135e6b429045b920bbf6bc06f4e62f63285ce0622c531dffc33ca4"
+        },
+        {
+          "start": 1277,
+          "preview": "3. sect. 1-10.",
+          "sha256": "95870f0cb0924184d8089a78e15338c21244ef33fd73abd796ab1cb0e713786a"
+        }
+      ],
+      "transport": [],
+      "review_text": "And they departed from the presence of the council,.... Having been threatened and beaten by them:\n\nrejoicing that they were counted worthy to suffer shame for his name; Beza's ancient copy, and others; the Vulgate Latin, and Arabic versions read, \"for the name of Jesus\"; in which name they were forbid to speak, and for speaking in it they were beaten; the Alexandrian copy, and the Syriac version read, \"for the name\": that is, for God, for the glory of God, and in the cause of God;  \"the name\", is often used in Jewish writings for God: the shame they suffered for him was by being scourged with forty stripes save one; which was reckoned an infamous and ignominious punishment, and which was inflicted on persons guilty of very scandalous crimes (y): but this gave the innocent minds of the apostles no uneasiness; they accounted it an honour conferred on them to be called to suffering for the sake of God and Christ, and in so good a cause; they did what Christ exhorted them to, Matthew 5:11 which shows they had much of the presence of God, and large measures of grace communicated to them, by which they were supported; and thus cheerfully bore all indignity and reproach, for the name of Christ, which was exceeding dear and precious to them.\n\n(y) Misn. Maccot, c. 3. sect. 1-10.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-gill",
+      "id": "helloao:john-gill:JER.3.13:item12",
+      "path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/john-gill/JER/3.json",
+      "scope": [
+        "JER.3.13",
+        "JER.3.13"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "af06485385764d81e38fb592b79fad967c6de4af1e9584e59d14a49de4829dc7",
+      "record_sha256": "94622beab7aad7062f9e8a31a5a62dc092d23bc06e3212e4707b7222444c9c2a",
+      "text_sha256": "b1a91b3fd53cfc7b4ab6fcba527efa22fde39d2b31ff0ec934ca540cb645f38c",
+      "utf16": 1798,
+      "words": 323,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs",
+        "numbered_argument_or_reference_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 6,
+        "substantive_paragraphs": 4,
+        "markers": [
+          {
+            "start": 1773,
+            "marker": "V.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 1776,
+            "marker": "L.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Only acknowledge thine iniquity,.... Or, \"know\" (e) it; unless a man knows his sin, and is convicted of it, he",
+          "sha256": "2150288bc5444803a94f00243a3b0d18659801994133e8d9448631a6c5ecd176"
+        },
+        {
+          "start": 509,
+          "preview": "that thou hast transgressed against the Lord thy God; against his law, his declared mind and will, and notwith",
+          "sha256": "5bc86ee425ff63446325b317aab5d8390ca9551b6fdcf3ba81ff3f0c96297282"
+        },
+        {
+          "start": 824,
+          "preview": "and hast scattered thy ways to the strangers under every green tree; a phrase expressive of whoredom; it is an",
+          "sha256": "fbe56e0effc22e1a626d92b32ea75333bb57df14385651b08533f7fe5d574378"
+        },
+        {
+          "start": 1411,
+          "preview": "\"and thou hast corrupted thy way, thou hast joined thyself to the people that worship idols under every green ",
+          "sha256": "af072af1a01c35621c11f998ff508d5cd97a3af8deeb5ca9936faa794737f820"
+        },
+        {
+          "start": 1530,
+          "preview": "and ye have not obeyed my voice, saith the Lord: the voice of his command in the law, which forbids idolatry; ",
+          "sha256": "fa4e7e014a9f7311775165fcc1f2ebef73c33ebc89be6e4ddca4b68778984e6c"
+        },
+        {
+          "start": 1760,
+          "preview": "(e) \"scito\", V. L. Pagninus, Montanus.",
+          "sha256": "95fabbb3c59fc04bffe24359a104654bdb4b8c600d03bc9ffd8abb7f17f8fc0a"
+        },
+        {
+          "start": 1773,
+          "preview": "V. L. Pagninus, Montanus.",
+          "sha256": "7964c09d78a722d377219e460b24ec8e85a98d1adb7a2dd46131ff6eb7fa461c"
+        },
+        {
+          "start": 1776,
+          "preview": "L. Pagninus, Montanus.",
+          "sha256": "99ec32ba510d8098f6eb1cacc34288cb77609ec804dd25d1307e1041a03eda69"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-gill",
+      "id": "helloao:john-gill:LEV.15.13:item12",
+      "path": "api/v3/snapshots/structured-leviticus-2026-11-03/authors/john-gill/LEV/15.json",
+      "scope": [
+        "LEV.15.13",
+        "LEV.15.13"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "b38924699cd85d29bb2c216a582303edc956392eb7e66f62ccdfe85873c25c29",
+      "record_sha256": "125817240e756408535d00c18ce04765e1efdd4864ec8779815b8ae6f4996e4a",
+      "text_sha256": "82a4bcbac971c7694073c70939623853817608cc9b36561c102518302d883e2f",
+      "utf16": 1304,
+      "words": 238,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 5,
+        "substantive_paragraphs": 3,
+        "markers": [
+          {
+            "start": 1293,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "And when he that hath an issue is cleansed of his issue,.... That is, it is ceased from him, as the Targum of ",
+          "sha256": "240ce8212f236175f68b62427afa28a30c760d3b371c9946c76f4e63f67ef33f"
+        },
+        {
+          "start": 330,
+          "preview": "then he shall number to himself seven days for his cleansing; by which time it would appear whether he was tho",
+          "sha256": "3f3090738c4862888caaab869b7ca6749a5e1dd911eaad3f280a2de6300da117"
+        },
+        {
+          "start": 822,
+          "preview": "and wash his clothes, and bathe his flesh in running water; typical of the fountain opened in Christ to wash i",
+          "sha256": "4afc3ae1455d2cd4ced31037b179f0a0d7eeca554f13edc85d6c6bf1cf9768ab"
+        },
+        {
+          "start": 1105,
+          "preview": "and shall be clean; in a ceremonial sense; as all that are washed from their sins in the blood of Christ are c",
+          "sha256": "aad1c104b234ef31f01207d72f6a90dde460cf5cb5a1fb04ace437cde1387933"
+        },
+        {
+          "start": 1259,
+          "preview": "(b) Hilchot Mechosre Capharah, c. 3. sect. 1.",
+          "sha256": "5b3a60e01ab382f033b46f29eb0250a906e5fc0f9ca3a5b165f1565cc3843992"
+        },
+        {
+          "start": 1293,
+          "preview": "3. sect. 1.",
+          "sha256": "03fa1f64bc08322b34bc0c7ba720b8212053f2a05a0817b4f9dc5030060ae554"
+        }
+      ],
+      "transport": [],
+      "review_text": "And when he that hath an issue is cleansed of his issue,.... That is, it is ceased from him, as the Targum of Jonathan and Jarchi explain it; for otherwise, according to the ceremonial law, he was not yet cleansed, until he had done everything next prescribed; but when he perceived there was an entire stop put to his disorder:\n\nthen he shall number to himself seven days for his cleansing; by which time it would appear whether he was thoroughly rid of it or not; and these seven days, as Jarchi observes, must be seven pure days, quite free from pollution, and continued in a constant course, without interruption; for, as Gersom says, if he saw any impurity in anyone of these days it did not come into the account: nay, according to Maimonides (b), he must begin to number again from the day of the last appearance:\n\nand wash his clothes, and bathe his flesh in running water; typical of the fountain opened in Christ to wash in for sin and uncleanness, even the fountain of his blood, which cleanses from all sin; and in which both the persons and garments of the saints are washed and made white:\n\nand shall be clean; in a ceremonial sense; as all that are washed from their sins in the blood of Christ are clean in a spiritual and evangelical sense.\n\n(b) Hilchot Mechosre Capharah, c. 3. sect. 1.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-gill",
+      "id": "helloao:john-gill:NUM.19.1:item0",
+      "path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/john-gill/NUM/19.json",
+      "scope": [
+        "NUM.19.1",
+        "NUM.19.1"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "e250509ca07f65756a3890269a49fa7b6af1f64952a71b7e2f5f8c3f32f7f33a",
+      "record_sha256": "7f6608d8f6e791a5cfb2b2cb36872c8018ae18e7b766fb144c86ee8395614bc6",
+      "text_sha256": "5d267046ba0d5022733178973fc7fd54cc838988281725a85389ed9bbd7b9371",
+      "utf16": 490,
+      "words": 89,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 2,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "And the Lord spake unto Moses, and unto Aaron,.... Not at this time, after the business of the spies, and the ",
+          "sha256": "075b2550e3242b30e5119717ebd5e5cc3e0356c9a9e8bd571a7e6313c90de3ed"
+        },
+        {
+          "start": 471,
+          "preview": "saying; as follows.",
+          "sha256": "f6c796e3bc9672211af1611a6076be410e18892dc7afabdc40b37bbdcfc94b76"
+        }
+      ],
+      "transport": [],
+      "review_text": "And the Lord spake unto Moses, and unto Aaron,.... Not at this time, after the business of the spies, and the affair of Korah, but before the children of Israel departed from Sinai; and so Aben Ezra observes, that this was spoken in the wilderness of Sinai, when the Lord commanded to put unclean persons out of the camp, and when some were defiled with a dead body, and unfit for the passover, Numbers 5:2; and mention is made of the \"water of purifying\", Numbers 8:7,\n\nsaying; as follows.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-gill",
+      "id": "helloao:john-gill:NUM.5.30:item29",
+      "path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/john-gill/NUM/5.json",
+      "scope": [
+        "NUM.5.30",
+        "NUM.5.30"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "03d11f2599570c904858e3b0c2f8a3587db9c350d604bf41fa1d207b04a6cce2",
+      "record_sha256": "f9d1b542372532885a92c4a6a53790ab12deda2d97177027227e35f3c017066b",
+      "text_sha256": "b4e84c819f56f8c3f460013ffe34c1d25a6661f5d8eb68bfb5947dbc48d4d0ab",
+      "utf16": 498,
+      "words": 94,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 3,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Or when the spirit of jealousy cometh upon him, and he be jealous over his wife,.... See Gill on Numbers 5:14,",
+          "sha256": "f16d78265399dfb364a0e235ea66b9edf0a9532bd59da70e2eeb92f95fea9fd3"
+        },
+        {
+          "start": 112,
+          "preview": "and shall set the woman before the Lord; has carried the matter so far as to bring his wife to the priest or c",
+          "sha256": "81b9122454fc3cbce212b17d5a0aa4b49a761da23a9822188953954e9cf59281"
+        },
+        {
+          "start": 289,
+          "preview": "and the priest shall execute upon her all this law; he shall proceed according to the law, and perform every r",
+          "sha256": "b99a37f67f219708a27d1c1c3e36e67ee5ff37ba56434002da5e05397851f912"
+        }
+      ],
+      "transport": [],
+      "review_text": "Or when the spirit of jealousy cometh upon him, and he be jealous over his wife,.... See Gill on Numbers 5:14,\n\nand shall set the woman before the Lord; has carried the matter so far as to bring his wife to the priest or civil magistrate, and declare his suspicion, and the ground of it:\n\nand the priest shall execute upon her all this law; he shall proceed according to the law, and perform every rite and ceremony required; nor could any stop be put to it, unless the woman owned she was defiled.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-gill",
+      "id": "helloao:john-gill:REV.7.13:item12",
+      "path": "api/v3/snapshots/structured-revelation-2026-11-15/authors/john-gill/REV/7.json",
+      "scope": [
+        "REV.7.13",
+        "REV.7.13"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "93317048ee6d822e8c0be60859ee2bd5f8d38b97e5c43d00d72b72acf3ccd970",
+      "record_sha256": "194b0664eb37352dc0130c81b4f6f92070e0a50c5ec6ae6f1a379f65b941caf0",
+      "text_sha256": "d07221f38074131977f515501213019b82204b74370c616d53a65fa14bae9e24",
+      "utf16": 1893,
+      "words": 350,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 0
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 2,
+        "substantive_paragraphs": 2,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "And one of the elders answered, saying unto me,.... This elder was not the Apostle Peter, as some Popish inter",
+          "sha256": "26f93b35d3e4ec9c6b7ea7d6f374b218a86dd84752e3121df7eda58b4a11b06e"
+        },
+        {
+          "start": 1106,
+          "preview": "what are these which are arrayed in white robes? and whence came they? This he said, not as being ignorant of ",
+          "sha256": "e559e9fad1b7106d1f22cbf460401a2bc72e3774e36567f9f342b0f522740ab7"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    }
+  ]
+}

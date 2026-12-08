@@ -1,0 +1,1382 @@
+{
+  "version": "c2-author-signals-v1",
+  "source": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "author": "matthew-henry",
+  "identity_digest": "e3412b5dceba2edcdb2d80a85521b1b015ccc390564a9e867cd7d1c2864c3c43",
+  "count": 10,
+  "records": [
+    {
+      "author": "matthew-henry",
+      "id": "sword:mhc:2SA.14.21-27:10:467550:7138",
+      "path": "api/v3/snapshots/structured-second-samuel-2026-11-05/authors/matthew-henry/2SA/14.json",
+      "scope": [
+        "2SA.14.21",
+        "2SA.14.27"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "1cbaf3224f224f9a233f8118cf78e1751a96f70412da01c67750586df03276c1",
+      "record_sha256": "4decd670625b73340b84f16104925c020624cac8f2ae86a86164eab30287daea",
+      "text_sha256": "07508da99cd24ef607fd57f322b6f95446f9c0b373a91fe038b6044fa675e020",
+      "utf16": 6045,
+      "words": 1168,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "numbered_argument_or_reference_review",
+        "title_or_apparatus_review",
+        "numbered_scripture_or_source_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 1,
+          "note": 0,
+          "super": 7,
+          "italic": 8,
+          "paragraph": 6
+        },
+        "numberedSupers": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "leadingNumber": true,
+        "quoteCandidate": true,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 1113,
+            "marker": "I.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 1981,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2325,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3017,
+            "marker": "(1.)",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3132,
+            "marker": "(2.)",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3584,
+            "marker": "II.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3888,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 4577,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 5611,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "21 And the king said unto Joab, Behold now, I have done this thing: go therefore, bring the young man Absalom ",
+          "sha256": "52eb9fda6f7d4bf4581238f242b12ad5ba79898ae940dcc238a827834d34449e"
+        },
+        {
+          "start": 1113,
+          "preview": "I. Orders given for the bringing back of Absalom. The errand on which the woman came to David was so agreeable",
+          "sha256": "a68c38a15eaae05caacf6c376161ebfbf35a808eaf81e3919a094f0c939d69b6"
+        },
+        {
+          "start": 1981,
+          "preview": "1. Returns thanks to the king for doing him the honour to employ him in an affair so universally grateful, v. ",
+          "sha256": "d68840af122e434376f6dd9392695dee354157febc9ad452a5a679e6ee196112"
+        },
+        {
+          "start": 2325,
+          "preview": "2. Delays not to execute David's orders; he brought Absalom to Jerusalem, v. 23 . I see not how David can be j",
+          "sha256": "86c0fbc7716f09d2c51deb051522f40797f8c5a8b304f5286f362d0c8c835c3b"
+        },
+        {
+          "start": 3017,
+          "preview": "(1.) For his own honour, that he might not seem to countenance so great a criminal, nor to forgive him too eas",
+          "sha256": "c6e0ad9a70a518ef907a15cf85716cc8bfe4894feded7c5b9579752cf9b4e7a6"
+        },
+        {
+          "start": 3132,
+          "preview": "(2.) For Absalom's greater humiliation. Perhaps he had heard something of his conduct when Joab went to fetch ",
+          "sha256": "0371c2e3a1d2387f9dd2e13421870c07e833735293b146e84e9c20bac82be078"
+        },
+        {
+          "start": 3584,
+          "preview": "II. Occasion taken hence to give an account of Absalom. Nothing is said of his wisdom and piety. Though he was",
+          "sha256": "0252e961a54ec1049bd5fb64db7402b36de40d3de854c6b0fb23769a3b277fab"
+        },
+        {
+          "start": 3888,
+          "preview": "1. That he was a very handsome man; there was not his equal in all Israel for beauty, ( v. 25 ), a poor commen",
+          "sha256": "dcb83ee4dcd9a1e8fb296ec3df823419526f78e003b74530b67563a564c95d44"
+        },
+        {
+          "start": 4577,
+          "preview": "2. That he had a very fine head of hair. Whether it was the length, or colour, or extraordinary softness of it",
+          "sha256": "7e4716dc27a1e2185cc5afd529337fdb43fef9657732c20fe5a2960897c4d43b"
+        },
+        {
+          "start": 5611,
+          "preview": "3. That his family began to be built up. It is probable that it was a good while before he had a child; and th",
+          "sha256": "ade72145274d7d1f083fa5e4300786b332aedfad7edcc95fe7eac3b1523def6c"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "UNVERIFIED_KEEP_INLINE"
+    },
+    {
+      "author": "matthew-henry",
+      "id": "sword:mhc:ACT.12.1-4:5:1022010:12792",
+      "path": "api/v3/snapshots/structured-acts-2026-11-12/authors/matthew-henry/ACT/12.json",
+      "scope": [
+        "ACT.12.1",
+        "ACT.12.4"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "2de39f906a916134c9f752d03b70f3c22f63a5b802f02d258d604ed7646bc122",
+      "record_sha256": "d22c136b4c1afed1124d8f9ce08292cd04c2a7b122c93d4fcef3704ac313e468",
+      "text_sha256": "07aae9b35523326ddd3f5c71dbd62e046ac6eb026aa0fcb0a1fee51a6223f579",
+      "utf16": 10872,
+      "words": 2005,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "numbered_argument_or_reference_review",
+        "numbered_scripture_or_source_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 4,
+          "italic": 46,
+          "paragraph": 8
+        },
+        "numberedSupers": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "leadingNumber": true,
+        "quoteCandidate": true,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 1449,
+            "marker": "I.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 1988,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2345,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2695,
+            "marker": "II.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2783,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 4945,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 6161,
+            "marker": "III.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 6343,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 7014,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 8172,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 8862,
+            "marker": "4.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 9400,
+            "marker": "5.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 9473,
+            "marker": "(1.)",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 10038,
+            "marker": "(2.)",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "1 Now about that time Herod the king stretched forth his hands to vex certain of the church. 2 And he killed J",
+          "sha256": "5c577ab39fe7bf6f6eff6137b3732e5d12c1c6d0c7e9b4a3da4e1404cc3eace8"
+        },
+        {
+          "start": 1449,
+          "preview": "I. He stretched forth his hands to vex certain of the church, v. 1 . His stretching forth his hands to it inti",
+          "sha256": "bffe340f11efc30654db2824aa6878748d5bef2fe61b7b6d08ef1072261b51ef"
+        },
+        {
+          "start": 1988,
+          "preview": "1. He began with some of the members of the church, certain of them that were of less note and figure; played ",
+          "sha256": "54bcef03b4b03050667e866cb45f785f600c165143b8dff279a0f6066bbe2658"
+        },
+        {
+          "start": 2345,
+          "preview": "2. He began with vexing them only, or afflicting them, imprisoning them, fining them, spoiling their houses an",
+          "sha256": "ef7f1ebc8cdbe2c36c6171aa6dde497e536829bf3f891d936b98eb91ef4027a5"
+        },
+        {
+          "start": 2695,
+          "preview": "II. He killed James the brother of John with the sword, v. 2 . We are here to consider, 1. Who the martyr was:",
+          "sha256": "9b147317a27171be1fbfe09037c00a4b21c42b9e38472d6d039fab416424274f"
+        },
+        {
+          "start": 2783,
+          "preview": "1. Who the martyr was: it was James the brother of John; so called to distinguish him from the other James the",
+          "sha256": "d04de44f7707df02e791afa652f2580041b1c576eee40141492b45c946293c0c"
+        },
+        {
+          "start": 4945,
+          "preview": "2. What kind of death he suffered: He was slain with the sword, that is, his head was cut off with a sword, wh",
+          "sha256": "2db6c471d30c2d5eb7ad6324dbc28981910f6f4d9671510bb5020ff80d1f20fe"
+        },
+        {
+          "start": 6161,
+          "preview": "III. He imprisoned Peter, of whom he had heard most, as making the greatest figure among the apostles and whom",
+          "sha256": "794322c18a10568acc3d20722cb32470d55cff6d1b8f4503330666e5836cac71"
+        },
+        {
+          "start": 6343,
+          "preview": "1. When he had beheaded James, he proceeded further, he added, to take Peter also. Note, Blood to the blood-th",
+          "sha256": "1a74d9f7bf6772b3a3927a6fbe6422c2a9cb6fbefc794068b3c1bf1674596527"
+        },
+        {
+          "start": 7014,
+          "preview": "2. He did this because he saw it pleased the Jews. Observe, The Jews made themselves guilty of the blood of Ja",
+          "sha256": "d81006ebd5044e89bc2761f0c08a33f43a9dce10570e6be1c2f870480fe5eca9"
+        },
+        {
+          "start": 8172,
+          "preview": "3. Notice is taken of the time when Herod laid hold on Peter: Then were the days of unleavened bread. It was a",
+          "sha256": "fd244a9544a6ed02e47bdb6154e8653c10c09714db319f0d53efacc11753ffd8"
+        },
+        {
+          "start": 8862,
+          "preview": "4. Here is an account of Peter's imprisonment ( v. 4 ): When he had laid hands on him, and, it is likely, exam",
+          "sha256": "7127bdbbe31d9a6cb396a32a218c39029dbaf6ca5ed47d78355f48f59b6df1ff"
+        },
+        {
+          "start": 9400,
+          "preview": "5. Herod's design was, after Easter, to bring him forth unto the people. (1.) He would make a spectacle of him",
+          "sha256": "b201369b043791343e5e51db04900856b260e7211b193c5f3439a025297b68eb"
+        },
+        {
+          "start": 9473,
+          "preview": "(1.) He would make a spectacle of him. Probably he had put James to death privately, which the people had comp",
+          "sha256": "feb427665040a010df885d09a9ec7f5607ebbbb04262e409b3590ed9b1a96684"
+        },
+        {
+          "start": 10038,
+          "preview": "(2.) He would do this after Easter, meta to pascha — after the passover, certainly so it ought to be read, for",
+          "sha256": "51ad309df126f57fbc6020a783dc62dc065bdab75fa9b27dc7712acce09c5122"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "UNVERIFIED_KEEP_INLINE"
+    },
+    {
+      "author": "matthew-henry",
+      "id": "sword:mhc:ISA.25.6-8:23:977065:9101",
+      "path": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/matthew-henry/ISA/25.json",
+      "scope": [
+        "ISA.25.6",
+        "ISA.25.8"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "5730297a393500cceab9bcd1636c5485eb0a2e248dbb56c64dda39f8250b8978",
+      "record_sha256": "89c14917d46bc27a00e25021d4a9f8dce11fc81016feb38125ddd2b771c39e83",
+      "text_sha256": "c950ff59e1fe099e4e4ce15c2bf7e99bc849bb4177389302e8151c06df0444ab",
+      "utf16": 7341,
+      "words": 1387,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "numbered_argument_or_reference_review",
+        "title_or_apparatus_review",
+        "numbered_scripture_or_source_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 1,
+          "note": 0,
+          "super": 3,
+          "italic": 29,
+          "paragraph": 14
+        },
+        "numberedSupers": [
+          6,
+          7,
+          8
+        ],
+        "leadingNumber": false,
+        "quoteCandidate": true,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 1465,
+            "marker": "I.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2011,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2197,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2438,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2670,
+            "marker": "4.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3863,
+            "marker": "II.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 4748,
+            "marker": "III.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 4885,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 5087,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 5258,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 5363,
+            "marker": "4.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 5556,
+            "marker": "IV.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 6408,
+            "marker": "V.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "The Blessings of the Gospel. ( b. c. 718.) 6 And in this mountain shall the Lord of hosts make unto all people",
+          "sha256": "8ed4b2f36307b8ecc89d1f0fd9515a560c29d48c8beb0b5a76cdb67439265549"
+        },
+        {
+          "start": 1465,
+          "preview": "I. That the grace of the gospel should be a royal feast for all people; not like that of Ahasuerus, which was ",
+          "sha256": "a8174e5f7347d9dce3629a127481923cbd8d5166830b8abad8d0d9d6fafb31ad"
+        },
+        {
+          "start": 2011,
+          "preview": "1. God himself is the Master of the feast, and we may be sure he prepares like himself, as becomes him to give",
+          "sha256": "1bfceca39ef3056a8ea9c722786bb2a2f8f484ce50e58fe1c5a0e25857ef1661"
+        },
+        {
+          "start": 2197,
+          "preview": "2. The guests invited are all people, Gentiles as well as Jews. Go preach the gospel to every creature. There ",
+          "sha256": "449c830c27ca0702618473f1f9bb3d1dd64523c8c60546c12b02eceb2605dd65"
+        },
+        {
+          "start": 2438,
+          "preview": "3. The place is Mount Zion. Thence the preaching of the gospel takes rise: the preachers must begin at Jerusal",
+          "sha256": "f25545cb634aa3436b71e3cfd43094b429bc4787fae2dab85901ee45667c7894"
+        },
+        {
+          "start": 2670,
+          "preview": "4. The provision is very rich, and every thing is of the best. It is a feast, which supposes abundance and var",
+          "sha256": "c70f0f0db099eda669a84a6541376a40b6e5c94e79926a64c92d70c11916092c"
+        },
+        {
+          "start": 3863,
+          "preview": "II. That the world should be freed from that darkness of ignorance and mistake in the mists of which it had be",
+          "sha256": "ad1e8e212182d078a6abf2eb7ce2275fd78f61c54eee79c185c1eab74a196eb5"
+        },
+        {
+          "start": 4748,
+          "preview": "III. That death should be conquered, the power of it broken, and the property of it altered: He will swallow u",
+          "sha256": "75cafa0562587766f810fbca12ef5f53216b86511f31c8869478d48b1800ee92"
+        },
+        {
+          "start": 4885,
+          "preview": "1. Christ will himself, in his resurrection, triumph over death, will break its bands, its bars, asunder, and ",
+          "sha256": "fc55776bdd73191829c1bad8a38f592de4cf3a3ff505e6d69e818f81135ff9c8"
+        },
+        {
+          "start": 5087,
+          "preview": "2. The happiness of the saints shall be out of the reach of death, which puts a period to all the enjoyments o",
+          "sha256": "c28223f295a6f62f081da72769923cdf02a2efec46cef94c9f6a01068a69a135"
+        },
+        {
+          "start": 5258,
+          "preview": "3. Believers may triumph over death, and look upon it as a conquered enemy: O death! where is thy sting? 4. Wh",
+          "sha256": "672365e2276369d02fb9f5c969945dc88629b4b026b2b03ff32a19298b71bd29"
+        },
+        {
+          "start": 5363,
+          "preview": "4. When the dead bodies of the saints shall be raised at the great day, and their mortality swallowed up of li",
+          "sha256": "64de6ba6b82946c3647026dcd8a0b8e94921c7cf5e47081d0573b33681721695"
+        },
+        {
+          "start": 5556,
+          "preview": "IV. That grief shall be banished, and there shall be perfect and endless joy: The Lord God will wipe away tear",
+          "sha256": "90bc130afc252dc98217b8d07acd30071c892623e49bf830383208da427cb9e1"
+        },
+        {
+          "start": 6408,
+          "preview": "V. That all the reproach cast upon religion and the serious professors of it shall be for ever rolled away: Th",
+          "sha256": "5fbccb20a7dc7e0df963a4d60421f1f7670032e3ab5ac8494a1de724ec759102"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "UNVERIFIED_KEEP_INLINE"
+    },
+    {
+      "author": "matthew-henry",
+      "id": "sword:mhc:JOB.31.9-15:18:1201369:10007",
+      "path": "api/v3/snapshots/structured-job-2026-11-06/authors/matthew-henry/JOB/31.json",
+      "scope": [
+        "JOB.31.9",
+        "JOB.31.15"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "21029800a74b782f1fd1921aecae42fa76c53e3f18482d7a5bc94d69645a7427",
+      "record_sha256": "b47e8bed51872fab87b564950580c8b199ee7843c6f4a1e82e7d1ad3427229ef",
+      "text_sha256": "549a28432d372ad915534c95589053e78b8e6b1732c620d01a92f4ae1a4871ab",
+      "utf16": 8099,
+      "words": 1584,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "numbered_argument_or_reference_review",
+        "numbered_scripture_or_source_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 6,
+          "italic": 30,
+          "paragraph": 8
+        },
+        "numberedSupers": [
+          9,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "leadingNumber": true,
+        "quoteCandidate": true,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 673,
+            "marker": "I.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 942,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 984,
+            "marker": "(1.)",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 1426,
+            "marker": "(2.)",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 1655,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2059,
+            "marker": "(1.)",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2698,
+            "marker": "(2.)",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3133,
+            "marker": "(3.)",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3845,
+            "marker": "II.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 4206,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 5646,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 5794,
+            "marker": "(1.)",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 6855,
+            "marker": "(2.)",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "9 If mine heart have been deceived by a woman, or if I have laid wait at my neighbour's door; 10 Then let my w",
+          "sha256": "25783328ffb6d749c0d699bb6b811826135206a9bd2ba25c9076e8d01caabeee"
+        },
+        {
+          "start": 673,
+          "preview": "I. That he had a very great abhorrence of the sin of adultery. As he did not wrong his own marriage bed by kee",
+          "sha256": "08f4d3eac8929379909001969f8cead2bf528cc9043b6b22fc2cb118a7b6e8c8"
+        },
+        {
+          "start": 942,
+          "preview": "1. How clear he was from this sin, v. 9 . (1.) He did not so much as covet his neighbour's wife; for even his ",
+          "sha256": "86f9a3b9ac92be803dd57ff2972cb73c6b3ca59ca3a92801d6a42ceca130b2e2"
+        },
+        {
+          "start": 984,
+          "preview": "(1.) He did not so much as covet his neighbour's wife; for even his heart was not deceived by a woman. The bea",
+          "sha256": "b990ba943bba640010c721e39655c91c76bb3905d1744e7f2a5391a45aa30850"
+        },
+        {
+          "start": 1426,
+          "preview": "(2.) He never compassed or imagined any unchaste design. He never laid wait at his neighbour's door, to get an",
+          "sha256": "427ce57a4eb486a72262847744cff2e931b42e76c61c1b770a3c2dbe22d975c0"
+        },
+        {
+          "start": 1655,
+          "preview": "2. What a dread he had of this sin, and what frightful apprehensions he had concerning the malignity of it—tha",
+          "sha256": "3448153eab60ab53de258adc27b108f5253f9c46b19c00ae9e6689c72abcac34"
+        },
+        {
+          "start": 2059,
+          "preview": "(1.) His family might justly be made infamous in the highest degree ( v. 10 ): Let my wife grind to another. L",
+          "sha256": "ce77cd5577d44a54b895142ceb2f455fb2ecf874bd5a48548fce594702f95319"
+        },
+        {
+          "start": 2698,
+          "preview": "(2.) He himself might justly be made a public example: For it is an iniquity to be punished by the judges; yea",
+          "sha256": "296d55c45237667136156ad6a50f5c36db4feeb363e40407a51fe8d376d45714"
+        },
+        {
+          "start": 3133,
+          "preview": "(3.) It might justly become the ruin of his estate; nay, he knew it would be so ( v. 12 ): It is a fire. Lust ",
+          "sha256": "7653695c78564d94adb270defcd76a9094b38d897462bf01d68855574e263fe5"
+        },
+        {
+          "start": 3845,
+          "preview": "II. That he had a very great tenderness for his servants and ruled them with a gentle hand. He had a great hou",
+          "sha256": "04e488471754112ad94918d57075e5015e7879cb89b8269f2ca2770d85bee23b"
+        },
+        {
+          "start": 4206,
+          "preview": "1. What were Job's condescensions to his servants ( v. 13 ): He did not despise the cause of his man-servant, ",
+          "sha256": "c2a60ae61de8f95b3087869c26a9e93fce5d6d27a735ea2e0b9912061123569c"
+        },
+        {
+          "start": 5646,
+          "preview": "2. What were the considerations that moved him to treat his servants thus kindly. He had, herein, an eye to Go",
+          "sha256": "cf075b0d2d04ec45059e2980b06f23b33137c45453aaff823bfe62a82efb713c"
+        },
+        {
+          "start": 5794,
+          "preview": "(1.) As his Judge. He considered, \"If I should be imperious and severe with my servants, what then shall I do ",
+          "sha256": "2b6314fe27b3980ee4cbacedc95314b9738c99de87cb8b7c970c56e5fec78cb0"
+        },
+        {
+          "start": 6855,
+          "preview": "(2.) As his and his servants' Creator, v. 15 . When he was tempted to be harsh with his servants, to deny them",
+          "sha256": "f547639507816387c2795c32eb3123618457dd94785da6b139afb9460d79fb08"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "UNVERIFIED_KEEP_INLINE"
+    },
+    {
+      "author": "matthew-henry",
+      "id": "sword:mhc:NUM.31.48-54:4:980697:5905",
+      "path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/matthew-henry/NUM/31.json",
+      "scope": [
+        "NUM.31.48",
+        "NUM.31.54"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "5b5afa4b27088d90b1c3390055c0cf6f30e53cbab028739f60634eaed3d6bb72",
+      "record_sha256": "6936a23416f0a5f4e91421eeb2a4e38b5eabe30d06b169663e884f72eaa7fe1e",
+      "text_sha256": "949a544e8e88df1838a3123c4242e723fcfccb784a7b8da0ab73bed57ffaefa8",
+      "utf16": 4617,
+      "words": 843,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs",
+        "numbered_argument_or_reference_review",
+        "numbered_scripture_or_source_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 7,
+          "italic": 19,
+          "paragraph": 5
+        },
+        "numberedSupers": [
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54
+        ],
+        "leadingNumber": true,
+        "quoteCandidate": true,
+        "paragraphs": 2,
+        "substantive_paragraphs": 2,
+        "markers": [
+          {
+            "start": 1550,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 1840,
+            "marker": "49.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2611,
+            "marker": "14.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2615,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2724,
+            "marker": "50.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2923,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3255,
+            "marker": "27.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3567,
+            "marker": "(1.)",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3637,
+            "marker": "50.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 4185,
+            "marker": "(2.)",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "48 And the officers which were over thousands of the host, the captains of thousands, and captains of hundreds",
+          "sha256": "9d19c2340fd9ab887f951ca5d5a4925cff70aa99210a81c8f653bc722cfa1670"
+        },
+        {
+          "start": 1038,
+          "preview": " Here is a great example of piety and devotion in the officers of the army, the colonels, that are called capt",
+          "sha256": "8bab8b01646e7581bb6539129080c310e12d055be57919702dd82b3d3020f78f"
+        },
+        {
+          "start": 1550,
+          "preview": "1. The pious notice they take of God's wonderful goodness to them in this late expedition, in preserving not o",
+          "sha256": "efc72e3dc5be04710417e5107b7044fb1772ad86d6db0b51c4134732e30b4de8"
+        },
+        {
+          "start": 1840,
+          "preview": "49. This was very extraordinary, and perhaps cannot be paralleled in any history. So many thousands of lives j",
+          "sha256": "18a90e36a98b61a8b2fa1ea24fa386f3986ad056a1a6a1091cbb654642cb9300"
+        },
+        {
+          "start": 2611,
+          "preview": "14. 2. The pious acknowledgment they make for this favour: Therefore we have brought an oblation to the Lord, ",
+          "sha256": "e29f9d0ea78f3c662112a8d0f125f221b62925b3b6a447d5ad1e1646d1588195"
+        },
+        {
+          "start": 2615,
+          "preview": "2. The pious acknowledgment they make for this favour: Therefore we have brought an oblation to the Lord, v. 5",
+          "sha256": "9b9def3033f58db7a58ab4688eecb0817634d10834e9faa1b791b4f2276ff1af"
+        },
+        {
+          "start": 2724,
+          "preview": "50. The oblation they brought was out of that which every man had gotten, and it was gotten honestly by a divi",
+          "sha256": "e953faad305800c531cebcaf5b5d6fe33599bff9b1a9b8b7d580e81b7a35734c"
+        },
+        {
+          "start": 2923,
+          "preview": "2. For where God sows plentifully in the gifts of his bounty he expects to reap accordingly in the fruits of o",
+          "sha256": "af4afdfbdd7d1d89cca2da4617bf16fc4718c93040c325ad4cefdfe64d1a90ca"
+        },
+        {
+          "start": 3255,
+          "preview": "27. We should never take any thing to ourselves, in war or trade, which we cannot in faith consecrate a part o",
+          "sha256": "eea86f48cc0718010c84d11b62d587250ee846dc6a38ec8d2d493f5307cbfc78"
+        },
+        {
+          "start": 3567,
+          "preview": "(1.) The captains offered it to make an atonement for their souls, v. 50. Instead of coming to Moses to demand",
+          "sha256": "5467dbda847a2afbaaff487c1e398c1038c78b340db12ae4951d30c484ed9bb5"
+        },
+        {
+          "start": 3637,
+          "preview": "50. Instead of coming to Moses to demand a recompence for the good service they had done in avenging the Lord ",
+          "sha256": "ae488b374ae48afac787ea41ba2b83b56e287175015c65f8275cba293bb72430"
+        },
+        {
+          "start": 4185,
+          "preview": "(2.) Moses accepted it, and laid it up in the tabernacle as a memorial for the children of Israel (v. 54), tha",
+          "sha256": "445eb857a977395359f1e0dda1eb88b38a182ac1b784d41a0810664e4d83bad4"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "UNVERIFIED_KEEP_INLINE"
+    },
+    {
+      "author": "matthew-henry",
+      "id": "sword:mhc:PRO.15.12-12:20:619433:1251",
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/15.json",
+      "scope": [
+        "PRO.15.12",
+        "PRO.15.12"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "26f622a0aafadb2cf7d66c439b7ce28a9207c18e3455d7de65eff714e4ed9d36",
+      "record_sha256": "f55cdbd7d0071a3495b96ed8ef1765f9ab061ab2a1c5ed4322d9568951cb57bf",
+      "text_sha256": "1a578b845938d5215ac9fc2f4746948cd0818cc2d82f087f887b1c1dfe5e27d7",
+      "utf16": 1050,
+      "words": 206,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "numbered_argument_or_reference_review",
+        "numbered_scripture_or_source_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 1,
+          "italic": 2,
+          "paragraph": 4
+        },
+        "numberedSupers": [
+          12
+        ],
+        "leadingNumber": true,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 254,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 687,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "12 A scorner loveth not one that reproveth him: neither will he go unto the wise. A scorner is one that not on",
+          "sha256": "eec11e13f894d0e9d30d2a1e9e4787caf753eb15d11e7743d98ffb9d1b154a28"
+        },
+        {
+          "start": 254,
+          "preview": "1. He cannot endure the checks of his own conscience, nor will he suffer it to deal plainly with him: He loves",
+          "sha256": "7660d47c35b9c21e53a277cc1eecac40c808484b2c10d1af80ec2ca6331a304e"
+        },
+        {
+          "start": 687,
+          "preview": "2. He cannot endure the advice and admonitions of his friends: He will not go unto the wise, lest they should ",
+          "sha256": "f45f6532b720f91ed0163601a8e3f1794495ed9aa757cf9eb9f390d1fa79dfd2"
+        }
+      ],
+      "transport": [],
+      "review_text": "12 A scorner loveth not one that reproveth him: neither will he go unto the wise. A scorner is one that not only makes a jest of God and religion, but bids defiance to the methods employed for his conviction and reformation, and, as an evidence of that, 1. He cannot endure the checks of his own conscience, nor will he suffer it to deal plainly with him: He loves not to reprove him (so some read it); he cannot endure to retire into his own heart and commune seriously with that, will not admit of any free thought or fair reasoning with himself, nor let his own heart smite him, if he can help it. That man's case is sad who is afraid of being acquainted and of arguing with himself. 2. He cannot endure the advice and admonitions of his friends: He will not go unto the wise, lest they should give him wise counsel. We ought not only to bid the wise welcome when they come to us, but to go to them, as beggars to the rich man's door for an alms; but this the scorner will not do, for fear of being told of his faults and prevailed upon to reform.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "UNVERIFIED_KEEP_INLINE"
+    },
+    {
+      "author": "matthew-henry",
+      "id": "sword:mhc:PRO.19.21-21:20:799975:1860",
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/19.json",
+      "scope": [
+        "PRO.19.21",
+        "PRO.19.21"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "c741f26c31f6d6ef02ce449f7856b0504dbfea2104d8f279986dc98a8878876d",
+      "record_sha256": "b137f6314a012f43e4f76fcdd81924f72f7bc50f205a9c9b1a6b21fb21cb76ef",
+      "text_sha256": "076fc1bcbb4eedafa240ed100521c81dd1fd1e29937907e61383a573166eebf2",
+      "utf16": 1353,
+      "words": 246,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "numbered_argument_or_reference_review",
+        "numbered_scripture_or_source_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 1,
+          "italic": 3,
+          "paragraph": 4
+        },
+        "numberedSupers": [
+          21
+        ],
+        "leadingNumber": true,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 115,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 639,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "21 There are many devices in a man's heart; nevertheless the counsel of the Lord , that shall stand. Here we h",
+          "sha256": "c727c3357a4ee10707958344d2ce7b701f90b8856a70e95f7b35a9e5eba18507"
+        },
+        {
+          "start": 115,
+          "preview": "1. Men projecting. They keep their designs to themselves, but they cannot hide them from God; he knows the man",
+          "sha256": "21a2ea8c02e6f2658a44af1e31f00476eec1d21d890355828b0458971c82f861"
+        },
+        {
+          "start": 639,
+          "preview": "2. God overruling. Various men have various designs, according as their inclination or interest leads them, bu",
+          "sha256": "aee36bf210e6bc1e30c16335602ef120cd75864d0bd5f0563189ca23d29d12e7"
+        }
+      ],
+      "transport": [],
+      "review_text": "21 There are many devices in a man's heart; nevertheless the counsel of the Lord , that shall stand. Here we have, 1. Men projecting. They keep their designs to themselves, but they cannot hide them from God; he knows the many devices that are in men's hearts, —devices against his counsels (as those, Ps. ii. 1-3 ; Micah iv. 11 ),— devices without his counsel (no regard had to his providence, as those Jam. iv. 13 , this and the other they will do, and not take God along with them),—devices unlike God's counsels; men are wavering in their devices, and often absurd and unjust, but God's counsels are wise and holy, steady and uniform. 2. God overruling. Various men have various designs, according as their inclination or interest leads them, but the counsel of the Lord, that shall stand, whatever becomes of the devices of men. His counsel often breaks men's measures and baffles their devices; but their devices cannot in the least alter his counsel, not disturb the proceedings of it, nor put him upon new counsels, Isa. xiv. 24 ; xlvi. 11 . What a check does this give to politic designing men, who think they can outwit all mankind, that there is a God in heaven that laughs at them! Ps. ii. 4 . What comfort does this speak to all God's people, that all God's purposes, which we are sure are right and good, shall be accomplished in due time!",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "UNVERIFIED_KEEP_INLINE"
+    },
+    {
+      "author": "matthew-henry",
+      "id": "sword:mhc:PRO.22.6-6:20:908510:1940",
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/22.json",
+      "scope": [
+        "PRO.22.6",
+        "PRO.22.6"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "d6274327dc366196b19496171cd2f422fd1c8ebc6b2693af40fcc23a463b6df7",
+      "record_sha256": "511e689af1f20861f6ce43aec7681dc058990c0cf78059f57c010692eefa9fe7",
+      "text_sha256": "10facbc5ec5214b931dde1eb427cf2bb816000aae6473f13693a9e220943c9d5",
+      "utf16": 1537,
+      "words": 294,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "numbered_argument_or_reference_review",
+        "numbered_scripture_or_source_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 1,
+          "italic": 9,
+          "paragraph": 4
+        },
+        "numberedSupers": [
+          6
+        ],
+        "leadingNumber": true,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 101,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 922,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "6 Train up a child in the way he should go: and when he is old, he will not depart from it. Here is, 1. A grea",
+          "sha256": "4e03f63e8e9611d6911b2094d1e6c3ead83a1bf866920573aa4b11b31d5d9851"
+        },
+        {
+          "start": 101,
+          "preview": "1. A great duty enjoined, particularly to those that are the parents and instructors of children, in order to ",
+          "sha256": "68049101ddcd78a7ba4608237fac801a412da526dac74652cc8c563bfe13f22f"
+        },
+        {
+          "start": 922,
+          "preview": "2. A good reason for it, taken from the great advantage of this care and pains with children: When they grow u",
+          "sha256": "18ffc7febf6605f6fd604a2afbbe02b12b8918f7aa9e1f47711c7817d031345b"
+        }
+      ],
+      "transport": [],
+      "review_text": "6 Train up a child in the way he should go: and when he is old, he will not depart from it. Here is, 1. A great duty enjoined, particularly to those that are the parents and instructors of children, in order to the propagating of wisdom, that it may not die with them: Train up children in that age of vanity, to keep them from the sins and snares of it, in that learning age, to prepare them for what they are designed for. Catechise them; initiate them; keep them under discipline. Train them as soldiers, who are taught to handle their arms, keep rank, and observe the word of command. Train them up, not in the way they would go (the bias of their corrupt hearts would draw them aside), but in the way they should go, the way in which, if you love them, you would have them go. Train up a child according as he is capable (as some take it), with a gentle hand, as nurses feed children, little and often, Deut. vi. 7 . 2. A good reason for it, taken from the great advantage of this care and pains with children: When they grow up, when they grow old, it is to be hoped, they will not depart from it. Good impressions made upon them then will abide upon them all their days. Ordinarily the vessel retains the savour with which it was first seasoned. Many indeed have departed from the good way in which they were trained up; Solomon himself did so. But early training may be a means of their recovering themselves, as it is supposed Solomon did. At least the parents will have the comfort of having done their duty and used the means.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "UNVERIFIED_KEEP_INLINE"
+    },
+    {
+      "author": "matthew-henry",
+      "id": "sword:mhc:PRO.27.2-2:20:1119323:1071",
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/matthew-henry/PRO/27.json",
+      "scope": [
+        "PRO.27.2",
+        "PRO.27.2"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "e3061d9cfe50abe99cf522ab505490b82de845e1d111a644c527e1ecd7dc7675",
+      "record_sha256": "a550efb1584558c8caab42c501111dc7c9c4da27984d05c7ab62f2e62df4989b",
+      "text_sha256": "4782d0c3b70b4794258392d4b8f1c25ccf83505fa345f0ed7eaa4ab31e9614d2",
+      "utf16": 781,
+      "words": 151,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "numbered_argument_or_reference_review",
+        "numbered_scripture_or_source_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 1,
+          "italic": 4,
+          "paragraph": 4
+        },
+        "numberedSupers": [
+          2
+        ],
+        "leadingNumber": true,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 98,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 395,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "2 Let another man praise thee, and not thine own mouth; a stranger, and not thine own lips. Note, 1. We must d",
+          "sha256": "73b73abc5c4422b9ed9dd730d95a943e504bf2ef4dd02aa040ccd7cfb28a3832"
+        },
+        {
+          "start": 98,
+          "preview": "1. We must do that which is commendable, for which even strangers may praise us. Our light must shine before m",
+          "sha256": "07b6cdb5690add65f4d028aedb7295c208bd3a21af18579364923436a186a862"
+        },
+        {
+          "start": 395,
+          "preview": "2. When we have done it we must not commend ourselves, for that is an evidence of pride, folly, and self-love,",
+          "sha256": "3e7d59f9159d420fb4d6179bd33bcba9d1b992140fcdfb2a08e33175a2e40091"
+        }
+      ],
+      "transport": [],
+      "review_text": "2 Let another man praise thee, and not thine own mouth; a stranger, and not thine own lips. Note, 1. We must do that which is commendable, for which even strangers may praise us. Our light must shine before men, and we must do good works that may be seen, though we must not do them on purpose that they may be seen. Let our own works be such as will praise us, even in the gates, Phil. iv. 8 . 2. When we have done it we must not commend ourselves, for that is an evidence of pride, folly, and self-love, and a great lessening to a man's reputation. Every one will be forward to run him down that cries himself up. There may be a just occasion for us to vindicate ourselves, but it does not become us to applaud ourselves. Proprio laus sordet in ore—Self-praise defiles the mouth.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "UNVERIFIED_KEEP_INLINE"
+    },
+    {
+      "author": "matthew-henry",
+      "id": "sword:mhc:ZEC.3.8-10:38:103965:11673",
+      "path": "api/v3/snapshots/structured-zechariah-2026-11-11/authors/matthew-henry/ZEC/3.json",
+      "scope": [
+        "ZEC.3.8",
+        "ZEC.3.10"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "54500c0fc554f021ce808885d25bcff547df69eabf4d4114eb7a67f12c315289",
+      "record_sha256": "e096b33211d7b1c15b684286066a4480e3e4a0a07df15584ca8d57eb8b46fe39",
+      "text_sha256": "8d43d384512a87b5ec264654de6312cc979bee251069eb882a37082b373825cb",
+      "utf16": 9447,
+      "words": 1765,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "numbered_argument_or_reference_review",
+        "title_or_apparatus_review",
+        "numbered_scripture_or_source_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 1,
+          "note": 0,
+          "super": 3,
+          "italic": 46,
+          "paragraph": 9
+        },
+        "numberedSupers": [
+          8,
+          9,
+          10
+        ],
+        "leadingNumber": false,
+        "quoteCandidate": true,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 1449,
+            "marker": "I.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2931,
+            "marker": "II.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3327,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 4154,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 5373,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 6915,
+            "marker": "4.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 8031,
+            "marker": "5.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 8407,
+            "marker": "(1.)",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 8550,
+            "marker": "(2.)",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 8932,
+            "marker": "(3.)",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Advent of Christ Predicted; Prediction Relating to Christ. ( b. c. 520.) 8 Hear now, O Joshua the high priest,",
+          "sha256": "b326ec7c1aa6be0bd890485f2f0c27dc91f7e7903670adb86317aae9b5575319"
+        },
+        {
+          "start": 1449,
+          "preview": "I. To whom this promise of Christ is directed ( v. 8 ): \" Hear now, O Joshua! Thou hast heard with pleasure wh",
+          "sha256": "efee4cd4773b32bf1db7ef161f9efa5923feb05f7d214c5bf15e5899d6e70baf"
+        },
+        {
+          "start": 2931,
+          "preview": "II. The promise itself, which consists of several parts, all designed for the comfort and encouragement of Jos",
+          "sha256": "00e2703adb1ced88988237b6f6e17057fc61c856139251b3a43bb20153c7a22e"
+        },
+        {
+          "start": 3327,
+          "preview": "1. The Messiah shall come: Behold, I will bring forth my servant the branch. He has been long hid, but the ful",
+          "sha256": "e072058d49d3c863580210c5811a98970e428295f04ae51d3d2ad6f9aea96aed"
+        },
+        {
+          "start": 4154,
+          "preview": "2. Many eyes shall be upon him. He is the stone laid before Joshua, alluding to the foundation or chief corner",
+          "sha256": "1ef2c21f0e2b10f23d9840566581e55485d458ce634725132c8bc16303d60376"
+        },
+        {
+          "start": 5373,
+          "preview": "3. God himself will beautify him, and put honour upon him: I will engrave the graving thereof, saith the Lord ",
+          "sha256": "9a8eac92da75131858c330229bab7274f9d09e705a226bb33c0d8eb5ed927419"
+        },
+        {
+          "start": 6915,
+          "preview": "4. By him sin shall be taken away, both the guilt and the dominion of it: I will remove the iniquity of that l",
+          "sha256": "dcc71e30ef74131fc09634deb0017a3c86d76f9ae0c365bb5dee894658f7227c"
+        },
+        {
+          "start": 8031,
+          "preview": "5. The effect of all this shall be the sweet enjoyment which all believers shall have of themselves, and the s",
+          "sha256": "4d99208cbabce88d3650965b4b4e08fada76bf808bfebb9f3fbea10fffcdafb3"
+        },
+        {
+          "start": 8407,
+          "preview": "(1.) We reap precious benefits and privileges from our justification, more precious than the products of the v",
+          "sha256": "b3e94b916749844528df09faeb11d75cf6d995958ccd83f8c2db3783033bb5b2"
+        },
+        {
+          "start": 8550,
+          "preview": "(2.) We repose in a sweet tranquillity and are quiet from the fear of evil. What should terrify us when iniqui",
+          "sha256": "c4af67685dcdbc4b22cf7911b4b4fabce61c151c92b27b7d51120a967c6f0089"
+        },
+        {
+          "start": 8932,
+          "preview": "(3.) We ought to invite others to come to partake with us in the enjoyment of these privileges, to call every ",
+          "sha256": "16c586ff1c9c76a41e16c8161119a688079f80991a55b8c37b7cecb8e7aa521b"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "UNVERIFIED_KEEP_INLINE"
+    }
+  ]
+}

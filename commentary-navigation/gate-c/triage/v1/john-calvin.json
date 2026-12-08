@@ -1,0 +1,940 @@
+{
+  "version": "c2-author-signals-v1",
+  "source": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "author": "john-calvin",
+  "identity_digest": "d57a1960aa6fb88ef2218dec8c75f40f26d74a3635fea747a742b9f704970a84",
+  "count": 11,
+  "records": [
+    {
+      "author": "john-calvin",
+      "id": "sword:calvincommentaries:1CO.14.40-40:247:1475174:9530",
+      "path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/john-calvin/1CO/14.json",
+      "scope": [
+        "1CO.14.40",
+        "1CO.14.40"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "457228a34e5d61c479e6660a76bff786629fd0a9e407a731a01fcf096fdfdd0d",
+      "record_sha256": "ddaaae876ad1dffcf951693c6905c1dba37be7bad3c369829c04c834668144e2",
+      "text_sha256": "6ae71090b0147ef1e6038164cbe6a6451fba2d8db13e4c13053f3a6fc7957643",
+      "utf16": 3508,
+      "words": 632,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "title_or_apparatus_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 2,
+          "note": 2,
+          "super": 0,
+          "italic": 9,
+          "paragraph": 69
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "40.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "40. All things decently and in order Here we have a more general conclusion, which does not merely include, in",
+          "sha256": "0371290d8a66813faca8698f7135d8c4be23fbab0bfedb38fddc3dc25bc8cbfe"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-calvin",
+      "id": "sword:calvincommentaries:DEU.33.15-15:208:241965:3323",
+      "path": "api/v3/snapshots/structured-deuteronomy-2026-11-04/authors/john-calvin/DEU/33.json",
+      "scope": [
+        "DEU.33.15",
+        "DEU.33.15"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "dce36fcee27d6cb4db0b505a38682fd5fca98bc34b5c4d1bf2fa80121070a7a7",
+      "record_sha256": "fdd7ef4f14ca9937eb68657f36804f76b8534fe220a733866d7d3ac7a6f46d07",
+      "text_sha256": "762214d57e353e405224e7b370bff98bd4c82a5ac621f2c18ae120ed951d38d7",
+      "utf16": 2307,
+      "words": 412,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs",
+        "numbered_argument_or_reference_review",
+        "title_or_apparatus_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 1,
+          "super": 0,
+          "italic": 9,
+          "paragraph": 10
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 4,
+        "substantive_paragraphs": 3,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "15.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 1788,
+            "marker": "C.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "15. And for the chief things of the ancient mountains. In these words he shows that no part of the land would ",
+          "sha256": "cb6bde856c0528bd6576368ef7fb2a68d44c69988a744d85be5b2711e54434c5"
+        },
+        {
+          "start": 870,
+          "preview": "In the next verse he extends generally to the whole land what he had said of the mountains.\n \nThose are wide o",
+          "sha256": "3faa2ed50f67f37912a0aad30bd6da2b393d4042efa2f1c1bfee4aaa26d495db"
+        },
+        {
+          "start": 964,
+          "preview": "Those are wide of the meaning of Moses, who translate what follows: “On account of the good-will of the dwelle",
+          "sha256": "23d9963f99a7bb2c34eaec2f0934ef96b22351974663d086b4c13225863646be"
+        },
+        {
+          "start": 1788,
+          "preview": "C. Soc. Edit., vol. 2, p. 470.\n\nGod is called “the dweller in the bush” by periphrasis, with reference to the ",
+          "sha256": "fbfda0c70516a45e37c5840b051f923c6eb8b3c8f3c9d44f173dc68ee52cdfa4"
+        },
+        {
+          "start": 1820,
+          "preview": "God is called “the dweller in the bush” by periphrasis, with reference to the vision which was presented to Mo",
+          "sha256": "df39bcd8a63516cf23a0e9b3ccffbea0d86148c672e4b6e2a9dd45ebe54ccbff"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-calvin",
+      "id": "sword:calvincommentaries:DEU.33.17-17:208:245288:1606",
+      "path": "api/v3/snapshots/structured-deuteronomy-2026-11-04/authors/john-calvin/DEU/33.json",
+      "scope": [
+        "DEU.33.17",
+        "DEU.33.17"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "dce36fcee27d6cb4db0b505a38682fd5fca98bc34b5c4d1bf2fa80121070a7a7",
+      "record_sha256": "7740a14beafeb9d5ae2eaa6351d6032ceb6c46d474b0d5275d68ef1f5bc5db2f",
+      "text_sha256": "e55c9ed5ad49c012a863d15ff5eff0f28f822622d8b73feb3ce1fb9634fc24c2",
+      "utf16": 1135,
+      "words": 206,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "multiple_substantive_paragraphs",
+        "numbered_scripture_or_source_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 4,
+          "paragraph": 4
+        },
+        "numberedSupers": [],
+        "leadingNumber": true,
+        "quoteCandidate": false,
+        "paragraphs": 2,
+        "substantive_paragraphs": 2,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "17 His glory is like the firstling. Translators obscure the meaning by translating the word firstling in the n",
+          "sha256": "2a2cb688649142fe86470434aa2f7c9f980cfbe2b17165a3e8210c6df0cfa1b6"
+        },
+        {
+          "start": 630,
+          "preview": "At the end of the verse (as I have before stated,) he declares that what he had prophesied of Joseph should be",
+          "sha256": "754ec06d39bf26e6aa3fff766ca584a607c9fbbfee411732cd4fbcd257db41f6"
+        }
+      ],
+      "transport": [],
+      "review_text": "17 His glory is like the firstling. Translators obscure the meaning by translating the word firstling in the nominative case. I have no doubt, however, but that he compares the glory of Joseph to the size of a very fine bullock, as if He had said, “His beauty is as of the most choice bullocks in his herds.” At least it is very consistent that the word firstling should be used for pre-eminent. He says, then, that no more magnificent or glorious bullocks should be found in the land of Joseph than the people itself would be. And to beauty he adds strength and vigor, so that they should be victorious over all their enemies.\n \nAt the end of the verse (as I have before stated,) he declares that what he had prophesied of Joseph should be common to the two families of Ephraim and Manasseh. At the same time he confirms the declaration of Jacob, whereby he had preferred Ephraim the younger to the elder. Manasseh, therefore, only reckons his thousands, but Ephraim his tell thousands, a proof of which fact God had given in the census which has been already recorded, in which the tribe of Ephraim was found to be the more numerous.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "UNVERIFIED_KEEP_INLINE"
+    },
+    {
+      "author": "john-calvin",
+      "id": "sword:calvincommentaries:EXO.8.19-19:2:458985:9718",
+      "path": "api/v3/snapshots/structured-exodus-2026-11-03/authors/john-calvin/EXO/8.json",
+      "scope": [
+        "EXO.8.19",
+        "EXO.8.19"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "f73da969711578a52a0e315d43e56da0f4ef1509fd9b6ab3c5c986c4c19cb017",
+      "record_sha256": "42682a725992cab01981f6b9e8688a2b930e597b0a6773ae7a220f89b0997855",
+      "text_sha256": "1c80ba16a9856b1aaec10fb47565f4bffb3b872887282977c6ae8da28423f29e",
+      "utf16": 7205,
+      "words": 1275,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs",
+        "numbered_argument_or_reference_review",
+        "title_or_apparatus_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 1,
+          "super": 0,
+          "italic": 9,
+          "paragraph": 38
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 18,
+        "substantive_paragraphs": 7,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "19.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 4552,
+            "marker": "20.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 4760,
+            "marker": "20.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 4940,
+            "marker": "21.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 5201,
+            "marker": "21.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 5439,
+            "marker": "22.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 5633,
+            "marker": "22.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 5783,
+            "marker": "23.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 5877,
+            "marker": "23.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 5969,
+            "marker": "24.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 6181,
+            "marker": "24.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 6356,
+            "marker": "25.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 6457,
+            "marker": "25.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 6549,
+            "marker": "26.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 6775,
+            "marker": "26.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 6975,
+            "marker": "27.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 7091,
+            "marker": "27.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "19. Then the magicians said unto Pharaoh. It is probable that they were reproved harshly, because they had com",
+          "sha256": "946627e5a2277327a3c0cea4caf41685049d1fd7fb2313301ff3a7de07108b0f"
+        },
+        {
+          "start": 4536,
+          "preview": "Exodus 8:20-27\n\n20. And the Lord said unto Moses, Rise up early in the morning, and stand before Pharaoh, (lo,",
+          "sha256": "bb550606c13de11b0ccd966a33c0b56c19720a56ccaf27580c35b76e5e356861"
+        },
+        {
+          "start": 4552,
+          "preview": "20. And the Lord said unto Moses, Rise up early in the morning, and stand before Pharaoh, (lo, he cometh forth",
+          "sha256": "fabe97816110ce097d0f4156670f8de238fb628651ff65f831f3cef6993b3164"
+        },
+        {
+          "start": 4760,
+          "preview": "20. Tunc dixit Jehova ad Mosen, Surge mane, ac te siste in conspectum Pharaonis: Ecce egredietur ad aquas: et ",
+          "sha256": "7be6f19a0a4982cc6691bb4a3fdacbb2254ad2e534cf5b469f9feaa1a4c9a28a"
+        },
+        {
+          "start": 4940,
+          "preview": "21. Else, if thou wilt not let my people go, behold, I will send swarms of flies upon thee, and upon thy serva",
+          "sha256": "32361e81ef4a9ab52e384a6cb50dbdb3c4478bd9004fc498e702f67456822d25"
+        },
+        {
+          "start": 5201,
+          "preview": "21. Quod si tu non dimiseris populum meum, ecce emittam in te, et in servos tuos, et in populum tuum, et in do",
+          "sha256": "ec9536f3d4594a0a151a5647c547c68fb175ddb2676d494567dd5d7d81c5f790"
+        },
+        {
+          "start": 5439,
+          "preview": "22. And I will sever in that day the land of Goshen, in which my people dwell, that no swarms of flies shall b",
+          "sha256": "67981d0862aef72a06124669f60064734672831fd525e51aeee4d02a7a2985fc"
+        },
+        {
+          "start": 5633,
+          "preview": "22. Et separabo in die illa terram Gosen, in qua populus meus habitat, ne sit illic examen insectorum, ut scia",
+          "sha256": "466dbcb30f5a6bbd5b0d27ec8d4d57f0e4879e4f4ba33363fcc2aa6c766eb3b5"
+        },
+        {
+          "start": 5783,
+          "preview": "23. And I will put a division between my people and thy people: tomorrow shall this sign be.\n\n23. Et ponam red",
+          "sha256": "ee18504d662c8e18ed62c14856b817b924d84357b30c74c216a48fd4825ab130"
+        },
+        {
+          "start": 5877,
+          "preview": "23. Et ponam redemptionem inter populum meum, et inter populum tuum: Cras erit signum hoc.\n\n24. And the Lord d",
+          "sha256": "3766afe650fb7617309698518ca149c86327ff7c0aab2acbc551b9fb12db57e0"
+        },
+        {
+          "start": 5969,
+          "preview": "24. And the Lord did so: and there came a grievous swarm of flies into the house of Pharaoh, and into his serv",
+          "sha256": "881aff17d0ad567a28e1f50edad425c1c5921dce9ae0884637530cfda39c9076"
+        },
+        {
+          "start": 6181,
+          "preview": "24. Et fecit Jehova sic: et venit examen insectorum grave in domum Pharaonis, et domum servorum ejus, et totam",
+          "sha256": "af791e293817c0d589148a1ef46738dd4b85a0ed652c53d7b5659d5d1e9052b9"
+        },
+        {
+          "start": 6356,
+          "preview": "25. And Pharaoh called for Moses and for Aaron, and said, Go ye, sacrifice to your God in the land.\n\n25. Tunc ",
+          "sha256": "6b597ad83d340e87c4164461e2b8b613792721d56da98c34f87b626bfbaed031"
+        },
+        {
+          "start": 6457,
+          "preview": "25. Tunc vocavit Pharao Mosen et Aharon, et ait, Ite, sacrificate Deo vestro in hac terra.\n\n26. And Moses said",
+          "sha256": "f181b982409cdbbf09a3b31900b4515c31bfcc1ad0e67cf84b2082657142d4db"
+        },
+        {
+          "start": 6549,
+          "preview": "26. And Moses said, It is not meet so to do; for we shall sacrifice the abomination of the Egyptians to the Lo",
+          "sha256": "c5ef531c746ccd22d627cd7d6588c829807fc721b6756ad90948aef7ab168de1"
+        },
+        {
+          "start": 6775,
+          "preview": "26. Et dixit Moses, Non convenit facere sic: quia abominationem Aegypti sacrificaremus Jehovae Deo nostro. Ecc",
+          "sha256": "154f7f33e3a743e598d5f6cf606ffbc070ffeab320d3f226d6da65724297ffe7"
+        },
+        {
+          "start": 6975,
+          "preview": "27. We will go three days’ journey into the wilderness, and sacrifice to the Lord our God, as he shall command",
+          "sha256": "836c4d6fad75d943b837fe20058c5306c30a32db6eaac8f05da9f39c452f710e"
+        },
+        {
+          "start": 7091,
+          "preview": "27. Viam trium dierum progrediemur in desertum, et sacrificabimus Jehovae Deo nostro, quemadmodum praecepit no",
+          "sha256": "17f3ff89005e074637ea4b829ca17c058eedb805bf7d9779b232108e71e9d14f"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-calvin",
+      "id": "sword:calvincommentaries:GEN.1.16-16:1:160819:4077",
+      "path": "api/v3/snapshots/structured-genesis-2026-11-03/authors/john-calvin/GEN/1.json",
+      "scope": [
+        "GEN.1.16",
+        "GEN.1.16"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "c1d173d32bb13ab777cc4aa30aa357569eaae19cc3001b6877a690b4727630b6",
+      "record_sha256": "ac1d7a5c03c47f924ad92868f496ae6431f392a58d954dc05524968036341f96",
+      "text_sha256": "9a0147ff00c0c65bf30c3d9e44baa4dba20de326ab5edf425cd568c1bb69c17d",
+      "utf16": 3561,
+      "words": 626,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs",
+        "title_or_apparatus_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 1,
+          "super": 0,
+          "italic": 2,
+          "paragraph": 6
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 2,
+        "substantive_paragraphs": 2,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "16.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "16.  The greater light I have said, that Moses does not here subtilely descant, as a philosopher, on the secre",
+          "sha256": "8157ad5f0bd94da7006bb1b6b2b45527adb9c9723e4a0bb19152aa2081285df2"
+        },
+        {
+          "start": 2838,
+          "preview": "To rule  \n “In dominum.” For dominion.\n  He does not ascribe such dominion to the sun and moon as shall, in th",
+          "sha256": "cbf4dd580cf6ac284d3f6f2916fdbc8426319d2ceaa4e9bf4593306228c640bd"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-calvin",
+      "id": "sword:calvincommentaries:GEN.15.4-4:1:1151342:3277",
+      "path": "api/v3/snapshots/structured-genesis-2026-11-03/authors/john-calvin/GEN/15.json",
+      "scope": [
+        "GEN.15.4",
+        "GEN.15.4"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "61f49305cd20a5fae30e35e34a7b1c81da20d27aac49157ac04060b950e00b30",
+      "record_sha256": "1fee0c532b6f0ac877c8b6d06bcf7c0152f216a25c65f92a0401a820dad5d817",
+      "text_sha256": "820d035181131eced0739297db172332ec92a46bc5cb739e7174467758d7a8f8",
+      "utf16": 2786,
+      "words": 493,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 6,
+          "paragraph": 2
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "4.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "4. This shall not be thine heir . We hence infer that God had approved the wish of Abram. Whence also follows ",
+          "sha256": "fdee16e320f2946be1cbc4cf42f134a647106e9b129526e7f5845dd44c8e2885"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-calvin",
+      "id": "sword:calvincommentaries:GEN.45.3-3:1:3057680:1605",
+      "path": "api/v3/snapshots/structured-genesis-2026-11-03/authors/john-calvin/GEN/45.json",
+      "scope": [
+        "GEN.45.3",
+        "GEN.45.3"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "c7e699a534301a212632032a88d880e3431aa2bd545b82e380ebc8609f7ce675",
+      "record_sha256": "727736297a72870a02311533333452256aab3e689a48f3972e7ee847868e1158",
+      "text_sha256": "591cc2e08b34ff7af36ecc23902311f13704a40b2d4b3a0db36d1c2bad152e3b",
+      "utf16": 1281,
+      "words": 222,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 1,
+          "paragraph": 2
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "3. I am Joseph. Although he had given them the clearest token of his mildness and his love, yet, when he told ",
+          "sha256": "174071ad1aa342cd00832ed8b2a63694ccb0ac9795c65403b0f871fe0791c20d"
+        }
+      ],
+      "transport": [],
+      "review_text": "3. I am Joseph. Although he had given them the clearest token of his mildness and his love, yet, when he told them his name, they were terrified, as if he had thundered against them: for while they revolve in their minds what they have deserved, the power of Joseph seems so formidable to them, that they anticipate nothing for themselves but death. When, however, he sees them overcome with fear, he utters no reproach, but only labors to calm their perturbation. Nay, he continues gently to soothe them, until he has rendered them composed and cheerful. By this example we are taught to take heed lest sadness should overwhelm those who are truly and seriously humbled under a sense of shame. So long as the offender is deaf to reproofs, or securely flatters himself, or wickedly and obstinately repels admonitions, or excuses himself by hypocrisy, greater severity is to be used towards him. But rigor should have its bounds, and as soon as the offender lies prostrate, and trembles under the sense of his sin, let that moderation immediately follow which may raise him who is cast down, by the hope of pardon. Therefore, in order that our severity may be rightly and duly attempered, we must cultivate this inward affection of Joseph, which will show itself at the proper time.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-calvin",
+      "id": "sword:calvincommentaries:JER.38.3-3:213:6047520:578",
+      "path": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/john-calvin/JER/38.json",
+      "scope": [
+        "JER.38.3",
+        "JER.38.3"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "5b3b297045f061fbb01d3cb3cd5578ced81fb0e863e6dbc7ab73b1c687e3a013",
+      "record_sha256": "e30355ecd78d106226fe6a30414c718ecc89cbb923b8813672edf38485e48f3e",
+      "text_sha256": "641cf9fabcc9d21f419ca4aac1eed8da6dc868924fee7727453c29585dc07f83",
+      "utf16": 271,
+      "words": 52,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 1,
+          "paragraph": 2
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Then follows a confirmation, Given up shall be this city into the hand of the army of the king of Babylon, and",
+          "sha256": "0303cdca1794e7e8be1eaacf1c6784a24785fb0a3f1184dec9b15fb2ba6c5b69"
+        }
+      ],
+      "transport": [],
+      "review_text": "Then follows a confirmation, Given up shall be this city into the hand of the army of the king of Babylon, and they shall take it The Prophet shews the reason why he exhorted the Jews to flee, because the city would at length be taken. This is substantially what he says.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-calvin",
+      "id": "sword:calvincommentaries:JHN.13.4-4:244:1585969:579",
+      "path": "api/v3/snapshots/structured-john-2026-11-12/authors/john-calvin/JHN/13.json",
+      "scope": [
+        "JHN.13.4",
+        "JHN.13.4"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "c264838f5fc01a389edeb160c7bc12e907c64c33bbcef09d3f5e9a3e0c93f469",
+      "record_sha256": "2da38a20982c971db272c620630a4cc0db94505049c68f079ff22058f8dfd8cd",
+      "text_sha256": "e0cf8be2301d26cbe2b130eaf5b2b60e6be13afba22e1ecf02e5ef38e6873084",
+      "utf16": 176,
+      "words": 33,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 4,
+          "paragraph": 2
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 0,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "4.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "4. And layeth aside his garments. The meaning is, that he laid aside his upper garment , not his coat ; for we",
+          "sha256": "bd894afde686f0e0def5b63ad3c0ddb18aafd800a8d5dbf312ffe0c9bb7895fd"
+        }
+      ],
+      "transport": [],
+      "review_text": "4. And layeth aside his garments. The meaning is, that he laid aside his upper garment , not his coat ; for we know that the inhabitants of Eastern countries wore long garments",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-calvin",
+      "id": "sword:calvincommentaries:MIC.6.2-2:222:544798:4231",
+      "path": "api/v3/snapshots/structured-micah-2026-11-11/authors/john-calvin/MIC/6.json",
+      "scope": [
+        "MIC.6.2",
+        "MIC.6.2"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "78739eed32f6fcc7145f1219362806263dce715c4985c74a03e3b8f146680127",
+      "record_sha256": "21892e1f4dec78b7f9b5d460abbf853d59b54edd3a97c194f23b019c6549858b",
+      "text_sha256": "4660b9912dc6131b405d9328df08dadd26d6805cff81516587e747daba9cb623",
+      "utf16": 2939,
+      "words": 525,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "numbered_argument_or_reference_review",
+        "title_or_apparatus_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 1,
+          "super": 0,
+          "italic": 6,
+          "paragraph": 18
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 2756,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2853,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Hear, ye mountains, the controversy of Jehovah, Henry says, “Sin begets a controversy between God and man. The",
+          "sha256": "1994d354d30e95673c07af2f5814d9872e696e9f8493b5c48551aaedaa786e90"
+        },
+        {
+          "start": 2756,
+          "preview": "3. O my people, what have I done unto thee? and wherein have I wearied thee? testify against me. 3. Popule mi,",
+          "sha256": "a047aec95bf3bc59bca96b71ec5f1eddcaeba3ba9b6b71d4ddfe131cd50d97e6"
+        },
+        {
+          "start": 2853,
+          "preview": "3. Popule mi, quid feci tibi? Et in quo exhibui tibi molestiam? Testificare contra me.",
+          "sha256": "276bec8e1b7a76d53f19ea65c7472fd80391db11dde499e7f3d4a2ea49a9e43b"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "john-calvin",
+      "id": "sword:calvincommentaries:PSA.78.1-72:210:4247439:11933",
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/john-calvin/PSA/78.json",
+      "scope": [
+        "PSA.78.1",
+        "PSA.78.72"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "a7dd64a70793019ae4465931f685e648b82e0dfd81b6d706509aa7d3897f03b8",
+      "record_sha256": "dee650af474ee3cdd666ba0a0cf37f7252341f00e8a28f3181096c020032326b",
+      "text_sha256": "15183e806d6942b9df5c04e974caaeebf5480245becc63915a42d4fbc8a6c820",
+      "utf16": 7672,
+      "words": 1375,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "numbered_argument_or_reference_review",
+        "title_or_apparatus_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 5,
+          "super": 0,
+          "italic": 26,
+          "paragraph": 23
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 150,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 232,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 301,
+            "marker": "4.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 464,
+            "marker": "5.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 602,
+            "marker": "6.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 732,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 4512,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 6137,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "1. Hearken, O my people! to my law: “ Ou, ma doctrine .” — Fr . marg . “Or, my doctrine, or instruction.” incl",
+          "sha256": "c2a529e1f19b1d370975611833dc39ad11f91b3e5dc2ca1b75f2b8cca4a77ecc"
+        },
+        {
+          "start": 150,
+          "preview": "2. I will open my mouth in a parable; I will utter dark sayings from of old time: 3. What we have heard and kn",
+          "sha256": "d5a909ccee261fb92b5237be11f53ef7a5130aac62645314076df571f70ea116"
+        },
+        {
+          "start": 232,
+          "preview": "3. What we have heard and known, and our fathers have related to us. 4. We will not conceal from their childre",
+          "sha256": "782b698cec746c48ea1972507cbca0b9503afef0a64d9e62bae0e7c3d69bfa72"
+        },
+        {
+          "start": 301,
+          "preview": "4. We will not conceal from their children in the generation to come, recounting the praises of Jehovah, and h",
+          "sha256": "613a8f920512ac32210e118e0b81deff7d2a61c7d5ab1865d51565805e626be2"
+        },
+        {
+          "start": 464,
+          "preview": "5. He established a testimony in Jacob, and appointed a law in Israel: for he commanded our fathers to make th",
+          "sha256": "a27df70a7b06648678c171f6d340c04fcc34aac0ba4b006fa7922e451074164f"
+        },
+        {
+          "start": 602,
+          "preview": "6. That the generation to come might know them, and that the children to be born should arise and declare them",
+          "sha256": "5bfb2e40269358099d57493b9f8d6441a0b486d201891c46bd2e3aa248aed05f"
+        },
+        {
+          "start": 732,
+          "preview": "1. Give ear, O my people! to my law. From the close of the psalm, it may with probability be conjectured, that",
+          "sha256": "d88e121689f48233ee33b0b50b417bbdb4b4927f353bc2480cec284277cab4be"
+        },
+        {
+          "start": 4512,
+          "preview": "2. As then the matter itself of which we treat, if it is weighty and important, awakens the minds of men, the ",
+          "sha256": "9fa6bb3a28c00af9c76e5739aa881ec3ab09f9ba7a176aade038465e82a03163"
+        },
+        {
+          "start": 6137,
+          "preview": "3. But as Dimock observes, “The several transactions of the Mosaical covenant hereafter recited, might be well",
+          "sha256": "4bf8f054940970759d2f207c87cf990040cfc2263d016af55495ddf21367fa35"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    }
+  ]
+}

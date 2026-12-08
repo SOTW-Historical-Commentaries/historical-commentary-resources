@@ -1,0 +1,1145 @@
+{
+  "version": "c2-author-signals-v1",
+  "source": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "author": "keil-delitzsch",
+  "identity_digest": "4a2f9fcbbb3f63d94596e23b9184ed7fb5109e0d023e0d2a6ab42a1b895cbe74",
+  "count": 12,
+  "records": [
+    {
+      "author": "keil-delitzsch",
+      "id": "sword:kd:2KI.21.23-25:13:557251:400",
+      "path": "api/v3/snapshots/structured-second-kings-2026-11-06/authors/keil-delitzsch/2KI/21.json",
+      "scope": [
+        "2KI.21.23",
+        "2KI.21.25"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "866de2bde3fa6973b49bd7ece8e2d0dec71503bfb691cd5846f84db3530a7b14",
+      "record_sha256": "f68ab73e299b44a2845ddbe7882f97106e59d7edb1ef43fef4f27e29026eb4e5",
+      "text_sha256": "7279db03d3ca5b2e926c1b02d956e1bb475e1a4843fa98a3ca50b7388d11541f",
+      "utf16": 275,
+      "words": 52,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 2
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "2Ki 21:23-25 His servants conspired against him and slew him in his palace; whereupon the people of the land, ",
+          "sha256": "a0179a959ca8b2135a49f68ff0db015b8a0ca642d753f58e7ddc334072d4f9a3"
+        }
+      ],
+      "transport": [],
+      "review_text": "2Ki 21:23-25 His servants conspired against him and slew him in his palace; whereupon the people of the land, i.e., the population of Judah (הארץ עם = יהוּדה עם, 2Ch 26:1 ), put the conspirators to death and made Josiah the son of Amon king, when he was only eight years old.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "keil-delitzsch",
+      "id": "sword:kd:EXO.1.17-17:2:30142:244",
+      "path": "api/v3/snapshots/structured-exodus-2026-11-03/authors/keil-delitzsch/EXO/1.json",
+      "scope": [
+        "EXO.1.17",
+        "EXO.1.17"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "5493288a6fa84985f9416ca286dbade938addbf7c75b27ca13f24cf3488a2c9f",
+      "record_sha256": "414b4e5be6d84b28ed56696fb0b47a1b730e46af070907ec16b32849239437e7",
+      "text_sha256": "d5cbaf00bba52b5b0792b3b68660cc424191055a0f870a2dfa060c756cdf81df",
+      "utf16": 117,
+      "words": 19,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 1,
+          "paragraph": 2
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 2,
+        "substantive_paragraphs": 0,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Exo 1:17 \n \n But the midwives feared God (ha-Elohim, the personal, true God), and did not execute the king’s c",
+          "sha256": "6253fa3d83c34f5c08497fef9ecdb25f00d78eff5f45c6825a774bd6bd991ada"
+        },
+        {
+          "start": 12,
+          "preview": " But the midwives feared God (ha-Elohim, the personal, true God), and did not execute the king’s command.",
+          "sha256": "a939713d134e55108b776e49e48d4aad5baad901d12f2622046416e3735ea1a1"
+        }
+      ],
+      "transport": [],
+      "review_text": "Exo 1:17 \n \n But the midwives feared God (ha-Elohim, the personal, true God), and did not execute the king’s command.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "keil-delitzsch",
+      "id": "sword:kd:GEN.1.24-31:1:145387:19292",
+      "path": "api/v3/snapshots/structured-genesis-2026-11-03/authors/keil-delitzsch/GEN/1.json",
+      "scope": [
+        "GEN.1.24",
+        "GEN.1.31"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "7aa2e493ff65973812dbd634d019468610f557203948e0943d83c3edc09b602d",
+      "record_sha256": "40ef9644f7a4801d586249198b98668f9feca406921153437c69e84fc0b0d868",
+      "text_sha256": "bb6208d13955545c56a22dd4e99474ef6d7ddd5c662c0a357eed2def26cb60ad",
+      "utf16": 15971,
+      "words": 2779,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs",
+        "title_or_apparatus_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 1,
+          "super": 0,
+          "italic": 38,
+          "paragraph": 13
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 7,
+        "substantive_paragraphs": 6,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Gen 1:24-31 \n \n The Sixth Day. - Sea and air are filled with living creatures; and the word of God now goes fo",
+          "sha256": "f469e8366c2f3cd50c4ca6d3c04df44fe441268822060c49f22c05d963036b26"
+        },
+        {
+          "start": 15,
+          "preview": " The Sixth Day. - Sea and air are filled with living creatures; and the word of God now goes forth to the eart",
+          "sha256": "040f981c4c3a7e4cb5a126d80afd8212e72fd38c4791ba2c577225035a155463"
+        },
+        {
+          "start": 776,
+          "preview": " “After its kind:” this refers to all three classes of living creatures, each of which had its peculiar specie",
+          "sha256": "a4e950694a5378ebfb2b31ada16b9995d59d146cd9c21de97e92723b47c651c5"
+        },
+        {
+          "start": 6391,
+          "preview": " The image of God consists, therefore, in the spiritual personality of man, though not merely in unity of self",
+          "sha256": "8e7b18eb13ad63be2afa721d1e0f519122ca7b96d4197e6b195d28d52ff26355"
+        },
+        {
+          "start": 7172,
+          "preview": " “And they (אדם, a generic term for men) shall have dominion over the fish,” etc. There is something striking ",
+          "sha256": "5d73624872efb33268b57c7b1e507da1fe65b7a49aa0fd28416163ac361cce27"
+        },
+        {
+          "start": 10048,
+          "preview": " From this it follows, that, according to the creative will of God, men were not to slaughter animals for food",
+          "sha256": "f94b0fa093b468ac5ca43007b7689f03ec2de99dca3248fd9d7331045aaf070f"
+        },
+        {
+          "start": 15102,
+          "preview": " The creation of man and his installation as ruler on the earth brought the creation of all earthly beings to ",
+          "sha256": "f7ec34cfc44bbf1ffd1133e97a1cf2567ad4894a1f6e628098ee8ab9cb9882a0"
+        }
+      ],
+      "transport": [
+        {
+          "start": 0,
+          "end": 6000,
+          "sha256": "b4d9732bac35c1387f2a29baf6d8503a8d4d0f9f1fb6301aab843e14feeb4349",
+          "context_start": 0,
+          "context_end": 6600,
+          "context_sha256": "afad49d9dbbcb7c90a93855c87734d545207f9c4d9abf1db2b02bf90bfa13004"
+        },
+        {
+          "start": 6000,
+          "end": 12001,
+          "sha256": "c755cad4df47b0e0ced2f3c50a963b062956ce1c1ce024197ddc3571944b26fd",
+          "context_start": 5400,
+          "context_end": 12601,
+          "context_sha256": "c603ecf81035526e8c8f40cc695b85c8667ffbdfdbe3e18b15050f6950ac726c"
+        },
+        {
+          "start": 12001,
+          "end": 15971,
+          "sha256": "ea95a34b7e144d6a0893f4795ba43f4af2429d293d394c500f588d7dc3610c13",
+          "context_start": 11401,
+          "context_end": 15971,
+          "context_sha256": "0959f74c6fc7ca7d113e7a989063b56592a36cc1a9cf988d3008f397b03e9603"
+        }
+      ],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "keil-delitzsch",
+      "id": "sword:kd:ISA.1.22-22:24:262022:3922",
+      "path": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/keil-delitzsch/ISA/1.json",
+      "scope": [
+        "ISA.1.22",
+        "ISA.1.22"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "ccaba586b8fe9b79a92d9016863dcfccea5af1aba3009d511701aafe5ffdf617",
+      "record_sha256": "64d40d7b1a6f757cbf5a9be946d2900499d52d11351d5d15e86ea6b367958310",
+      "text_sha256": "993b3685ad6a1f70446081754fb5943dcdbe9b1a6839460249b9dc92dbb41b2f",
+      "utf16": 2878,
+      "words": 506,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 25,
+          "paragraph": 4
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Isa 1:22 The complaint now turns from the city generally to the authorities, and first of all figuratively. “T",
+          "sha256": "992af0f9b5924641128754ae51c7b59c39dd1539cbc4c2f8024e7b97fbfab1e6"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "keil-delitzsch",
+      "id": "sword:kd:ISA.44.23-23:24:2061804:1539",
+      "path": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/keil-delitzsch/ISA/44.json",
+      "scope": [
+        "ISA.44.23",
+        "ISA.44.23"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "e573feaa148952194d6b6e4820f7fea8bee18a7599f5c98050c6906a7c8561f9",
+      "record_sha256": "553cd6b97276cdabd046241e94a068b5dc9a6b1455f1ed009cb2af8916283104",
+      "text_sha256": "e82cf212d339458c4d0f35a541f985d42d3ed7320b3514e6e4fb2f7f91970af0",
+      "utf16": 1249,
+      "words": 221,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 1,
+          "paragraph": 4
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Isa 44:23 There is already good ground, therefore, for exuberant rejoicing; and the reply of the church to the",
+          "sha256": "5d70958b5ba42b0c6bda5dd4f8b4f0518d6fe0b335b44644209036f8a428396f"
+        }
+      ],
+      "transport": [],
+      "review_text": "Isa 44:23 There is already good ground, therefore, for exuberant rejoicing; and the reply of the church to these words of divine consolation is as follows: “Exult, O heavens; for Jehovah hath accomplished it: shout, ye depths of the earth; break out, ye mountains, into exulting; thou forest, and all the wood therein: for Jehovah hath redeemed Jacob, and He showeth Himself glorious upon Israel.” All creation is to rejoice in the fact that Jehovah has completed what He purposed, that He has redeemed His people, and henceforth will show Himself glorious in them. The heavens on high are to exult; also the depths of the earth, i.e., not Hades, which would be opposed to the prevailing view of the Old Testament (Ps 66, cf., Psa 88:13 ), but the interior of the earth, with its caves, its pits, and its deep abysses (see Psa 139:15 ); and the mountains and woods which rise up from the earth towards heaven - all are to unite in the exultation of the redeemed: for the redemption that is being accomplished in man will extend its effects in all directions, even to the utmost limits of the natural world. This exulting finale is a safe boundary-stone of this fifth prophecy. It opened with “Thus saith the Lord,” and the sixth opens with the same.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "keil-delitzsch",
+      "id": "sword:kd:ISA.9.18-21:24:757252:5205",
+      "path": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/keil-delitzsch/ISA/9.json",
+      "scope": [
+        "ISA.9.18",
+        "ISA.9.21"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "e24df80de621cc308d495680c0f43c5a8d1f3169e4457c7b38efd43214881399",
+      "record_sha256": "e6b5725b73b81091254f0d93a781d8c56fd1e4eeb8e221d9b19e46eac2c6ace5",
+      "text_sha256": "e2d37b067d056397ae465624c31fab4361382b320828b864319c59bbee6cc04d",
+      "utf16": 4267,
+      "words": 772,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "title_or_apparatus_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 1,
+          "super": 0,
+          "italic": 24,
+          "paragraph": 3
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 20,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Isa 9:18-21 Strophe 3. “For the wickedness burneth up like fire: it devours thorns and thistles, and burns in ",
+          "sha256": "3cddbd319de7644c4701093038462c10dcb935f3c9560109d827b3b122533cbf"
+        },
+        {
+          "start": 20,
+          "preview": "3. “For the wickedness burneth up like fire: it devours thorns and thistles, and burns in the thickets of the ",
+          "sha256": "8fe629bc631d4361ac534e2417b7b9a1d529ada4088a4a068100b77c7cdbb6b2"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "keil-delitzsch",
+      "id": "sword:kd:JOB.23.10-13:19:1171843:9683",
+      "path": "api/v3/snapshots/structured-job-2026-11-06/authors/keil-delitzsch/JOB/23.json",
+      "scope": [
+        "JOB.23.10",
+        "JOB.23.13"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "868041af7a199153967a7df80e13e5a50c1c44dd3ad1e28aac4fadb8ccba2ef4",
+      "record_sha256": "d77ea16ab63e19ccc822f0cdf888b9ed731991b1a1fbdcf0a903ff425d0ba4aa",
+      "text_sha256": "4557c61a08e1e0399de7b5f3c0b54ff98853ace057c635ec6aac623fdf4d7c7a",
+      "utf16": 6572,
+      "words": 1219,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "numbered_argument_or_reference_review",
+        "title_or_apparatus_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 2,
+          "super": 0,
+          "italic": 29,
+          "paragraph": 16
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 2851,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2978,
+            "marker": "II.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3036,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Job 23:10-13 10 For He knoweth the way that is with me: If He should prove me, I should come forth as gold. 11",
+          "sha256": "17aa6ef92bf0215e991182997bb5c3f00e05766e805f607d7585bc3f47fcdc16"
+        },
+        {
+          "start": 2851,
+          "preview": "1. (Beduin) intr. fut. i, to contain one’s self, to keep still (hence in Hebr. to lie in wait), to be rapt in ",
+          "sha256": "86fa0138a1dc9724df408f6bb23d320b1b068ac7cebd6ba083d77ef85beed382"
+        },
+        {
+          "start": 2978,
+          "preview": "II. c. acc. pers. to make any one thoughtful, irresolute. 2. (Hebr.) trans. fut. o, to keep anything to one’s ",
+          "sha256": "d0db0016be1867b509ebf0a4afc9bb89deecebdd1c375c2a0c1ea0a892bbd1fe"
+        },
+        {
+          "start": 3036,
+          "preview": "2. (Hebr.) trans. fut. o, to keep anything to one’s self, to hold back, to keep to one’s self; Niph . to be he",
+          "sha256": "a089be3e599b57f6eb8061069fa38d290b4d4e34a6e870a9dd50083c73c3247f"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "keil-delitzsch",
+      "id": "sword:kd:JOB.42.17-17:19:2204280:140314",
+      "path": "api/v3/snapshots/structured-job-2026-11-06/authors/keil-delitzsch/JOB/42.json",
+      "scope": [
+        "JOB.42.17",
+        "JOB.42.17"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "984ca85c2faaa4423df32566aa39a1affd972585ed06690ad315e1b3e6ac8618",
+      "record_sha256": "34025068e5012cdf74d76527e56bd02f0180da1b3be49cc0c7ba8aabb62fb430",
+      "text_sha256": "1a06dbd05d7d4cd130145de33ba3aada62cc6600d8519d15975bb2ec3b75c6ee",
+      "utf16": 112350,
+      "words": 20073,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "numbered_argument_or_reference_review",
+        "title_or_apparatus_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 1,
+          "note": 56,
+          "super": 0,
+          "italic": 691,
+          "paragraph": 163
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 4845,
+            "marker": "66.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 5647,
+            "marker": "C.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 6851,
+            "marker": "87.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 7438,
+            "marker": "56.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 12536,
+            "marker": "5.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 14238,
+            "marker": "26.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 31561,
+            "marker": "M.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 34200,
+            "marker": "4.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 34986,
+            "marker": "31.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 36203,
+            "marker": "15.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 37190,
+            "marker": "10.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 40414,
+            "marker": "D.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 40506,
+            "marker": "D.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 40676,
+            "marker": "C.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 68125,
+            "marker": "43.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 69607,
+            "marker": "C.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 74899,
+            "marker": "V.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 77183,
+            "marker": "89.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 77361,
+            "marker": "16.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 80271,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 84630,
+            "marker": "76.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 88244,
+            "marker": "M.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 105854,
+            "marker": "(1)",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 112206,
+            "marker": "L.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Job 42:17 17 And Job died, old, and weary of life. In the very same manner Genesis, Gen 25:8 , Gen 35:29 , rec",
+          "sha256": "8d4884b3271f78d6da5ec42dd9bdebd77046815167018781a25674f7cd16b358"
+        },
+        {
+          "start": 4845,
+          "preview": "66. Bosrâ was pointed out as a city of Job; and to Eli Smith Ed. Robinson, Palâstina , iii. 911 Germ. edit.. e",
+          "sha256": "3e3e636d93448d221f5794d4e24bf9a65f23afa61a9bd177853ea6a23c1d8bc1"
+        },
+        {
+          "start": 5647,
+          "preview": "C. Ritter, Geogr. von Syr. u. Pal. ii. 842 = Erdkunde , xv. Pt. 2, p. 842]. and it seems altogether as though ",
+          "sha256": "dd0af5470c42c632a366ca3a1b4e6a3e4b06857c18231cee9d2f5a157058b20d"
+        },
+        {
+          "start": 6851,
+          "preview": "87. a name by which this highly-favoured plain is known and celebrated by the poets in the whole Syrian desert",
+          "sha256": "a7ae3a9a6f9e3d00e536792fd0166eae274025bbdfea9c9b81759d3b692f871a"
+        },
+        {
+          "start": 7438,
+          "preview": "56. After the death of his father, Job journeyed into Egypt The connection with Egypt, in which these legends ",
+          "sha256": "2a498882c039ff0cc613c49a0616e90451821494c7d0094ecf6870f8e5949a1e"
+        },
+        {
+          "start": 12536,
+          "preview": "5. says, p. 81 of his geography: “And in Haurân and Batanaea lie the villages of Job and his home ( diâ' Êjûb ",
+          "sha256": "0a4ea4584ffbe69f2b634f9dac23c3a3120147a1960416565c43edcdfc071acb"
+        },
+        {
+          "start": 14238,
+          "preview": "26. “To the prophets buried in the region of Damascus belongs also Job, and his tomb is near Nawâ, in the dist",
+          "sha256": "72e3b56d41f2001898d7c01598293221c3598000bf92cbde355f1f3f6ea77126"
+        },
+        {
+          "start": 31561,
+          "preview": "M. Dörgens, was engaged in making a ground-plan of the shattered building, which seemed to us on the whole to ",
+          "sha256": "1b7f8ad5fe38be40b4c4b5aa5891975fbcfc64bcc2416f54dcf12492a2b011ca"
+        },
+        {
+          "start": 34200,
+          "preview": "4. But if the βασιλεία of Christ is employed as the era, we manifestly cannot refer to the epoch of the birth ",
+          "sha256": "3a2d846dea08ad99c303cc7ef1fbf555b5cf79db4250f07a42cbe9e01acedbb3"
+        },
+        {
+          "start": 34986,
+          "preview": "31. Thus we have the number of the year 567, to which the accompanying xv. indictio corresponds, for 567 + 3 =",
+          "sha256": "9c37377103f732f40b79c08b1b418925a5a175469e669824d6a685f5de2c0ce1"
+        },
+        {
+          "start": 36203,
+          "preview": "15. the Christians of the country celebrated annually on the 23rd April, favours the pre-Muhammedan importance",
+          "sha256": "eb9967b45a8f324c65c069e5f5aa31751ad8624ea1970d01cd3ff640d64bc3e8"
+        },
+        {
+          "start": 37190,
+          "preview": "10. the great Greco-Ghassinide army, which, under the leadership of Theodoric, a brother of the Emperor Heracl",
+          "sha256": "b24a12bf54b81b7280fe75c681f40ee31d4a6f60df431fa572f0d658e9b608c5"
+        },
+        {
+          "start": 40414,
+          "preview": "D. el-lebû in Burckhardt’s Travels in Syria (ed. Gesenius, S. 449). The same may be said of D. en-nubuwwe in A",
+          "sha256": "b3b2d9ceeb00cdae310d8b7f1e93fbbb698dfc05fc779595894489dbf4a08ca8"
+        },
+        {
+          "start": 40506,
+          "preview": "D. en-nubuwwe in Annales Hamzae, ed. Gottwaldt, p. 118. was built by the Gefnide Eihem ibn el-Hârith; and we s",
+          "sha256": "a86f302323e117976aa4d355a4e5a807783cbb166a2aebeb3fef55f993f05f68"
+        },
+        {
+          "start": 40676,
+          "preview": "C. Ritter, Geogr. v. Syr. u. Pal. ii. 821 [ Erdk . xv. Pt. 2, p. 821]. in the year 1846, believed he had found",
+          "sha256": "6f01497f168e5c54429199a35a88aa0fbdcf4e16be5d1f09d6a50fd2f1e8fc90"
+        },
+        {
+          "start": 68125,
+          "preview": "43. Yea, whoever will give himself the trouble to investigate minute commentaries on the Koran, especially suc",
+          "sha256": "87fa7efe1ab1045add5377b61f5b6a3f728eef9bd97956754ec51fc466159dfd"
+        },
+        {
+          "start": 69607,
+          "preview": "C. Ritter, Geogr. v. Syr. u. Pal. ii. 819ff. [ Erdk . xv. 2, p. 819ff.] The information of Newbold, which is p",
+          "sha256": "58645dda9f1d268b9d8f0955f328c6375bf90862d2d99dbaa034f5022bc5f31d"
+        },
+        {
+          "start": 74899,
+          "preview": "V. de Stud . §1, tom. ii. p. 59), in which it is said that many pilgrims from the end of the earth come to Ara",
+          "sha256": "4eb37c5b624a55cf055d337408b988f21d75ab8ac7cb5e12b5fad75ace26ecd9"
+        },
+        {
+          "start": 77183,
+          "preview": "89. in his history of the pre-Islamic Arabs, at 601 years; and to the same period extends the statement of Mej",
+          "sha256": "d647e9229b94abda2c5f5c469cb11a470e265fb68db78a0b61b426308454367e"
+        },
+        {
+          "start": 77361,
+          "preview": "16. who, in his topography of the Ka'be , says that between the conquest of Mekka by Ta'lebe and the rule of t",
+          "sha256": "2c831e8f4d68ec55d7e205bcc6671c1a7a03cd42bd26460be7705b79ae8626e1"
+        },
+        {
+          "start": 80271,
+          "preview": "1. - Del. Moreover, in Syria the veneration of a spot consecrated by religious tradition is independent of its",
+          "sha256": "bb98b7b937f9b25f1ebc574012097d64058abbba6886999ff948725f1cc86a46"
+        },
+        {
+          "start": 84630,
+          "preview": "76. But why are we obliged to think only of Damascus, since Josephus makes Trachonitis also to belong to the l",
+          "sha256": "de7c5b1c600fde9fffea4dc32ef8764956853a1d09357059a2d4f22e829f68ad"
+        },
+        {
+          "start": 88244,
+          "preview": "M. Julius Philippus, born in Bosrâ , the metropolis of Auranitis, quite correctly Arabs Trachonites; because t",
+          "sha256": "288362395bab8ab0336ef946a46d53b80d7443575da89736b247bab4626d0c96"
+        },
+        {
+          "start": 105854,
+          "preview": "(1) that עוץ the first-born of Aram ( Gen 10:23 ) is the tribe sought, while two others of this name - a Nahor",
+          "sha256": "026ac1007ebcc243aabdb5417baf1106738f02ecadf6ca8bff3baafeb91358ed"
+        },
+        {
+          "start": 112206,
+          "preview": "L. Gage, and published by T. and T. Clark, Edinburgh, 1866, 4 vols. others will be explained in my Itinerarien",
+          "sha256": "e65365ffcd7acb3499e5c0a74c9de18bc3f2e37c8b5b590bf61cc33a1cc58102"
+        }
+      ],
+      "transport": [
+        {
+          "start": 0,
+          "end": 5998,
+          "sha256": "b85c7b1a837a25e28df062f1189dff84834650499f93586bef8f1c46d53fe8e0",
+          "context_start": 0,
+          "context_end": 6598,
+          "context_sha256": "96f5bc30e5e2cffe206287d296fc4e55d3f07ec9e787f88d03cb35cac0cd0c3e"
+        },
+        {
+          "start": 5998,
+          "end": 11989,
+          "sha256": "acb33498f8cbe95cb8e9a9d4c0ca8bb089439f4dbd7436336e38df20986952e2",
+          "context_start": 5398,
+          "context_end": 12589,
+          "context_sha256": "b32dbf26670d8d149bfbd57376341c57dcf1f8c1fa7c3f37c3fe0b83a3416f12"
+        },
+        {
+          "start": 11989,
+          "end": 17990,
+          "sha256": "d7b3f1289939dc321606b0485d738a06be5ab43621687f57773d90d083a75e7b",
+          "context_start": 11389,
+          "context_end": 18590,
+          "context_sha256": "08176061ed886397265503671b374b1c1638f611b3c65a35039ea345c2ee3cbd"
+        },
+        {
+          "start": 17990,
+          "end": 23985,
+          "sha256": "614002e9899491587c6f976949f617587e663ec561aa5d99c70dd035abf88acf",
+          "context_start": 17390,
+          "context_end": 24585,
+          "context_sha256": "829fc17a8855b5f6d3c165116f34b3b5b70141c804eb9574b322ea300d59672d"
+        },
+        {
+          "start": 23985,
+          "end": 29983,
+          "sha256": "40ca7e13105c8ad43dfa18bd61d2677374b339c778c771d15925e3a552d6cdb2",
+          "context_start": 23385,
+          "context_end": 30583,
+          "context_sha256": "8a0ee45e8d624763fe6eb963fa9e3be8c56710c1990d6e781adf1f09e3c5cbae"
+        },
+        {
+          "start": 29983,
+          "end": 35978,
+          "sha256": "e0d0095351c11f5020b86bae9fec71a5b6ec5725a4ea786ba6a18ba3bd5fd610",
+          "context_start": 29383,
+          "context_end": 36578,
+          "context_sha256": "47846e2fe73b1a2caf07cc304cb43ea7da93010775924e32f0bd646fd512303d"
+        },
+        {
+          "start": 35978,
+          "end": 41975,
+          "sha256": "d4abf7688e56fa55a369653c9ab176bbc123bfea2fd48d56a0c171ce6d1b4c23",
+          "context_start": 35378,
+          "context_end": 42575,
+          "context_sha256": "151e6ea33d34ff3b4c3d4db79bd85d14f6df4e4992f9a06689d3ada0f3336c75"
+        },
+        {
+          "start": 41975,
+          "end": 47971,
+          "sha256": "24f94b816d73a494a20b7f44702ac219a1465bc205ae1e75964ccd364c8b626b",
+          "context_start": 41375,
+          "context_end": 48571,
+          "context_sha256": "d8c9d42e409a5cee5ceb3f0219d589089aa7abead8168b2ddf227a67e019399e"
+        },
+        {
+          "start": 47971,
+          "end": 53969,
+          "sha256": "67a7f92d52776c0075a50e1ab959a29b2cf22761e0c2a66886da15b2b2e2ad2e",
+          "context_start": 47371,
+          "context_end": 54569,
+          "context_sha256": "27b0613a6b31bb0173e4547c19e33e124ebd6251507c5ec28a326e4ab0a1e282"
+        },
+        {
+          "start": 53969,
+          "end": 59969,
+          "sha256": "cdf0f858091b996150deef49dbcbf944a3d38f1609dc97cafe83706b178bbc03",
+          "context_start": 53369,
+          "context_end": 60569,
+          "context_sha256": "f988100b27f0849ba0c27337d170e24897e18d6cb9796fa95c8a661527139851"
+        },
+        {
+          "start": 59969,
+          "end": 65967,
+          "sha256": "033a4d57d5a772fae94e93c0c23fc1ff269e896ec2fb5822431ebae4368cf271",
+          "context_start": 59369,
+          "context_end": 66567,
+          "context_sha256": "ef616db431fab0391a7378de4ead5c328f2cd1257830d102fbbe10c33f3bd7d4"
+        },
+        {
+          "start": 65967,
+          "end": 71966,
+          "sha256": "829a8e4b39c8260021224ae7b58c0d4002a5b58e6c986f6ad261428b49f15b73",
+          "context_start": 65367,
+          "context_end": 72566,
+          "context_sha256": "fa60726d44b17c92c21d76b3bad5d55180328a068ed0cf9ef5f33216f99fb672"
+        },
+        {
+          "start": 71966,
+          "end": 77966,
+          "sha256": "40e5f1a98945d28096f5e77299de8315662611912b17e69b035fc9f97d7ee819",
+          "context_start": 71366,
+          "context_end": 78566,
+          "context_sha256": "dd7a67b0c8da17a0f50d88dd5c25cf839b5c1078c766f558b0c29a19f15867da"
+        },
+        {
+          "start": 77966,
+          "end": 83964,
+          "sha256": "10b0b0ddb71bba6d5ae17208f08b55b3aafa8a8ae5a897ce8225ddc9bc1bbcf1",
+          "context_start": 77366,
+          "context_end": 84564,
+          "context_sha256": "d05b8587d160fbdfee5dd90d99c0b202dac80bbbbb7ede911bbe7f02c624c24a"
+        },
+        {
+          "start": 83964,
+          "end": 89961,
+          "sha256": "207a153a7a4c7114b43933940f3a1bca93021dad415759fb3fd7f698814d9833",
+          "context_start": 83364,
+          "context_end": 90561,
+          "context_sha256": "b4db6bd7596c66f6f8f146336f4bb649fd658d7157f127ae0026453a24f95615"
+        },
+        {
+          "start": 89961,
+          "end": 95957,
+          "sha256": "cfca37551f649eff570eff53f22d5dcb951d372b16d8bf021c0290892aa1a262",
+          "context_start": 89361,
+          "context_end": 96557,
+          "context_sha256": "1914f46f52542e5b652667bf2df2f1e7b9ed8945201fbb7fcd15f196fa58d8dc"
+        },
+        {
+          "start": 95957,
+          "end": 101957,
+          "sha256": "1e420d5ddd32babc96e4b411c91be0136d81132db56e14af5ca3062c9e2552cb",
+          "context_start": 95357,
+          "context_end": 102557,
+          "context_sha256": "2b1807b66e336272b05d4432889ecb588b37bc02bccc45f16353488607f2a774"
+        },
+        {
+          "start": 101957,
+          "end": 107955,
+          "sha256": "dcc32a018eb60ee38d2f89baffc9d94e670b642312e84785fc4f0b13e51da85f",
+          "context_start": 101357,
+          "context_end": 108555,
+          "context_sha256": "a9c872bfbcae15e7bb9392c90b05f7cbe81ec2688cbb384d6e4af4ef89084534"
+        },
+        {
+          "start": 107955,
+          "end": 112350,
+          "sha256": "7ce68a65d239138266407a26cab4a7a21d6e414ef40d1610aac11b108ecbf583",
+          "context_start": 107355,
+          "context_end": 112350,
+          "context_sha256": "158341227a68ee3ef9ea350f3d47cbeb5812d8375fc084f8bb980b7f6285d59b"
+        }
+      ],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "keil-delitzsch",
+      "id": "sword:kd:NUM.10.11-12:4:177556:8799",
+      "path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/keil-delitzsch/NUM/10.json",
+      "scope": [
+        "NUM.10.11",
+        "NUM.10.12"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "126e2d50a279e595c3d2d6eb79b558bd878e2913a4f1e0fe93cab12ea54ff694",
+      "record_sha256": "e9dcb5e7a8216b14b788a9ac79bed434607c2aeb4fc3cf10398000f34ff89a46",
+      "text_sha256": "d4daf4c97f1d6a5b9e8d2ce78c38887a26786129dcbd4a5663eea247f55ae192",
+      "utf16": 7384,
+      "words": 1287,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 33,
+          "paragraph": 4
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 3,
+        "substantive_paragraphs": 2,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Num 10:11-12 \n \n After all the preparations were completed for the journey of the Israelites from Sinai to Can",
+          "sha256": "cca16541d78719364d45dda16348c2116cfb323bb265c39b1ef96d64f82327c3"
+        },
+        {
+          "start": 16,
+          "preview": " After all the preparations were completed for the journey of the Israelites from Sinai to Canaan, on the 20th",
+          "sha256": "49084a38d2afdb319d7ed8ed32672d34f820309625754ed67d94756d04562851"
+        },
+        {
+          "start": 2146,
+          "preview": " The desert of Paran is the large desert plateau which is bounded on the east by the Arabah, the deep valley r",
+          "sha256": "2b41b940ee50fbaaeb31d4de6d3e3c38a411f03a9b8d46bdc97bca5ad584d492"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "keil-delitzsch",
+      "id": "sword:kd:NUM.16.31-33:4:350495:792",
+      "path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/keil-delitzsch/NUM/16.json",
+      "scope": [
+        "NUM.16.31",
+        "NUM.16.33"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "e640c10a8ef800ef29230e859a49825cac6bb62c1f14fe7ccd14980f18b8bdae",
+      "record_sha256": "3fd295907f68f6ff2c0fe6c1e356e40cd2b562f0cb4acfbb0604cbb3bd5b5aeb",
+      "text_sha256": "dc7ee3ceb4416c3be65f7f31e927ab34b7a25973794dbb05b2d0f605fb17cb1f",
+      "utf16": 576,
+      "words": 94,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 2,
+          "paragraph": 2
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 2,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Num 16:31-33 \n \n And immediately the earth clave asunder, and swallowed them up, with their families and all t",
+          "sha256": "2e43c93a8706bc09edeb760d8d9eceba844ed7bf5284e3bc29083067c56563c3"
+        },
+        {
+          "start": 16,
+          "preview": " And immediately the earth clave asunder, and swallowed them up, with their families and all their possessions",
+          "sha256": "c54828525da9b85c2e3e0b74a2e26068851f3a149e1bb44a75a03d2ee832a8da"
+        }
+      ],
+      "transport": [],
+      "review_text": "Num 16:31-33 \n \n And immediately the earth clave asunder, and swallowed them up, with their families and all their possessions, and closed above them, so that they perished without a trace from the congregation. אתם refers to the three ringleaders. “Their houses;” i.e., their families, not their tents, as in Num 18:31; Exo 12:3. “All the men belonging to Korah” were his servants; for, according to Num 26:11, his sons did not perish with him, but perpetuated his family (Num 26:58), to which the celebrated Korahite singers of David’s time belonged (1Ch 6:18-22; 1Ch 9:19).",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "keil-delitzsch",
+      "id": "sword:kd:PRO.30.18-20:21:2192266:9146",
+      "path": "api/v3/snapshots/structured-proverbs-2026-11-07/authors/keil-delitzsch/PRO/30.json",
+      "scope": [
+        "PRO.30.18",
+        "PRO.30.20"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "2815c2c310c745b4c1101caa070c1ba273511620f55ddfc25565f5450bfcff1f",
+      "record_sha256": "8497300b679d08afd29d9e1c87683e5b38ebc8b3a05bfeca0eb4916b45c97c9a",
+      "text_sha256": "ce71be40b5736790e6dc1d81bc98de2a7503d01dda5632d9a52fb4ac8b4515bb",
+      "utf16": 7676,
+      "words": 1387,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 22,
+          "paragraph": 4
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Pro 30:18-20 The following proverb, again a numerical proverb, begins with the eagle, mentioned in the last li",
+          "sha256": "29f0f41b05dfdc3efa64121b1f75ffdf6d9d3a968a25c0cacf56eac465e568a1"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "keil-delitzsch",
+      "id": "sword:kd:PSA.67.1-1:20:1799949:2062",
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/keil-delitzsch/PSA/67.json",
+      "scope": [
+        "PSA.67.1",
+        "PSA.67.1"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "7311e766c59b6c4ef1057cf438b139074d55c4322e148206914e22d21522ecaf",
+      "record_sha256": "1c923c01c1493ed3192c6722333a14fb91ff1fb7a5265fea03a939874bf1c3f0",
+      "text_sha256": "e1d2227b9c46c60178823b922eeeb9f1794c2176c9f97421a0998c7ecbcc55aa",
+      "utf16": 1528,
+      "words": 260,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "title_or_apparatus_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 1,
+          "note": 1,
+          "super": 0,
+          "italic": 3,
+          "paragraph": 6
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Harvest Thanksgiving Song Like Psa 65:1-13 , this Psalm, inscribed To the Precentor, with accompaniment of str",
+          "sha256": "ae72d0b0024151ea740b947a8bba4d2c6a165eb27c1c667cbe1404a9ee70f90a"
+        }
+      ],
+      "transport": [],
+      "review_text": "Harvest Thanksgiving Song Like Psa 65:1-13 , this Psalm, inscribed To the Precentor, with accompaniment of stringed instruments, a song-Psalm (מזמור שׁיר), also celebrates the blessing upon the cultivation of the ground. As Psa 65:1-13 contemplated the corn and fruits as still standing in the fields, so this Psalm contemplates, as it seems, the harvest as already gathered in, in the light of the redemptive history. Each plentiful harvest is to Israel a fulfilment of the promise given in Lev 26:4 , and a pledge that God is with His people, and that its mission to the whole world (of peoples) shall not remain unaccomplished. This mission-tone referring to the end of God’s work here below is unfortunately lost in the church’s closing strain, “God be gracious and merciful unto us,” but it sounds all the more distinctly and sweetly in Luther’s hymn, “ Es woll uns Gott genädig sein ,” throughout. There are seven stanzas: twice three two-line stanzas, having one of three lines in the middle, which forms the clasp or spangle of the septiad, a circumstance which is strikingly appropriate to the fact that this Psalm is called “the Old Testament Paternoster” in some of the old expositors. Vid., Sonntag’s Tituli Psalmorum (1687), where it is on this account laid out as the Rogate Psalm. The second half after the three-line stanza beings in Psa 67:6 exactly as the first closed in Psa 67:4. יברכנוּ is repeated three times, in order that the whole may bear the impress of the blessing of the priest, which is threefold.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    }
+  ]
+}

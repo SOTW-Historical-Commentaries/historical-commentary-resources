@@ -1,0 +1,859 @@
+{
+  "version": "c2-author-signals-v1",
+  "source": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "author": "adam-clarke",
+  "identity_digest": "3d7e9599baa936699cc0206ae478f6b19dcec4ce423d0b4f81d327afa2899aac",
+  "count": 12,
+  "records": [
+    {
+      "author": "adam-clarke",
+      "id": "sword:clarke:1CH.1.5-5:13:19120:343",
+      "path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/adam-clarke/1CH/1.json",
+      "scope": [
+        "1CH.1.5",
+        "1CH.1.5"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "f2c38e0309cea3d3ed5443ea146989f20521472bcb18b434e4e47e243a0bb007",
+      "record_sha256": "ac7da7e1b2960e5c1a2482c9f2d004203a3951835f2e21ab42a9fedd1ec22169",
+      "text_sha256": "75bc11c6fdebe2f55da1d70f5fd8bab164bb65df3388dbe656ca135214be3241",
+      "utf16": 258,
+      "words": 41,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 2
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 2,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Verse 5 \n\n After Tiras, the Targum adds, \"And the names of their countries were Africa, and Germany, and Media",
+          "sha256": "879e5050f043db19850e4d1e84338980865571610bcaf83e1e96985e71196444"
+        },
+        {
+          "start": 10,
+          "preview": " After Tiras, the Targum adds, \"And the names of their countries were Africa, and Germany, and Media, and Mace",
+          "sha256": "c662a133e512a9e236420ca3875e46113f7ced43ccadf05a7b1112da856b623f"
+        }
+      ],
+      "transport": [],
+      "review_text": "Verse 5 \n\n After Tiras, the Targum adds, \"And the names of their countries were Africa, and Germany, and Media, and Macedonia, Bithynia, and Maesia, and Thrace.\" And in another copy, \"Germany, Getia, and Media, and Ephesus, Bithynia, and Maesia, and Thrace.\"",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "adam-clarke",
+      "id": "sword:clarke:1CH.6.1-1:13:63041:1028",
+      "path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/adam-clarke/1CH/6.json",
+      "scope": [
+        "1CH.6.1",
+        "1CH.6.1"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "724d98a9f61107870e0d4a25f8d666b3947e4c77fa841ced75cee62911a6b3b8",
+      "record_sha256": "786339fa347b423b658be32d9ace1da4ade715d43d409ee364ed001ecfceed04",
+      "text_sha256": "0544f0c621104f44c92b354c7af2015b7666eadc680360399a6f91ce2f67dfe3",
+      "utf16": 577,
+      "words": 102,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "title_or_apparatus_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 1,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 10
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 5,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Introduction\n\n The genealogy of Levi and Aaron, vv. 1-30. The offices of the priests and Levites, vv. 31-53. T",
+          "sha256": "7dc3f7340dbf82b756b7348af621e4c76b21c3a32e20606f881233167983da3e"
+        },
+        {
+          "start": 14,
+          "preview": " The genealogy of Levi and Aaron, vv. 1-30. The offices of the priests and Levites, vv. 31-53. The cities assi",
+          "sha256": "423056cc9e557ba9a3a19b6c8136eb37fb34df9983a905cdff85bf518c13deec"
+        },
+        {
+          "start": 148,
+          "preview": " Verse 1 \n\n The sons of Levi - It has been well remarked that the genealogy of Levi is given here more ample a",
+          "sha256": "9588246b35c3e985b5b714d79f358e72256b738f69ee81822cb3dccdc5c0f7f3"
+        },
+        {
+          "start": 159,
+          "preview": " The sons of Levi - It has been well remarked that the genealogy of Levi is given here more ample and correct ",
+          "sha256": "55993c18bbe0039d39220841475d5d066de8e257c799d3349dcdd91d0339c323"
+        },
+        {
+          "start": 303,
+          "preview": " And this is perhaps an additional proof that the author was a priest, felt much for the priesthood, and took ",
+          "sha256": "71c8c590042734bb58d07987e9f8f815961cf53af7658136213626874404293f"
+        }
+      ],
+      "transport": [],
+      "review_text": "Introduction\n\n The genealogy of Levi and Aaron, vv. 1-30. The offices of the priests and Levites, vv. 31-53. The cities assigned them, vv. 54-81. \n\n Verse 1 \n\n The sons of Levi - It has been well remarked that the genealogy of Levi is given here more ample and correct than that of any of the others. \n\n And this is perhaps an additional proof that the author was a priest, felt much for the priesthood, and took care to give the genealogy of the Levitical and sacerdotal families, from the most correct tables; for with such tables we may presume he was intimately acquainted.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "adam-clarke",
+      "id": "sword:clarke:1CH.7.1-1:13:71063:730",
+      "path": "api/v3/snapshots/structured-first-chronicles-2026-11-06/authors/adam-clarke/1CH/7.json",
+      "scope": [
+        "1CH.7.1",
+        "1CH.7.1"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "956089170a95c6754640a79cc36a39bb1dfe7aad8b83b38569cd13772ccc25cf",
+      "record_sha256": "fcad8248da124fdc243b9d064f4c245290a4bc006f9447427d81cd666c92472e",
+      "text_sha256": "f7a03caa407215b480669ae953318062c2e791c0f4a5ba7dd6505e72033de4cc",
+      "utf16": 190,
+      "words": 34,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "title_or_apparatus_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 1,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 4
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 2,
+        "substantive_paragraphs": 0,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Introduction\n\n The genealogy of Issachar, 1Chr 7:1-5 . Of Benjamin, 1Chr 7:6-12 . Of Naphtali, 1Chr 7:13 . Of ",
+          "sha256": "7e061ac1dce546be0412774321461ca8f91cb77921514ddefa508656c6e54ed6"
+        },
+        {
+          "start": 14,
+          "preview": " The genealogy of Issachar, 1Chr 7:1-5 . Of Benjamin, 1Chr 7:6-12 . Of Naphtali, 1Chr 7:13 . Of Manasseh, 1Chr",
+          "sha256": "2bdbfa7a135b23607b0cdf037f42b24bbb0b17aa40f792455e889b1e46a8f15a"
+        }
+      ],
+      "transport": [],
+      "review_text": "Introduction\n\n The genealogy of Issachar, 1Chr 7:1-5 . Of Benjamin, 1Chr 7:6-12 . Of Naphtali, 1Chr 7:13 . Of Manasseh, 1Chr 7:14-19 . Of Ephraim, 1Chr 7:20-29 . And of Asher, 1Chr 7:30-40 .",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "adam-clarke",
+      "id": "sword:clarke:1CO.15.58-58:7:658339:7059",
+      "path": "api/v3/snapshots/structured-1-corinthians-2026-11-12/authors/adam-clarke/1CO/15.json",
+      "scope": [
+        "1CO.15.58",
+        "1CO.15.58"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "724e2d647943468d0cfd52e61f7d442a58677c68e0266b413eb174f1933e16b2",
+      "record_sha256": "c85037cb618598810a062d333619716e3f32569327b3eb4793bddca0d5f528de",
+      "text_sha256": "d9b9812c45dffc415cafe4c19fb0a037587d6d623ba8f626c989b70b7e12b9e5",
+      "utf16": 6086,
+      "words": 1087,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "numbered_argument_or_reference_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 27
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 1565,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 1990,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2270,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 2916,
+            "marker": "4.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3370,
+            "marker": "5.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3487,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3515,
+            "marker": "2.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3540,
+            "marker": "(1.)",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 3753,
+            "marker": "(2.)",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 4280,
+            "marker": "6.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 4986,
+            "marker": "7.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Verse 58 Be ye steadfast - Ἑδραιοι, from ἑδρα, a seat; be settled; confide in the truth of this doctrine of th",
+          "sha256": "0e7abd2c151e6c5bb8cfadea6485c930d23faba8e04b3675ca1e6d81659aeee1"
+        },
+        {
+          "start": 1565,
+          "preview": "1. The chapter through which the reader has passed is a chapter of great importance and difficulty; and on its",
+          "sha256": "348dc3d3c06223ea62f518e4b7197bb31cdd105fd190b2b6977127419d023335"
+        },
+        {
+          "start": 1990,
+          "preview": "2. There are many questions connected with the doctrine of the resurrection which I could not introduce here w",
+          "sha256": "a5a30a51335019dd0af4e01728057308fc0280e6f3b3888382f1fb5923a01978"
+        },
+        {
+          "start": 2270,
+          "preview": "3. One remark I cannot help making; the doctrine of the resurrection appears to have been thought of much more",
+          "sha256": "d6d7ec10d911d7ff332a3df84d4e26dbed9212ee824344652356f4a7a0d7ff01"
+        },
+        {
+          "start": 2916,
+          "preview": "4. Though all men shall rise again, yet it will be in widely different circumstances: some will rise to glory ",
+          "sha256": "f52dedaae4990e1dc11b6035b68466c74b121ec84443d33bc3d1598d2677876c"
+        },
+        {
+          "start": 3370,
+          "preview": "5. All glorified spirits will not have the same degree of glory. Two things will necessarily cause great diffe",
+          "sha256": "acd1d5809dba41db9ec2ba52daaa359c1e8905e8960f18b7fff237a34d92ef68"
+        },
+        {
+          "start": 3487,
+          "preview": "1. The quantum of mind; and 2. The quantum of grace. (1.) It is idle to suppose that God has made all human so",
+          "sha256": "7c9cd49f8093d56c569b3869d557569313c010bf976c17fe577dcef038cae8e0"
+        },
+        {
+          "start": 3515,
+          "preview": "2. The quantum of grace. (1.) It is idle to suppose that God has made all human souls with the same capacities",
+          "sha256": "f606a5726a660f145aab5226104697d5a621bfa38a0a377e68107c185b93fdd1"
+        },
+        {
+          "start": 3540,
+          "preview": "(1.) It is idle to suppose that God has made all human souls with the same capacities: he has not. There is an",
+          "sha256": "6f31ecfd606c1782327962c5db42ef1d027636170d14764a960516c4c581834c"
+        },
+        {
+          "start": 3753,
+          "preview": "(2.) The quantum of grace will be another great cause of diversity and glory. He who received most of Christ h",
+          "sha256": "c72ac7f0b090b2f99a03ed7c3985e900b9729b0b51a8f6657dced411862f8953"
+        },
+        {
+          "start": 4280,
+          "preview": "6. That there will be great diversity in the states of glorified saints is the apostle's doctrine; and he illu",
+          "sha256": "2dcd7d8591c1e973fb8c73c287e3910ae83f9853a898fde1256c90aa178f0f60"
+        },
+        {
+          "start": 4986,
+          "preview": "7. One star, says the apostle, differs from another in glory, i.e. in splendor, according to what is called th",
+          "sha256": "f842178870ad34d7a75f4ba905a3b75ad360bc7ef708325ab649d6dc8294eb03"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "adam-clarke",
+      "id": "sword:clarke:1KI.6.11-11:11:101520:549",
+      "path": "api/v3/snapshots/structured-first-kings-2026-11-06/authors/adam-clarke/1KI/6.json",
+      "scope": [
+        "1KI.6.11",
+        "1KI.6.11"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "fbc28b34473d6910b66de87edc812652f3972296dc96273d51b497f1346ccf7f",
+      "record_sha256": "76db1d0e8c9b197ea1c463948e8729dcdab5fe14195996744bf8ce41f83cbb2e",
+      "text_sha256": "98323e76fee32bb399f5c76b80fa32159e011aea794917c0048d22a85b9f0180",
+      "utf16": 419,
+      "words": 78,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 2
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Verse 11 The word of the Lord came to Solomon - Some think that this is the same revelation as that mentioned ",
+          "sha256": "c48946b9738dfbcc253117ac1fa8fc719d4b7b1fdce216f2d2e341ed161167b8"
+        }
+      ],
+      "transport": [],
+      "review_text": "Verse 11 The word of the Lord came to Solomon - Some think that this is the same revelation as that mentioned 1Kgs 9:2, etc., which took place after the dedication of the temple: but to me it appears different; it was a word to encourage him while building; to warn him against apostasy, and to assure him of God's continued protection of him and his family, if they continued faithful to the grace which God had given.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "adam-clarke",
+      "id": "sword:clarke:GEN.49.4-4:1:1324196:2105",
+      "path": "api/v3/snapshots/structured-genesis-2026-11-03/authors/adam-clarke/GEN/49.json",
+      "scope": [
+        "GEN.49.4",
+        "GEN.49.4"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "b4c0e215c60527a5a454b1c6d0cc5ef4331eb37742c5e8e1526941ee7853d19c",
+      "record_sha256": "db02a17f712bc5f9b98d4abd418ecd546e08ac2a43302597a58c1ecc20a25bde",
+      "text_sha256": "74fbb69d861b7dfbaa03f80a5b732cd79290a6e6a8d376fcb345333c0464ba01",
+      "utf16": 1378,
+      "words": 239,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs",
+        "numbered_argument_or_reference_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 12
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 7,
+        "substantive_paragraphs": 4,
+        "markers": [
+          {
+            "start": 927,
+            "marker": "5.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 1011,
+            "marker": "6.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 1214,
+            "marker": "7.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Verse 4 \n \n Pouring out like the waters - This is an obscure sentence because unfinished. It evidently relates",
+          "sha256": "dd30ec33329b191d16b897fb26c1c5b824dc253c827f4059a46b1c8c4298f59c"
+        },
+        {
+          "start": 11,
+          "preview": " Pouring out like the waters - This is an obscure sentence because unfinished. It evidently relates to the def",
+          "sha256": "c5ed41f2b06982ab36c7cab3d5bd908ea8f8bd9dc310d79d39f2c2ed77da2c3c"
+        },
+        {
+          "start": 408,
+          "preview": " Thou shalt not excel - This tribe never rose to any eminence in Israel; was not so numerous by one third as e",
+          "sha256": "2b0a59099c9cf8320216220637b0d51889928a22b779b597876ec4941db3aceb"
+        },
+        {
+          "start": 680,
+          "preview": " Then thou didst defile - Another unfinished sentence, similar to the former, and upon the same subject, passi",
+          "sha256": "4bee2621e4e983f3a7baf8f0a040dabb1a49846aee99873a03a8dedd9091cb02"
+        },
+        {
+          "start": 926,
+          "preview": " 5. Simeon and Levi, brethren: They have accomplished their fraudulent purposes. \n \n 6. Into their secret coun",
+          "sha256": "610ec5463a4d2e4f44191a04c3c7e0ba0c74c7833d428fdebe985e1817620a4b"
+        },
+        {
+          "start": 927,
+          "preview": "5. Simeon and Levi, brethren: They have accomplished their fraudulent purposes. \n \n 6. Into their secret counc",
+          "sha256": "4e626848d02de44d5e4e3c96e8db734fba649db03ef39a32234934a9e8c6ebee"
+        },
+        {
+          "start": 1010,
+          "preview": " 6. Into their secret council my soul did not come; In their confederacy my honor was not united: For in their",
+          "sha256": "f7af13865d72d4ba206b59c5e24eb88ba978a07e6cd18a44218376ab681b2726"
+        },
+        {
+          "start": 1011,
+          "preview": "6. Into their secret council my soul did not come; In their confederacy my honor was not united: For in their ",
+          "sha256": "e8b6c83983246e791bef319102f0b7a6c02c2b9d32b1f82b3c3e97a32f565843"
+        },
+        {
+          "start": 1213,
+          "preview": " 7. Cursed was their anger, for it was fierce! And their excessive wrath, for it was inflexible! I will divide",
+          "sha256": "5bbd846edb0b1e6951250f5878df6320fedb0b7ae52f0f5659c15a275eb71ede"
+        },
+        {
+          "start": 1214,
+          "preview": "7. Cursed was their anger, for it was fierce! And their excessive wrath, for it was inflexible! I will divide ",
+          "sha256": "43fe7cd5f66e799b70d6c31aa920d0a498a90fb30de1ab62a611c0739317d53e"
+        }
+      ],
+      "transport": [],
+      "review_text": "Verse 4 \n \n Pouring out like the waters - This is an obscure sentence because unfinished. It evidently relates to the defilement of his father's couch; and the word פחז pachaz, here translated pouring out, and in our Version unstable, has a bad meaning in other places of the Scripture, being applied to dissolute, debauched, and licentious conduct. See Jdg 9:4; Zep 3:4; Jer 23:14, Jer 23:32; Jer 29:23. \n \n Thou shalt not excel - This tribe never rose to any eminence in Israel; was not so numerous by one third as either Judah, Joseph, or Dan, when Moses took the sum of them in the wilderness, Num 1:21; and was among the first that were carried into captivity, 1Chr 5:26. \n \n Then thou didst defile - Another unfinished sentence, similar to the former, and upon the same subject, passing over a transaction covertly, which delicacy forbade Jacob to enlarge on. For the crime of Reuben, see Clarke on Gen 35:22 (note). \n \n 5. Simeon and Levi, brethren: They have accomplished their fraudulent purposes. \n \n 6. Into their secret council my soul did not come; In their confederacy my honor was not united: For in their anger they slew a man, (איש ish, a noble), And in their pleasure they murdered a prince. \n \n 7. Cursed was their anger, for it was fierce! And their excessive wrath, for it was inflexible! I will divide them out in Jacob, And I will disperse them in Israel.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "adam-clarke",
+      "id": "sword:clarke:ISA.9.5-5:23:368051:5773",
+      "path": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/9.json",
+      "scope": [
+        "ISA.9.5",
+        "ISA.9.5"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "1419636ab975d95d49848ffd28e5af056f2be8f06390b69f1340ec1da765c8ec",
+      "record_sha256": "3ff999f8281189fcd3c29cff1cfff5a0efe82a2dba9975226250ff62467ed959",
+      "text_sha256": "6aeceb4f1d5859849708f08a94a83101a135247bc44e07c1e306fcdad17fb4a8",
+      "utf16": 3897,
+      "words": 707,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 48
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 3463,
+            "marker": "D.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Verse 5 Every battle of the warrior \"The greaves of the armed warrior\" - שאון שאון seon soen. This word, occur",
+          "sha256": "91d31ae9db7b7d1b328ec24a55eda3ff381425c832e862918c74b71016299903"
+        },
+        {
+          "start": 3463,
+          "preview": "D. Kimchi, on this verse says this refers simply to the destruction of the Assyrians. Other battles are fought",
+          "sha256": "2f9c908b0b2f19eac660a45de851f755873cc03811eb9df8d34108f23ffaffb9"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "adam-clarke",
+      "id": "sword:clarke:JOB.22.14-14:18:568412:242",
+      "path": "api/v3/snapshots/structured-job-2026-11-06/authors/adam-clarke/JOB/22.json",
+      "scope": [
+        "JOB.22.14",
+        "JOB.22.14"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "fa3ed36bd8b468d6cebf8e32b8a9a1a2f5facc6ee76bcfd453d8b82a2679feea",
+      "record_sha256": "357c0c3ced6b884907fe27830b433fcb8cf8534254efd0460021252083726bb0",
+      "text_sha256": "8b2a8021062b33361a87dc98534bc90c95f0a29918979d566daba3f801bce2c3",
+      "utf16": 154,
+      "words": 27,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 2
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 0,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Verse 14 He walketh in the circuit of heaven - He confines himself to those infinitely exalted regions and car",
+          "sha256": "e045d07d61da6ab9af830661228772281fc0c938ac621898af30546482866d71"
+        }
+      ],
+      "transport": [],
+      "review_text": "Verse 14 He walketh in the circuit of heaven - He confines himself to those infinitely exalted regions and cares nothing for the inhabitants of the earth.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "adam-clarke",
+      "id": "sword:clarke:MAT.23.13-14:1:1165038:3417",
+      "path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/adam-clarke/MAT/23.json",
+      "scope": [
+        "MAT.23.13",
+        "MAT.23.14"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "64d64a6ab2c42ba9df020fe0e16a804c1cb09146247514a70fbdb4a13447b07e",
+      "record_sha256": "271257c02a0cb4c6dd42e8b4630edc091865f161314e9b77bf7e9e3fe76586f4",
+      "text_sha256": "427fbd12cf89230a35fc29946f6a573482d96b5f4d6e424c20902580cb6d7507",
+      "utf16": 2719,
+      "words": 485,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 18
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 1037,
+            "marker": "I.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Verse 13 Wo unto you, scribes - I think the fourteenth and thirteenth verses should be transposed. This transp",
+          "sha256": "d779fa4f6773a6b9eb4fd300f3bf2f80d5c23212a9b49ad527207312f65012d5"
+        },
+        {
+          "start": 1037,
+          "preview": "I. ch. 4), they insinuated themselves into her favor, as being the exactest sect of the Jews, and the most exa",
+          "sha256": "5641ff9c4a711567612d4175001e95fa015dbbed98db1033a978d66f81998767"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "adam-clarke",
+      "id": "sword:clarke:MAT.9.6-6:1:497411:1943",
+      "path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/adam-clarke/MAT/9.json",
+      "scope": [
+        "MAT.9.6",
+        "MAT.9.6"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "09fb06054dc47e3c23fc24c5885bcf679a9ddf996e15c77376d38a72ccee0b67",
+      "record_sha256": "cf7213ca76d6985e5ec783e4e736f75d2730b473ac87092beaa9c649b3251331",
+      "text_sha256": "04563dd54268087eeb752d56992241e577cb45ffbf4762af792d922e7d663628",
+      "utf16": 1723,
+      "words": 308,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 6
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Verse 6 But that ye may know, etc. - External miracles are the proofs of internal ones. Three miracles are wro",
+          "sha256": "b86fa0d7dbd8ebf379e5e52125f395214f0a97e59839bc97d4c7e66ac787121f"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "adam-clarke",
+      "id": "sword:clarke:NUM.31.3-3:4:482022:699",
+      "path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/adam-clarke/NUM/31.json",
+      "scope": [
+        "NUM.31.3",
+        "NUM.31.3"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "69cf448c26213e22627ddf61fc65000c7d8adab1a036861d8cd1e6afa431019c",
+      "record_sha256": "13642b7507344a10c2ff2500a81e318fc3824c02c84887ce777255e647a75f01",
+      "text_sha256": "a095227e7ca7b8a3b788b3657a00f04ebaa83b4b5e509338360b34b7f39b810c",
+      "utf16": 575,
+      "words": 101,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 2
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 2,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Verse 3 \n \n Avenge the Lord of Midian - It was God's quarrel, not their own, that they were now to take up. Th",
+          "sha256": "e95718f1b9faf727f5cb63aa2bd492dd74e99d9f78f719d8a3b8ca8ca15d1a8d"
+        },
+        {
+          "start": 11,
+          "preview": " Avenge the Lord of Midian - It was God's quarrel, not their own, that they were now to take up. These people ",
+          "sha256": "657cdb587f2cbe8d342d37a08d9f1fd9099efd61fb7d8930007917aa114d2669"
+        }
+      ],
+      "transport": [],
+      "review_text": "Verse 3 \n \n Avenge the Lord of Midian - It was God's quarrel, not their own, that they were now to take up. These people were idolaters; idolatry is an offense against God; the civil power has no authority to meddle with what belongs to Him, without especial directions, certified in the most unequivocal way. Private revenge, extension of territory, love of plunder, were to have no place in this business; the Lord is to be avenged; and through Him the children of Israel, (Num 31:2), because their souls as well as their bodies had been well nigh ruined by their idolatry.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "adam-clarke",
+      "id": "sword:clarke:SNG.4.1-1:22:81013:2961",
+      "path": "api/v3/snapshots/structured-song-of-solomon-2026-11-08/authors/adam-clarke/SNG/4.json",
+      "scope": [
+        "SNG.4.1",
+        "SNG.4.1"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "061153f3d4735d830868bf10182d6aa1a4a342c1b9e94c0cf991b52e411408e1",
+      "record_sha256": "6a14ecaf2a26fe5f4ff121a3bdc3535b873ebad82a3843ccb4faf4267e6b6457",
+      "text_sha256": "d71d5b09bb4fee04f7c9075556470b73a633bd9238d1de0ff5726b4cb94c0dd3",
+      "utf16": 2202,
+      "words": 383,
+      "projection_override": "PARTITION_DUPLICATE_INTRO",
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "title_or_apparatus_review",
+        "projection_override_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 1,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 12
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "Verse 1 Thou hast doves' eyes within thy locks - Perhaps this refers rather to a sort of veil worn by many of ",
+          "sha256": "f840b98c209ff4d6d69751cb78656ee15679a419862131886b6e3f82bd6b7822"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    }
+  ]
+}

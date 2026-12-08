@@ -1,0 +1,181 @@
+{
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "rule_commit": "69c8b3694c04dda8a21a47f6b2816b6d81a6eac4",
+  "version": "c2-author-signals-v1",
+  "status": "PASS_74_SOURCE_IDENTITY_AND_DETERMINISTIC_TRIAGE",
+  "summary": {
+    "by_author": {
+      "matthew-henry": {
+        "count": 10,
+        "dispositions": {
+          "CANDIDATE": 10
+        },
+        "words": 9649,
+        "utf16": 51142,
+        "short_full_text": 4
+      },
+      "adam-clarke": {
+        "count": 12,
+        "dispositions": {
+          "CANDIDATE": 8,
+          "CONTINUOUS_PROVISIONAL": 4
+        },
+        "words": 3592,
+        "utf16": 20178,
+        "short_full_text": 7
+      },
+      "jacob-lannom": {
+        "count": 9,
+        "dispositions": {
+          "CANDIDATE": 6,
+          "CONTINUOUS_PROVISIONAL": 2,
+          "PROTECTED": 1
+        },
+        "words": 1680,
+        "utf16": 9367,
+        "short_full_text": 8
+      },
+      "jamieson-fausset-brown": {
+        "count": 11,
+        "dispositions": {
+          "CANDIDATE": 7,
+          "CONTINUOUS_PROVISIONAL": 4
+        },
+        "words": 2162,
+        "utf16": 12530,
+        "short_full_text": 8
+      },
+      "john-calvin": {
+        "count": 11,
+        "dispositions": {
+          "CANDIDATE": 9,
+          "CONTINUOUS_PROVISIONAL": 2
+        },
+        "words": 5851,
+        "utf16": 32841,
+        "short_full_text": 4
+      },
+      "john-gill": {
+        "count": 9,
+        "dispositions": {
+          "CANDIDATE": 7,
+          "CONTINUOUS_PROVISIONAL": 2
+        },
+        "words": 2535,
+        "utf16": 13785,
+        "short_full_text": 6
+      },
+      "keil-delitzsch": {
+        "count": 12,
+        "dispositions": {
+          "CANDIDATE": 8,
+          "CONTINUOUS_PROVISIONAL": 4
+        },
+        "words": 28669,
+        "utf16": 160843,
+        "short_full_text": 5
+      }
+    },
+    "dispositions": {
+      "CANDIDATE": 55,
+      "CONTINUOUS_PROVISIONAL": 18,
+      "PROTECTED": 1
+    },
+    "total_words": 54138,
+    "total_utf16": 300686,
+    "short_full_text": 42,
+    "quote_candidate": 11,
+    "actual_notes": 11,
+    "actual_titles": 10,
+    "source_licenses": {
+      "Public Domain": 56,
+      "accepted public collection": 9,
+      "https://creativecommons.org/publicdomain/mark/1.0/": 9
+    },
+    "long_entries": [
+      {
+        "id": "sword:kd:GEN.1.24-31:1:145387:19292",
+        "units": 15971,
+        "words": 2779,
+        "chunks": 3,
+        "first": {
+          "start": 0,
+          "end": 6000,
+          "sha256": "b4d9732bac35c1387f2a29baf6d8503a8d4d0f9f1fb6301aab843e14feeb4349",
+          "context_start": 0,
+          "context_end": 6600,
+          "context_sha256": "afad49d9dbbcb7c90a93855c87734d545207f9c4d9abf1db2b02bf90bfa13004"
+        },
+        "last": {
+          "start": 12001,
+          "end": 15971,
+          "sha256": "ea95a34b7e144d6a0893f4795ba43f4af2429d293d394c500f588d7dc3610c13",
+          "context_start": 11401,
+          "context_end": 15971,
+          "context_sha256": "0959f74c6fc7ca7d113e7a989063b56592a36cc1a9cf988d3008f397b03e9603"
+        },
+        "seams": 2
+      },
+      {
+        "id": "sword:kd:JOB.42.17-17:19:2204280:140314",
+        "units": 112350,
+        "words": 20073,
+        "chunks": 19,
+        "first": {
+          "start": 0,
+          "end": 5998,
+          "sha256": "b85c7b1a837a25e28df062f1189dff84834650499f93586bef8f1c46d53fe8e0",
+          "context_start": 0,
+          "context_end": 6598,
+          "context_sha256": "96f5bc30e5e2cffe206287d296fc4e55d3f07ec9e787f88d03cb35cac0cd0c3e"
+        },
+        "last": {
+          "start": 107955,
+          "end": 112350,
+          "sha256": "7ce68a65d239138266407a26cab4a7a21d6e414ef40d1610aac11b108ecbf583",
+          "context_start": 107355,
+          "context_end": 112350,
+          "context_sha256": "158341227a68ee3ef9ea350f3d47cbeb5812d8375fc084f8bb980b7f6285d59b"
+        },
+        "seams": 18
+      }
+    ],
+    "anchors": 301,
+    "records_with_shared_scope": 17,
+    "exact_replay_each_author": true
+  },
+  "author_blobs": {
+    "matthew-henry": [
+      "008881e31f23f0760140ac415130f6d463b71b7e",
+      "ede52162fb2650422869d8c5be8a9ff966083e13dee4b3843516ea2a096da957"
+    ],
+    "adam-clarke": [
+      "3f75f1c98d9e042396cd62acfa539bf3077be7f0",
+      "5b126f4dd426c3d66443b6f19a5e6a5c1bbd64d153e9371010ff77c19812330a"
+    ],
+    "jacob-lannom": [
+      "6c431790cc6c75da8226e1808e7506acfd43d665",
+      "d6fe3191ad0cf453836c499443a1192161577a84e4b59645609a2a3e9f29b076"
+    ],
+    "jamieson-fausset-brown": [
+      "009e6ac0b4986252c602464e102ceb72b0297ff0",
+      "a20a0116bedbe1a2200e4edb11ff0880d75db11c3cf1f20146c21ed23b96980c"
+    ],
+    "john-calvin": [
+      "e9e1903604bc6953e030b97f0fac0cf13739bb71",
+      "ebeea56156996a7d0c1751e531c63202aecd0dc11101d3c7127be0c63eb84da9"
+    ],
+    "john-gill": [
+      "4c1353f670a95ffc92f14115e023f2d16221946c",
+      "f36b2836a066aec95ce88e77daf327ba83bf1a3ac7937221461461799ebd3cea"
+    ],
+    "keil-delitzsch": [
+      "85dc769315b52ad4e80f6f26a151d0bb4b2410c3",
+      "4f95628cc4fcbb2a62e7e4d5a8b8a3c9bd89cffc1467e52bfcfd489ec5c3c993"
+    ]
+  },
+  "limitations": [
+    "No editorial labels generated by C2. Source-visible variant exactly preserved; transport slices are not editorial sections. Author-specific length signals and markup flags remain provisional. Existing rights not a new release grant.",
+    "All 7 groups executed twice against exact pinned source connector data, identical output. Not a bulk hosted corpus benchmark. Actual independent review and semantic inference remain open."
+  ]
+}

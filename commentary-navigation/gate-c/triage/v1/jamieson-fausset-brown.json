@@ -1,0 +1,674 @@
+{
+  "version": "c2-author-signals-v1",
+  "source": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "author": "jamieson-fausset-brown",
+  "identity_digest": "7a44ae24477524719c56242782c938e787da1aa4d86096d3b5538af0379a22f2",
+  "count": 11,
+  "records": [
+    {
+      "author": "jamieson-fausset-brown",
+      "id": "sword:jfb:2TH.1.3-3:14:9133:1472",
+      "path": "api/v3/snapshots/structured-second-thessalonians-2026-11-14/authors/jamieson-fausset-brown/2TH/1.json",
+      "scope": [
+        "2TH.1.3",
+        "2TH.1.3"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "4dde7dce8fe202c100dc61496da7b11a85fc93fdfa158efb2dd8aae258b437af",
+      "record_sha256": "45646358db63dabf886ead6fa24a3c4be798ba8342803f121b2dac2757c2c82c",
+      "text_sha256": "f71d2f9a84dffd1b207992d0d781c5e86250bfc23cf6c8ee6e184cd8689c79b2",
+      "utf16": 924,
+      "words": 168,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 4
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "3. We are bound-- Greek, \"We owe it as a debt\" ( 2Th 2:13 ). They had prayed for the Thessalonians ( 1Th 3:12 ",
+          "sha256": "5693fc2f766b0072bf4323f54b991cf677975860661270c8eaf35ca22c6b69e7"
+        }
+      ],
+      "transport": [],
+      "review_text": "3. We are bound-- Greek, \"We owe it as a debt\" ( 2Th 2:13 ). They had prayed for the Thessalonians ( 1Th 3:12 ) that they might \"increase and abound in love\"; their prayer having been heard, it is a small but a bounden return for them to make, to thank God for it. Thus, Paul and his fellow missionaries practice what they preach ( 1Th 5:18 ). In 1Th 1:3 , their thanksgiving was for the Thessalonians' faith, love, and patience\"; here, for their exceeding growth in faith, and for their charity abounding. \"We are bound\" expresses the duty of thanksgiving from its subjective side as an inward conviction. \"As it is meet,\" from the objective: side as something answering to the state of circumstances [Alford]. Observe the exact correspondence of the prayer ( 1Th 3:12 , \"The Lord make you to abound in love\") and the answer, \"The love of every one of you all toward each other aboundeth\" (compare 1Th 4:10 ). meet-- right.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jamieson-fausset-brown",
+      "id": "sword:jfb:DEU.33.26-29:5:274560:628",
+      "path": "api/v3/snapshots/structured-deuteronomy-2026-11-04/authors/jamieson-fausset-brown/DEU/33.json",
+      "scope": [
+        "DEU.33.26",
+        "DEU.33.29"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "e2f3a9ec19417f0aaa35ea3503bcc27aa8bf89d3f216be96e1d627f67773fc98",
+      "record_sha256": "c2a335a02718988ed8a34da6dccb01a9d2c777ad728a1c82a4f7c7e35f4613b8",
+      "text_sha256": "cd43cb3f04f59528fb93663843fd65e8dc9063fc872e8310a9a332dc6b54d59b",
+      "utf16": 345,
+      "words": 58,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 4
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 2,
+        "substantive_paragraphs": 0,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "26-29. There is none like unto the God of Jeshurun--The chapter concludes with a congratulatory address to Isr",
+          "sha256": "af5f015852826be48872102794017101952c29db3e25f5c52bacae31755e5584"
+        },
+        {
+          "start": 205,
+          "preview": "who rideth upon the heaven in thy help--an evident allusion to the pillar of cloud and fire, which was both th",
+          "sha256": "648d10038d9dd2967010656cff8f886c12b2cf7be1fd8b7fc809bc0a5d970001"
+        }
+      ],
+      "transport": [],
+      "review_text": "26-29. There is none like unto the God of Jeshurun--The chapter concludes with a congratulatory address to Israel on their peculiar happiness and privilege in having Jehovah for their God and protector.\n \nwho rideth upon the heaven in thy help--an evident allusion to the pillar of cloud and fire, which was both the guide and shelter of Israel.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jamieson-fausset-brown",
+      "id": "sword:jfb:GAL.1.6-6:9:20500:4656",
+      "path": "api/v3/snapshots/structured-galatians-2026-11-12/authors/jamieson-fausset-brown/GAL/1.json",
+      "scope": [
+        "GAL.1.6",
+        "GAL.1.6"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "3211d0be0474f24b82655af1dd95b49de46e588f3682fc3749225798398e5a23",
+      "record_sha256": "4c1a8fbc1dcfbe3e063084d3dc32e21e0a1e06dc4f036d3b09e38014571bf3c6",
+      "text_sha256": "815073c090f83d6544570419414c482dc32ba1a5c1249bb23f15ad353eabaa2e",
+      "utf16": 3344,
+      "words": 596,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 14
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "6.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "6. Without the usual expressions of thanksgiving for their faith, &c., he vehemently plunges into his subject,",
+          "sha256": "93c0001488aff44ae010ac89e3495e2f240b509dc42182644e0e5c453d25a3b1"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jamieson-fausset-brown",
+      "id": "sword:jfb:GEN.28.1-1:1:305399:780",
+      "path": "api/v3/snapshots/structured-genesis-2026-11-03/authors/jamieson-fausset-brown/GEN/28.json",
+      "scope": [
+        "GEN.28.1",
+        "GEN.28.1"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "48c1e5283b43846f3e7819193973b6f5407f746e3b93a302a0e65f65fa2f505e",
+      "record_sha256": "8b2d63f86c7c414e10745eef99737142b7fbe4b1d326c45a3654f0f62b044bb9",
+      "text_sha256": "44f3572f95210fdb7db48b37d56524d5fa2c5c5cca737797a5c4ed513bff6c5b",
+      "utf16": 479,
+      "words": 79,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "title_or_apparatus_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 2,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 2
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 3,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 45,
+            "marker": "1.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "CHAPTER 28\n \nGe 28:1-19. Jacob's Departure.\n\n1. Isaac called Jacob and blessed him--He entered fully into Rebe",
+          "sha256": "852f797f33028d01ff0d5cf3e54a362725c840de399c824b56a94a9b91f3356b"
+        },
+        {
+          "start": 13,
+          "preview": "Ge 28:1-19. Jacob's Departure.\n\n1. Isaac called Jacob and blessed him--He entered fully into Rebekah's feeling",
+          "sha256": "241bf69605d3cab2eb36e96ea7a2eb813ed22d5cec7593e18f9435574f98495f"
+        },
+        {
+          "start": 45,
+          "preview": "1. Isaac called Jacob and blessed him--He entered fully into Rebekah's feelings, and the burden of his parting",
+          "sha256": "0bef22c71d0832be4842fa1b80eccc06cb82ac3fd6049f12615c14ace1ae8f33"
+        }
+      ],
+      "transport": [],
+      "review_text": "CHAPTER 28\n \nGe 28:1-19. Jacob's Departure.\n\n1. Isaac called Jacob and blessed him--He entered fully into Rebekah's feelings, and the burden of his parting counsel to his son was to avoid a marriage alliance with any but the Mesopotamian branch of the family. At the same time he gave him a solemn blessing--pronounced before unwittingly, now designedly, and with a cordial spirit. It is more explicitly and fully given, and Jacob was thus acknowledged \"the heir of the promise.\"",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jamieson-fausset-brown",
+      "id": "sword:jfb:ISA.14.6-6:23:319201:461",
+      "path": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/jamieson-fausset-brown/ISA/14.json",
+      "scope": [
+        "ISA.14.6",
+        "ISA.14.6"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "90259b51da1ef92141eae96ad1b4da93753f311c88facacdf894560fbcd65ad9",
+      "record_sha256": "b459416ec3695c798d987ceea5a171928dcdbf1fd148b6a471d6c825d9aebfbf",
+      "text_sha256": "acc97cb57fbba03c165b1bab144626fc84138dc2e0d165407edac333cbc6e4c5",
+      "utf16": 174,
+      "words": 26,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 4
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 0,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "6.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "6. people-- the peoples subjected to Babylon. is persecuted-- the Hebrew is rather, active, \"which persecuted ",
+          "sha256": "6932a496173347e7a1c536e229fec19da100d2686a39a49960c03e45718d48cb"
+        }
+      ],
+      "transport": [],
+      "review_text": "6. people-- the peoples subjected to Babylon. is persecuted-- the Hebrew is rather, active, \"which persecuted them, without any to hinder him\" [Vulgate, Jerome, and Horsley].",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jamieson-fausset-brown",
+      "id": "sword:jfb:LEV.18.18-18:3:143117:1511",
+      "path": "api/v3/snapshots/structured-leviticus-2026-11-03/authors/jamieson-fausset-brown/LEV/18.json",
+      "scope": [
+        "LEV.18.18",
+        "LEV.18.18"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "d301675a8c9c111017d5f0e873553280dfd8b336fdbe982a19f5e128ae434ebb",
+      "record_sha256": "853b85c8e24c303d8f207893ccdf57aa2fbc00659563207c9835f65e73eabbe3",
+      "text_sha256": "6ef44aa21ad420af801339b87ef06460ccb02e644dfcf9d3b42d0734f2feb86e",
+      "utf16": 1309,
+      "words": 217,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 2
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "18.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "18. Neither shalt thou take a wife to her sister, to vex her--The original is rendered in the Margin, \"neither",
+          "sha256": "8c5a3aae4da42a16276b1072f65e3b3d14c6ac81ae2a63b7c283c73d96eef513"
+        }
+      ],
+      "transport": [],
+      "review_text": "18. Neither shalt thou take a wife to her sister, to vex her--The original is rendered in the Margin, \"neither shalt thou take one wife to another to vex her,\" and two different and opposite interpretations have been put upon this passage. The marginal construction involves an express prohibition of polygamy; and, indeed, there can be no doubt that the practice of having more wives than one is directly contrary to the divine will. It was prohibited by the original law of marriage, and no evidence of its lawfulness under the Levitical code can be discovered, although Moses--from \"the hardness of their hearts\" [Mt 19:8; Mr 10:5]--tolerated it in the people of a rude and early age. The second interpretation forms the ground upon which the \"vexed question\" has been raised in our times respecting the lawfulness of marriage with a deceased wife's sister. Whatever arguments may be used to prove the unlawfulness or inexpediency of such a matrimonial relation, the passage under consideration cannot, on a sound basis of criticism, be enlisted in the service; for the crimes with which it is here associated warrant the conclusion that it points not to marriage with a deceased wife's sister, but with a sister in the wife's lifetime, a practice common among the ancient Egyptians, Chaldeans, and others.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jamieson-fausset-brown",
+      "id": "sword:jfb:MAT.5.10-10:1:193955:2816",
+      "path": "api/v3/snapshots/structured-matthew-2026-11-11/authors/jamieson-fausset-brown/MAT/5.json",
+      "scope": [
+        "MAT.5.10",
+        "MAT.5.10"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "a4fb8650402d02c82601a7392a446fb7a3abf6d79adf00d8b926ea33ecca76d9",
+      "record_sha256": "d3c5f0f0390a605ece2df91acc2c7a3c03d27a166ebc9370cecaa99dad0a1222",
+      "text_sha256": "079f604c4eb3ad5082fddd34bc37f09815322e4da8399eeefc6835d304b6bec7",
+      "utf16": 2356,
+      "words": 405,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 4
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "10.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "10. Blessed are they which are persecuted for righteousness' sake, &c.-- How entirely this final beatitude has",
+          "sha256": "d5aad8f29e2e75f1e7e73e17d4287370c85a1d2cfcc00dea85a775b0e779192e"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jamieson-fausset-brown",
+      "id": "sword:jfb:NAM.2.3-3:34:31700:2687",
+      "path": "api/v3/snapshots/structured-nahum-2026-11-11/authors/jamieson-fausset-brown/NAM/2.json",
+      "scope": [
+        "NAM.2.3",
+        "NAM.2.3"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "3eeb0bdbf77ee8b08643b6d2684d8b37c3b8600156c60e5b8eaa4353f1a8364d",
+      "record_sha256": "5447e0aa0773f85366299c978ff5fb26375c81447dd6a697d9569705a681a376",
+      "text_sha256": "85b5d5879b23313ee6bdb3d465ef73e03e1a61f1c5a53fa375cadbea8376fa70",
+      "utf16": 1815,
+      "words": 302,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "numbered_argument_or_reference_review"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 14
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 304,
+            "marker": "V.",
+            "kind": "text_marker_candidate"
+          },
+          {
+            "start": 1479,
+            "marker": "V.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "3. his mighty men-- the Medo-Babylonian general's mighty men attacking Nineveh. made red-- The ancients dyed t",
+          "sha256": "23b392aaa4775d7c7b192dd9e64fd516efccb17f4fd5749f14b7366bbd325fa1"
+        },
+        {
+          "start": 304,
+          "preview": "V. Smith conjectures that the reference is to the red reflection of the sun's rays from shields of bronze or c",
+          "sha256": "5012ef0970713edf3d8dec3e35e7390c42fadadd2ef287dceee66c30709ba01c"
+        },
+        {
+          "start": 1479,
+          "preview": "V. Smith]. in the day of his preparation-- Jehovah's ( Is 13:3 ). Or, \"Medo-Babylonian commander's day of prep",
+          "sha256": "4f545bf91048eff778db76f0eaebd9f525612de14068ca9578801af7eca24752"
+        }
+      ],
+      "transport": [],
+      "review_text": null,
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jamieson-fausset-brown",
+      "id": "sword:jfb:NUM.2.3-3:4:11028:1295",
+      "path": "api/v3/snapshots/structured-numbers-2026-11-03/authors/jamieson-fausset-brown/NUM/2.json",
+      "scope": [
+        "NUM.2.3",
+        "NUM.2.3"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "5bcc2804a72a73613ef5502b009680edcfee29238bf5a60382186fefd535c4dc",
+      "record_sha256": "a5a02f6718c07a42e13b790a9c423e46189cd4f9841b0ead18a52662252fb1df",
+      "text_sha256": "c58cba536df213f785ed5dfb81be2855341b91b325b64df8395ec4fcca167f37",
+      "utf16": 803,
+      "words": 139,
+      "projection_override": null,
+      "disposition": "CANDIDATE",
+      "reasons": [
+        "author_length_review",
+        "multiple_substantive_paragraphs"
+      ],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 6
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 3,
+        "substantive_paragraphs": 2,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "3.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "3. on the east side toward the rising of the sun shall they of the standard of the camp of Judah pitch through",
+          "sha256": "3cddff403d74059299589d70f31a254ba44732f89ccddc0a87ac65a2d1da7a82"
+        },
+        {
+          "start": 466,
+          "preview": "Nahshon--or Naasson (Mt 1:4; Lu 3:32, 33).\n \nshall be captain--It appears that the twelve men who were called ",
+          "sha256": "01d3b34f8196cecc52ac6b05f2b296dfa4da8edda39a3317c4cb9e3197125062"
+        },
+        {
+          "start": 511,
+          "preview": "shall be captain--It appears that the twelve men who were called to superintend the census were also appointed",
+          "sha256": "4403bbcd6551dad52609920b9a84c96272fbe8e4857f5feec61149c47560dc3c"
+        }
+      ],
+      "transport": [],
+      "review_text": "3. on the east side toward the rising of the sun shall they of the standard of the camp of Judah pitch throughout their armies--Judah, placed at the head of a camp composed of three tribes rallying under its standard, was said to have combined the united colors in the high priest's breastplate, but called by the name of Judah. They were appointed to occupy the east side and to take the lead in the march, which, for the most part, was in an easterly direction.\n \nNahshon--or Naasson (Mt 1:4; Lu 3:32, 33).\n \nshall be captain--It appears that the twelve men who were called to superintend the census were also appointed to be the captains of their respective tribes--a dignity which they owed probably to the circumstances, formerly noticed, of their holding the hereditary office of head or \"prince.\"",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jamieson-fausset-brown",
+      "id": "sword:jfb:PHP.4.7-7:11:144286:1947",
+      "path": "api/v3/snapshots/structured-philippians-2026-11-13/authors/jamieson-fausset-brown/PHP/4.json",
+      "scope": [
+        "PHP.4.7",
+        "PHP.4.7"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "6608bc7585aa29be4993f5569de8f03353cabcbf05e51748fda43f63c2c4190b",
+      "record_sha256": "617f76337120974f2d22ce83fc3b40186120a2ca61571ce174742ad654dc89f9",
+      "text_sha256": "d68eac03d5f7d0f084eadf9597a15b74b2b6ff65bc30d8a26e919dfa98284f2a",
+      "utf16": 785,
+      "words": 139,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 14
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 1,
+        "markers": [
+          {
+            "start": 0,
+            "marker": "7.",
+            "kind": "text_marker_candidate"
+          }
+        ],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "7. And-- The inseparable consequence of thus laying everything before God in \"prayer with thanksgiving.\" peace",
+          "sha256": "6722721dcc7cca50cb391512df72b28780edd7e03d6c39ee4bb57afa59c65c93"
+        }
+      ],
+      "transport": [],
+      "review_text": "7. And-- The inseparable consequence of thus laying everything before God in \"prayer with thanksgiving.\" peace-- the dispeller of \"anxious care\" ( Php 4:6 ). of God-- coming from God, and resting in God ( Joh 14:27 ; 16:33 ; Col 3:15 ). passeth-- surpasseth, or exceedeth, all man's notional powers of understanding its full blessedness ( 1Co 2:9 , 10 ; Ep 3:20 ; compare Pr 3:17 ). shall keep-- rather, \"shall guard\"; shall keep as a well-garrisoned stronghold ( Is 26:1 , 3 ). The same Greek verb is used in 1Pe 1:5 . There shall be peace secure within, whatever outward troubles may besiege. hearts and minds-- rather, \"hearts (the seat of the thoughts) and thoughts\" or purposes. through-- rather as Greek, \"in Christ Jesus.\" It is in Christ that we are \"kept\" or \"guarded\" secure.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    },
+    {
+      "author": "jamieson-fausset-brown",
+      "id": "sword:jfb:PSA.37.21-22:19:255386:439",
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/jamieson-fausset-brown/PSA/37.json",
+      "scope": [
+        "PSA.37.21",
+        "PSA.37.22"
+      ],
+      "scope_type": null,
+      "version": null,
+      "file_sha256": "41707813f48cf71d4ec39a400b62b9e35507ebff137cd5d352b19dcc95d3510a",
+      "record_sha256": "d3535db82635a8f9432a02ab6d5998865a8ed94051e35f8a199086a4499bb64a",
+      "text_sha256": "6dd2a576a18c8aed0cc78dc6f47eaa325154713b86658895bb73d81f0e1a9e52",
+      "utf16": 196,
+      "words": 33,
+      "projection_override": null,
+      "disposition": "CONTINUOUS_PROVISIONAL",
+      "reasons": [],
+      "source_flags": {
+        "tags": {
+          "title": 0,
+          "note": 0,
+          "super": 0,
+          "italic": 0,
+          "paragraph": 2
+        },
+        "numberedSupers": [],
+        "leadingNumber": false,
+        "quoteCandidate": false,
+        "paragraphs": 1,
+        "substantive_paragraphs": 0,
+        "markers": [],
+        "rights": {
+          "status": "existing_reader_visible_source",
+          "license": "Public Domain",
+          "release": "not_authorized"
+        }
+      },
+      "anchors": [
+        {
+          "start": 0,
+          "preview": "21-22. payeth not-- not able; having grown poor (compare De 15:7 ). Ability of the one and inability of the ot",
+          "sha256": "f293c1c202176d198a4fe6dd6368117e1bf20281fe63de012dc823f42ffe8edb"
+        }
+      ],
+      "transport": [],
+      "review_text": "21-22. payeth not-- not able; having grown poor (compare De 15:7 ). Ability of the one and inability of the other do not exclude moral dispositions. God's blessing or cursing makes the difference.",
+      "review_status": "NOT_INDEPENDENTLY_ADJUDICATED",
+      "quote_status": "NO_AUTOMATIC_QUOTE_CLASSIFICATION"
+    }
+  ]
+}
