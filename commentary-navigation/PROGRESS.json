@@ -4,8 +4,8 @@
   "source_main": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
   "checkpoint_branch": "commentary-navigation-gate-a-2026-12-08",
   "gate": "C",
-  "status": "C1_CONNECTOR_REPLAY_PASS_HOSTED_RUN_READY",
-  "prior_checkpoint": "0af4368fa3f3d3305cdb1c658b7d453cd0986039",
+  "status": "PASS_C1_HOSTED_REPLAY_HELDOUT_PRESELECTED_NOT_EVALUATED",
+  "prior_checkpoint": "2ea361f6f203ec6889fa80abe70fde342486b5e8",
   "verified": {
     "manifest_books": 66,
     "chapter_files": 7134,
@@ -41,13 +41,14 @@
     "under1500_utf16": 59643
   },
   "pending": [
-    "Hosted standalone CLI syntax and restart verification; re-read hash-verified Gate A archive for held-out selection",
-    "C2-C6 deterministic triage, independent held-out review, actual inference and scale decision"
+    "C2-C3 author-aware extraction and independent held-out evaluation",
+    "C4 actual approved model inference, costs/latency",
+    "C5-C6 scalable queue validation and readiness"
   ],
   "editorial_entries_processed": 17,
   "reader_changed": false,
   "source_changed": false,
-  "next_cursor": "Launch verified branch-local manual workflow on commentary-navigation-gate-c-run-2026-12-08; verify logs and artifact SHA; C1 Node disk replay and archive parity must pass before held-out metadata selection. Then independently evaluate held-out source slices and approved model options. No broad editorial run.",
+  "next_cursor": "C2: author-aware deterministic candidate dispositions on frozen 74 held-out entries, source apparatus/quotation inspection, then independent C3 evaluation and C4 model authorization/benchmark. Reuse Gate A and B, no new census or full corpus editorial work.",
   "execution": {
     "branch": "commentary-navigation-census-run-2026-12-08",
     "commit": "5d6967ccfa73ead8a715602680228675d280951b",
@@ -102,13 +103,13 @@
   },
   "full_corpus_editorial_entries_processed": 0,
   "gate_c": {
-    "c1": "PASS_CONNECTOR_REPLAY_HOSTED_CLI_PENDING",
+    "c1": "PASS_REPLAY_TECHNICAL",
     "cases": 19,
     "sections": 59,
     "negative_tests": 10,
     "replay_digest": "316cc4e7495f4830b786e9d821c5c164f29bcf12b1b4102182681212be4b4605",
     "local_dns_blocked": true,
-    "hosted_cli_run": false,
+    "hosted_cli_run": true,
     "independent_review": false,
     "actual_inference": false,
     "hosted_execution": {
@@ -120,7 +121,26 @@
       "archive_id": 16199274717,
       "archive_available_verified": true,
       "archive_expiry": "2026-12-22T18:35:07Z",
-      "status": "READY_NOT_RUN"
+      "status": "SUCCESS",
+      "run_id": 48144347022,
+      "job_id": 147754156229,
+      "artifact_id": 16208656564,
+      "artifact_sha256": "706ebd849cb3946c20d5d2f982b5ec6f878854a08bff7590dac7c75252d4c5ae"
+    },
+    "heldout": {
+      "count": 74,
+      "by_author": {
+        "adam-clarke": 12,
+        "jacob-lannom": 9,
+        "jamieson-fausset-brown": 11,
+        "john-calvin": 11,
+        "john-gill": 9,
+        "keil-delitzsch": 12,
+        "matthew-henry": 10
+      },
+      "pilot_overlap": 0,
+      "status": "PRESELECTED_NOT_EVALUATED",
+      "artifact_verified": true
     }
   }
 }
