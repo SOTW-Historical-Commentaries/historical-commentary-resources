@@ -8169,7 +8169,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -8193,7 +8194,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -8217,7 +8219,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -8241,7 +8244,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -8265,7 +8269,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -8674,7 +8679,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -8938,7 +8944,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -9178,7 +9185,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -9202,7 +9210,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -9226,7 +9235,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -9250,7 +9260,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -9274,7 +9285,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -78365,6 +78377,115 @@
       "source_scope_observations": [
         "Clarke's historical and chronological conjectures concerning Egypt, Tyre, Moab, Babylon and Ezra, prophetic applications to Israel and Revelation, Lowth attribution and period polemical language preserved without independent certification. Jeremiah 49 'It wilt' and 'antichrtstian', Jeremiah 52 repeated 2Kgs 24:18-20, Lamentations 2 'In thus', Lamentations 4 'sate' and Ezekiel 2 'well expose' retained as indexed.",
         "Missing separated reader spans: none. Independent raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "6bcf8b7899f43db7c40b08b8379f888fdfcb1661",
+      "method": "Checkpoint 192: individual source review, natural thematic transitions, compact coherent and heading-only fragments retained",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.3:P:introduction",
+          "hash": "d62c8e0926c98251a8d76060674dded92d6d9a819f4bbf388ea5e2d6e3b119f4",
+          "sections": 3,
+          "length": 1477,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 573
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.8:P:introduction",
+          "hash": "2c9b4a3ff5350f567ec1b97bc9d924ae65fa441714bd96457d7f44c6f86343c6",
+          "sections": 2,
+          "length": 878,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 481
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.9:P:introduction",
+          "hash": "8b87b32401123b18f72d9f9f80f24174c00aa5147ed76abb881c55df0fad1bfd",
+          "sections": 2,
+          "length": 885,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 549
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.10:P:introduction",
+          "hash": "5dac456750a2139e8fe771b2c01fce0b38aab4ed0d30e2b41e2bffdded07c739",
+          "sections": 3,
+          "length": 1469,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 663
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.4:P:introduction",
+          "hash": "729a06e2fab592d1a9bce4469ce5cc0bacc91973398c49f5cd345f059550fd45",
+          "length": 653,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.5:P:introduction",
+          "hash": "7cc2f7316887b3db52f5cd965622bbce3ed83af0a43562db4f7eb818561378e1",
+          "length": 436,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.6:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.7:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.11:P:introduction",
+          "hash": "97903c3f58e69f3fbc92f0a4ac7fb7a4dbe3e5466feccdbeba19cd52b470bea5",
+          "length": 700,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.12:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.13:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.14:P:introduction",
+          "hash": "ef9f47195d30447ff7061ed06f797a7aba0f3bdab43b5d01c5811bce3a75e774",
+          "length": 596,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Clarke's interpretation of Ezekiel's visions, comparative religious descriptions (Ezekiel 8), conjectures about marking customs (Ezekiel 9), and Mede's directional interpretation (Ezekiel 10) retained as historical author claims. Apparent Ezekiel 5 reference Eze 5:14 and Ezekiel 10 'we nay' retained. Ezekiel 6, 7, 12, 13 are heading-only indexed fragments; substantive source material outside the indexed heading requires scope review, not invented segmentation.",
+        "Missing separated reader spans: EZK.6, EZK.7, EZK.12, EZK.13. Independent raw archive checksum pending."
       ]
     }
   ]
