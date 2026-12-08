@@ -11582,7 +11582,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -11606,7 +11607,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -11630,7 +11632,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -11654,7 +11657,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -11678,7 +11682,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 527,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "70b5c8c2c7bb1905e5d3f89eb39e37d576e462a72f5fdc3fce8449e53de0ef9f"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -12087,7 +12098,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 708,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "127061707b3166a36e19d6970925b55e848b01ddb99ac8b0bed862c4059b7011"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -12351,7 +12369,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 448,
+        "offset_unit": "utf16_code_unit",
+        "reason": "short_introduction_preserve_complete_text",
+        "source_fragment_sha256": "95ab2a7118e6a09af68bd1efb8be3551290b5e592ed5090f1f877abd1d7744eb"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -12615,7 +12640,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -12879,7 +12905,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -13071,7 +13098,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -13095,7 +13123,8 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -13119,7 +13148,14 @@
       "indexed_books": [
         "ISA"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 833,
+        "offset_unit": "utf16_code_unit",
+        "reason": "coherent_author_outline_preserve_complete_text",
+        "source_fragment_sha256": "4d9c0e98dd410ffb0950c77fd7ea7ac1b199ee289e53781c35cbf2e4c264e3b2"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -76847,6 +76883,126 @@
       ],
       "source_scope_observations": [
         "Ecclesiastes 9–12 and Song of Solomon 2–8 index only Introduction despite further source outline content; no separated reader spans. Isaiah 2 preserves its actual original introduction; no separated reader span in source entry. Ecclesiastes 9 'No men knows', Song of Solomon chapter-boundary and cultural conjectures, Isaiah 2 Messiah interpretation, Jotham/Uzziah chronology and Elath commerce retained as source claims without independent certification. Independent raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "0cea2fc2e846c5927af8fefb9b21ccccc18360c0",
+      "method": "Checkpoint 182: individually reviewed Adam Clarke Isaiah 3–14; natural thematic reading transitions, short coherent outlines retained",
+      "records": [
+        {
+          "title": "Isaiah 5 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.5:P:isaiah-5-original-introduction",
+          "hash": "dbb4d0c020f7797c4fa6db8357c501e1201d2123fcfd77ea3d8c846faa280d19",
+          "sections": 4,
+          "length": 1886,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 642
+        },
+        {
+          "title": "Isaiah 6 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.6:P:isaiah-6-original-introduction",
+          "hash": "3103606e9388ba68c728af754e14cbcdd8fd39edb85f043fe2f9c486612d9e35",
+          "sections": 7,
+          "length": 4616,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1102
+        },
+        {
+          "title": "Isaiah 7 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.7:P:isaiah-7-original-introduction",
+          "hash": "174cdbef085cc7518ec3c7e6a06b057333112d75d506a44823e08bd715011607",
+          "sections": 4,
+          "length": 2643,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 811
+        },
+        {
+          "title": "Isaiah 8 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.8:P:isaiah-8-original-introduction",
+          "hash": "1e687087d2be2694457e2ed7e028d598e1bd034f6f3b00e2b409ed5779d3fc06",
+          "sections": 7,
+          "length": 4357,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 787
+        },
+        {
+          "title": "Isaiah 10 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.10:P:isaiah-10-original-introduction",
+          "hash": "550570b7c58feb687e291c2fe23efac71ca1a8ed349d024cce4443ad0c959836",
+          "sections": 4,
+          "length": 1715,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 503
+        },
+        {
+          "title": "Isaiah 11 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.11:P:isaiah-11-original-introduction",
+          "hash": "ec33bff52e24281c8c4aefce9c312e1094996ef823b61c534873e93258b93284",
+          "sections": 5,
+          "length": 2495,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 637
+        },
+        {
+          "title": "Isaiah 12 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.12:P:isaiah-12-original-introduction",
+          "hash": "2a5cfb04366b17d09e29b58361c00ac298d3cdbc16a73c6e76d4d9f034690ba9",
+          "sections": 4,
+          "length": 2040,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 779
+        },
+        {
+          "title": "Isaiah 13 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction",
+          "hash": "462fae29bbfb1ccae4204c2094dec17432e84c221e412972edc9b86d58daaee1",
+          "sections": 12,
+          "length": 7628,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1058
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Isaiah 3 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.3:P:isaiah-3-original-introduction",
+          "hash": "127061707b3166a36e19d6970925b55e848b01ddb99ac8b0bed862c4059b7011",
+          "length": 708,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 4 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.4:P:isaiah-4-original-introduction",
+          "hash": "95ab2a7118e6a09af68bd1efb8be3551290b5e592ed5090f1f877abd1d7744eb",
+          "length": 448,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 9 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.9:P:isaiah-9-original-introduction",
+          "hash": "4d9c0e98dd410ffb0950c77fd7ea7ac1b199ee289e53781c35cbf2e4c264e3b2",
+          "length": 833,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 14 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.14:P:isaiah-14-original-introduction",
+          "hash": "70b5c8c2c7bb1905e5d3f89eb39e37d576e462a72f5fdc3fce8449e53de0ef9f",
+          "length": 527,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Isaiah 3–14 contain substantive indexed introductions. Isaiah 7, 10 and 11 lack separated reader spans; preserve existing source and flag scope. Retain historical and theological claims as Clarke's source text, including Babylonian and Assyrian chronology, Isaiah 6 'Diving conduct', Isaiah 7 'advises', Isaiah 8 anomalous reference 'Isa 8:9, 23 8:10', Isaiah 12 feast custom and Talmud/Kimchi/Targum discussion, Isaiah 13 apparent 'indicted' and '60 happily', historical warfare and burial customs. No independent certification or source rewrite. Independent raw archive checksum pending."
       ]
     }
   ]

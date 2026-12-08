@@ -34426,6 +34426,519 @@
           "end": 2115
         }
       ]
+    },
+    "dbb4d0c020f7797c4fa6db8357c501e1201d2123fcfd77ea3d8c846faa280d19": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.5:P:isaiah-5-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/5.json",
+        "chapter_file_sha256": "b16c6ef2f20cdb7bf993ccaf70f21ed7f5ce81187c06890f755ee5b07b489ba1",
+        "section_id": "nav:adam-clarke:ISA.5:P:isaiah-5-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.5.1-1:23:228235:7476",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "dbb4d0c020f7797c4fa6db8357c501e1201d2123fcfd77ea3d8c846faa280d19",
+        "character_span": [
+          33,
+          2795
+        ]
+      },
+      "text_length": 1886,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.5:P:isaiah-5-original-introduction:reading:1",
+          "title": "Vineyard parable and sins",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 429
+        },
+        {
+          "id": "nav:adam-clarke:ISA.5:P:isaiah-5-original-introduction:reading:2",
+          "title": "Judgments, captivity and desolation",
+          "heading_kind": "editorial",
+          "start": 429,
+          "end": 869
+        },
+        {
+          "id": "nav:adam-clarke:ISA.5:P:isaiah-5-original-introduction:reading:3",
+          "title": "Further woes and the invading nations",
+          "heading_kind": "editorial",
+          "start": 869,
+          "end": 1511
+        },
+        {
+          "id": "nav:adam-clarke:ISA.5:P:isaiah-5-original-introduction:reading:4",
+          "title": "Relationship to other chapters",
+          "heading_kind": "editorial",
+          "start": 1511,
+          "end": 1886
+        }
+      ]
+    },
+    "3103606e9388ba68c728af754e14cbcdd8fd39edb85f043fe2f9c486612d9e35": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.6:P:isaiah-6-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/6.json",
+        "chapter_file_sha256": "65793c62eb2b090d1cbd785d6b89ce34878cf93b1315c00ea9ca847090821ff3",
+        "section_id": "nav:adam-clarke:ISA.6:P:isaiah-6-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.6.1-1:23:272692:7100",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "3103606e9388ba68c728af754e14cbcdd8fd39edb85f043fe2f9c486612d9e35",
+        "character_span": [
+          33,
+          6092
+        ]
+      },
+      "text_length": 4616,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.6:P:isaiah-6-original-introduction:reading:1",
+          "title": "Commission, judgment and remnant",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 765
+        },
+        {
+          "id": "nav:adam-clarke:ISA.6:P:isaiah-6-original-introduction:reading:2",
+          "title": "Dating and the prophetic commission",
+          "heading_kind": "editorial",
+          "start": 765,
+          "end": 1318
+        },
+        {
+          "id": "nav:adam-clarke:ISA.6:P:isaiah-6-original-introduction:reading:3",
+          "title": "Chronology and renewed designation",
+          "heading_kind": "editorial",
+          "start": 1318,
+          "end": 1929
+        },
+        {
+          "id": "nav:adam-clarke:ISA.6:P:isaiah-6-original-introduction:reading:4",
+          "title": "Royal and temple imagery",
+          "heading_kind": "editorial",
+          "start": 1929,
+          "end": 2371
+        },
+        {
+          "id": "nav:adam-clarke:ISA.6:P:isaiah-6-original-introduction:reading:5",
+          "title": "Throne and Revelation imagery",
+          "heading_kind": "editorial",
+          "start": 2371,
+          "end": 2984
+        },
+        {
+          "id": "nav:adam-clarke:ISA.6:P:isaiah-6-original-introduction:reading:6",
+          "title": "The veil and the glory of Christ",
+          "heading_kind": "editorial",
+          "start": 2984,
+          "end": 4086
+        },
+        {
+          "id": "nav:adam-clarke:ISA.6:P:isaiah-6-original-introduction:reading:7",
+          "title": "Historical judgment and later application",
+          "heading_kind": "editorial",
+          "start": 4086,
+          "end": 4616
+        }
+      ]
+    },
+    "174cdbef085cc7518ec3c7e6a06b057333112d75d506a44823e08bd715011607": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.7:P:isaiah-7-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/7.json",
+        "chapter_file_sha256": "19d05f0727212a8082c4321f01fbfc6871f26f94e330e383faafdb9414a4b919",
+        "section_id": "nav:adam-clarke:ISA.7:P:isaiah-7-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.7.1-1:23:291623:3477",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "174cdbef085cc7518ec3c7e6a06b057333112d75d506a44823e08bd715011607",
+        "character_span": [
+          33,
+          3477
+        ]
+      },
+      "text_length": 2643,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.7:P:isaiah-7-original-introduction:reading:1",
+          "title": "Judah, Ahaz and the sign",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 710
+        },
+        {
+          "id": "nav:adam-clarke:ISA.7:P:isaiah-7-original-introduction:reading:2",
+          "title": "Historical setting of the alliance",
+          "heading_kind": "editorial",
+          "start": 710,
+          "end": 1521
+        },
+        {
+          "id": "nav:adam-clarke:ISA.7:P:isaiah-7-original-introduction:reading:3",
+          "title": "Prophecy and the Assyrian threat",
+          "heading_kind": "editorial",
+          "start": 1521,
+          "end": 1902
+        },
+        {
+          "id": "nav:adam-clarke:ISA.7:P:isaiah-7-original-introduction:reading:4",
+          "title": "Connections with chapters 8–9",
+          "heading_kind": "editorial",
+          "start": 1902,
+          "end": 2643
+        }
+      ]
+    },
+    "1e687087d2be2694457e2ed7e028d598e1bd034f6f3b00e2b409ed5779d3fc06": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.8:P:isaiah-8-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/8.json",
+        "chapter_file_sha256": "fa19c0de20f25d542916a1419a0e040439f5c2c051389a046fd0f7742c48c40d",
+        "section_id": "nav:adam-clarke:ISA.8:P:isaiah-8-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.8.1-1:23:338508:9513",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "1e687087d2be2694457e2ed7e028d598e1bd034f6f3b00e2b409ed5779d3fc06",
+        "character_span": [
+          33,
+          5320
+        ]
+      },
+      "text_length": 4357,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.8:P:isaiah-8-original-introduction:reading:1",
+          "title": "Assyrian conquest and warnings",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 769
+        },
+        {
+          "id": "nav:adam-clarke:ISA.8:P:isaiah-8-original-introduction:reading:2",
+          "title": "Trust, symbolic names and judgment",
+          "heading_kind": "editorial",
+          "start": 769,
+          "end": 1242
+        },
+        {
+          "id": "nav:adam-clarke:ISA.8:P:isaiah-8-original-introduction:reading:3",
+          "title": "Relationship to chapter 7 and Shiloah",
+          "heading_kind": "editorial",
+          "start": 1242,
+          "end": 2029
+        },
+        {
+          "id": "nav:adam-clarke:ISA.8:P:isaiah-8-original-introduction:reading:4",
+          "title": "The question of Judah's allegiance",
+          "heading_kind": "editorial",
+          "start": 2029,
+          "end": 2766
+        },
+        {
+          "id": "nav:adam-clarke:ISA.8:P:isaiah-8-original-introduction:reading:5",
+          "title": "Immanuel and the house of David",
+          "heading_kind": "editorial",
+          "start": 2766,
+          "end": 3249
+        },
+        {
+          "id": "nav:adam-clarke:ISA.8:P:isaiah-8-original-introduction:reading:6",
+          "title": "Warnings and the future deliverer",
+          "heading_kind": "editorial",
+          "start": 3249,
+          "end": 3712
+        },
+        {
+          "id": "nav:adam-clarke:ISA.8:P:isaiah-8-original-introduction:reading:7",
+          "title": "Temporal and spiritual deliverance",
+          "heading_kind": "editorial",
+          "start": 3712,
+          "end": 4357
+        }
+      ]
+    },
+    "550570b7c58feb687e291c2fe23efac71ca1a8ed349d024cce4443ad0c959836": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.10:P:isaiah-10-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/10.json",
+        "chapter_file_sha256": "2468f4db5d0ab0a6e999f84dbb9840f216040718be043b38cb5b15bf898da76d",
+        "section_id": "nav:adam-clarke:ISA.10:P:isaiah-10-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.10.1-1:23:388526:2351",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "550570b7c58feb687e291c2fe23efac71ca1a8ed349d024cce4443ad0c959836",
+        "character_span": [
+          33,
+          2351
+        ]
+      },
+      "text_length": 1715,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.10:P:isaiah-10-original-introduction:reading:1",
+          "title": "Oppressive rulers and Assyria as an instrument",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 385
+        },
+        {
+          "id": "nav:adam-clarke:ISA.10:P:isaiah-10-original-introduction:reading:2",
+          "title": "Judgment of Assyria and promise of deliverance",
+          "heading_kind": "editorial",
+          "start": 385,
+          "end": 755
+        },
+        {
+          "id": "nav:adam-clarke:ISA.10:P:isaiah-10-original-introduction:reading:3",
+          "title": "The march toward Jerusalem",
+          "heading_kind": "editorial",
+          "start": 755,
+          "end": 1212
+        },
+        {
+          "id": "nav:adam-clarke:ISA.10:P:isaiah-10-original-introduction:reading:4",
+          "title": "Divine intervention and the forest image",
+          "heading_kind": "editorial",
+          "start": 1212,
+          "end": 1715
+        }
+      ]
+    },
+    "ec33bff52e24281c8c4aefce9c312e1094996ef823b61c534873e93258b93284": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.11:P:isaiah-11-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/11.json",
+        "chapter_file_sha256": "ef78452be9b90e5be593ef83875012b7740b3ec42b2d350674c5b76badbe5091",
+        "section_id": "nav:adam-clarke:ISA.11:P:isaiah-11-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.11.1-1:23:409093:3121",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "ec33bff52e24281c8c4aefce9c312e1094996ef823b61c534873e93258b93284",
+        "character_span": [
+          33,
+          3121
+        ]
+      },
+      "text_length": 2495,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.11:P:isaiah-11-original-introduction:reading:1",
+          "title": "Messiah and the peaceful kingdom",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 490
+        },
+        {
+          "id": "nav:adam-clarke:ISA.11:P:isaiah-11-original-introduction:reading:2",
+          "title": "Restoration of Israel and Judah",
+          "heading_kind": "editorial",
+          "start": 490,
+          "end": 928
+        },
+        {
+          "id": "nav:adam-clarke:ISA.11:P:isaiah-11-original-introduction:reading:3",
+          "title": "The contrast with Assyria",
+          "heading_kind": "editorial",
+          "start": 928,
+          "end": 1565
+        },
+        {
+          "id": "nav:adam-clarke:ISA.11:P:isaiah-11-original-introduction:reading:4",
+          "title": "The connection to spiritual deliverance",
+          "heading_kind": "editorial",
+          "start": 1565,
+          "end": 2083
+        },
+        {
+          "id": "nav:adam-clarke:ISA.11:P:isaiah-11-original-introduction:reading:5",
+          "title": "Kimchi and later prophecies",
+          "heading_kind": "editorial",
+          "start": 2083,
+          "end": 2495
+        }
+      ]
+    },
+    "2a5cfb04366b17d09e29b58361c00ac298d3cdbc16a73c6e76d4d9f034690ba9": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.12:P:isaiah-12-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/12.json",
+        "chapter_file_sha256": "f3b3ba05c6acab35ee803bba56055331ea243b847840291180c4322371b50c6e",
+        "section_id": "nav:adam-clarke:ISA.12:P:isaiah-12-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.12.1-1:23:423935:3126",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "2a5cfb04366b17d09e29b58361c00ac298d3cdbc16a73c6e76d4d9f034690ba9",
+        "character_span": [
+          33,
+          2547
+        ]
+      },
+      "text_length": 2040,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.12:P:isaiah-12-original-introduction:reading:1",
+          "title": "The hymn of praise and its application",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 479
+        },
+        {
+          "id": "nav:adam-clarke:ISA.12:P:isaiah-12-original-introduction:reading:2",
+          "title": "Tabernacles and the water ceremony",
+          "heading_kind": "editorial",
+          "start": 479,
+          "end": 1258
+        },
+        {
+          "id": "nav:adam-clarke:ISA.12:P:isaiah-12-original-introduction:reading:3",
+          "title": "The Talmud and interpretation",
+          "heading_kind": "editorial",
+          "start": 1258,
+          "end": 1696
+        },
+        {
+          "id": "nav:adam-clarke:ISA.12:P:isaiah-12-original-introduction:reading:4",
+          "title": "Kimchi and the Targum",
+          "heading_kind": "editorial",
+          "start": 1696,
+          "end": 2040
+        }
+      ]
+    },
+    "462fae29bbfb1ccae4204c2094dec17432e84c221e412972edc9b86d58daaee1": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/13.json",
+        "chapter_file_sha256": "5ab62bd735903733236503ccc1bfc7de1d36da7bdf902eff26806732e9b143b9",
+        "section_id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.13.1-1:23:429593:9532",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "462fae29bbfb1ccae4204c2094dec17432e84c221e412972edc9b86d58daaee1",
+        "character_span": [
+          33,
+          9310
+        ]
+      },
+      "text_length": 7628,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction:reading:1",
+          "title": "Outline of Babylon's judgment",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 387
+        },
+        {
+          "id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction:reading:2",
+          "title": "Dating and historical setting",
+          "heading_kind": "editorial",
+          "start": 387,
+          "end": 725
+        },
+        {
+          "id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction:reading:3",
+          "title": "The Medes and their historical setting",
+          "heading_kind": "editorial",
+          "start": 725,
+          "end": 1436
+        },
+        {
+          "id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction:reading:4",
+          "title": "Prophetic composition and the gathering armies",
+          "heading_kind": "editorial",
+          "start": 1436,
+          "end": 2052
+        },
+        {
+          "id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction:reading:5",
+          "title": "The visitation and deliverance of Judah",
+          "heading_kind": "editorial",
+          "start": 2052,
+          "end": 2679
+        },
+        {
+          "id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction:reading:6",
+          "title": "The triumphant song and the chorus",
+          "heading_kind": "editorial",
+          "start": 2679,
+          "end": 3737
+        },
+        {
+          "id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction:reading:7",
+          "title": "The scene of Hades",
+          "heading_kind": "editorial",
+          "start": 3737,
+          "end": 4320
+        },
+        {
+          "id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction:reading:8",
+          "title": "Sepulchral imagery",
+          "heading_kind": "editorial",
+          "start": 4320,
+          "end": 4675
+        },
+        {
+          "id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction:reading:9",
+          "title": "Burial customs and the rising shades",
+          "heading_kind": "editorial",
+          "start": 4675,
+          "end": 5674
+        },
+        {
+          "id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction:reading:10",
+          "title": "The fallen morning star",
+          "heading_kind": "editorial",
+          "start": 5674,
+          "end": 6069
+        },
+        {
+          "id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction:reading:11",
+          "title": "The discovered corpse and reproach",
+          "heading_kind": "editorial",
+          "start": 6069,
+          "end": 6795
+        },
+        {
+          "id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction:reading:12",
+          "title": "The decree and literary assessment",
+          "heading_kind": "editorial",
+          "start": 6795,
+          "end": 7628
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -44371,6 +44884,126 @@
       ],
       "source_scope_observations": [
         "Ecclesiastes 9–12 and Song of Solomon 2–8 index only Introduction despite further source outline content; no separated reader spans. Isaiah 2 preserves its actual original introduction; no separated reader span in source entry. Ecclesiastes 9 'No men knows', Song of Solomon chapter-boundary and cultural conjectures, Isaiah 2 Messiah interpretation, Jotham/Uzziah chronology and Elath commerce retained as source claims without independent certification. Independent raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "0cea2fc2e846c5927af8fefb9b21ccccc18360c0",
+      "method": "Checkpoint 182: individually reviewed Adam Clarke Isaiah 3–14; natural thematic reading transitions, short coherent outlines retained",
+      "records": [
+        {
+          "title": "Isaiah 5 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.5:P:isaiah-5-original-introduction",
+          "hash": "dbb4d0c020f7797c4fa6db8357c501e1201d2123fcfd77ea3d8c846faa280d19",
+          "sections": 4,
+          "length": 1886,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 642
+        },
+        {
+          "title": "Isaiah 6 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.6:P:isaiah-6-original-introduction",
+          "hash": "3103606e9388ba68c728af754e14cbcdd8fd39edb85f043fe2f9c486612d9e35",
+          "sections": 7,
+          "length": 4616,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1102
+        },
+        {
+          "title": "Isaiah 7 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.7:P:isaiah-7-original-introduction",
+          "hash": "174cdbef085cc7518ec3c7e6a06b057333112d75d506a44823e08bd715011607",
+          "sections": 4,
+          "length": 2643,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 811
+        },
+        {
+          "title": "Isaiah 8 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.8:P:isaiah-8-original-introduction",
+          "hash": "1e687087d2be2694457e2ed7e028d598e1bd034f6f3b00e2b409ed5779d3fc06",
+          "sections": 7,
+          "length": 4357,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 787
+        },
+        {
+          "title": "Isaiah 10 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.10:P:isaiah-10-original-introduction",
+          "hash": "550570b7c58feb687e291c2fe23efac71ca1a8ed349d024cce4443ad0c959836",
+          "sections": 4,
+          "length": 1715,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 503
+        },
+        {
+          "title": "Isaiah 11 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.11:P:isaiah-11-original-introduction",
+          "hash": "ec33bff52e24281c8c4aefce9c312e1094996ef823b61c534873e93258b93284",
+          "sections": 5,
+          "length": 2495,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 637
+        },
+        {
+          "title": "Isaiah 12 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.12:P:isaiah-12-original-introduction",
+          "hash": "2a5cfb04366b17d09e29b58361c00ac298d3cdbc16a73c6e76d4d9f034690ba9",
+          "sections": 4,
+          "length": 2040,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 779
+        },
+        {
+          "title": "Isaiah 13 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.13:P:isaiah-13-original-introduction",
+          "hash": "462fae29bbfb1ccae4204c2094dec17432e84c221e412972edc9b86d58daaee1",
+          "sections": 12,
+          "length": 7628,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1058
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Isaiah 3 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.3:P:isaiah-3-original-introduction",
+          "hash": "127061707b3166a36e19d6970925b55e848b01ddb99ac8b0bed862c4059b7011",
+          "length": 708,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 4 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.4:P:isaiah-4-original-introduction",
+          "hash": "95ab2a7118e6a09af68bd1efb8be3551290b5e592ed5090f1f877abd1d7744eb",
+          "length": 448,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 9 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.9:P:isaiah-9-original-introduction",
+          "hash": "4d9c0e98dd410ffb0950c77fd7ea7ac1b199ee289e53781c35cbf2e4c264e3b2",
+          "length": 833,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 14 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.14:P:isaiah-14-original-introduction",
+          "hash": "70b5c8c2c7bb1905e5d3f89eb39e37d576e462a72f5fdc3fce8449e53de0ef9f",
+          "length": 527,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Isaiah 3–14 contain substantive indexed introductions. Isaiah 7, 10 and 11 lack separated reader spans; preserve existing source and flag scope. Retain historical and theological claims as Clarke's source text, including Babylonian and Assyrian chronology, Isaiah 6 'Diving conduct', Isaiah 7 'advises', Isaiah 8 anomalous reference 'Isa 8:9, 23 8:10', Isaiah 12 feast custom and Talmud/Kimchi/Targum discussion, Isaiah 13 apparent 'indicted' and '60 happily', historical warfare and burial customs. No independent certification or source rewrite. Independent raw archive checksum pending."
       ]
     }
   ]
