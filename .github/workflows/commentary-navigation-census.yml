@@ -1,0 +1,47 @@
+name: Commentary Navigation - Read-only Gate A census
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: commentary-navigation-gate-a-census
+  cancel-in-progress: false
+jobs:
+  census:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/commentary-navigation-gate-a-2026-12-08'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout checkpoint tools
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          path: tools
+          persist-credentials: false
+          sparse-checkout: commentary-navigation
+      - name: Checkout immutable corpus
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 6cf36613ec7929e477bc3aa7e25c61332bdf9470
+          path: source
+          persist-credentials: false
+          sparse-checkout: |
+            api/v3
+            api/jacob-lannom/v1
+            mobile-bible-beta
+            mobile-bible-sotw
+      - name: Syntax and representative validation
+        run: |
+          node --check tools/commentary-navigation/census-core.mjs
+          node --check tools/commentary-navigation/census.mjs
+          node tools/commentary-navigation/census.mjs source results/representative representative
+      - name: Scan full pinned corpus only after representative validation
+        run: node tools/commentary-navigation/census.mjs source results/full full
+      - name: Preserve census artifacts even on failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: commentary-navigation-gate-a-${{ github.run_id }}
+          path: results/
+          if-no-files-found: warn
+          retention-days: 14

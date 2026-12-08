@@ -4,28 +4,26 @@
   "source_main": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
   "checkpoint_branch": "commentary-navigation-gate-a-2026-12-08",
   "gate": "A",
-  "status": "PARTIAL_NOT_PASSED",
+  "status": "PARTIAL_REPRESENTATIVE_VALIDATED_FULL_RUN_BLOCKED",
+  "prior_checkpoint": "ab331c87e5bffaceaa7ca271da794222eaf395ff",
   "verified": {
     "manifest_books": 66,
-    "original_records_manifest": 92071,
-    "visible_records_manifest_64_books": 88295,
-    "verse_author_routes_manifest": 143505,
     "chapter_files": 7134,
-    "chapter_bytes": 743533850,
+    "manifest_original_records": 92071,
+    "manifest_verse_author_routes": 143505,
+    "representative_cases": 8,
     "jacob_unique_scopes": 74,
-    "esther9_sample_entries": 70,
-    "calvin_romans8_sample_entries": 39
+    "reader_helper_parity_both_brands": true
   },
   "pending": [
-    "all unique routed source entries",
-    "author distributions",
-    "exact reader text variants",
-    "quote boundaries",
-    "token and effort model",
-    "census utility corpus execution"
+    "register workflow safely without publication or use offline checkout",
+    "full workflow execution",
+    "reconcile exceptions and source identity collisions",
+    "full author distributions",
+    "quotation boundary feasibility and token workload"
   ],
-  "next_cursor": "Obtain clean source checkout at pinned main; run draft census utility, reconcile exception records, validate exact reader variant and complete Gate A before Gate B.",
   "editorial_entries_processed": 0,
   "reader_changed": false,
-  "source_changed": false
+  "source_changed": false,
+  "next_cursor": "Run representative then full scan from pinned checkout in non-production environment; verify artifact manifest, reconcile and commit results. GitHub manual workflow must be registered on default branch and connector cannot dispatch; do not register on Pages-enabled main without proving no publication."
 }

@@ -1,0 +1,583 @@
+{
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "execution": "Actual source payloads processed in JavaScript using the same scanner core saved in this checkpoint; no corpus checkout or GitHub Actions run.",
+  "inputs": [
+    {
+      "path": "mobile-bible-beta/index.html",
+      "git_blob_sha": "264f4e5fc48bce0b63029da07642fb35ce4c66ee"
+    },
+    {
+      "path": "api/v3/navigation-coverage/v1/intro-projection/v1/EST.json",
+      "git_blob_sha": "2ac4d58ace7a343c3980ae10804030e0f2562301"
+    },
+    {
+      "path": "api/v3/snapshots/structured-esther-2026-11-06/index/EST/9.json",
+      "git_blob_sha": "f926585f131356395b268ed8b9d82ae77a9248da"
+    },
+    {
+      "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/matthew-henry/EST/9.json",
+      "git_blob_sha": "f70e0d30b8910b33398f68b0bd9892c469c48759"
+    },
+    {
+      "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/john-calvin/EST/9.json",
+      "git_blob_sha": "24558d8341703efca1e6eee58a6b4ae8177b41b1"
+    },
+    {
+      "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/john-gill/EST/9.json",
+      "git_blob_sha": "d812fa51b3b7017979b652da1426ffd80d39c39e"
+    },
+    {
+      "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/adam-clarke/EST/9.json",
+      "git_blob_sha": "7933350c2464ef94acbec2fefa927256126c793b"
+    },
+    {
+      "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/jamieson-fausset-brown/EST/9.json",
+      "git_blob_sha": "b76cddcb54ae4a8b88bfea606852ccbba55abf2b"
+    },
+    {
+      "path": "api/v3/snapshots/structured-esther-2026-11-06/authors/keil-delitzsch/EST/9.json",
+      "git_blob_sha": "a72f720ce43ccce0a046ced0a22ffe8e5a7551a1"
+    },
+    {
+      "path": "api/v3/navigation-coverage/v1/intro-projection/v1/PSA.json",
+      "git_blob_sha": "c546c9eb2e025b525ab7227cb929df46afb4620c"
+    },
+    {
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/index/PSA/71.json",
+      "git_blob_sha": "86d68a4c0b6090c258349e2c2331b58ba699756c"
+    },
+    {
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/adam-clarke/PSA/71.json",
+      "git_blob_sha": "7992965e1fe35643892f15def66d914110df62dd"
+    },
+    {
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/index/PSA/118.json",
+      "git_blob_sha": "f939ab1df382961cf1a7e2276eff0be8716c9232"
+    },
+    {
+      "path": "api/v3/snapshots/structured-psalms-2026-11-07/authors/adam-clarke/PSA/118.json",
+      "git_blob_sha": "f5e9d61e96f3af7511861f5230297f91942c682b"
+    },
+    {
+      "path": "api/jacob-lannom/v1/current-commentary.json",
+      "git_blob_sha": "d5d051f30a3d4d07d1a0b393faec9cd472008d9a"
+    }
+  ],
+  "cases": [
+    {
+      "book": "EST",
+      "chapter": 9,
+      "author": "matthew-henry",
+      "original": 2,
+      "visible": 2,
+      "unique_routed": 2,
+      "routes": 32,
+      "associations": 32,
+      "dispositions": [],
+      "issues": [],
+      "overrides": [],
+      "summary": {
+        "entries": 2,
+        "utf16": {
+          "total": 25220,
+          "min": 12552,
+          "p25": 12552,
+          "median": 12552,
+          "p75": 12552,
+          "p90": 12552,
+          "p99": 12552,
+          "max": 12668
+        },
+        "codepoints": {
+          "total": 25220,
+          "min": 12552,
+          "p25": 12552,
+          "median": 12552,
+          "p75": 12552,
+          "p90": 12552,
+          "p99": 12552,
+          "max": 12668
+        },
+        "words": {
+          "total": 4670,
+          "min": 2319,
+          "p25": 2319,
+          "median": 2319,
+          "p75": 2319,
+          "p90": 2319,
+          "p99": 2319,
+          "max": 2351
+        },
+        "length_bands": {
+          "under500": 0,
+          "from500_to1499": 0,
+          "from1500_to2999": 0,
+          "at_least3000": 2
+        },
+        "signals": {
+          "roman_candidate": 2,
+          "numbered_candidate": 2,
+          "title_markup_candidate": 1,
+          "superscript_markup_candidate": 2,
+          "leading_number_candidate": 1,
+          "multi_verse": 2
+        },
+        "multiple_paragraphs": 0,
+        "projection_overrides": 0
+      }
+    },
+    {
+      "book": "EST",
+      "chapter": 9,
+      "author": "john-calvin",
+      "original": 0,
+      "visible": 0,
+      "unique_routed": 0,
+      "routes": 0,
+      "associations": 0,
+      "dispositions": [],
+      "issues": [],
+      "overrides": [],
+      "summary": null
+    },
+    {
+      "book": "EST",
+      "chapter": 9,
+      "author": "john-gill",
+      "original": 29,
+      "visible": 29,
+      "unique_routed": 29,
+      "routes": 29,
+      "associations": 29,
+      "dispositions": [],
+      "issues": [],
+      "overrides": [],
+      "summary": {
+        "entries": 29,
+        "utf16": {
+          "total": 22377,
+          "min": 313,
+          "p25": 511,
+          "median": 652,
+          "p75": 950,
+          "p90": 1311,
+          "p99": 1697,
+          "max": 1806
+        },
+        "codepoints": {
+          "total": 22377,
+          "min": 313,
+          "p25": 511,
+          "median": 652,
+          "p75": 950,
+          "p90": 1311,
+          "p99": 1697,
+          "max": 1806
+        },
+        "words": {
+          "total": 4079,
+          "min": 56,
+          "p25": 93,
+          "median": 120,
+          "p75": 170,
+          "p90": 245,
+          "p99": 304,
+          "max": 341
+        },
+        "length_bands": {
+          "under500": 6,
+          "from500_to1499": 20,
+          "from1500_to2999": 3,
+          "at_least3000": 0
+        },
+        "signals": {
+          "roman_candidate": 0,
+          "numbered_candidate": 9,
+          "title_markup_candidate": 0,
+          "superscript_markup_candidate": 0,
+          "leading_number_candidate": 0,
+          "multi_verse": 0
+        },
+        "multiple_paragraphs": 27,
+        "projection_overrides": 0
+      }
+    },
+    {
+      "book": "EST",
+      "chapter": 9,
+      "author": "adam-clarke",
+      "original": 14,
+      "visible": 14,
+      "unique_routed": 14,
+      "routes": 14,
+      "associations": 14,
+      "dispositions": [],
+      "issues": [],
+      "overrides": [],
+      "summary": {
+        "entries": 14,
+        "utf16": {
+          "total": 6239,
+          "min": 146,
+          "p25": 226,
+          "median": 404,
+          "p75": 495,
+          "p90": 590,
+          "p99": 619,
+          "max": 1230
+        },
+        "codepoints": {
+          "total": 6239,
+          "min": 146,
+          "p25": 226,
+          "median": 404,
+          "p75": 495,
+          "p90": 590,
+          "p99": 619,
+          "max": 1230
+        },
+        "words": {
+          "total": 1153,
+          "min": 27,
+          "p25": 43,
+          "median": 78,
+          "p75": 90,
+          "p90": 105,
+          "p99": 113,
+          "max": 225
+        },
+        "length_bands": {
+          "under500": 10,
+          "from500_to1499": 4,
+          "from1500_to2999": 0,
+          "at_least3000": 0
+        },
+        "signals": {
+          "roman_candidate": 0,
+          "numbered_candidate": 0,
+          "title_markup_candidate": 0,
+          "superscript_markup_candidate": 0,
+          "leading_number_candidate": 0,
+          "multi_verse": 0
+        },
+        "multiple_paragraphs": 0,
+        "projection_overrides": 0
+      }
+    },
+    {
+      "book": "EST",
+      "chapter": 9,
+      "author": "jamieson-fausset-brown",
+      "original": 6,
+      "visible": 6,
+      "unique_routed": 6,
+      "routes": 17,
+      "associations": 17,
+      "dispositions": [],
+      "issues": [],
+      "overrides": [],
+      "summary": {
+        "entries": 6,
+        "utf16": {
+          "total": 3830,
+          "min": 235,
+          "p25": 331,
+          "median": 332,
+          "p75": 358,
+          "p90": 616,
+          "p99": 616,
+          "max": 1958
+        },
+        "codepoints": {
+          "total": 3830,
+          "min": 235,
+          "p25": 331,
+          "median": 332,
+          "p75": 358,
+          "p90": 616,
+          "p99": 616,
+          "max": 1958
+        },
+        "words": {
+          "total": 661,
+          "min": 42,
+          "p25": 54,
+          "median": 59,
+          "p75": 64,
+          "p90": 101,
+          "p99": 101,
+          "max": 341
+        },
+        "length_bands": {
+          "under500": 4,
+          "from500_to1499": 1,
+          "from1500_to2999": 1,
+          "at_least3000": 0
+        },
+        "signals": {
+          "roman_candidate": 0,
+          "numbered_candidate": 5,
+          "title_markup_candidate": 1,
+          "superscript_markup_candidate": 0,
+          "leading_number_candidate": 4,
+          "multi_verse": 1
+        },
+        "multiple_paragraphs": 0,
+        "projection_overrides": 0
+      }
+    },
+    {
+      "book": "EST",
+      "chapter": 9,
+      "author": "keil-delitzsch",
+      "original": 19,
+      "visible": 19,
+      "unique_routed": 19,
+      "routes": 32,
+      "associations": 32,
+      "dispositions": [],
+      "issues": [],
+      "overrides": [],
+      "summary": {
+        "entries": 19,
+        "utf16": {
+          "total": 15631,
+          "min": 73,
+          "p25": 421,
+          "median": 670,
+          "p75": 1021,
+          "p90": 1401,
+          "p99": 1455,
+          "max": 2667
+        },
+        "codepoints": {
+          "total": 15631,
+          "min": 73,
+          "p25": 421,
+          "median": 670,
+          "p75": 1021,
+          "p90": 1401,
+          "p99": 1455,
+          "max": 2667
+        },
+        "words": {
+          "total": 2887,
+          "min": 14,
+          "p25": 77,
+          "median": 123,
+          "p75": 171,
+          "p90": 265,
+          "p99": 276,
+          "max": 482
+        },
+        "length_bands": {
+          "under500": 5,
+          "from500_to1499": 13,
+          "from1500_to2999": 1,
+          "at_least3000": 0
+        },
+        "signals": {
+          "roman_candidate": 1,
+          "numbered_candidate": 0,
+          "title_markup_candidate": 0,
+          "superscript_markup_candidate": 0,
+          "leading_number_candidate": 0,
+          "multi_verse": 8
+        },
+        "multiple_paragraphs": 0,
+        "projection_overrides": 0
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 71,
+      "author": "adam-clarke",
+      "original": 20,
+      "visible": 20,
+      "unique_routed": 20,
+      "routes": 20,
+      "associations": 20,
+      "dispositions": [],
+      "issues": [],
+      "overrides": [
+        {
+          "id": "sword:clarke:PSA.71.1-1:19:1008520:1499",
+          "action": "PARTITION_DUPLICATE_INTRO",
+          "utf16": 93,
+          "exact_suffix": true
+        }
+      ],
+      "summary": {
+        "entries": 20,
+        "utf16": {
+          "total": 7205,
+          "min": 61,
+          "p25": 188,
+          "median": 317,
+          "p75": 476,
+          "p90": 628,
+          "p99": 726,
+          "max": 870
+        },
+        "codepoints": {
+          "total": 7205,
+          "min": 61,
+          "p25": 188,
+          "median": 317,
+          "p75": 476,
+          "p90": 628,
+          "p99": 726,
+          "max": 870
+        },
+        "words": {
+          "total": 1336,
+          "min": 14,
+          "p25": 34,
+          "median": 60,
+          "p75": 96,
+          "p90": 115,
+          "p99": 135,
+          "max": 157
+        },
+        "length_bands": {
+          "under500": 15,
+          "from500_to1499": 5,
+          "from1500_to2999": 0,
+          "at_least3000": 0
+        },
+        "signals": {
+          "roman_candidate": 0,
+          "numbered_candidate": 0,
+          "title_markup_candidate": 1,
+          "superscript_markup_candidate": 0,
+          "leading_number_candidate": 0,
+          "multi_verse": 0
+        },
+        "multiple_paragraphs": 0,
+        "projection_overrides": 1
+      }
+    },
+    {
+      "book": "PSA",
+      "chapter": 118,
+      "author": "adam-clarke",
+      "original": 23,
+      "visible": 23,
+      "unique_routed": 22,
+      "routes": 23,
+      "associations": 23,
+      "dispositions": [
+        {
+          "id": "sword:clarke:PSA.118.1-1:19:1647379:4974",
+          "status": "intro_only_verified"
+        }
+      ],
+      "issues": [],
+      "overrides": [],
+      "summary": {
+        "entries": 22,
+        "utf16": {
+          "total": 6887,
+          "min": 70,
+          "p25": 119,
+          "median": 137,
+          "p75": 273,
+          "p90": 396,
+          "p99": 885,
+          "max": 1863
+        },
+        "codepoints": {
+          "total": 6887,
+          "min": 70,
+          "p25": 119,
+          "median": 137,
+          "p75": 273,
+          "p90": 396,
+          "p99": 885,
+          "max": 1863
+        },
+        "words": {
+          "total": 1263,
+          "min": 15,
+          "p25": 24,
+          "median": 27,
+          "p75": 54,
+          "p90": 73,
+          "p99": 159,
+          "max": 315
+        },
+        "length_bands": {
+          "under500": 19,
+          "from500_to1499": 2,
+          "from1500_to2999": 1,
+          "at_least3000": 0
+        },
+        "signals": {
+          "roman_candidate": 0,
+          "numbered_candidate": 1,
+          "title_markup_candidate": 0,
+          "superscript_markup_candidate": 0,
+          "leading_number_candidate": 0,
+          "multi_verse": 0
+        },
+        "multiple_paragraphs": 0,
+        "projection_overrides": 0
+      }
+    }
+  ],
+  "jacob": {
+    "jacob-lannom": {
+      "entries": 74,
+      "utf16": {
+        "total": 69424,
+        "min": 270,
+        "p25": 518,
+        "median": 833,
+        "p75": 1115,
+        "p90": 1366,
+        "p99": 2527,
+        "max": 3221
+      },
+      "codepoints": {
+        "total": 69424,
+        "min": 270,
+        "p25": 518,
+        "median": 833,
+        "p75": 1115,
+        "p90": 1366,
+        "p99": 2527,
+        "max": 3221
+      },
+      "words": {
+        "total": 12378,
+        "min": 53,
+        "p25": 92,
+        "median": 150,
+        "p75": 203,
+        "p90": 240,
+        "p99": 449,
+        "max": 563
+      },
+      "length_bands": {
+        "under500": 18,
+        "from500_to1499": 48,
+        "from1500_to2999": 7,
+        "at_least3000": 1
+      },
+      "signals": {
+        "roman_candidate": 0,
+        "numbered_candidate": 4,
+        "title_markup_candidate": 0,
+        "superscript_markup_candidate": 0,
+        "leading_number_candidate": 0,
+        "multi_verse": 0
+      },
+      "multiple_paragraphs": 57,
+      "projection_overrides": 0
+    }
+  },
+  "tests": [
+    "All six Esther author payloads; Henry range 19+13 routes -> two records; Calvin unavailable -> zero; PSA 71 intro partition exact suffix; PSA 118 intro-only removed; Jacob 74 distinct scopes"
+  ],
+  "editorial_processing": 0
+}
