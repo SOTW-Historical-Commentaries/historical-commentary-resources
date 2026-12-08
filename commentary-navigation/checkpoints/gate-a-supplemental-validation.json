@@ -1,0 +1,82 @@
+{
+  "baseline": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "core_checkpoint": "a71ed45b661c3b2e31c6a119b5f7bc3527e17e4e",
+  "execution": "Reloaded saved scanner core from GitHub and executed against exact representative files; wrapper body parsed as JS after removing imports, not Node integration test.",
+  "cases": [
+    {
+      "book": "ROM",
+      "chapter": 8,
+      "author": "john-calvin",
+      "original": 39,
+      "unique_routed": 39,
+      "routes": 39,
+      "issues": 0,
+      "utf16_total": 144689,
+      "words_total": 26427,
+      "median_utf16": 3169,
+      "at_least3000": 21,
+      "payload_blob": "42f4969b734439252f58b274ab910786e0d4d625",
+      "index_blob": "60d508b170ff784b3b1123fc0b5834660e149d72",
+      "projection_blob": "0b21b422723bc15b697a7bab6288df3c22a42978"
+    },
+    {
+      "book": "1KI",
+      "chapter": 1,
+      "author": "adam-clarke",
+      "original": 24,
+      "unique_routed": 24,
+      "routes": 24,
+      "issues": 0,
+      "override": {
+        "id": "sword:clarke:1KI.1.1-1:11:255:9121",
+        "action": "PARTITION_DUPLICATE_INTRO",
+        "exact_suffix": true,
+        "utf16": 640
+      },
+      "payload_blob": "0b51ed2e32fd23044bd1f02d7b0ea2aef145a114",
+      "index_blob": "be284d39a362adb3c9af51959d406830e9b68ef0",
+      "projection_blob": "0774fba4edce697f6c49cff249c12a52730f8c17"
+    },
+    {
+      "book": "PSA",
+      "chapter": 128,
+      "author": "adam-clarke",
+      "original": 6,
+      "unique_routed": 5,
+      "routes": 6,
+      "issues": 0,
+      "disposition": "intro_only_verified",
+      "id": "sword:clarke:PSA.128.1-1:19:1799578:1468",
+      "payload_blob": "6dd0e913755a0e7c6b55dde993f8ce42fc71fd4b",
+      "index_blob": "166c82f417cce3de1aef2831b80364676482a360",
+      "projection_blob": "c546c9eb2e025b525ab7227cb929df46afb4620c"
+    },
+    {
+      "book": "PSA",
+      "chapter": 146,
+      "author": "adam-clarke",
+      "original": 9,
+      "unique_routed": 8,
+      "routes": 9,
+      "issues": 0,
+      "disposition": "intro_only_verified",
+      "id": "sword:clarke:PSA.146.1-1:19:1930139:1486",
+      "payload_blob": "1f708141b76dd6f8505cfd546827f6c62390c610",
+      "index_blob": "a7fcdf2eaf862c78d5536c092d727d388599b5c4",
+      "projection_blob": "c546c9eb2e025b525ab7227cb929df46afb4620c"
+    }
+  ],
+  "execution_branch": {
+    "branch": "commentary-navigation-census-run-2026-12-08",
+    "commit": "5d6967ccfa73ead8a715602680228675d280951b",
+    "workflow_id": 422947200,
+    "original_main_workflow_blob": "b3208334dd7d352f9ef923ac7236b9cda87f5b5b",
+    "execution_workflow_blob": "44da24fe77a53dc349ad7f5db587b6e842a55495",
+    "verified_diff_from_core_checkpoint": [
+      ".github/workflows/reader-discovery-smoke.yml",
+      "commentary-navigation/EXECUTION_BRANCH_ONLY.md"
+    ],
+    "push_runs": 0,
+    "manual_runs": 0
+  }
+}
