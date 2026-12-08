@@ -37752,6 +37752,175 @@
           "end": 2868
         }
       ]
+    },
+    "fd871676df90a167957d86347e01a49497b7da7967eaddc7c2bd11c38518f884": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:EZK.29:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/adam-clarke/EZK/29.json",
+        "chapter_file_sha256": "a7899011b52a9b216c443cfb638fb29600ec51b9dab8f8ae25b10424d09ffc0a",
+        "section_id": "nav:adam-clarke:EZK.29:P:introduction",
+        "source_entry_id": "sword:clarke:EZK.29.1-1:26:365001:3391",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "fd871676df90a167957d86347e01a49497b7da7967eaddc7c2bd11c38518f884",
+        "character_span": [
+          33,
+          3053
+        ]
+      },
+      "text_length": 2455,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:EZK.29:P:introduction:reading:1",
+          "title": "Egypt's pride and the crocodile image",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1082
+        },
+        {
+          "id": "nav:adam-clarke:EZK.29:P:introduction:reading:2",
+          "title": "Judgment and Egypt's later status",
+          "heading_kind": "editorial",
+          "start": 1082,
+          "end": 1805
+        },
+        {
+          "id": "nav:adam-clarke:EZK.29:P:introduction:reading:3",
+          "title": "Nebuchadnezzar's reward and Israel's return",
+          "heading_kind": "editorial",
+          "start": 1805,
+          "end": 2455
+        }
+      ]
+    },
+    "60ac574c0d943e969c13a82b250537a04c39f2a5a7b3b3b7358ba05624d67bc5": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:EZK.32:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/adam-clarke/EZK/32.json",
+        "chapter_file_sha256": "5780e7b0a304d34e9a35ec94a70b46b301700500b992db53cc8b4ec3d2296bdc",
+        "section_id": "nav:adam-clarke:EZK.32:P:introduction",
+        "source_entry_id": "sword:clarke:EZK.32.1-1:26:388201:4138",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "60ac574c0d943e969c13a82b250537a04c39f2a5a7b3b3b7358ba05624d67bc5",
+        "character_span": [
+          33,
+          3574
+        ]
+      },
+      "text_length": 2850,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:EZK.32:P:introduction:reading:1",
+          "title": "Egypt's downfall and its desolation",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 861
+        },
+        {
+          "id": "nav:adam-clarke:EZK.32:P:introduction:reading:2",
+          "title": "The imagery of the lower regions",
+          "heading_kind": "editorial",
+          "start": 861,
+          "end": 1602
+        },
+        {
+          "id": "nav:adam-clarke:EZK.32:P:introduction:reading:3",
+          "title": "Pharaoh among former oppressors",
+          "heading_kind": "editorial",
+          "start": 1602,
+          "end": 2469
+        },
+        {
+          "id": "nav:adam-clarke:EZK.32:P:introduction:reading:4",
+          "title": "Clarke's literary assessment",
+          "heading_kind": "editorial",
+          "start": 2469,
+          "end": 2850
+        }
+      ]
+    },
+    "8fb50156eb01cfc04479adac531268bd8681c99ea4ac829e61e917788b7d6beb": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:EZK.36:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/adam-clarke/EZK/36.json",
+        "chapter_file_sha256": "cf5cfa535278615f8bf143fae34588f1de8d5180c6ab095024a44c20dc1f515e",
+        "section_id": "nav:adam-clarke:EZK.36:P:introduction",
+        "source_entry_id": "sword:clarke:EZK.36.1-1:26:435377:1855",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "8fb50156eb01cfc04479adac531268bd8681c99ea4ac829e61e917788b7d6beb",
+        "character_span": [
+          33,
+          1496
+        ]
+      },
+      "text_length": 1084,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:EZK.36:P:introduction:reading:1",
+          "title": "The mountains of Israel and promised restoration",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 654
+        },
+        {
+          "id": "nav:adam-clarke:EZK.36:P:introduction:reading:2",
+          "title": "Israel's sins, deliverance and gospel application",
+          "heading_kind": "editorial",
+          "start": 654,
+          "end": 1084
+        }
+      ]
+    },
+    "05a6d8da13658780d77074516f803d52acf3742a906241f3fab71eb7c4159ab2": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:EZK.37:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-ezekiel-2026-11-11/authors/adam-clarke/EZK/37.json",
+        "chapter_file_sha256": "02ff51723c290a401c448cc410b4bae1ba7c937399f43fb74e4c9e3f6f9a2d3a",
+        "section_id": "nav:adam-clarke:EZK.37:P:introduction",
+        "source_entry_id": "sword:clarke:EZK.37.1-1:26:450482:2140",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "05a6d8da13658780d77074516f803d52acf3742a906241f3fab71eb7c4159ab2",
+        "character_span": [
+          33,
+          1481
+        ]
+      },
+      "text_length": 1069,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:EZK.37:P:introduction:reading:1",
+          "title": "The dry bones and restoration from captivity",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 529
+        },
+        {
+          "id": "nav:adam-clarke:EZK.37:P:introduction:reading:2",
+          "title": "Clarke's gospel and resurrection interpretations",
+          "heading_kind": "editorial",
+          "start": 529,
+          "end": 1069
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -49057,6 +49226,114 @@
       ],
       "source_scope_observations": [
         "Ezekiel 15–18, 21–23 heading-only indexed fragments; additional original introductory material remains in source entry; no separated reader spans. Ezekiel 17 'on has way', 21 'Zedekiah as then', 23 'exude' retained. Clarke's chronological, historical, religious and prophetic interpretations, including Ezekiel 19 kings, Ezekiel 20 chapter boundary, Ezekiel 25 chronology and Ezekiel 26 Tyre siege and fulfillment claims, retained without independent certification. Independent raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "c69e91a84e54bde1ca22b6ebf5aadc7bcbf8c30c",
+      "method": "Checkpoint 194: individual source review, natural thematic transitions, compact coherent and heading-only fragments retained",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.29:P:introduction",
+          "hash": "fd871676df90a167957d86347e01a49497b7da7967eaddc7c2bd11c38518f884",
+          "sections": 3,
+          "length": 2455,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1082
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.32:P:introduction",
+          "hash": "60ac574c0d943e969c13a82b250537a04c39f2a5a7b3b3b7358ba05624d67bc5",
+          "sections": 4,
+          "length": 2850,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 867
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.36:P:introduction",
+          "hash": "8fb50156eb01cfc04479adac531268bd8681c99ea4ac829e61e917788b7d6beb",
+          "sections": 2,
+          "length": 1084,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 654
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.37:P:introduction",
+          "hash": "05a6d8da13658780d77074516f803d52acf3742a906241f3fab71eb7c4159ab2",
+          "sections": 2,
+          "length": 1069,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 540
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.27:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.28:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.30:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.31:P:introduction",
+          "hash": "090bf6f1656c2ca204a56166a154c7fd7b13aca463dc6593b7eb55b31e75a791",
+          "length": 924,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.33:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.34:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.35:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_indexed_fragment_scope_review_pending"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.38:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_indexed_fragment_scope_review_pending"
+        }
+      ],
+      "source_scope_observations": [
+        "Ezekiel 27, 28, 30, 33–35, 38 heading-only indexed fragments; additional original introductory material remains in source entry; no separated reader spans. Clarke's Tyre identification, Herodotus and Egyptian chronology, Mameluke and Carthage claims, theological interpretations of Ezekiel 32, 34, 36–37 and Kennicott manuscript conjecture retained without independent certification. Apparent Ezekiel 29 'plain terns', 'skin of off', 31 'lately painting', 32 'at the. same time' retained. Independent raw archive checksum pending."
       ]
     }
   ]
