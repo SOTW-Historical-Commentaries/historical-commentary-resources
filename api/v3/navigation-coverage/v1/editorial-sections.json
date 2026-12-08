@@ -35400,6 +35400,305 @@
           "end": 1902
         }
       ]
+    },
+    "9e57a238ef2ebab797d37a2a22a1c6a2360b604262242077b966de57a55864c1": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.28:P:isaiah-28-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/28.json",
+        "chapter_file_sha256": "831ecfea7732a3e78fa387d9c02fb0c641546df6e06384332546b20301c30f55",
+        "section_id": "nav:adam-clarke:ISA.28:P:isaiah-28-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.28.1-1:23:683755:4230",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "9e57a238ef2ebab797d37a2a22a1c6a2360b604262242077b966de57a55864c1",
+        "character_span": [
+          33,
+          2807
+        ]
+      },
+      "text_length": 1719,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.28:P:isaiah-28-original-introduction:reading:1",
+          "title": "Ruin of Israel and warning to Judah",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 614
+        },
+        {
+          "id": "nav:adam-clarke:ISA.28:P:isaiah-28-original-introduction:reading:2",
+          "title": "Mockery and the sole refuge",
+          "heading_kind": "editorial",
+          "start": 614,
+          "end": 1198
+        },
+        {
+          "id": "nav:adam-clarke:ISA.28:P:isaiah-28-original-introduction:reading:3",
+          "title": "Judgment and the closing parable",
+          "heading_kind": "editorial",
+          "start": 1198,
+          "end": 1719
+        }
+      ]
+    },
+    "c2efc4886c25f7c22175d93e2c1249eeac46c83add606fa54a81da506b414c3d": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.29:P:isaiah-29-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/29.json",
+        "chapter_file_sha256": "d71e9e9bd63e7e2a294a5ab99489909b516bcc7ee6269b211448f6b12515d741",
+        "section_id": "nav:adam-clarke:ISA.29:P:isaiah-29-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.29.1-1:23:709368:4601",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "c2efc4886c25f7c22175d93e2c1249eeac46c83add606fa54a81da506b414c3d",
+        "character_span": [
+          33,
+          2166
+        ]
+      },
+      "text_length": 1546,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.29:P:isaiah-29-original-introduction:reading:1",
+          "title": "Jerusalem's distress and future restoration",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 618
+        },
+        {
+          "id": "nav:adam-clarke:ISA.29:P:isaiah-29-original-introduction:reading:2",
+          "title": "The setting of the following discourses",
+          "heading_kind": "editorial",
+          "start": 618,
+          "end": 1546
+        }
+      ]
+    },
+    "01ecbc12c3869b50a3fa6d004e2abad668b9caa8d78875d3b36902684a242c6c": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.33:P:isaiah-33-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/33.json",
+        "chapter_file_sha256": "a5cb78e38e0b70833360c9ee1b2c30ca34fb1d22d84107be69798dc17e462d49",
+        "section_id": "nav:adam-clarke:ISA.33:P:isaiah-33-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.33.1-1:23:772154:6953",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "01ecbc12c3869b50a3fa6d004e2abad668b9caa8d78875d3b36902684a242c6c",
+        "character_span": [
+          33,
+          6290
+        ]
+      },
+      "text_length": 4066,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.33:P:isaiah-33-original-introduction:reading:1",
+          "title": "Outline of the prophecy",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 564
+        },
+        {
+          "id": "nav:adam-clarke:ISA.33:P:isaiah-33-original-introduction:reading:2",
+          "title": "Address to Sennacherib and prayer",
+          "heading_kind": "editorial",
+          "start": 564,
+          "end": 1494
+        },
+        {
+          "id": "nav:adam-clarke:ISA.33:P:isaiah-33-original-introduction:reading:3",
+          "title": "God's power and the people's distress",
+          "heading_kind": "editorial",
+          "start": 1494,
+          "end": 2211
+        },
+        {
+          "id": "nav:adam-clarke:ISA.33:P:isaiah-33-original-introduction:reading:4",
+          "title": "Divine intervention and security",
+          "heading_kind": "editorial",
+          "start": 2211,
+          "end": 3086
+        },
+        {
+          "id": "nav:adam-clarke:ISA.33:P:isaiah-33-original-introduction:reading:5",
+          "title": "Interpretive comparison with Joel",
+          "heading_kind": "editorial",
+          "start": 3086,
+          "end": 4066
+        }
+      ]
+    },
+    "ae85834e3dc27451ea958389a770809624f0eb25d999405503a25da869844f0f": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.34:P:isaiah-34-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/34.json",
+        "chapter_file_sha256": "5123b673f05286b2a832be6b13ed528f3a0c6a34faca28b0d6ed1a4286917adb",
+        "section_id": "nav:adam-clarke:ISA.34:P:isaiah-34-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.34.1-1:23:790435:7098",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "ae85834e3dc27451ea958389a770809624f0eb25d999405503a25da869844f0f",
+        "character_span": [
+          33,
+          6869
+        ]
+      },
+      "text_length": 5707,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.34:P:isaiah-34-original-introduction:reading:1",
+          "title": "Universal judgment and Edom",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 1540
+        },
+        {
+          "id": "nav:adam-clarke:ISA.34:P:isaiah-34-original-introduction:reading:2",
+          "title": "The paired prophecy and historical setting",
+          "heading_kind": "editorial",
+          "start": 1540,
+          "end": 2678
+        },
+        {
+          "id": "nav:adam-clarke:ISA.34:P:isaiah-34-original-introduction:reading:3",
+          "title": "Historical fulfillment and future expectation",
+          "heading_kind": "editorial",
+          "start": 2678,
+          "end": 3866
+        },
+        {
+          "id": "nav:adam-clarke:ISA.34:P:isaiah-34-original-introduction:reading:4",
+          "title": "Messianic works in Isaiah 35",
+          "heading_kind": "editorial",
+          "start": 3866,
+          "end": 4920
+        },
+        {
+          "id": "nav:adam-clarke:ISA.34:P:isaiah-34-original-introduction:reading:5",
+          "title": "Allegorical interpretation and Kimchi",
+          "heading_kind": "editorial",
+          "start": 4920,
+          "end": 5707
+        }
+      ]
+    },
+    "389661beb1212b33fc56082365504e911b8fdb838db028a7eaa4b0561c567cb2": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.35:P:isaiah-35-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/35.json",
+        "chapter_file_sha256": "8454390b50761f4cdd15f6cc9d82bd3e4503ba61c87cb537fd90715685856e5d",
+        "section_id": "nav:adam-clarke:ISA.35:P:isaiah-35-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.35.1-1:23:807186:5035",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "389661beb1212b33fc56082365504e911b8fdb838db028a7eaa4b0561c567cb2",
+        "character_span": [
+          33,
+          4468
+        ]
+      },
+      "text_length": 3316,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.35:P:isaiah-35-original-introduction:reading:1",
+          "title": "The church and Messiah's reign",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 934
+        },
+        {
+          "id": "nav:adam-clarke:ISA.35:P:isaiah-35-original-introduction:reading:2",
+          "title": "Exodus imagery and Lowth's translation",
+          "heading_kind": "editorial",
+          "start": 934,
+          "end": 1778
+        },
+        {
+          "id": "nav:adam-clarke:ISA.35:P:isaiah-35-original-introduction:reading:3",
+          "title": "Lowth's translation: verses 1–4",
+          "heading_kind": "editorial",
+          "start": 1778,
+          "end": 2346
+        },
+        {
+          "id": "nav:adam-clarke:ISA.35:P:isaiah-35-original-introduction:reading:4",
+          "title": "Lowth's translation: verses 5–8",
+          "heading_kind": "editorial",
+          "start": 2346,
+          "end": 2969
+        },
+        {
+          "id": "nav:adam-clarke:ISA.35:P:isaiah-35-original-introduction:reading:5",
+          "title": "Lowth's translation: verses 9–10",
+          "heading_kind": "editorial",
+          "start": 2969,
+          "end": 3316
+        }
+      ]
+    },
+    "957a01f71b655d3d0196fb81daf0f5983506c43272d6c121db3dc291c5d824b7": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:ISA.36:P:isaiah-36-original-introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-isaiah-2026-11-09/authors/adam-clarke/ISA/36.json",
+        "chapter_file_sha256": "b5de626c38ed7a677c67085d4b206da698ea5f8bdef98df30289fdbd02d4c293",
+        "section_id": "nav:adam-clarke:ISA.36:P:isaiah-36-original-introduction",
+        "source_entry_id": "sword:clarke:ISA.36.1-1:23:819522:2007",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "957a01f71b655d3d0196fb81daf0f5983506c43272d6c121db3dc291c5d824b7",
+        "character_span": [
+          33,
+          2007
+        ]
+      },
+      "text_length": 1523,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:ISA.36:P:isaiah-36-original-introduction:reading:1",
+          "title": "Sennacherib's invasion and message",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 352
+        },
+        {
+          "id": "nav:adam-clarke:ISA.36:P:isaiah-36-original-introduction:reading:2",
+          "title": "Historical setting and parallels with Kings",
+          "heading_kind": "editorial",
+          "start": 352,
+          "end": 1032
+        },
+        {
+          "id": "nav:adam-clarke:ISA.36:P:isaiah-36-original-introduction:reading:3",
+          "title": "Comparison of the textual accounts",
+          "heading_kind": "editorial",
+          "start": 1032,
+          "end": 1523
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -45592,6 +45891,121 @@
       "source_scope_observations": [
         "Isaiah 15–26: retain Clarke's and quoted Lowth's historical hypotheses and theological interpretations as source views, not independently certified. Isaiah 15–17 Moab/Damascus chronology, Isaiah 18 uncertain identification and 'an indignation', Isaiah 19 Egyptian chronology and population estimates, Isaiah 20 proposed Sargon/Sennacherib identification and uncertainty, Isaiah 22 alternative invasions and Eliakim typology, Isaiah 24 alternative historical referents, Isaiah 25 'various tines' and resurrection interpretation, Isaiah 26 resurrection typology preserved. Independent raw archive checksum pending.",
         "No separated reader span in Isaiah 20, 24; source scope review pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "7ea7cb303cb2441744b28a8ee842656cd39c0282",
+      "method": "Checkpoint 184: individually reviewed Adam Clarke Isaiah 27–38; natural thematic reading transitions, short coherent outlines retained",
+      "records": [
+        {
+          "title": "Isaiah 28 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.28:P:isaiah-28-original-introduction",
+          "hash": "9e57a238ef2ebab797d37a2a22a1c6a2360b604262242077b966de57a55864c1",
+          "sections": 3,
+          "length": 1719,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 614
+        },
+        {
+          "title": "Isaiah 29 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.29:P:isaiah-29-original-introduction",
+          "hash": "c2efc4886c25f7c22175d93e2c1249eeac46c83add606fa54a81da506b414c3d",
+          "sections": 2,
+          "length": 1546,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 928
+        },
+        {
+          "title": "Isaiah 33 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.33:P:isaiah-33-original-introduction",
+          "hash": "01ecbc12c3869b50a3fa6d004e2abad668b9caa8d78875d3b36902684a242c6c",
+          "sections": 5,
+          "length": 4066,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 980
+        },
+        {
+          "title": "Isaiah 34 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.34:P:isaiah-34-original-introduction",
+          "hash": "ae85834e3dc27451ea958389a770809624f0eb25d999405503a25da869844f0f",
+          "sections": 5,
+          "length": 5707,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 1540
+        },
+        {
+          "title": "Isaiah 35 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.35:P:isaiah-35-original-introduction",
+          "hash": "389661beb1212b33fc56082365504e911b8fdb838db028a7eaa4b0561c567cb2",
+          "sections": 5,
+          "length": 3316,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 934
+        },
+        {
+          "title": "Isaiah 36 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.36:P:isaiah-36-original-introduction",
+          "hash": "957a01f71b655d3d0196fb81daf0f5983506c43272d6c121db3dc291c5d824b7",
+          "sections": 3,
+          "length": 1523,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 680
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Isaiah 27 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.27:P:isaiah-27-original-introduction",
+          "hash": "723d41ff8599ba15233f313d9943792d2d5229c7fbd97e6bdec9f3477cc33a3d",
+          "length": 840,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 30 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.30:P:isaiah-30-original-introduction",
+          "hash": "31144575de57713ddf2cd15f0029fd03c038461598cf8886942ff5cdf90de4f5",
+          "length": 743,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 31 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.31:P:isaiah-31-original-introduction",
+          "hash": "74df5af4d4092e916bdb852cc39f3163324b67dc25091d6fa03252193e48a211",
+          "length": 557,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 32 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.32:P:isaiah-32-original-introduction",
+          "hash": "634ddb97d443a07048939ec5ebc9d0a540a586f2f65b853bf691103cb5aac8ad",
+          "length": 286,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 37 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.37:P:isaiah-37-original-introduction",
+          "hash": "bbe3e4f973ce6595f2e34477758b457fcbfdf50222aa4ceb4a1dd8e9d3d5ac61",
+          "length": 827,
+          "reason": "coherent_author_outline_preserve_complete_text"
+        },
+        {
+          "title": "Isaiah 38 · Original introduction",
+          "section_id": "nav:adam-clarke:ISA.38:P:isaiah-38-original-introduction",
+          "hash": "40e3be23d5e7662996205564c980d7500c0397f32a30648714824084a1838a4a",
+          "length": 395,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Isaiah 27–38: preserve Clarke and Lowth's interpretations, proposed historical parallels, chronology and textual conjectures as source views; Isaiah 34 'jot or little', Kimchi's historical assertions and Clarke's response retained; Isaiah 35 Lowth's verse translation preserved in original sequence; Isaiah 36–37 historical accounts preserved. Independent raw archive checksum pending.",
+        "No separated reader span in Isaiah 36, 37; scope review pending."
       ]
     }
   ]
