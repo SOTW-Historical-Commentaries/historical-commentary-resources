@@ -3,9 +3,9 @@
   "date": "2026-12-08",
   "source_main": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
   "checkpoint_branch": "commentary-navigation-gate-a-2026-12-08",
-  "gate": "A",
-  "status": "PASS_CENSUS_RECONCILED",
-  "prior_checkpoint": "b147c7854a5c6c348ccb4f8343758b7f8d092788",
+  "gate": "B",
+  "status": "PASS_BOUNDED_PILOT_SELF_REVIEW",
+  "prior_checkpoint": "004467f61432efcaff99170cdfa9de583408ad8a",
   "verified": {
     "manifest_books": 66,
     "chapter_files": 7134,
@@ -41,12 +41,13 @@
     "under1500_utf16": 59643
   },
   "pending": [
-    "Gate B bounded pilot only after owner proceeds; validate semantic quality, exact quote and edition boundaries, selected tokenizer and actual processing throughput. No full editorial processing."
+    "Gate C: validate standalone replay driver, calibrate held-out cases and measure actual inference and reviewer burden before scaling",
+    "Owner/independent editorial acceptance and release decision; no production integration authorized"
   ],
-  "editorial_entries_processed": 0,
+  "editorial_entries_processed": 17,
   "reader_changed": false,
   "source_changed": false,
-  "next_cursor": "Gate A structural census passed. Recommend isolated Gate B pilot, 15–25 representative entries across authors, prioritize Henry Esther 9 and supplement Calvin and K&D difficult cases. Gate B semantic and quote validation is not yet authorized or executed. Read gate-a-results.json, gate-a-reconciliation.json, gate-a-final-assessment.md. Raw artifact retained separately in owner Drive archive and GitHub Actions until expiration.",
+  "next_cursor": "Gate B bounded pilot passed structural verification and assistant source review. Read checkpoints/gate-b-final-assessment.md and pilot/v1/pilot-review.json; review Henry Esther 9 outlines. Gate C: scalable design and bounded held-out calibration only; no full-corpus editorial or production integration without explicit authorization.",
   "execution": {
     "branch": "commentary-navigation-census-run-2026-12-08",
     "commit": "5d6967ccfa73ead8a715602680228675d280951b",
@@ -61,5 +62,43 @@
     "job_id": 147709967729,
     "conclusion": "success",
     "artifact_id": 16199274717
-  }
+  },
+  "gate_a_preserved": {
+    "status": "PASS_CENSUS_RECONCILED",
+    "commit": "004467f61432efcaff99170cdfa9de583408ad8a"
+  },
+  "gate_b": {
+    "cases": 19,
+    "nav": 8,
+    "continuous": 9,
+    "protected": 2,
+    "concept_labels": 43,
+    "sections": 59,
+    "source_utf16": 48186,
+    "source_words": 8860,
+    "source_tokens": 11207,
+    "eligible_exposition_tokens": 8547,
+    "example_request_tokens": 10350,
+    "example_plan_tokens": 3955,
+    "hash_reconstruction_pass": 19,
+    "negative_tests": 10,
+    "source_hashes_verified": 19,
+    "source_record_and_file_hashes_verified": 19,
+    "quotes_verified": 2,
+    "scripture_verses_verified": 32,
+    "semantic_review": "assistant source-grounded review; owner/independent acceptance not measured",
+    "long_stress": {
+      "utf16": 112350,
+      "words": 20073,
+      "source_tokens": 28365,
+      "chunks": 19,
+      "editorial_processed": false
+    },
+    "tokenizer": "o200k_base",
+    "tokenizer_vocabulary_sha256": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d",
+    "actual_api_usage_measured": false,
+    "reader_changed": false,
+    "source_changed": false
+  },
+  "full_corpus_editorial_entries_processed": 0
 }

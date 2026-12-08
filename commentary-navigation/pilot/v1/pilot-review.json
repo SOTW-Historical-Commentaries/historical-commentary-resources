@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "gate": "B",
+  "status": "PASS_BOUNDED_PILOT_SELF_REVIEW",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "gate_a_checkpoint": "004467f61432efcaff99170cdfa9de583408ad8a",
+  "pilot_evidence_commit": "da58b718704af6655df354ebadef8d46acb642f7",
+  "stress_commit": "7cd2a96cb97451d9e508eb54aec59dc2ab24c981",
+  "pilot_evidence_sha256": "689088b2c2527b8921b5feabe437c4589300c34936536f752cfef7e002915905",
+  "pilot_core_sha256": "f7cd08fd0394b5f88dd922a89068e4f478fa80bdeaf3ff7171544e4db2742543",
+  "census_audit": {
+    "archive_sha256": "d7018f083a372e48fefc76d3d018c6ac38515bbd60e2bc091ee05b7ff28ccc19",
+    "reader_hash_length_word_count_matches": "19/19",
+    "source_file_and_record_sha_matches": "19/19",
+    "ordered_reader_check_digest": "be02f25c43526d6f984b87f93bc8f019a3bf8eb6b6cd20df57557665d73d0049",
+    "ordered_source_check_digest": "6943c304ee4e0729676a7b97818fa2fc255f27bf3bdb9158389975363a3d1c29",
+    "method": "Independent Python comparisons of emitted pilot values with the hash-verified Gate A full records, including source file and record hashes."
+  },
+  "deterministic": {
+    "source_readback": "19/19",
+    "exact_reconstruction": "19/19",
+    "unique_entry_keys": 19,
+    "unique_section_ids": 59,
+    "original_marker_checks": 19,
+    "negative_cases_rejected": 10,
+    "word_boundary_surrogate_hierarchy_checks": "PASS",
+    "readback_validation_wall_ms": 2526,
+    "quote_matches": "32/32",
+    "quote_blocks": 2,
+    "inline_unverified_bilingual_blocks": 1,
+    "long_record_reconstruction": "PASS"
+  },
+  "editorial": {
+    "method": "Source-grounded assistant drafting and second exact-slice and source-markup review; not independent human review, reader usability testing or owner acceptance.",
+    "cases_reviewed": 19,
+    "labels_reviewed": 43,
+    "labels_supported": 43,
+    "nav_plans": 8,
+    "continuous": 9,
+    "protected_scopes": 2,
+    "notes": [
+      {
+        "author": "matthew-henry",
+        "id": "sword:mhc:EST.9.1-19:17:177897:15930",
+        "disposition": "PILOT_NAVIGATION",
+        "reader_text_sha256": "0eab3593ea9059a52c67b4298a6f5b02fd169cfb4a145fbc41a8df0d1a00968f",
+        "labels": 10,
+        "review": "PASS_SELF_REVIEW",
+        "note": "Henry 1–19: nine original markers checked; overview, opposition, deliverance, unity, rulers, providence, defeat, no spoils, compassion, thanksgiving. Keep historical observations attributed; 19 matched verses."
+      },
+      {
+        "author": "matthew-henry",
+        "id": "sword:mhc:EST.9.20-32:17:193827:16242",
+        "disposition": "PILOT_NAVIGATION",
+        "reader_text_sha256": "4c0786909e8bef24dfaa92bc076ad6be7b31478a662680449b2492f7c4e7fa23",
+        "labels": 11,
+        "review": "PASS_SELF_REVIEW",
+        "note": "Henry 20–32: ten original markers checked; original title/date separate; remembrance, dates, name, authority, participation, purpose, observance, prayer, critique. 13 matched verses."
+      },
+      {
+        "author": "john-gill",
+        "id": "helloao:john-gill:EST.9.5:item4",
+        "disposition": "PILOT_CONTINUOUS",
+        "reader_text_sha256": "9cbf47b313172a66766552777c222ef41814785e820fad797716880b287d4e4b",
+        "labels": 0,
+        "review": "PASS_SELF_REVIEW",
+        "note": "Gill 9:5: concise linked lemma/exposition, no extra heading."
+      },
+      {
+        "author": "john-gill",
+        "id": "helloao:john-gill:EST.9.22:item18",
+        "disposition": "PILOT_NAVIGATION",
+        "reader_text_sha256": "6c3ef8ff9fc20546d90332f7b446afab037f33c76611acbcd69bb4ff97586c14",
+        "labels": 4,
+        "review": "PASS_SELF_REVIEW",
+        "note": "Gill 9:22: four meaningful clause-level sections, separate retained source citations."
+      },
+      {
+        "author": "john-gill",
+        "id": "helloao:john-gill:1CH.14.1:item0",
+        "disposition": "PILOT_CONTINUOUS",
+        "reader_text_sha256": "c8ce3d841df8125a01c380e4d8f5daafe149d33bf1456ba5f43489063f658d97",
+        "labels": 0,
+        "review": "PASS_SELF_REVIEW",
+        "note": "Gill 1CH14:1: short reference-only pointer; keep scope identity."
+      },
+      {
+        "author": "adam-clarke",
+        "id": "sword:clarke:EST.9.1-1:17:111814:2043",
+        "disposition": "PILOT_NAVIGATION",
+        "reader_text_sha256": "04e33bf8692a0e95d8cbb8db2e2b31861d886b082ce7974cd9a2c62b6256141b",
+        "labels": 2,
+        "review": "PASS_SELF_REVIEW",
+        "note": "Clarke 9:1: existing reader recap and Verse 1 exposition differ; preserve recap and intro projection."
+      },
+      {
+        "author": "adam-clarke",
+        "id": "sword:clarke:EST.9.26-26:17:118372:640",
+        "disposition": "PILOT_CONTINUOUS",
+        "reader_text_sha256": "999bb7c4e730e9a1c6bb779d93bc0f69ee12aa32f083938458636da2b3d1034a",
+        "labels": 0,
+        "review": "PASS_SELF_REVIEW",
+        "note": "Clarke 9:26: two short linked notes, no artificial headings."
+      },
+      {
+        "author": "adam-clarke",
+        "id": "sword:clarke:PSA.71.1-1:19:1008520:1499",
+        "disposition": "PILOT_CONTINUOUS",
+        "reader_text_sha256": "e1acaced9c07ca2be9b82284bd63c3569bfff3ca946cca00ec6fda8ac8aa3c08",
+        "labels": 0,
+        "review": "PASS_SELF_REVIEW",
+        "note": "Clarke PSA71:1: verified projected suffix, no introduction repetition."
+      },
+      {
+        "author": "jamieson-fausset-brown",
+        "id": "sword:jfb:EST.9.5-16:17:50020:559",
+        "disposition": "PILOT_CONTINUOUS",
+        "reader_text_sha256": "1cb46f0827651e4811e0126492874493b9c1baa507828c108262d02a4c87e5c4",
+        "labels": 0,
+        "review": "PASS_SELF_REVIEW",
+        "note": "JFB 9:5–16: single concise argument and one shared-range identity."
+      },
+      {
+        "author": "jamieson-fausset-brown",
+        "id": "sword:jfb:EST.9.26-26:17:53876:2151",
+        "disposition": "PILOT_NAVIGATION",
+        "reader_text_sha256": "34a0346670a6a36775b4c114bd783923671d573068d41c34cfdd5a76487c0c52",
+        "labels": 3,
+        "review": "PASS_SELF_REVIEW",
+        "note": "JFB 9:26: terminology, institution, historically reported observances attributed to JFB."
+      },
+      {
+        "author": "keil-delitzsch",
+        "id": "sword:kd:EST.9.2-3:18:188584:1063",
+        "disposition": "PILOT_CONTINUOUS",
+        "reader_text_sha256": "7635ca7473f38c72f19773062d2b561f6c02c783015234a552d99099d5310d35",
+        "labels": 0,
+        "review": "PASS_SELF_REVIEW",
+        "note": "K&D 9:2–3: interwoven Hebrew, translation and grammatical discussion stays inline."
+      },
+      {
+        "author": "keil-delitzsch",
+        "id": "sword:kd:EST.9.6-6:18:190950:180",
+        "disposition": "PILOT_CONTINUOUS",
+        "reader_text_sha256": "fc6de739ea83d82b59a91c9ae48b48d65a0c039012198b62f30782995042ae88",
+        "labels": 0,
+        "review": "PASS_SELF_REVIEW",
+        "note": "K&D 9:6: one sentence remains continuous."
+      },
+      {
+        "author": "keil-delitzsch",
+        "id": "sword:kd:EST.9.30-32:18:204500:3196",
+        "disposition": "PILOT_NAVIGATION",
+        "reader_text_sha256": "f15e070135cd93fdffbb1ab6ac3c8eaf0d8d56ad705e2d885df7848b34a5bbba",
+        "labels": 4,
+        "review": "PASS_SELF_REVIEW",
+        "note": "K&D 9:30–32: translation/grammar, confirmation, document, historical fast chronology; preserve Hebrew."
+      },
+      {
+        "author": "john-calvin",
+        "id": "sword:calvincommentaries:ROM.8.2-2:246:833984:5253",
+        "disposition": "PILOT_NAVIGATION",
+        "reader_text_sha256": "bb638884a118a33e29c2d41e1be1aa8294920cf4f9c5ad40acdada863ae6ccb0",
+        "labels": 3,
+        "review": "PASS_SELF_REVIEW",
+        "note": "Calvin ROM8:2: three argument sections and source-edition comparative note confirmed by actual OSIS note 238; no false author attribution or OCR correction."
+      },
+      {
+        "author": "john-calvin",
+        "id": "sword:calvincommentaries:ROM.8.8-8:246:879033:2683",
+        "disposition": "PILOT_CONTINUOUS",
+        "reader_text_sha256": "2f413edbde3f0cfd16abd608f361887a3feaed22b5ad347ce0a9aa6d5e0b558c",
+        "labels": 0,
+        "review": "PASS_SELF_REVIEW",
+        "note": "Calvin ROM8:8: alternating English/Latin Scripture 8:9–11 after exposition stays inline; historic edition not verified."
+      },
+      {
+        "author": "jacob-lannom",
+        "id": "ACT.4.12",
+        "disposition": "PILOT_CONTINUOUS",
+        "reader_text_sha256": "9e42beaf9583b174c010cd824d705f4fd918e0b2381cb78aa7e916b121204336",
+        "labels": 0,
+        "review": "PASS_SELF_REVIEW",
+        "note": "Lannom ACT4:12 v1: concise coherent Christ-alone passage."
+      },
+      {
+        "author": "jacob-lannom",
+        "id": "ROM.12.17",
+        "disposition": "PILOT_NAVIGATION",
+        "reader_text_sha256": "c39b61a22ac60479552b8939aab9fc5933ac52b3fa4412e5a4d2d88b3823c146",
+        "labels": 6,
+        "review": "PASS_SELF_REVIEW",
+        "note": "Lannom ROM12:17 v2: six source-faithful paragraph concepts; no changes to pastoral voice."
+      },
+      {
+        "author": "jacob-lannom",
+        "id": "ROM",
+        "disposition": "PROTECTED_EXISTING_INTRO_SCOPE",
+        "reader_text_sha256": "65628e65d96454c97a6bcac0f2e1a263b28b3f86b13e71f6735ff8b2d73211a3",
+        "labels": 0,
+        "review": "PASS_SELF_REVIEW",
+        "note": "Lannom ROM overview v2: protected scope guard, not a replacement."
+      },
+      {
+        "author": "jacob-lannom",
+        "id": "ROM.12",
+        "disposition": "PROTECTED_EXISTING_INTRO_SCOPE",
+        "reader_text_sha256": "17ff12fe3640adb7b34ffb1bcae1b99bde4acd9bb6ae46ddca426d205b4ea2d4",
+        "labels": 0,
+        "review": "PASS_SELF_REVIEW",
+        "note": "Lannom ROM12 intro v4: protected scope guard, not a replacement."
+      }
+    ],
+    "limitations": [
+      "Deliberately selected small sample; no corpus-wide precision/recall estimate.",
+      "Preserve source apparatus and relevant context in any future semantic request and reading view.",
+      "Historical statements are attributed, not editorial endorsements.",
+      "KJV1769 text matched after typographic normalization, not historical printed edition identification.",
+      "Group descendants without overlapping parent/child stored ranges. No reader integration or owner release approval."
+    ]
+  },
+  "tokenizer": {
+    "name": "o200k_base",
+    "vocab_sha256": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d",
+    "mirror_repo": "tryAGI/Tiktoken",
+    "mirror_commit": "595bdf69bbbe80e26e430a55e731d565eb5e9507",
+    "mirror_blob": "fbc14c2e1e71f5f666d5513d8a94da81381fe0be",
+    "vocabulary_size": 199998,
+    "implementation": "Ordinary text BPE with official o200k_base Unicode pretokenization pattern (case-insensitive contractions expanded); no chat protocol or special-token overhead.",
+    "test_vectors": [
+      {
+        "text": "hello world",
+        "ids": [
+          24912,
+          2375
+        ]
+      },
+      {
+        "text": "Hello, world!",
+        "ids": [
+          13225,
+          11,
+          2375,
+          0
+        ]
+      },
+      {
+        "text": "2 + 2 = 4",
+        "ids": [
+          17,
+          659,
+          220,
+          17,
+          314,
+          220,
+          19
+        ]
+      },
+      {
+        "text": "お誕生日おめでとう",
+        "ids": [
+          8930,
+          9697,
+          243,
+          128225,
+          8930,
+          17693,
+          4344,
+          48669
+        ]
+      },
+      {
+        "text": "שלום",
+        "ids": [
+          106154
+        ]
+      },
+      {
+        "text": "",
+        "ids": []
+      }
+    ]
+  },
+  "token_measurements": {
+    "all_cases": {
+      "cases": 19,
+      "source_tokens": 11207,
+      "eligible_exposition_tokens": 8547,
+      "example_request_tokens": 10350,
+      "example_plan_tokens": 3955
+    },
+    "eligible_commentary": {
+      "cases": 17,
+      "source_tokens": 10323,
+      "eligible_exposition_tokens": 8547,
+      "example_request_tokens": 10350,
+      "example_plan_tokens": 3814
+    },
+    "navigation": {
+      "cases": 8,
+      "source_tokens": 9392,
+      "eligible_exposition_tokens": 7616,
+      "example_request_tokens": 8477,
+      "example_plan_tokens": 3031
+    },
+    "continuous": {
+      "cases": 9,
+      "source_tokens": 931,
+      "eligible_exposition_tokens": 931,
+      "example_request_tokens": 1873,
+      "example_plan_tokens": 783
+    },
+    "by_author": {
+      "matthew-henry": {
+        "cases": 2,
+        "source_tokens": 5878,
+        "eligible_exposition_tokens": 4562,
+        "example_request_tokens": 4782,
+        "example_plan_tokens": 1546
+      },
+      "john-gill": {
+        "cases": 3,
+        "source_tokens": 557,
+        "eligible_exposition_tokens": 455,
+        "example_request_tokens": 770,
+        "example_plan_tokens": 451
+      },
+      "adam-clarke": {
+        "cases": 3,
+        "source_tokens": 428,
+        "eligible_exposition_tokens": 428,
+        "example_request_tokens": 752,
+        "example_plan_tokens": 322
+      },
+      "jamieson-fausset-brown": {
+        "cases": 2,
+        "source_tokens": 497,
+        "eligible_exposition_tokens": 497,
+        "example_request_tokens": 719,
+        "example_plan_tokens": 285
+      },
+      "keil-delitzsch": {
+        "cases": 3,
+        "source_tokens": 935,
+        "eligible_exposition_tokens": 935,
+        "example_request_tokens": 1258,
+        "example_plan_tokens": 438
+      },
+      "john-calvin": {
+        "cases": 2,
+        "source_tokens": 1328,
+        "eligible_exposition_tokens": 970,
+        "example_request_tokens": 1187,
+        "example_plan_tokens": 369
+      },
+      "jacob-lannom": {
+        "cases": 4,
+        "source_tokens": 1584,
+        "eligible_exposition_tokens": 700,
+        "example_request_tokens": 882,
+        "example_plan_tokens": 544
+      }
+    },
+    "thresholds": [
+      {
+        "threshold_utf16": 500,
+        "selected": 10,
+        "nav_retained": 8,
+        "nav_missed": [],
+        "continuous_selected": [
+          "sword:kd:EST.9.2-3:18:188584:1063",
+          "sword:calvincommentaries:ROM.8.8-8:246:879033:2683"
+        ],
+        "tokens": {
+          "cases": 10,
+          "source_tokens": 9963,
+          "eligible_exposition_tokens": 8187,
+          "example_request_tokens": 9265,
+          "example_plan_tokens": 3228
+        }
+      },
+      {
+        "threshold_utf16": 1000,
+        "selected": 9,
+        "nav_retained": 8,
+        "nav_missed": [],
+        "continuous_selected": [
+          "sword:calvincommentaries:ROM.8.8-8:246:879033:2683"
+        ],
+        "tokens": {
+          "cases": 9,
+          "source_tokens": 9748,
+          "eligible_exposition_tokens": 7972,
+          "example_request_tokens": 8942,
+          "example_plan_tokens": 3142
+        }
+      },
+      {
+        "threshold_utf16": 1500,
+        "selected": 7,
+        "nav_retained": 7,
+        "nav_missed": [
+          "sword:clarke:EST.9.1-1:17:111814:2043"
+        ],
+        "continuous_selected": [],
+        "tokens": {
+          "cases": 7,
+          "source_tokens": 9093,
+          "eligible_exposition_tokens": 7317,
+          "example_request_tokens": 8071,
+          "example_plan_tokens": 2885
+        }
+      },
+      {
+        "threshold_utf16": 3000,
+        "selected": 4,
+        "nav_retained": 4,
+        "nav_missed": [
+          "helloao:john-gill:EST.9.22:item18",
+          "sword:clarke:EST.9.1-1:17:111814:2043",
+          "sword:jfb:EST.9.26-26:17:53876:2151",
+          "sword:kd:EST.9.30-32:18:204500:3196"
+        ],
+        "continuous_selected": [],
+        "tokens": {
+          "cases": 4,
+          "source_tokens": 7492,
+          "eligible_exposition_tokens": 5818,
+          "example_request_tokens": 6242,
+          "example_plan_tokens": 2134
+        }
+      }
+    ],
+    "stress_source_tokens": 28365,
+    "stress_chunk_tokens": 28385,
+    "stress_chunks": 19,
+    "definition": "Actual ordinary-text BPE token counts using checksum-matched o200k_base ranks and local JS implementation. Example request includes instruction and serialized selected text; example plan contains compact derivative fields. Not actual API inference, billing, hidden reasoning, or chat framing. Cross-validate official tokenizer library before production estimates; reduced request omits independently verified leading quote and apparatus only, never omit needed context."
+  },
+  "timing": {
+    "retrieval_wall_ms": 3220,
+    "tokenizer_hash_and_setup_ms": 3531,
+    "pilot_processing_wall_ms": 392,
+    "sum_entry_validation_and_tokenization_ms": 265,
+    "note": "Connector JS execution wall time; semantic drafting and review not isolated; no API inference usage/billing."
+  },
+  "stress_timing_ms": 307,
+  "gate_c_recommendation": "Read-only reproducible candidate extraction and bounded held-out evaluation, with author/length strata, actual approved inference token/latency/cost and independent review measurement before scaling. No full-corpus editorial processing or integration."
+}
