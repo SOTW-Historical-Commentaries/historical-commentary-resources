@@ -20492,7 +20492,14 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 12,
+        "offset_unit": "utf16_code_unit",
+        "reason": "heading_only_preserve_complete_indexed_fragment",
+        "source_fragment_sha256": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -20516,7 +20523,14 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 12,
+        "offset_unit": "utf16_code_unit",
+        "reason": "heading_only_preserve_complete_indexed_fragment",
+        "source_fragment_sha256": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -20540,7 +20554,14 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 12,
+        "offset_unit": "utf16_code_unit",
+        "reason": "heading_only_preserve_complete_indexed_fragment",
+        "source_fragment_sha256": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -20564,7 +20585,14 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 12,
+        "offset_unit": "utf16_code_unit",
+        "reason": "heading_only_preserve_complete_indexed_fragment",
+        "source_fragment_sha256": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -20588,7 +20616,14 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 12,
+        "offset_unit": "utf16_code_unit",
+        "reason": "heading_only_preserve_complete_indexed_fragment",
+        "source_fragment_sha256": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -20643,7 +20678,14 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 12,
+        "offset_unit": "utf16_code_unit",
+        "reason": "heading_only_preserve_complete_indexed_fragment",
+        "source_fragment_sha256": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -20667,7 +20709,14 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 12,
+        "offset_unit": "utf16_code_unit",
+        "reason": "heading_only_preserve_complete_indexed_fragment",
+        "source_fragment_sha256": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -20691,7 +20740,14 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 12,
+        "offset_unit": "utf16_code_unit",
+        "reason": "heading_only_preserve_complete_indexed_fragment",
+        "source_fragment_sha256": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -20715,7 +20771,14 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 12,
+        "offset_unit": "utf16_code_unit",
+        "reason": "heading_only_preserve_complete_indexed_fragment",
+        "source_fragment_sha256": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -20739,7 +20802,14 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 12,
+        "offset_unit": "utf16_code_unit",
+        "reason": "heading_only_preserve_complete_indexed_fragment",
+        "source_fragment_sha256": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -20763,7 +20833,14 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 12,
+        "offset_unit": "utf16_code_unit",
+        "reason": "heading_only_preserve_complete_indexed_fragment",
+        "source_fragment_sha256": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -20787,7 +20864,14 @@
       "indexed_books": [
         "PRO"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous",
+      "editorial_disposition": {
+        "text_length": 12,
+        "offset_unit": "utf16_code_unit",
+        "reason": "heading_only_preserve_complete_indexed_fragment",
+        "source_fragment_sha256": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d"
+      }
     },
     {
       "author_id": "adam-clarke",
@@ -76312,6 +76396,101 @@
       ],
       "source_scope_observations": [
         "Proverbs 3–14 index only the Introduction heading; underlying entries contain additional introductory material. Preserve indexed fragments and flag extraction scope/completeness. Identical heading hashes do not merge distinct source identities. Source wording and moral applications remain Clarke's views. Missing separated reader spans: PRO.3. Independent raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "0dc7a6fb3225ceac7e18932d5ae6f005b4d97d38",
+      "method": "Checkpoint 179: individually checked Adam Clarke Proverbs 15–26 (12 distinct indexed introductions); heading-only fragments preserved",
+      "records": [],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PRO.15:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PRO.16:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PRO.17:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PRO.18:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PRO.19:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PRO.20:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PRO.21:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PRO.22:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PRO.23:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PRO.24:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PRO.25:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:PRO.26:P:introduction",
+          "hash": "5596f9acbbe09793ea1e9cf3931ca030e736cc97a71be7e47d01eacb48d5eb3d",
+          "length": 12,
+          "reason": "heading_only_preserve_complete_indexed_fragment"
+        }
+      ],
+      "source_scope_observations": [
+        "Proverbs 15–26 index only the Introduction heading; underlying entries contain additional introductory material. Preserve indexed fragments and flag extraction scope/completeness. Identical heading hashes do not merge distinct source identities. Source wording and moral applications remain Clarke's views. Missing separated reader spans: PRO.24. Independent raw archive checksum pending."
       ]
     }
   ]
