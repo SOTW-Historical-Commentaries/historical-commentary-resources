@@ -3,9 +3,9 @@
   "date": "2026-12-08",
   "source_main": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
   "checkpoint_branch": "commentary-navigation-gate-a-2026-12-08",
-  "gate": "B",
-  "status": "PASS_BOUNDED_PILOT_SELF_REVIEW",
-  "prior_checkpoint": "004467f61432efcaff99170cdfa9de583408ad8a",
+  "gate": "C",
+  "status": "C1_CONNECTOR_REPLAY_PASS_CLI_HOSTED_PENDING",
+  "prior_checkpoint": "494a255752885cbe81725a4395f52382afaa1068",
   "verified": {
     "manifest_books": 66,
     "chapter_files": 7134,
@@ -41,13 +41,13 @@
     "under1500_utf16": 59643
   },
   "pending": [
-    "Gate C: validate standalone replay driver, calibrate held-out cases and measure actual inference and reviewer burden before scaling",
-    "Owner/independent editorial acceptance and release decision; no production integration authorized"
+    "Hosted standalone CLI syntax and restart verification; re-read hash-verified Gate A archive for held-out selection",
+    "C2-C6 deterministic triage, independent held-out review, actual inference and scale decision"
   ],
   "editorial_entries_processed": 17,
   "reader_changed": false,
   "source_changed": false,
-  "next_cursor": "Gate B bounded pilot passed structural verification and assistant source review. Read checkpoints/gate-b-final-assessment.md and pilot/v1/pilot-review.json; review Henry Esther 9 outlines. Gate C: scalable design and bounded held-out calibration only; no full-corpus editorial or production integration without explicit authorization.",
+  "next_cursor": "Gate C1: run standalone replay.cjs on pinned clean checkout; verify archived Gate A inventory and compare output digest; then C2/C3 stratified calibration and C4 approved inference. No corpus-wide editorial processing.",
   "execution": {
     "branch": "commentary-navigation-census-run-2026-12-08",
     "commit": "5d6967ccfa73ead8a715602680228675d280951b",
@@ -100,5 +100,16 @@
     "reader_changed": false,
     "source_changed": false
   },
-  "full_corpus_editorial_entries_processed": 0
+  "full_corpus_editorial_entries_processed": 0,
+  "gate_c": {
+    "c1": "PASS_CONNECTOR_REPLAY_HOSTED_CLI_PENDING",
+    "cases": 19,
+    "sections": 59,
+    "negative_tests": 10,
+    "replay_digest": "316cc4e7495f4830b786e9d821c5c164f29bcf12b1b4102182681212be4b4605",
+    "local_dns_blocked": true,
+    "hosted_cli_run": false,
+    "independent_review": false,
+    "actual_inference": false
+  }
 }

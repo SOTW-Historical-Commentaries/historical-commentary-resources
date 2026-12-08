@@ -1,0 +1,28 @@
+{
+  "status": "PASS_CONNECTOR_REPLAY_HOSTED_CLI_PENDING",
+  "source_commit": "6cf36613ec7929e477bc3aa7e25c61332bdf9470",
+  "checkpoint": "494a255752885cbe81725a4395f52382afaa1068",
+  "core_sha256": "f7cd08fd0394b5f88dd922a89068e4f478fa80bdeaf3ff7171544e4db2742543",
+  "evidence_sha256": "689088b2c2527b8921b5feabe437c4589300c34936536f752cfef7e002915905",
+  "cases": 19,
+  "sections": 59,
+  "source_blob_and_reader_hash_matches": 19,
+  "exact_reconstruction": 19,
+  "negative_tests": [
+    "changed source byte",
+    "overlap",
+    "gap",
+    "duplicate section id",
+    "modified slice hash",
+    "missing final section",
+    "truncated quote",
+    "unresolved parent",
+    "ambiguous anchor",
+    "surrogate pair midpoint"
+  ],
+  "reader_helper_hash": "b015b389d4ccf9966cb18d0f0418d1f9277d4e52cd475a5ca84b83cf08a852b0",
+  "digest": "316cc4e7495f4830b786e9d821c5c164f29bcf12b1b4102182681212be4b4605",
+  "restart_in_memory_equal": true,
+  "cli_preflight": "new Function parse only; Node and persistent restart pending",
+  "note": "Replayed unchanged saved plans against pinned source blobs and reader helpers; verified against stored plan hashes. No independent editorial acceptance. Gate A raw archive and filesystem CLI replay pending."
+}
