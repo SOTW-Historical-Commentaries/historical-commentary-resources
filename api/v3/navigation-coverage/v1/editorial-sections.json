@@ -37240,6 +37240,305 @@
           "end": 1758
         }
       ]
+    },
+    "ce1996654cae32cd4fb5635dbaaf5b0cc38a22679019901a5c5012030b408559": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.46:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/46.json",
+        "chapter_file_sha256": "ca7398e6b5bd2f29376c8bc2e8dd0828fc1abeb3dc19aca8f62c148a3b1aa9f2",
+        "section_id": "nav:adam-clarke:JER.46:P:introduction",
+        "source_entry_id": "sword:clarke:JER.46.1-1:24:487747:3224",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "ce1996654cae32cd4fb5635dbaaf5b0cc38a22679019901a5c5012030b408559",
+        "character_span": [
+          33,
+          2572
+        ]
+      },
+      "text_length": 1944,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.46:P:introduction:reading:1",
+          "title": "The two prophecies and the battle of Carchemish",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 673
+        },
+        {
+          "id": "nav:adam-clarke:JER.46:P:introduction:reading:2",
+          "title": "Egypt's confidence and overthrow",
+          "heading_kind": "editorial",
+          "start": 673,
+          "end": 1208
+        },
+        {
+          "id": "nav:adam-clarke:JER.46:P:introduction:reading:3",
+          "title": "The later overthrow of Egypt",
+          "heading_kind": "editorial",
+          "start": 1208,
+          "end": 1440
+        },
+        {
+          "id": "nav:adam-clarke:JER.46:P:introduction:reading:4",
+          "title": "Israel's preservation and restoration",
+          "heading_kind": "editorial",
+          "start": 1440,
+          "end": 1944
+        }
+      ]
+    },
+    "4b99ea02ab779f4ff0056d853d134987ef35a2204ba5d270dd6af7d319ace702": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.48:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/48.json",
+        "chapter_file_sha256": "f54796cd79a3cd2b23202cc8b552388ce4a300b4f2465a35b668465933e970d5",
+        "section_id": "nav:adam-clarke:JER.48:P:introduction",
+        "source_entry_id": "sword:clarke:JER.48.1-1:24:512450:5064",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "4b99ea02ab779f4ff0056d853d134987ef35a2204ba5d270dd6af7d319ace702",
+        "character_span": [
+          33,
+          3932
+        ]
+      },
+      "text_length": 2971,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.48:P:introduction:reading:1",
+          "title": "Moab's desolation and the imagery of mourning",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 594
+        },
+        {
+          "id": "nav:adam-clarke:JER.48:P:introduction:reading:2",
+          "title": "Chemosh's captivity and the severity of judgment",
+          "heading_kind": "editorial",
+          "start": 594,
+          "end": 1270
+        },
+        {
+          "id": "nav:adam-clarke:JER.48:P:introduction:reading:3",
+          "title": "Prosperity, pride and Moab's downfall",
+          "heading_kind": "editorial",
+          "start": 1270,
+          "end": 1665
+        },
+        {
+          "id": "nav:adam-clarke:JER.48:P:introduction:reading:4",
+          "title": "Reports of defeat and the cup of judgment",
+          "heading_kind": "editorial",
+          "start": 1665,
+          "end": 2338
+        },
+        {
+          "id": "nav:adam-clarke:JER.48:P:introduction:reading:5",
+          "title": "Images of distress and the surviving remnant",
+          "heading_kind": "editorial",
+          "start": 2338,
+          "end": 2971
+        }
+      ]
+    },
+    "4b96aa7e2b8cddb84c21e2a7ae41dad5665153732dad33c70dbb8d7f45006fd1": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.49:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/49.json",
+        "chapter_file_sha256": "33ebb7b8164fb287b7b2a3e14c7bb2b245514507e7c5a8252aa56db0cc115990",
+        "section_id": "nav:adam-clarke:JER.49:P:introduction",
+        "source_entry_id": "sword:clarke:JER.49.1-1:24:528508:3610",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "4b96aa7e2b8cddb84c21e2a7ae41dad5665153732dad33c70dbb8d7f45006fd1",
+        "character_span": [
+          33,
+          2480
+        ]
+      },
+      "text_length": 1798,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.49:P:introduction:reading:1",
+          "title": "Ammon and Edom",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 783
+        },
+        {
+          "id": "nav:adam-clarke:JER.49:P:introduction:reading:2",
+          "title": "Damascus, Kedar and Hazor",
+          "heading_kind": "editorial",
+          "start": 783,
+          "end": 935
+        },
+        {
+          "id": "nav:adam-clarke:JER.49:P:introduction:reading:3",
+          "title": "Elam's dispersion and restoration",
+          "heading_kind": "editorial",
+          "start": 935,
+          "end": 1142
+        },
+        {
+          "id": "nav:adam-clarke:JER.49:P:introduction:reading:4",
+          "title": "Clarke's broader prophetic interpretation",
+          "heading_kind": "editorial",
+          "start": 1142,
+          "end": 1798
+        }
+      ]
+    },
+    "10ef71d376f53add05d5af50ee9e32bafd3a97ed93eff23d5b617160271b9891": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.50:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/50.json",
+        "chapter_file_sha256": "b856a7a2ac14fe44a87a93cbadd352a0265ce0c37a75c24aa4cb6d2d2f4e6fc3",
+        "section_id": "nav:adam-clarke:JER.50:P:introduction",
+        "source_entry_id": "sword:clarke:JER.50.1-1:24:545732:3079",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "10ef71d376f53add05d5af50ee9e32bafd3a97ed93eff23d5b617160271b9891",
+        "character_span": [
+          33,
+          2339
+        ]
+      },
+      "text_length": 1619,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.50:P:introduction:reading:1",
+          "title": "Babylon's fall and Israel's restoration",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 742
+        },
+        {
+          "id": "nav:adam-clarke:JER.50:P:introduction:reading:2",
+          "title": "Flight from Babylon and judgment on oppression",
+          "heading_kind": "editorial",
+          "start": 742,
+          "end": 1195
+        },
+        {
+          "id": "nav:adam-clarke:JER.50:P:introduction:reading:3",
+          "title": "Judgment on Chaldea and its sudden fall",
+          "heading_kind": "editorial",
+          "start": 1195,
+          "end": 1619
+        }
+      ]
+    },
+    "9dbff71923ebb1b59632940961e3ddcd004c4271b24c18cc3c291804df1e6033": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.51:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/51.json",
+        "chapter_file_sha256": "ea08673c554ddb9a8e5228aa83a13ea0c4286510f7d00def7a68efd70f40a84d",
+        "section_id": "nav:adam-clarke:JER.51:P:introduction",
+        "source_entry_id": "sword:clarke:JER.51.1-1:24:566506:3482",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "9dbff71923ebb1b59632940961e3ddcd004c4271b24c18cc3c291804df1e6033",
+        "character_span": [
+          33,
+          3076
+        ]
+      },
+      "text_length": 2434,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.51:P:introduction:reading:1",
+          "title": "Babylon's ruin and the contrast with Israel's God",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 692
+        },
+        {
+          "id": "nav:adam-clarke:JER.51:P:introduction:reading:2",
+          "title": "The invasion and images of desolation",
+          "heading_kind": "editorial",
+          "start": 692,
+          "end": 1415
+        },
+        {
+          "id": "nav:adam-clarke:JER.51:P:introduction:reading:3",
+          "title": "Escape and further images of judgment",
+          "heading_kind": "editorial",
+          "start": 1415,
+          "end": 1717
+        },
+        {
+          "id": "nav:adam-clarke:JER.51:P:introduction:reading:4",
+          "title": "Seraiah's sign and Clarke's Apocalypse connection",
+          "heading_kind": "editorial",
+          "start": 1717,
+          "end": 2434
+        }
+      ]
+    },
+    "39c74a0da4cd0f4cbf61f1a475cd862823bad1e8301838d6663e39ee9522c470": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.52:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/52.json",
+        "chapter_file_sha256": "34fce1aace287fd35b45a2fcfb2169e4509ed5612511d77f80d9405bab94e238",
+        "section_id": "nav:adam-clarke:JER.52:P:introduction",
+        "source_entry_id": "sword:clarke:JER.52.1-1:24:590919:2946",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "39c74a0da4cd0f4cbf61f1a475cd862823bad1e8301838d6663e39ee9522c470",
+        "character_span": [
+          33,
+          2751
+        ]
+      },
+      "text_length": 1818,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.52:P:introduction:reading:1",
+          "title": "Authorship conjecture and the fall of Jerusalem",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 947
+        },
+        {
+          "id": "nav:adam-clarke:JER.52:P:introduction:reading:2",
+          "title": "Destruction of the city and temple",
+          "heading_kind": "editorial",
+          "start": 947,
+          "end": 1265
+        },
+        {
+          "id": "nav:adam-clarke:JER.52:P:introduction:reading:3",
+          "title": "Captive counts and Jehoiachin's release",
+          "heading_kind": "editorial",
+          "start": 1265,
+          "end": 1818
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -48222,6 +48521,121 @@
       "source_scope_observations": [
         "Clarke's historical chronology in Jeremiah 35–36, poetic interpretation in Jeremiah 43 and linkage of Jeremiah 45 to chapter 36 retained as source claims. Apparent wording anomalies Jeremiah 36 'some of has princes', Jeremiah 44 'judgments indicted' preserved; no independent historical certification or source correction.",
         "Missing separated reader spans: JER.43. Independent raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "ef59145dd350013062062d90ada6b99f86a4c3a5",
+      "method": "Checkpoint 191: individual source review, natural thematic transitions, compact coherent introductions retained",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.46:P:introduction",
+          "hash": "ce1996654cae32cd4fb5635dbaaf5b0cc38a22679019901a5c5012030b408559",
+          "sections": 4,
+          "length": 1944,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 673
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.48:P:introduction",
+          "hash": "4b99ea02ab779f4ff0056d853d134987ef35a2204ba5d270dd6af7d319ace702",
+          "sections": 5,
+          "length": 2971,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 676
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.49:P:introduction",
+          "hash": "4b96aa7e2b8cddb84c21e2a7ae41dad5665153732dad33c70dbb8d7f45006fd1",
+          "sections": 4,
+          "length": 1798,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 783
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.50:P:introduction",
+          "hash": "10ef71d376f53add05d5af50ee9e32bafd3a97ed93eff23d5b617160271b9891",
+          "sections": 3,
+          "length": 1619,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 742
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.51:P:introduction",
+          "hash": "9dbff71923ebb1b59632940961e3ddcd004c4271b24c18cc3c291804df1e6033",
+          "sections": 4,
+          "length": 2434,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 723
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.52:P:introduction",
+          "hash": "39c74a0da4cd0f4cbf61f1a475cd862823bad1e8301838d6663e39ee9522c470",
+          "sections": 3,
+          "length": 1818,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 947
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.47:P:introduction",
+          "hash": "299e5c544163e2058829eebcc7df81281c424bc79c0b0aff866df6382296b411",
+          "length": 509,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:LAM.2:P:introduction",
+          "hash": "4c63b459e352ba0a6ecf5effbde63ff06ac1788d960887490edbdae0a3fb1897",
+          "length": 365,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:LAM.3:P:introduction",
+          "hash": "c29dc4db3465f884ad190c38a0ce494b1d8ba33fd2c6201da32b4a56301207c1",
+          "length": 555,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:LAM.4:P:introduction",
+          "hash": "fc610a847c7d6c0352cb93465c1952920acb23a2f388241a74bfd88c3eb24268",
+          "length": 534,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:LAM.5:P:introduction",
+          "hash": "2be370cd1d511ca6c4a97d8e097cfbaadd89c7883347f0c2eac6622dbceefb41",
+          "length": 205,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.2:P:introduction",
+          "hash": "d03466b257b15267d29fb5469a264d994591e88499b69781e3d3d46de2fbe33d",
+          "length": 673,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Clarke's historical and chronological conjectures concerning Egypt, Tyre, Moab, Babylon and Ezra, prophetic applications to Israel and Revelation, Lowth attribution and period polemical language preserved without independent certification. Jeremiah 49 'It wilt' and 'antichrtstian', Jeremiah 52 repeated 2Kgs 24:18-20, Lamentations 2 'In thus', Lamentations 4 'sate' and Ezekiel 2 'well expose' retained as indexed.",
+        "Missing separated reader spans: none. Independent raw archive checksum pending."
       ]
     }
   ]

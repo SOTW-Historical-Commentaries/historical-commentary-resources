@@ -8409,7 +8409,8 @@
       "indexed_books": [
         "EZK"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -15051,7 +15052,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -15075,7 +15077,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -15099,7 +15102,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -15123,7 +15127,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -15172,7 +15177,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -15196,7 +15202,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -15220,7 +15227,8 @@
       "indexed_books": [
         "JER"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "curated_serialized_reconstruction_pass"
     },
     {
       "author_id": "adam-clarke",
@@ -16652,7 +16660,8 @@
       "indexed_books": [
         "LAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -16676,7 +16685,8 @@
       "indexed_books": [
         "LAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -16700,7 +16710,8 @@
       "indexed_books": [
         "LAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -16724,7 +16735,8 @@
       "indexed_books": [
         "LAM"
       ],
-      "editorial_status": "pending_source_review"
+      "editorial_status": "pending_source_review",
+      "editorial_plan_status": "reviewed_continuous"
     },
     {
       "author_id": "adam-clarke",
@@ -78238,6 +78250,121 @@
       "source_scope_observations": [
         "Clarke's historical chronology in Jeremiah 35–36, poetic interpretation in Jeremiah 43 and linkage of Jeremiah 45 to chapter 36 retained as source claims. Apparent wording anomalies Jeremiah 36 'some of has princes', Jeremiah 44 'judgments indicted' preserved; no independent historical certification or source correction.",
         "Missing separated reader spans: JER.43. Independent raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "ef59145dd350013062062d90ada6b99f86a4c3a5",
+      "method": "Checkpoint 191: individual source review, natural thematic transitions, compact coherent introductions retained",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.46:P:introduction",
+          "hash": "ce1996654cae32cd4fb5635dbaaf5b0cc38a22679019901a5c5012030b408559",
+          "sections": 4,
+          "length": 1944,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 673
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.48:P:introduction",
+          "hash": "4b99ea02ab779f4ff0056d853d134987ef35a2204ba5d270dd6af7d319ace702",
+          "sections": 5,
+          "length": 2971,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 676
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.49:P:introduction",
+          "hash": "4b96aa7e2b8cddb84c21e2a7ae41dad5665153732dad33c70dbb8d7f45006fd1",
+          "sections": 4,
+          "length": 1798,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 783
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.50:P:introduction",
+          "hash": "10ef71d376f53add05d5af50ee9e32bafd3a97ed93eff23d5b617160271b9891",
+          "sections": 3,
+          "length": 1619,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 742
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.51:P:introduction",
+          "hash": "9dbff71923ebb1b59632940961e3ddcd004c4271b24c18cc3c291804df1e6033",
+          "sections": 4,
+          "length": 2434,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 723
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.52:P:introduction",
+          "hash": "39c74a0da4cd0f4cbf61f1a475cd862823bad1e8301838d6663e39ee9522c470",
+          "sections": 3,
+          "length": 1818,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 947
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.47:P:introduction",
+          "hash": "299e5c544163e2058829eebcc7df81281c424bc79c0b0aff866df6382296b411",
+          "length": 509,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:LAM.2:P:introduction",
+          "hash": "4c63b459e352ba0a6ecf5effbde63ff06ac1788d960887490edbdae0a3fb1897",
+          "length": 365,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:LAM.3:P:introduction",
+          "hash": "c29dc4db3465f884ad190c38a0ce494b1d8ba33fd2c6201da32b4a56301207c1",
+          "length": 555,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:LAM.4:P:introduction",
+          "hash": "fc610a847c7d6c0352cb93465c1952920acb23a2f388241a74bfd88c3eb24268",
+          "length": 534,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:LAM.5:P:introduction",
+          "hash": "2be370cd1d511ca6c4a97d8e097cfbaadd89c7883347f0c2eac6622dbceefb41",
+          "length": 205,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:EZK.2:P:introduction",
+          "hash": "d03466b257b15267d29fb5469a264d994591e88499b69781e3d3d46de2fbe33d",
+          "length": 673,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Clarke's historical and chronological conjectures concerning Egypt, Tyre, Moab, Babylon and Ezra, prophetic applications to Israel and Revelation, Lowth attribution and period polemical language preserved without independent certification. Jeremiah 49 'It wilt' and 'antichrtstian', Jeremiah 52 repeated 2Kgs 24:18-20, Lamentations 2 'In thus', Lamentations 4 'sate' and Ezekiel 2 'well expose' retained as indexed.",
+        "Missing separated reader spans: none. Independent raw archive checksum pending."
       ]
     }
   ]
