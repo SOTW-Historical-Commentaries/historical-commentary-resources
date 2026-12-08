@@ -37189,6 +37189,57 @@
           "end": 1260
         }
       ]
+    },
+    "179fefa70d7c4dd076986295765f28e267ede813180dcad4ed4c57c9abfa7e9a": {
+      "author_id": "adam-clarke",
+      "section_id": "nav:adam-clarke:JER.36:P:introduction",
+      "role": "chapter_introduction",
+      "source": {
+        "chapter_file": "api/v3/snapshots/structured-jeremiah-2026-11-09/authors/adam-clarke/JER/36.json",
+        "chapter_file_sha256": "105539ede43a8c3985238d4abdbfcef9d188eacebb227b357eabec93d159e751",
+        "section_id": "nav:adam-clarke:JER.36:P:introduction",
+        "source_entry_id": "sword:clarke:JER.36.1-1:24:424849:2873",
+        "source_record_kind": null,
+        "source_marker_index": null,
+        "fragment_sha256": "179fefa70d7c4dd076986295765f28e267ede813180dcad4ed4c57c9abfa7e9a",
+        "character_span": [
+          33,
+          2490
+        ]
+      },
+      "text_length": 1758,
+      "offset_unit": "utf16_code_unit",
+      "status": "curated",
+      "sections": [
+        {
+          "id": "nav:adam-clarke:JER.36:P:introduction:reading:1",
+          "title": "The roll commissioned and read publicly",
+          "heading_kind": "editorial",
+          "start": 0,
+          "end": 872
+        },
+        {
+          "id": "nav:adam-clarke:JER.36:P:introduction:reading:2",
+          "title": "The princes hear the roll and advise concealment",
+          "heading_kind": "editorial",
+          "start": 872,
+          "end": 1145
+        },
+        {
+          "id": "nav:adam-clarke:JER.36:P:introduction:reading:3",
+          "title": "The king burns the roll",
+          "heading_kind": "editorial",
+          "start": 1145,
+          "end": 1504
+        },
+        {
+          "id": "nav:adam-clarke:JER.36:P:introduction:reading:4",
+          "title": "The prophecies rewritten with additions",
+          "heading_kind": "editorial",
+          "start": 1504,
+          "end": 1758
+        }
+      ]
     }
   },
   "migration_audit": {
@@ -48071,6 +48122,106 @@
       ],
       "source_scope_observations": [
         "Preserve Clarke's historical and theological interpretations of the seventy years, future restoration, Messiah, and the historical polemical language of Jeremiah 30, including time-bound assertions; Blayney's extended quotation in Jeremiah 31 remains attributed. Apparent source anomalies include Jeremiah 22:14, Jeremiah 26 'commend' and 'hack', Jeremiah 27 'voted', Jeremiah 28 'its the seventh month', Jeremiah 31 'another' and 'Gospel tines', Jeremiah 33 'Thus leads'. These remain unchanged; no independent certification or source corrections. All twelve have separated reader spans. Independent raw archive checksum pending."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "baseline_commit": "bc0c027da6136be8647fd16c985afa180ba21182",
+      "method": "Checkpoint 190: individual source review, natural thematic transitions, compact coherent introductions retained",
+      "records": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.36:P:introduction",
+          "hash": "179fefa70d7c4dd076986295765f28e267ede813180dcad4ed4c57c9abfa7e9a",
+          "sections": 4,
+          "length": 1758,
+          "scope_status": "pending_source_review",
+          "full_text_preserved": true,
+          "maximum_section_length": 872
+        }
+      ],
+      "continuous_dispositions": [
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.34:P:introduction",
+          "hash": "97de95adb8952c293b254c1806e909be8cff0a63315205b0639994a0e49e952c",
+          "length": 802,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.35:P:introduction",
+          "hash": "1ff311f346828e8f4db1ed4827c5b17b850fbebbe80a92d4ba4eb67390d8358f",
+          "length": 599,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.37:P:introduction",
+          "hash": "1701f8f6380e4cd6688d6a662357d38b6dad3b1ae0d1969311d66893385caeba",
+          "length": 598,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.38:P:introduction",
+          "hash": "78552a8cf44a4ffb5e42e6fb93311aad4093589ce60c4d33a08e6136930b732d",
+          "length": 678,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.39:P:introduction",
+          "hash": "14ffe2c906c8d1bb47b215ed6680479a263f1735b0946904e46c9940fc1ad6c5",
+          "length": 596,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.40:P:introduction",
+          "hash": "af0566d2551081a506be536b314486226aa600655435bd2d874d7d3d47907c44",
+          "length": 744,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.41:P:introduction",
+          "hash": "0dc6ed3e9a25b23a5b946efa1fa2f0d0e7f823fd16130d60d6c15fd2a6a7124d",
+          "length": 264,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.42:P:introduction",
+          "hash": "eb83e64080c52ddde07cc60429e0021bc32f795f97dd009926c9dd6917eb593e",
+          "length": 313,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.43:P:introduction",
+          "hash": "2727ec7c20a1d4c3e6b82ec4799b65635809c607194a8203b3d4297df4d8d0ce",
+          "length": 684,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.44:P:introduction",
+          "hash": "c6993d153e61e0b150b422378f2011eded8ae90ba11685769a55325e50e372fe",
+          "length": 295,
+          "reason": "short_introduction_preserve_complete_text"
+        },
+        {
+          "title": "Introduction",
+          "section_id": "nav:adam-clarke:JER.45:P:introduction",
+          "hash": "cbc04874e71a90dd812c99fc73d083ccdc1094f440e16fa604853fd063635059",
+          "length": 749,
+          "reason": "short_introduction_preserve_complete_text"
+        }
+      ],
+      "source_scope_observations": [
+        "Clarke's historical chronology in Jeremiah 35–36, poetic interpretation in Jeremiah 43 and linkage of Jeremiah 45 to chapter 36 retained as source claims. Apparent wording anomalies Jeremiah 36 'some of has princes', Jeremiah 44 'judgments indicted' preserved; no independent historical certification or source correction.",
+        "Missing separated reader spans: JER.43. Independent raw archive checksum pending."
       ]
     }
   ]
