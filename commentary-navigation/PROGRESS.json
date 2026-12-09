@@ -48,7 +48,7 @@
   "editorial_entries_processed": 17,
   "reader_changed": false,
   "source_changed": false,
-  "next_cursor": "Checkpoint 09: launch the single isolated offline verification workflow on commentary-navigation-gate-c4-offline-run-2026-12-08; validate C2/C3 standalone replay, C4 73-request disk resume, official tokenizer SDK parity and synthetic ingest/quarantine. Then owner authorization and approved inference channel for the bounded 73-case benchmark; independent C3 acceptance and long-entry semantic evaluation remain open. No production writes or broad editorial rollout.",
+  "next_cursor": "Checkpoint 09A: run original isolated offline verification workflow at 666baf5cd4be28498e20215a85803ed99da1f79c; do not merge. Cost preflight supplement at 9587057f6803892d9f89115b03b6d7c09e5b9df4. Verify owner's existing plan/credit balance and no-overage channel before any inference; no additional expense without explicit owner approval. Continue offline only; independent C3 review and semantic stitching remain open.",
   "execution": {
     "branch": "commentary-navigation-census-run-2026-12-08",
     "commit": "5d6967ccfa73ead8a715602680228675d280951b",
@@ -365,5 +365,45 @@
       "shards": 8,
       "automatic_retries": false
     }
+  },
+  "cost_preflight": {
+    "status": "PASS_OFFLINE_COST_AND_MANIFEST_ARITHMETIC_ONLY",
+    "date": "2026-12-08",
+    "code_commit": "9587057f6803892d9f89115b03b6d7c09e5b9df4",
+    "path": "commentary-navigation/gate-c/cost-preflight-v1.mjs",
+    "census_entries": 92016,
+    "census_words": 31446572,
+    "benchmark_requests": 73,
+    "shards": 8,
+    "negative_tests_rejected": 7,
+    "standard_benchmark_estimate": 1.47863175,
+    "batch_benchmark_estimate": 0.739315875,
+    "batch_cost_scenarios": {
+      "henry_all": [
+        8.21,
+        12.03,
+        19.68
+      ],
+      "long_3000": [
+        25.52,
+        39.11,
+        66.28
+      ],
+      "medium_1500": [
+        47.65,
+        76.79,
+        135.06
+      ],
+      "all": [
+        115.99,
+        198.8,
+        364.43
+      ]
+    },
+    "actual_inference": false,
+    "paid_expenses_authorized": false,
+    "owner_subscription_verified": false,
+    "additional_cash_spend_authorized": false,
+    "notes": "Owner directed zero-extra-expense development, investigate existing API credits and subscription-based execution before any spending. Prices and benefits checked 2026-12-08; estimates not actual costs. No new author plans or source changes; original C4 hosted runtime gate pending. Core preflight functions executed through connector on pinned census/manifest; local independent cost calculator agrees; standalone saved CLI not executed in hosted checkout."
   }
 }
