@@ -2277,6 +2277,40 @@ function displayCommentaryChooser(){
  }
 
 }
+
+// Henry-only precomputed Scripture ranges; any unavailable or stale metadata fails open.
+const henryCompactionRoot='https://raw.githubusercontent.com/SOTW-Original-Languages/original-language-resources/ac18ece5fdf23dc947ee30bae483e24a34ac9c26/commentary-navigation/henry-compaction-v2/';
+const henryCompactionCache=new Map();
+async function henrySha(value){
+ const bytes=typeof value==='string'?new TextEncoder().encode(value):value;
+ return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
+}
+function henryLoadCompaction(book){
+ if(!henryCompactionCache.has(book))henryCompactionCache.set(book,(async()=>{
+  const manifest=await getJson(henryCompactionRoot+'manifest.json');
+  if(manifest.algorithm!=='curve-35-v1'||manifest.source_commit!=='6cf36613ec7929e477bc3aa7e25c61332bdf9470'||manifest.files?.length!==66)throw Error('Invalid Henry manifest');
+  const meta=manifest.files.find(x=>x.file===book+'.json');if(!meta)throw Error('Missing Henry book');
+  const response=await fetch(henryCompactionRoot+meta.file);if(!response.ok)throw Error('Henry metadata unavailable');
+  const bytes=await response.arrayBuffer();if(await henrySha(bytes)!==meta.sha256)throw Error('Henry checksum mismatch');
+  const data=JSON.parse(new TextDecoder().decode(bytes));
+  if(data.book!==book||data.algorithm!==manifest.algorithm||data.source_commit!==manifest.source_commit||data.rows.length!==meta.records||data.rows.filter(x=>x.range).length!==meta.candidates)throw Error('Henry book mismatch');
+  const rows=new Map(data.rows.map(x=>[x.id,x]));if(rows.size!==data.rows.length)throw Error('Duplicate Henry IDs');return rows;
+ })().catch(()=>null));
+ return henryCompactionCache.get(book);
+}
+async function appendHenryCompaction(unit,bodyText,entry,rows){
+ const text=bodyText.trim(),row=rows?.get(entry.entry_id),q=row?.range;
+ if(!q||row.source_record_sha256!==entry.source_record_sha256||row.reader_length!==text.length||!Number.isInteger(q.start)||!Number.isInteger(q.end)||q.start<0||q.end>text.length||q.start>=q.end){appendVisibleCommentary(unit,bodyText);return;}
+ try{
+  if(await henrySha(text)!==row.reader_sha256||await henrySha(text.slice(q.start,q.end))!==q.slice_sha256){appendVisibleCommentary(unit,bodyText);return;}
+ }catch{appendVisibleCommentary(unit,bodyText);return;}
+ appendVisibleCommentary(unit,text.slice(0,q.start));
+ const details=document.createElement('details');details.className='more-resource historical-preface-part';
+ const summary=document.createElement('summary');summary.textContent='Scripture Quotation';details.append(summary);
+ appendVisibleCommentary(details,text.slice(q.start,q.end));unit.append(details);
+ appendVisibleCommentary(unit,text.slice(q.end));
+}
+
 function appendVisibleCommentary(container,text){
  const t=String(text||'').trim();if(!t)return;
  const prose=document.createElement('p');prose.className='copy';prose.textContent=t;container.append(prose);
@@ -2364,7 +2398,7 @@ function openAuthorCommentary(author){
  if(!inds.length){const note=document.createElement('p');note.className='modern-panel-desc';note.textContent='No original verse commentary is indexed at this location. Available introductory material is above.';ctx.passage.append(note);return;}
  const loading=document.createElement('p');loading.className='modern-panel-desc';loading.textContent='Loading commentary…';ctx.passage.append(loading);
  const u=snapshotRoot()+'authors/'+author.id+'/'+state.book+'/'+state.chapter+'.json';
- Promise.all([getJson(u),historicalLoadProjection(ctx.book).catch(()=>null)]).then(([data,projection])=>{
+ Promise.all([getJson(u),historicalLoadProjection(ctx.book).catch(()=>null),author.id==='matthew-henry'?henryLoadCompaction(ctx.book):null]).then(async ([data,projection,henryRows])=>{
   if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id)return;
   loading.remove();if(data?.author_id!==author.id||data?.canonical_chapter!==verseKey)return;
   const scopes=[];
@@ -2374,7 +2408,8 @@ function openAuthorCommentary(author){
    const bodyText=historicalProjectedVerse(data,entry,projection);if(!bodyText.trim())continue;
    const reference=formatPassageReference(entry.passage_start,entry.passage_end);
    const unit=commentaryReadingUnit(ctx.passage,commentaryPassageKind(entry.passage_start,entry.passage_end),reference);
-   appendVisibleCommentary(unit,bodyText);
+   if(author.id==='matthew-henry'&&henryRows)await appendHenryCompaction(unit,bodyText,entry,henryRows);else appendVisibleCommentary(unit,bodyText);
+   if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id)return;
    scopes.push({start:entry.passage_start,end:entry.passage_end});
   }
   ctx.setPreviewScopes(scopes);
