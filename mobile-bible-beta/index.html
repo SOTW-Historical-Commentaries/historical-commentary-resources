@@ -2433,7 +2433,7 @@ function openAuthorCommentary(author){
  if(!inds.length){const note=document.createElement('p');note.className='modern-panel-desc';note.textContent='No original verse commentary is indexed at this location. Available introductory material is above.';ctx.passage.append(note);return;}
  const loading=document.createElement('p');loading.className='modern-panel-desc';loading.textContent='Loading commentary…';ctx.passage.append(loading);
  const u=snapshotRoot()+'authors/'+author.id+'/'+state.book+'/'+state.chapter+'.json';
- Promise.all([getJson(u),historicalLoadProjection(ctx.book).catch(()=>null),author.id==='matthew-henry'?henryLoadCompaction(ctx.book):null]).then(async ([data,projection,henryRows])=>{
+ Promise.all([getJson(u),historicalLoadProjection(ctx.book).catch(()=>null),null /* Henry v02 disabled for native-structure reader reset */]).then(async ([data,projection,henryRows])=>{
   if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id)return;
   loading.remove();if(data?.author_id!==author.id||data?.canonical_chapter!==verseKey)return;
   const scopes=[];
@@ -2443,7 +2443,7 @@ function openAuthorCommentary(author){
    const bodyText=historicalProjectedVerse(data,entry,projection);if(!bodyText.trim())continue;
    const reference=formatPassageReference(entry.passage_start,entry.passage_end);
    const unit=commentaryReadingUnit(ctx.passage,commentaryPassageKind(entry.passage_start,entry.passage_end),reference);
-   if(author.id==='matthew-henry'&&henryRows)await appendHenryCompaction(unit,bodyText,entry,henryRows);else appendVisibleCommentary(unit,bodyText);
+   appendVisibleCommentary(unit,bodyText);
    if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id)return;
    scopes.push({start:entry.passage_start,end:entry.passage_end});
   }
