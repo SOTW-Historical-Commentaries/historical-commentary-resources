@@ -180,3 +180,24 @@ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-scri
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-explore{margin:10px 0 12px}
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-study-summary{min-height:48px}
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-study-icon{width:27px;height:27px}
+
+/* Discover Scripture Connections: existing typed relationships only. */
+body.mobile-beta .jacob-connections>summary{display:flex!important;align-items:center;gap:10px;cursor:pointer;list-style:none}
+body.mobile-beta .jacob-connection-branch{display:flex;flex:none;width:32px;height:32px;color:#9bc6c8}
+body.mobile-beta .jacob-connection-branch svg,body.mobile-beta .jacob-connection-icon svg{width:100%;height:100%;display:block}
+body.mobile-beta .jacob-connection-title{display:grid;gap:2px;flex:1;min-width:0}
+body.mobile-beta .jacob-connection-title strong{font:700 16px/1.35 system-ui,sans-serif;color:inherit}
+body.mobile-beta .jacob-connection-title small{font:400 12px/1.4 system-ui,sans-serif;color:#b9cbd2}
+body.mobile-beta .jacob-connection-flags{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:3px 4px 8px}
+body.mobile-beta #studyOverlayBody .jacob-connection-flag,body.mobile-beta .jacob-connection-flag{display:inline-flex!important;align-items:center;justify-content:center;gap:5px;min-height:44px;max-width:100%;padding:6px 9px!important;margin:0!important;border:1px solid #55717a!important;border-radius:8px!important;background:transparent!important;color:#b8d5dc!important;box-shadow:none!important;font:600 12px/1.35 system-ui,sans-serif!important;cursor:pointer}
+body.mobile-beta #studyOverlayBody .jacob-connection-flag[aria-pressed="true"],body.mobile-beta .jacob-connection-flag[aria-pressed="true"]{background:#2c464e!important;border-color:#91b9be!important;color:#edf8fa!important}
+body.mobile-beta .jacob-connection-icon{display:flex;flex:none;width:15px;height:15px}
+body.mobile-beta .jacob-connection-count{font:500 11px/1.3 system-ui,sans-serif;opacity:.8;font-variant-numeric:tabular-nums}
+body.mobile-beta .jacob-connection-flag:focus-visible{outline:2px solid currentColor!important;outline-offset:2px}
+body.mobile-beta .jacob-connection-panel[hidden]{display:none!important}
+body.mobile-beta #studyOverlayBody .jacob-connection-guide,body.mobile-beta .jacob-connection-guide{font:italic 400 12px/1.5 system-ui,sans-serif!important;letter-spacing:0;color:#b8cbd0!important;margin:6px 5px 8px!important;padding:0!important}
+body.mobile-beta .jacob-connection-panel .jacob-scripture-list{border-top:1px solid rgba(130,165,170,.35)}
+body.mobile-beta.beta-light .jacob-connection-branch{color:#507c82}
+body.mobile-beta.beta-light .jacob-connection-title small,body.mobile-beta.beta-light #studyOverlayBody .jacob-connection-guide,body.mobile-beta.beta-light .jacob-connection-guide{color:#526f76!important}
+body.mobile-beta.beta-light #studyOverlayBody .jacob-connection-flag,body.mobile-beta.beta-light .jacob-connection-flag{color:#395d65!important;border-color:#a6bfc2!important}
+body.mobile-beta.beta-light #studyOverlayBody .jacob-connection-flag[aria-pressed="true"],body.mobile-beta.beta-light .jacob-connection-flag[aria-pressed="true"]{background:#dcebe9!important;color:#244b52!important;border-color:#719c9f!important}

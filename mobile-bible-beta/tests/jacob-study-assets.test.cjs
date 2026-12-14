@@ -16,7 +16,7 @@ const eighteen=author.entries.find(e=>e.scopeKey==='ROM.12.18');
 assert.deepEqual(api.select(eighteen,docs,books).discover.map(q=>q.id),['media-wqvm4d.discover1']);
 for(const p of ['index.html','../mobile-bible-sotw/index.html']){
  const html=fs.readFileSync(path.join(base,p),'utf8');
- assert(html.includes("section('Referenced Scriptures'"));
+ assert(html.includes("Discover Scripture Connections"));
  assert(html.includes('   appendJacobScriptureReferences(container,entry);'));
  assert(!html.includes('SOTWJacobStudy')&&!html.includes('jacob-study-assets.js'));
  const fn=html.slice(html.indexOf('function appendJacobScriptureReferences'),html.indexOf('function renderJacob()'));

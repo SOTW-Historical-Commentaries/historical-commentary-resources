@@ -805,7 +805,7 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 </div>
 <p class="foot">This is a read-only research and comparison interface, not an editorial statement that the authors agree. Historical verse records use the source's original KJV-linked indexing; selecting ASV, BSB or Webster changes the Bible text, not the attribution or original commentary. Chapter introductions and other P material are separate from verse exposition. A missing entry means no published or indexed entry here, not that the author never wrote about the subject. Only currently published Jacob commentary is shown; drafts are not displayed.</p>
 </main>
-<link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261214e">
+<link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261214g">
 <script src="../mobile-bible-beta/native-commentary.js?v=20261214f"></script>
 <script src="../mobile-bible-beta/commentary-verse-nav.js?v=20261214c"></script>
 <script src="./jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
@@ -934,48 +934,74 @@ function matchingJacob(e){return jacobDirectAt(e,state.verse)||jacobChapterIntro
 function appendJacobScriptureReferences(parent,entry,showIncoming=true){
  const routing=globalThis.SOTWJacobLinks;
  if(!routing||!entry||!Array.isArray(state.jacob))return;
- // The chapter/book introductions have dedicated navigation above.
- // Related links are specific Scripture connections, not scope inheritance.
+ // Preserve the existing published-only routing and direction of every rationale.
  const verseScope=row=>routing.parse(row.scope)?.hasVerse===true;
  const passageEntries=state.jacob.filter(e=>e.scopeType!=='CHAPTER_INTRODUCTION'&&e.scopeType!=='BOOK_OVERVIEW'&&routing.parse(e.scopeKey)?.hasVerse===true);
  const targets=routing.outbound(entry).filter(verseScope);
  const incoming=showIncoming?routing.inbound(passageEntries,entry.scopeKey).filter(verseScope):[];
- const grouped=new Map();
+ const types=new Map();
  for(const record of [...targets,...incoming]){
   const p=routing.parse(record.scope);if(!p?.hasVerse)continue;
   const key=p.book+'.'+p.chapter+'.'+p.verse+(p.endVerse!==p.verse?'-'+p.endVerse:'');
-  if(!grouped.has(key))grouped.set(key,{scope:key,relations:[]});
-  const group=grouped.get(key),name=routing.relationshipName(record.relation),reason=String(record.relation?.rationale||'');
-  if(!group.relations.some(r=>r.name===name&&r.reason===reason))group.relations.push({name,reason});
+  const name=routing.relationshipName(record.relation),reason=String(record.relation?.rationale||'');
+  if(!types.has(name))types.set(name,new Map());
+  const refs=types.get(name);
+  if(!refs.has(key))refs.set(key,{scope:key,reasons:[]});
+  const row=refs.get(key);if(reason&&!row.reasons.includes(reason))row.reasons.push(reason);
  }
- function section(heading,rows){
-  if(!rows.length)return;
-  const group=document.createElement('details');group.className='jacob-scripture-group jacob-scripture-disclosure';group.open=false;
-  const title=document.createElement('summary');title.textContent=heading;group.append(title);
-  const list=document.createElement('ul');list.className='jacob-scripture-list';
-  for(const record of rows){
-   const href=routing.bibleHref(record.scope,state.edition,'./');
-   if(!href)continue;
-   const li=document.createElement('li'),a=document.createElement('a');
-   a.className='jacob-passage-link';a.href=href;
-   a.textContent=routing.label(record.scope);
+ if(!types.size)return;
+ // Explanations describe the existing relationship labels, not new biblical claims.
+ const metadata={
+  Supports:['Reinforcing biblical evidence for the teaching of this passage.','<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>'],
+  Parallel:['Scriptures that express a similar biblical teaching.','<path d="M5 9h14M5 15h14"/>'],
+  Explains:['Scriptures that help us better understand the meaning of this passage.','<path d="M12 6C9 4 5 4 2 5v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-3-1-7-1-10 1v14"/>'],
+  Qualifies:['Scriptures that establish important limits or conditions for understanding this teaching.','<path d="M3 6h6m4 0h8M3 12h12m4 0h2M3 18h2m4 0h12M9 3v6m6 0v6M5 15v6"/>'],
+  Contrasts:['Scriptures that show a meaningful biblical contrast.','<path d="M3 8h17m-4-4 4 4-4 4M21 16H4m4-4-4 4 4 4"/>'],
+  Distinguishes:['Scriptures that help us understand important differences.','<path d="M12 21V12L5 5m7 7 7-7M5 10V5h5m4 0h5v5"/>'],
+  Illustrates:['Scriptures that provide a biblical example of the teaching.','<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m3 17 6-5 4 4 4-5 4 4"/>'],
+  Context:['Scriptures that help us understand the surrounding biblical circumstances.','<path d="m12 3 10 5-10 5L2 8l10-5ZM2 12l10 5 10-5M2 16l10 5 10-5"/>']
+ };
+ const make=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n;};
+ const icon=paths=>{const span=make('span','jacob-connection-icon');span.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+paths+'</svg>';return span;};
+ const group=make('details','jacob-scripture-group jacob-scripture-disclosure jacob-connections');group.open=false;
+ group.dataset.introLabel='Discover Scripture Connections';
+ group.dataset.connectionScope=entry.scopeKey;
+ group.dataset.connectionSelection='';
+ const summary=make('summary','jacob-connection-summary'),branch=make('span','jacob-connection-branch');
+ branch.innerHTML='<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 32V23L8 12m12 11 12-11M20 23V7"/><circle cx="20" cy="35" r="3"/><circle cx="20" cy="23" r="3"/><circle cx="8" cy="12" r="3"/><circle cx="32" cy="12" r="3"/><circle cx="20" cy="5" r="3"/></svg>';
+ const total=[...types.values()].reduce((n,refs)=>n+refs.size,0);
+ const label=make('span','jacob-connection-title');label.append(make('strong','','Discover Scripture Connections'),make('small','',total+' Scripture '+(total===1?'connection':'connections')));
+ summary.append(branch,label);group.append(summary);
+ const flags=make('div','jacob-connection-flags');flags.setAttribute('role','group');flags.setAttribute('aria-label','Scripture relationship types');group.append(flags);
+ const panels=make('div','jacob-connection-panels');group.append(panels);
+ const categories=[];
+ const order=[...Object.keys(metadata).filter(name=>types.has(name)),...[...types.keys()].filter(name=>!Object.prototype.hasOwnProperty.call(metadata,name))];
+ function select(name){
+  const selected=group.dataset.connectionSelection===name?'':name;
+  group.dataset.connectionSelection=selected;
+  for(const row of categories){const active=row.name===selected;row.flag.setAttribute('aria-pressed',String(active));row.panel.hidden=!active;}
+ }
+ for(const name of order){
+  const refs=types.get(name),info=metadata[name]||['Explore Scripture connected by this relationship.','<circle cx="12" cy="12" r="3"/><path d="M3 12h6m6 0h6"/>'];
+  const flag=make('button','jacob-connection-flag');flag.type='button';flag.dataset.connectionType=name;flag.setAttribute('aria-pressed','false');
+  flag.append(icon(info[1]),make('span','',name),make('span','jacob-connection-count',String(refs.size)));
+  const panel=make('div','jacob-connection-panel');panel.hidden=true;panel.append(make('p','jacob-connection-guide',info[0]));
+  const list=make('ul','jacob-scripture-list');
+  for(const record of refs.values()){
+   const href=routing.bibleHref(record.scope,state.edition,'./');if(!href)continue;
+   const scope=routing.parse(record.scope);if(!scope?.hasVerse)continue;
+   const li=make('li',''),a=make('a','jacob-passage-link',routing.label(record.scope));a.href=href;
    a.setAttribute('aria-label','Read '+routing.label(record.scope)+' in '+EDITIONS[state.edition][0]);
-   const scope=routing.parse(record.scope);
-   if(!scope?.hasVerse)continue;
    const scopes=Array.from({length:scope.endVerse-scope.verse+1},(_,i)=>scope.book+'.'+scope.chapter+'.'+(scope.verse+i));
-   // Present the existing reason to study the connection before its Scripture preview.
-   for(const relation of record.relations){
-    if(relation.reason){const reason=document.createElement('p');reason.className='jacob-relation-note';reason.textContent=relation.reason;li.append(reason);}
-    const type=document.createElement('span');type.className='jacob-relation-type';type.textContent=relation.name;li.append(type);
-   }
-   const inline=globalThis.SOTWDiscoveryCore?.renderCitation?.(li,{raw:routing.label(record.scope),scopes});
-   if(!inline)li.append(a);
+   for(const rationale of record.reasons){const reason=make('p','jacob-relation-note',rationale);li.append(reason);}
+   const inline=globalThis.SOTWDiscoveryCore?.renderCitation?.(li,{raw:routing.label(record.scope),scopes});if(!inline)li.append(a);
    list.append(li);
   }
-  if(!list.childElementCount)return;
-  group.append(list);parent.append(group);
+  if(!list.childElementCount)continue;
+  panel.append(list);flags.append(flag);panels.append(panel);categories.push({name,flag,panel});
+  flag.addEventListener('click',()=>select(name));
  }
- section('Referenced Scriptures',[...grouped.values()]);
+ if(categories.length)parent.append(group);
 }
 function renderJacob(){const matches=state.jacob.filter(matchingJacob);if(!matches.length)return;const c=voiceCard('Jacob Lannom','jacob');$('voices').append(c.el);const pass=matches.filter(e=>!['CHAPTER_INTRODUCTION','BOOK_OVERVIEW'].includes(e.scopeType));const intros=matches.filter(e=>['CHAPTER_INTRODUCTION','BOOK_OVERVIEW'].includes(e.scopeType));if(!matches.length){para(c.body,`There is no Jacob commentary for ${bookInfo().name} ${state.chapter}:${state.verse}. This does not affect other historical sources.`);return}for(const e of pass){para(c.body,e.title,'title');plainContent(c.body,e.commentary);appendJacobScriptureReferences(c.body,e);para(c.body,'Scope: '+formatScope(e.scopeKey)+' · passage commentary','meta')}
 for(const e of intros){if(pass.length){const d=document.createElement('details');const s=document.createElement('summary');s.textContent='Also available: '+e.title+' (book / chapter introduction)';const x=document.createElement('div');x.className='copy';x.textContent=e.commentary;d.append(s,x);appendJacobScriptureReferences(d,e);c.body.append(d)}else{para(c.body,e.title,'title');plainContent(c.body,e.commentary);appendJacobScriptureReferences(c.body,e)}para(c.body,'Book/chapter introduction, not an independently verified claim about this individual verse.','meta')}
@@ -2772,7 +2798,7 @@ editionModal.veil.addEventListener('click',event=>{
 <script src="./discovery-integrations.js?v=20261214b"></script>
 <script src="./reader-return.js?v=20261128-finalnav1"></script>
 <script src="./jacob-search.js?v=20261124-jacobsearch6"></script>
-<script src="./reader-trail.js?v=20261128-finalnav1"></script>
+<script src="./reader-trail.js?v=20261214g"></script>
 <script src="../mobile-bible-beta/universal-search.js?v=20261206-questions1"></script>
 <script src="../mobile-bible-beta/approved-names-search.js?v=20261128-searchfinish1"></script>
 <script src="../mobile-bible-beta/search-coordinator.js?v=20261128-heading1"></script>
