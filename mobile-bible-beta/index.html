@@ -840,10 +840,11 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 </div>
 <p class="foot">This is a read-only research and comparison interface, not an editorial statement that the authors agree. Historical verse records use the source's original KJV-linked indexing; selecting ASV, BSB or Webster changes the Bible text, not the attribution or original commentary. Chapter introductions and other P material are separate from verse exposition. A missing entry means no published or indexed entry here, not that the author never wrote about the subject. Only currently published Jacob commentary is shown; drafts are not displayed.</p>
 </main>
-<link rel="stylesheet" href="./native-commentary.css?v=20261214c">
+<link rel="stylesheet" href="./native-commentary.css?v=20261214d">
 <script src="./native-commentary.js?v=20261214b"></script>
 <script src="./commentary-verse-nav.js?v=20261214c"></script>
 <script src="./jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
+<script src="./jacob-study-assets.js?v=20261214d"></script>
 <script>
 'use strict';
 /* Snapshot routes below were inspected against SOTW Historical Commentaries main on 2026-11-16.
@@ -985,8 +986,8 @@ function appendJacobScriptureReferences(parent,entry,showIncoming=true){
  }
  function section(heading,rows){
   if(!rows.length)return;
-  const group=document.createElement('section');group.className='jacob-scripture-group';
-  const title=document.createElement('h4');title.textContent=heading;group.append(title);
+  const group=document.createElement('details');group.className='jacob-scripture-group jacob-scripture-disclosure';
+  const title=document.createElement('summary');title.textContent=heading;group.append(title);
   const list=document.createElement('ul');list.className='jacob-scripture-list';
   for(const record of rows){
    const href=routing.bibleHref(record.scope,state.edition,'./');
@@ -1009,7 +1010,7 @@ function appendJacobScriptureReferences(parent,entry,showIncoming=true){
   if(!list.childElementCount)return;
   group.append(list);parent.append(group);
  }
- section('Related Scripture',[...grouped.values()]);
+ section('Referenced Scriptures',[...grouped.values()]);
 }
 function renderJacob(){const matches=state.jacob.filter(matchingJacob);if(!matches.length)return;const c=voiceCard('Jacob Lannom','jacob');$('voices').append(c.el);const pass=matches.filter(e=>!['CHAPTER_INTRODUCTION','BOOK_OVERVIEW'].includes(e.scopeType));const intros=matches.filter(e=>['CHAPTER_INTRODUCTION','BOOK_OVERVIEW'].includes(e.scopeType));if(!matches.length){para(c.body,`There is no Jacob commentary for ${bookInfo().name} ${state.chapter}:${state.verse}. This does not affect other historical sources.`);return}for(const e of pass){para(c.body,e.title,'title');plainContent(c.body,e.commentary);appendJacobScriptureReferences(c.body,e);para(c.body,'Scope: '+formatScope(e.scopeKey)+' · passage commentary','meta')}
 for(const e of intros){if(pass.length){const d=document.createElement('details');const s=document.createElement('summary');s.textContent='Also available: '+e.title+' (book / chapter introduction)';const x=document.createElement('div');x.className='copy';x.textContent=e.commentary;d.append(s,x);appendJacobScriptureReferences(d,e);c.body.append(d)}else{para(c.body,e.title,'title');plainContent(c.body,e.commentary);appendJacobScriptureReferences(c.body,e)}para(c.body,'Book/chapter introduction, not an independently verified claim about this individual verse.','meta')}
@@ -2413,7 +2414,7 @@ async function openAuthorCommentary(author){
   const direct=published.filter(e=>!['CHAPTER_INTRODUCTION','BOOK_OVERVIEW'].includes(e.scopeType)&&(author.scopeKey?e.scopeKey===author.scopeKey:!author.chapterOnly&&jacobDirectAt(e,modernStudyVerse)));
   const navigation=new Map();
   const navEntries=[...new Map([...bookIntros,...intros,...direct].map(e=>[e.scopeKey,e])).values()];
-  await Promise.all(navEntries.map(async e=>{const n=await globalThis.SOTWNativeCommentary?.loadNavigation(e,getJson);if(n)navigation.set(e.scopeKey,n);}));
+  const [,studyAssets]=await Promise.all([Promise.all(navEntries.map(async e=>{const n=await globalThis.SOTWNativeCommentary?.loadNavigation(e,getJson);if(n)navigation.set(e.scopeKey,n);})),globalThis.SOTWJacobStudy?.prepare(navEntries,getJson,BOOKS)]);
   if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id)return;
   const body=createVisibleAuthorCard('Jacob Lannom','Pastoral Commentary');
   const ctx=commentaryContext(body);
@@ -2461,6 +2462,7 @@ async function openAuthorCommentary(author){
    const row=container.lastElementChild;row.style.justifyContent='space-between';row.prepend(h);h.style.margin='0';
    appendJacobDoctrineBadge(container,entry,gen);
    try{if(!globalThis.SOTWNativeCommentary)throw Error('Native reader unavailable');globalThis.SOTWNativeCommentary.render(container,entry.commentary,entry,'jacob-lannom',navigation.get(entry.scopeKey));}catch(e){appendVisibleCommentary(container,entry.commentary);console.warn('Native commentary fallback:',e.message);}
+   globalThis.SOTWJacobStudy?.append(container,studyAssets?.get(entry.scopeKey),BOOKS);
    appendJacobScriptureReferences(container,entry);
   }
   let bookControl,chapterControl;

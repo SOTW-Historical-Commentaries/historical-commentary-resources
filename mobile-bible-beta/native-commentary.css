@@ -146,3 +146,26 @@ body.mobile-beta #studyOverlayBody .commentary-verse-nav-label{font:600 12px/1.3
 body.mobile-beta.beta-light #studyOverlayBody .commentary-verse-nav{color:#497782}
 body.mobile-beta #studyOverlayBody .commentary-verse-nav-status{font:500 13px/1.4 system-ui;color:inherit;margin:6px 0}
 body.mobile-beta #studyOverlayBody .commentary-verse-nav-status[hidden]{display:none!important}
+
+/* Jacob-only study pathways; leave historical author styling intact. */
+body.mobile-beta #studyOverlayBody .jacob-explore{margin:18px 0 12px;min-width:0}
+body.mobile-beta #studyOverlayBody .jacob-explore-heading{font:700 17px/1.4 system-ui!important;margin:0 0 6px!important;color:var(--commentary-heading,inherit)}
+body.mobile-beta #studyOverlayBody :is(.jacob-study-group,.jacob-study-item,.jacob-scripture-disclosure){margin:0!important;padding:0!important;border:0;border-radius:0;background:transparent;min-width:0}
+body.mobile-beta #studyOverlayBody :is(.jacob-study-group,.jacob-scripture-disclosure){border-top:1px solid rgba(130,165,170,.4)}
+body.mobile-beta #studyOverlayBody .jacob-study-summary{display:flex!important;gap:12px;align-items:center;min-height:64px;cursor:pointer;padding:9px 5px!important;list-style:none;color:inherit}
+body.mobile-beta #studyOverlayBody :is(.jacob-study-summary,.jacob-study-item>summary,.jacob-scripture-disclosure>summary)::-webkit-details-marker{display:none}
+body.mobile-beta #studyOverlayBody :is(.jacob-study-summary,.jacob-study-item>summary,.jacob-scripture-disclosure>summary)::marker{content:""}
+body.mobile-beta #studyOverlayBody :is(.jacob-study-summary,.jacob-study-item>summary,.jacob-scripture-disclosure>summary)::after{content:"⌄";margin-left:auto;flex:none;color:var(--commentary-chevron,#8fb7bd);font:700 20px/1 system-ui}
+body.mobile-beta #studyOverlayBody :is(.jacob-study-group,.jacob-study-item,.jacob-scripture-disclosure)[open]>summary::after{content:"⌃"}
+body.mobile-beta #studyOverlayBody .jacob-study-icon{display:flex;flex:none;width:34px;height:34px;color:var(--commentary-chevron,#8fb7bd)}
+body.mobile-beta #studyOverlayBody .jacob-study-icon svg{width:100%;height:100%}
+body.mobile-beta #studyOverlayBody .jacob-study-label{display:grid;gap:2px;flex:1;min-width:0}
+body.mobile-beta #studyOverlayBody .jacob-study-label strong{font:700 15px/1.4 system-ui}
+body.mobile-beta #studyOverlayBody .jacob-study-label small{font:400 12px/1.4 system-ui;opacity:.8}
+body.mobile-beta #studyOverlayBody .jacob-study-list{padding:0 0 7px 9px}
+body.mobile-beta #studyOverlayBody .jacob-study-item>summary{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;padding:7px 4px;list-style:none;border-top:1px solid rgba(130,165,170,.25);font:600 14px/1.45 system-ui}
+body.mobile-beta #studyOverlayBody .jacob-study-content{padding:3px 5px 10px;min-width:0}
+body.mobile-beta #studyOverlayBody .jacob-study-kind{font:600 11px/1.4 system-ui;color:var(--commentary-chevron,#8fb7bd)}
+body.mobile-beta #studyOverlayBody .jacob-study-copy{white-space:pre-line;line-height:1.6;margin:6px 0 9px!important}
+body.mobile-beta #studyOverlayBody .jacob-scripture-disclosure>summary{display:flex;align-items:center;min-height:44px;gap:8px;list-style:none;cursor:pointer;padding:8px 5px;font:700 14px/1.4 system-ui}
+body.mobile-beta #studyOverlayBody :is(.jacob-study-summary,.jacob-study-item>summary,.jacob-scripture-disclosure>summary):focus-visible{outline:2px solid currentColor;outline-offset:2px}
