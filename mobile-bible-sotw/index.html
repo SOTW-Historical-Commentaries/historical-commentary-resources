@@ -805,6 +805,8 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 </div>
 <p class="foot">This is a read-only research and comparison interface, not an editorial statement that the authors agree. Historical verse records use the source's original KJV-linked indexing; selecting ASV, BSB or Webster changes the Bible text, not the attribution or original commentary. Chapter introductions and other P material are separate from verse exposition. A missing entry means no published or indexed entry here, not that the author never wrote about the subject. Only currently published Jacob commentary is shown; drafts are not displayed.</p>
 </main>
+<link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261213a">
+<script src="../mobile-bible-beta/native-commentary.js?v=20261213a"></script>
 <script src="./jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
 <script>
 'use strict';
@@ -2215,7 +2217,7 @@ function commentaryPassageKind(start,end){
 }
 function historicalOpeningControls(ctx,author,gen){
  const {book,chapter,verse,root}=ctx;
- historicalLoadOpening(book,chapter).then(list=>{
+ return historicalLoadOpening(book,chapter).then(list=>{
   if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id||state.book!==book||state.chapter!==chapter||modernStudyVerse!==verse||!root.isConnected)return;
   const routes=list.find(x=>x.id===author.id)?.routes;
   for(const [scope,title] of [['book','Book Introduction'],['chapter','Chapter Introduction']]){
@@ -2374,7 +2376,7 @@ function openAuthorCommentary(author){
    appendJacobReferenceShare(container,entry,false);
    const row=container.lastElementChild;row.style.justifyContent='space-between';row.prepend(h);h.style.margin='0';
    appendJacobDoctrineBadge(container,entry,gen);
-   appendVisibleCommentary(container,entry.commentary);
+   try{if(!globalThis.SOTWNativeCommentary)throw Error('Native reader unavailable');globalThis.SOTWNativeCommentary.render(container,entry.commentary,entry,'jacob-lannom');}catch(e){appendVisibleCommentary(container,entry.commentary);console.warn('Native commentary fallback:',e.message);}
    appendJacobScriptureReferences(container,entry);
   }
   let bookControl,chapterControl;
@@ -2394,11 +2396,11 @@ function openAuthorCommentary(author){
  const inds=state.index?.verse_routes?.[String(modernStudyVerse)]?.[author.id]||[];
  const body=createVisibleAuthorCard(author.name,'Historical Commentary');
  const ctx=commentaryContext(body);
- historicalOpeningControls(ctx,author,gen);
- if(!inds.length){const note=document.createElement('p');note.className='modern-panel-desc';note.textContent='No original verse commentary is indexed at this location. Available introductory material is above.';ctx.passage.append(note);return;}
+ const openingReady=historicalOpeningControls(ctx,author,gen);
+ if(!inds.length){const note=document.createElement('p');note.className='modern-panel-desc';note.textContent='No original verse commentary is indexed at this location. Available introductory material is above.';ctx.passage.append(note);return openingReady;}
  const loading=document.createElement('p');loading.className='modern-panel-desc';loading.textContent='Loading commentary…';ctx.passage.append(loading);
  const u=snapshotRoot()+'authors/'+author.id+'/'+state.book+'/'+state.chapter+'.json';
- Promise.all([getJson(u),historicalLoadProjection(ctx.book).catch(()=>null),null /* Henry v02 disabled for native-structure reader reset */]).then(async ([data,projection,henryRows])=>{
+ return Promise.all([getJson(u),historicalLoadProjection(ctx.book).catch(()=>null),openingReady]).then(async ([data,projection])=>{
   if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id)return;
   loading.remove();if(data?.author_id!==author.id||data?.canonical_chapter!==verseKey)return;
   const scopes=[];
@@ -2408,7 +2410,7 @@ function openAuthorCommentary(author){
    const bodyText=historicalProjectedVerse(data,entry,projection);if(!bodyText.trim())continue;
    const reference=formatPassageReference(entry.passage_start,entry.passage_end);
    const unit=commentaryReadingUnit(ctx.passage,commentaryPassageKind(entry.passage_start,entry.passage_end),reference);
-   appendVisibleCommentary(unit,bodyText);
+   try{if(!globalThis.SOTWNativeCommentary)throw Error('Native reader unavailable');globalThis.SOTWNativeCommentary.render(unit,bodyText,entry,author.id);}catch(e){appendVisibleCommentary(unit,bodyText);console.warn('Native commentary fallback:',e.message);}
    if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id)return;
    scopes.push({start:entry.passage_start,end:entry.passage_end});
   }

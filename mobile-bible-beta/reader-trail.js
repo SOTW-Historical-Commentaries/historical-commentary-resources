@@ -113,7 +113,7 @@ async function restore(){
  const snap=last;
  if(snap.kind==='commentary'){
   if(!await root.SOTWReaderReturn?.returnToStudySource?.(snap))return false;
-  modernStudyVerse=snap.verse;chooseVerse(snap.verse);betaOpen();openAuthorCommentary(snap.author);
+  modernStudyVerse=snap.verse;chooseVerse(snap.verse);betaOpen();await openAuthorCommentary(snap.author);
   const pane=document.getElementById('studyOverlayBody');
   if(studyView!=='author'||!pane.querySelector('.voice'))return false;
   for(const i of snap.details)pane.querySelectorAll('details')[i]?.setAttribute('open','');

@@ -1,0 +1,16 @@
+/* Native commentary, shared pre-beta controls. */
+.native-commentary{margin:.5rem 0;min-width:0}
+.native-commentary .native-copy{white-space:pre-line;overflow-wrap:anywhere;margin:.55rem 0;line-height:1.65}
+.native-commentary .native-source-title{margin:.7rem 0;font-size:1.05rem}
+.native-commentary .native-source-title .native-copy{display:inline}
+.native-commentary .commentary-section{border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 19%,transparent);border-radius:9px;margin:.5rem 0;padding:.3rem .65rem}
+.native-commentary summary{padding:.55rem .15rem;cursor:pointer;font-weight:600;overflow-wrap:anywhere}
+.native-commentary .commentary-section-content{min-width:0}
+.native-commentary .native-commentary-controls{display:flex;justify-content:flex-end;margin:.25rem 0}
+.native-commentary .native-expand-all,.native-commentary .native-note-marker{font:inherit;color:var(--accent);background:transparent;border:0;cursor:pointer;text-decoration:underline}
+.native-commentary .native-expand-all{font-size:.8rem;padding:.35rem}
+.native-commentary .native-note-marker{font-size:.8em;padding:0 .15em}
+.native-commentary .native-smallcaps{font-variant:small-caps}
+.native-commentary .native-scripture-link,.native-commentary .native-scripture-link .discovery-reference-entry,.native-commentary .native-scripture-link .discovery-inline-heading{display:inline}
+.native-commentary .native-scripture-link .discovery-inline-trigger{display:inline;padding:0;margin:0;font:inherit;text-align:left;vertical-align:baseline}
+.native-commentary .native-scripture-link .discovery-inline-preview{display:block;white-space:normal;margin:.5rem 0}
