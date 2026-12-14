@@ -805,8 +805,9 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 </div>
 <p class="foot">This is a read-only research and comparison interface, not an editorial statement that the authors agree. Historical verse records use the source's original KJV-linked indexing; selecting ASV, BSB or Webster changes the Bible text, not the attribution or original commentary. Chapter introductions and other P material are separate from verse exposition. A missing entry means no published or indexed entry here, not that the author never wrote about the subject. Only currently published Jacob commentary is shown; drafts are not displayed.</p>
 </main>
-<link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261214b">
+<link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261214c">
 <script src="../mobile-bible-beta/native-commentary.js?v=20261214b"></script>
+<script src="../mobile-bible-beta/commentary-verse-nav.js?v=20261214c"></script>
 <script src="./jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
 <script>
 'use strict';
@@ -1779,7 +1780,7 @@ function modernUpdateHeader(){
  const short={KJV1769:'KJV',ASV1901:'ASV',BSB:'BSB',WEBSTER1833:'Webster'};
  $('readerEdition').textContent=(short[state.edition]||state.edition)+' ▾';
 }
-function modernJumpToVerse(n){
+function modernJumpToVerse(n,keepStudy=false){
  // A published Jacob marker sits directly before its verse. Keep that
  // marker visible, rather than aligning the verse and hiding the marker.
  const verse=Number(n);
@@ -1794,7 +1795,7 @@ function modernJumpToVerse(n){
   readerView.scrollTop=Math.max(0,readerView.scrollTop+anchor.top-pane.top-readerView.clientTop-8);
   requestAnimationFrame(()=>{modernProgrammaticScroll=false;modernGesture.moved=false;modernGesture.scrollTime=0;});
  }
- modernStudyVerse=0;betaCloseSheet();
+ if(!keepStudy){modernStudyVerse=0;betaCloseSheet();}
 }
 function modernApplyPendingJump(){
  if(!modernPendingJump||!state.bible)return;
@@ -1955,7 +1956,7 @@ betaCloseSheet=function(){
  for(const target of readerView.querySelectorAll('.is-studying'))target.classList.remove('is-studying');
 };
 /* Capture close clicks before legacy beta listeners so the selection always clears. */
-betaClose.addEventListener('click',e=>{e.stopImmediatePropagation();betaCloseSheet()},{capture:true});
+betaClose.addEventListener('click',e=>{e.stopImmediatePropagation();if(studyView==='author'&&activeAuthor?.verseNavigation&&!document.body.classList.contains('desktop-workspace')){++state.generation;activeAuthor=null;hideStudyLayer();return;}betaCloseSheet()},{capture:true});
 betaShade.addEventListener('click',e=>{e.stopImmediatePropagation();betaCloseSheet()},{capture:true});
 // A scroll without preceding human movement may be caused by browser focus,
  // Playwright visibility or a verified Scripture jump. Do not treat it as
@@ -2118,6 +2119,50 @@ function commentaryPreviewRanges(entries,book,chapter,verse){
  }
  return merged;
 }
+function addCommentaryVerseNavigation(root,ref){
+ const api=globalThis.SOTWCommentaryVerseNav,sourceAuthor=activeAuthor;if(!api||!sourceAuthor)return;
+ const position={book:state.book,chapter:state.chapter,verse:modernStudyVerse},edition=state.edition;
+ const count=Number(state.index?.verse_count||state.bible?.verses?.length);
+ const nav=document.createElement('div');nav.className='commentary-verse-nav';nav.setAttribute('role','group');nav.setAttribute('aria-label','Navigate Scripture while reading '+sourceAuthor.name);
+ const prev=document.createElement('button'),next=document.createElement('button'),label=document.createElement('span');
+ label.textContent='Verse '+position.verse;label.className='commentary-verse-nav-label';
+ const status=document.createElement('p');status.className='commentary-verse-nav-status';status.hidden=true;status.setAttribute('role','status');
+ let busy=false;
+ const current=()=>root.isConnected&&studyView==='author'&&activeAuthor===sourceAuthor&&document.body.classList.contains('study-open')&&state.book===position.book&&state.chapter===position.chapter&&state.verse===position.verse&&modernStudyVerse===position.verse&&state.edition===edition;
+ function sync(){prev.disabled=busy||!api.adjacent(BOOKS,position,count,-1);next.disabled=busy||!api.adjacent(BOOKS,position,count,1);nav.setAttribute('aria-busy',String(busy));}
+ async function loadDestination(code,chapter){
+  const book=BOOKS.find(b=>b.code===code);if(!book)throw Error('Unknown book');
+  const path=snapshotRoot(book),[,repo,folder]=EDITIONS[edition];
+  const url='https://raw.githubusercontent.com/'+repo+'/main/data/'+folder+'/'+book.slug+'/chapters/'+String(chapter).padStart(2,'0')+'.json';
+  const [idx,bible,m]=await Promise.all([getJson(path+'index/'+code+'/'+chapter+'.json'),getJson(url),code!==position.book&&code!=='GEN'?getJson(path+'manifest.json'):Promise.resolve(null)]);
+  if(m){const published=m.chapter_verse_count?Object.keys(m.chapter_verse_count).length:Number(m.counts?.chapters);if(m.snapshot_id!==book.snapshot||!m.books?.includes(code)||published!==book.chapterCount)throw Error('Book inventory mismatch');}
+  const n=Number(idx?.verse_count)||bible?.verses?.length;
+  if(idx?.canonical_chapter!==code+'.'+chapter||bible?.book_code!==code||Number(bible?.chapter)!==chapter||bible?.edition_id!==edition||!Array.isArray(bible?.verses)||!Number.isInteger(n)||n<1)throw Error('Chapter identity mismatch');
+  return {index:idx,bible,count:n};
+ }
+ async function step(delta){
+  if(busy||!current())return;
+  const generation=state.generation,request=chapterRequest;busy=true;sync();status.hidden=true;
+  try{
+   const target=await api.resolve(BOOKS,position,count,delta,loadDestination);
+   if(!target||!current()||generation!==state.generation||request!==chapterRequest)return;
+   const author={...sourceAuthor,verseNavigation:true};delete author.scopeKey;delete author.chapterOnly;
+   if(target.chapterData){
+    ++chapterRequest;modernPendingJump=null;state.book=target.book;state.chapter=target.chapter;state.index=target.chapterData.index;state.bible=target.chapterData.bible;
+    $('book').value=target.book;fillNumbers($('chapter'),bookInfo().chapterCount,target.chapter);fillNumbers($('verse'),target.chapterData.count,target.verse);
+   }
+   modernStudyVerse=target.verse;chooseVerse(target.verse);betaOpen();modernJumpToVerse(target.verse,true);
+   await openAuthorCommentary(author);
+  }catch(e){
+   if(current()){status.textContent='Could not move to the adjacent verse. Try again.';status.hidden=false;}
+   console.warn('Commentary verse navigation:',e.message);
+  }finally{busy=false;if(current())sync();}
+ }
+ for(const [button,delta,word,glyph] of [[prev,-1,'Previous','‹'],[next,1,'Next','›']]){
+  button.type='button';button.textContent=glyph;button.className='commentary-verse-step';button.title=word+' verse';button.setAttribute('aria-label',word+' verse, stay in '+sourceAuthor.name);button.addEventListener('click',()=>step(delta));
+ }
+ nav.append(prev,label,next);root.classList.add('has-verse-navigation');ref.title=ref.textContent;root.append(nav,status);sync();
+}
 function commentaryContext(body){
  const book=state.book,chapter=state.chapter,verse=modernStudyVerse,edition=state.edition;
  const root=document.createElement('div');root.className='commentary-context';
@@ -2128,7 +2173,7 @@ function commentaryContext(body){
  const label=document.createElement('span');label.textContent=ref.textContent+' · '+(EDITIONS[edition]?.[0]||edition);
  const close=document.createElement('button');close.type='button';close.className='commentary-preview-close';close.textContent='×';close.setAttribute('aria-label','Close Scripture preview');
  head.append(label,close);const text=document.createElement('div');
- preview.append(head,text);root.append(ref,preview);body.prepend(root);
+ preview.append(head,text);root.append(ref,preview);body.prepend(root);addCommentaryVerseNavigation(root,ref);
  const passage=document.createElement('div');passage.className='commentary-passage-mode';root.after(passage);
  const selectedChapter=state.bible;
  let ranges=commentaryPreviewRanges([],book,chapter,verse),request=0;
@@ -2174,7 +2219,7 @@ function commentaryContext(body){
  function setPreviewScopes(entries){
   ranges=commentaryPreviewRanges(entries,book,chapter,verse);
   const title=ranges.map(r=>formatPassageReference(r.start,r.end)).join('; ');
-  ref.textContent=title;label.textContent=title+' · '+(EDITIONS[edition]?.[0]||edition);
+  ref.textContent=title;ref.title=title;label.textContent=title+' · '+(EDITIONS[edition]?.[0]||edition);
   if(!preview.hidden)renderPreview();
  }
  function showPreview(open){preview.hidden=!open;ref.setAttribute('aria-expanded',String(open));if(open)renderPreview();else ++request;}
@@ -2387,8 +2432,8 @@ async function openAuthorCommentary(author){
   if(bookIntros.length){bookControl=commentaryIntroControl(ctx,'Book Introduction');for(const entry of bookIntros)renderJacobEntry(bookControl.content,entry,bookIntros.length>1);}
   if(intros.length){chapterControl=commentaryIntroControl(ctx,'Chapter Introduction');for(const entry of intros)renderJacobEntry(chapterControl.content,entry,intros.length>1);}
   if(bookControl&&bookIntros.some(e=>e.scopeKey===author.scopeKey))bookControl.setOpen(true);
-  else if(chapterControl&&(author.chapterOnly||intros.some(e=>e.scopeKey===author.scopeKey)||!direct.length))chapterControl.setOpen(true);
-  else if(bookControl&&!direct.length)bookControl.setOpen(true);
+  else if(chapterControl&&(author.chapterOnly||intros.some(e=>e.scopeKey===author.scopeKey)||!direct.length&&!author.verseNavigation))chapterControl.setOpen(true);
+  else if(bookControl&&!direct.length&&!author.verseNavigation)bookControl.setOpen(true);
   if(!direct.length){
    const note=document.createElement('p');note.className='modern-panel-desc';
    note.textContent=intros.length||bookIntros.length?'No verse commentary is published for this selection. Available introductions are above.':'No Jacob commentary is published for this selection.';
