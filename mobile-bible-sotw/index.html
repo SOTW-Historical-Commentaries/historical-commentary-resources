@@ -805,11 +805,11 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 </div>
 <p class="foot">This is a read-only research and comparison interface, not an editorial statement that the authors agree. Historical verse records use the source's original KJV-linked indexing; selecting ASV, BSB or Webster changes the Bible text, not the attribution or original commentary. Chapter introductions and other P material are separate from verse exposition. A missing entry means no published or indexed entry here, not that the author never wrote about the subject. Only currently published Jacob commentary is shown; drafts are not displayed.</p>
 </main>
-<link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261214d">
+<link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261214e">
 <script src="../mobile-bible-beta/native-commentary.js?v=20261214b"></script>
 <script src="../mobile-bible-beta/commentary-verse-nav.js?v=20261214c"></script>
 <script src="./jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
-<script src="../mobile-bible-beta/jacob-study-assets.js?v=20261214d"></script>
+<script src="../mobile-bible-beta/jacob-study-assets.js?v=20261214e"></script>
 <script>
 'use strict';
 /* Snapshot routes below were inspected against SOTW Historical Commentaries main on 2026-11-16.
@@ -932,7 +932,7 @@ function jacobDirectAt(e,verse){const p=parseScope(e.scopeKey);return !!(p&&p.bo
 function matchingJacob(e){return jacobDirectAt(e,state.verse)||jacobChapterIntro(e);}
 /* Expose only references attached to entries in the reconciled, published
    Jacob collection. No draft/coverage/staged source is used to build links. */
-function appendJacobScriptureReferences(parent,entry,showIncoming=true){
+function appendJacobScriptureReferences(parent,entry,showIncoming=true,featured=false){
  const routing=globalThis.SOTWJacobLinks;
  if(!routing||!entry||!Array.isArray(state.jacob))return;
  // The chapter/book introductions have dedicated navigation above.
@@ -951,7 +951,7 @@ function appendJacobScriptureReferences(parent,entry,showIncoming=true){
  }
  function section(heading,rows){
   if(!rows.length)return;
-  const group=document.createElement('details');group.className='jacob-scripture-group jacob-scripture-disclosure';
+  const group=document.createElement('details');group.className='jacob-scripture-group jacob-scripture-disclosure';group.open=featured;
   const title=document.createElement('summary');title.textContent=heading;group.append(title);
   const list=document.createElement('ul');list.className='jacob-scripture-list';
   for(const record of rows){
@@ -964,12 +964,13 @@ function appendJacobScriptureReferences(parent,entry,showIncoming=true){
    const scope=routing.parse(record.scope);
    if(!scope?.hasVerse)continue;
    const scopes=Array.from({length:scope.endVerse-scope.verse+1},(_,i)=>scope.book+'.'+scope.chapter+'.'+(scope.verse+i));
+   // Present the existing reason to study the connection before its Scripture preview.
+   for(const relation of record.relations){
+    if(relation.reason){const reason=document.createElement('p');reason.className='jacob-relation-note';reason.textContent=relation.reason;li.append(reason);}
+    const type=document.createElement('span');type.className='jacob-relation-type';type.textContent=relation.name;li.append(type);
+   }
    const inline=globalThis.SOTWDiscoveryCore?.renderCitation?.(li,{raw:routing.label(record.scope),scopes});
    if(!inline)li.append(a);
-   for(const relation of record.relations){
-    const type=document.createElement('span');type.className='jacob-relation-type';type.textContent=' · '+relation.name;li.append(type);
-    if(relation.reason){const reason=document.createElement('p');reason.className='jacob-relation-note';reason.textContent=relation.reason;li.append(reason);}
-   }
    list.append(li);
   }
   if(!list.childElementCount)return;
@@ -2427,8 +2428,8 @@ async function openAuthorCommentary(author){
    const row=container.lastElementChild;row.style.justifyContent='space-between';row.prepend(h);h.style.margin='0';
    appendJacobDoctrineBadge(container,entry,gen);
    try{if(!globalThis.SOTWNativeCommentary)throw Error('Native reader unavailable');globalThis.SOTWNativeCommentary.render(container,entry.commentary,entry,'jacob-lannom',navigation.get(entry.scopeKey));}catch(e){appendVisibleCommentary(container,entry.commentary);console.warn('Native commentary fallback:',e.message);}
+   appendJacobScriptureReferences(container,entry,true,true);
    globalThis.SOTWJacobStudy?.append(container,studyAssets?.get(entry.scopeKey),BOOKS);
-   appendJacobScriptureReferences(container,entry);
   }
   let bookControl,chapterControl;
   if(bookIntros.length){bookControl=commentaryIntroControl(ctx,'Book Introduction');for(const entry of bookIntros)renderJacobEntry(bookControl.content,entry,bookIntros.length>1);}

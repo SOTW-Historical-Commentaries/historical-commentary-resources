@@ -169,3 +169,14 @@ body.mobile-beta #studyOverlayBody .jacob-study-kind{font:600 11px/1.4 system-ui
 body.mobile-beta #studyOverlayBody .jacob-study-copy{white-space:pre-line;line-height:1.6;margin:6px 0 9px!important}
 body.mobile-beta #studyOverlayBody .jacob-scripture-disclosure>summary{display:flex;align-items:center;min-height:44px;gap:8px;list-style:none;cursor:pointer;padding:8px 5px;font:700 14px/1.4 system-ui}
 body.mobile-beta #studyOverlayBody :is(.jacob-study-summary,.jacob-study-item>summary,.jacob-scripture-disclosure>summary):focus-visible{outline:2px solid currentColor;outline-offset:2px}
+
+/* Prioritize the original Scripture relationship explanation, then its preview. */
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-scripture-disclosure{margin:16px 0 8px!important;padding:0!important;border-top:1px solid rgba(130,165,170,.55)}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-scripture-disclosure>summary{font:700 17px/1.4 system-ui!important;color:var(--commentary-heading,inherit);min-height:48px;padding:9px 5px!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-scripture-list>li{padding:10px 5px 8px!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-scripture-list .jacob-relation-note{font:500 15px/1.5 system-ui!important;color:inherit!important;margin:0 0 5px!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-scripture-list .jacob-relation-type{font:600 11px/1.35 system-ui!important;margin:0 0 3px!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-scripture-list .discovery-inline-trigger{font:650 14px/1.35 system-ui!important;text-decoration:underline;text-underline-offset:3px}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-explore{margin:10px 0 12px}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-study-summary{min-height:48px}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-study-icon{width:27px;height:27px}
