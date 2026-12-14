@@ -7,19 +7,62 @@ const alias=new Map([...names.map((x,i)=>[x.toLowerCase(),codes[i]]),...codes.ma
 const attr=(tag,n)=>tag.match(new RegExp("\\b"+n+"\\s*=\\s*([\"'])(.*?)\\1","i"))?.[2]||"";
 function decode(s){return s.replace(/&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(all,a)=>{if(a[0]==="#"){const n=a[1].toLowerCase()==="x"?parseInt(a.slice(2),16):Number(a.slice(1));return n>=0&&n<=0x10ffff?String.fromCodePoint(n):all;}return {amp:"&",lt:"<",gt:">",quot:'"',apos:"'",nbsp:"\u00a0"}[a.toLowerCase()]||all;});}
 function indexed(s){let key="",offsets=[];for(let i=0;i<s.length;i++)if(!/\s/u.test(s[i])){key+=s[i];offsets.push(i);}return {key,offsets};}
+/* Source milestones determine structure. Exact projection onto the accepted
+ * reader string preserves its text; no prose-based paragraph detection. */
 function nativeSpans(text,entry){
- const raw=entry?.reader_content_osis||entry?.content_osis;if(typeof raw!=="string"||!raw)return [];
- let key="",stack=[],spans=[];const allowed=new Set(["title","hi","reference","note","foreign","q","l"]);
- for(const m of raw.matchAll(/<!--[\s\S]*?-->|<[^>]+>|[^<]+/g)){
-  const part=m[0];if(part[0]!=="<"){key+=indexed(decode(part)).key;continue;}
-  const t=/^<\s*(\/?)\s*([\w:-]+)/.exec(part);if(!t)continue;
-  const name=t[2].toLowerCase();if(!allowed.has(name))continue;
-  if(t[1]){const top=stack.pop();if(!top||top.name!==name)return [];if(key.length>top.start)spans.push({...top,end:key.length});}
-  else if(!/\/\s*>$/.test(part))stack.push({name,start:key.length,type:attr(part,"type"),ref:attr(part,"osisRef"),label:attr(part,"n"),lang:attr(part,"xml:lang")});
+ const whole=entry?.content_osis,span=entry?.reader_source_character_span,candidates=[];
+ if(typeof whole==="string"&&Array.isArray(span)&&span.length===2&&Number.isInteger(span[0])&&Number.isInteger(span[1])&&span[0]>=0&&span[1]<=whole.length&&span[1]>span[0])candidates.push(whole.slice(...span));
+ if(typeof entry?.reader_content_osis==="string")candidates.push(entry.reader_content_osis);
+ if(typeof whole==="string")candidates.push(whole);
+ const ix=indexed(text);if(!ix.key)return {tags:[],breaks:[],matched:false};
+ const tagged=new Set(["title","hi","reference","note","foreign","q","l","lg","p","list","item","table","row","cell","seg","name","a","w","divinename","quote"]);
+ const blocks=new Set(["title","p","l","lg","list","item","table","row","cell","quote"]);
+ for(const raw of new Set(candidates))for(const rounds of [1,2]){
+  let key="",stack=[],tags=[],breaks=[];
+  const boundary=(type,tag)=>breaks.push({pos:key.length,type,inNote:stack.some(s=>s.name==="note"),align:attr(tag,"align"),rend:attr(tag,"rend"),subType:attr(tag,"subType"),level:attr(tag,"level")});
+  for(const m of raw.matchAll(/<!--[\s\S]*?-->|<[^>]+>|[^<]+/g)){
+   const part=m[0];
+   if(part[0]!=="<"){let decoded=part;for(let i=0;i<rounds;i++)decoded=decode(decoded);key+=indexed(decoded).key;continue;}
+   const t=/^<\s*(\/?)\s*([\w:-]+)/.exec(part);if(!t)continue;
+   const name=t[2].toLowerCase(),type=attr(part,"type"),self=/\/\s*>$/.test(part);
+   if(name==="div"&&(type==="x-p"||type==="paragraph"||type==="x-indent"||type==="x-blockquote")){
+    if(attr(part,"sID")||!t[1]&&!self&&!attr(part,"eID"))boundary(type,part);
+    else if(attr(part,"eID")||t[1])boundary("end",part);
+    continue;
+   }
+   if(name==="lb"||name==="br"){boundary("line",part);continue;}
+   if(!tagged.has(name))continue;
+   if(t[1]){
+    const i=stack.map(s=>s.name).lastIndexOf(name);if(i<0)continue;
+    const top=stack.splice(i,1)[0];if(key.length>top.start)tags.push({...top,end:key.length});
+    if(blocks.has(name))boundary("end",part);
+   }else{
+    if(blocks.has(name))boundary(name,part);
+    if(!self)stack.push({name,start:key.length,type,ref:attr(part,"osisRef"),label:attr(part,"n"),lang:attr(part,"xml:lang"),align:attr(part,"align"),rend:attr(part,"rend"),level:attr(part,"level")});
+   }
+  }
+  const at=key.indexOf(ix.key);
+  if(at<0||key.indexOf(ix.key,at+1)!==-1)continue;
+  const toStart=n=>n<=at?0:n>=at+ix.key.length?text.length:ix.offsets[n-at];
+  const toEnd=n=>n<=at?0:n>=at+ix.key.length?text.length:ix.offsets[n-at-1]+1;
+  const mapped=tags.filter(s=>s.start>=at&&s.end<=at+ix.key.length&&s.end>s.start).map(s=>({...s,start:toStart(s.start),end:toEnd(s.end)})).sort((a,b)=>a.start-b.start||b.end-a.end);
+  const bound=breaks.filter(b=>b.pos>=at&&b.pos<=at+ix.key.length).map(b=>({...b,pos:toStart(b.pos)}));
+  const unique=new Map();for(const b of bound){if(!unique.has(b.pos)||unique.get(b.pos).inNote&&!b.inNote||unique.get(b.pos).inNote===b.inNote&&b.type!=="end")unique.set(b.pos,b);}
+  return {tags:mapped,breaks:[...unique.values()].sort((a,b)=>a.pos-b.pos),matched:true};
  }
- if(stack.length)return [];const ix=indexed(text),at=key.indexOf(ix.key);
- if(!ix.key||at<0||key.indexOf(ix.key,at+1)!==-1)return [];
- return spans.filter(s=>s.start>=at&&s.end<=at+ix.key.length).map(s=>({...s,start:ix.offsets[s.start-at],end:ix.offsets[s.end-at-1]+1})).sort((a,b)=>a.start-b.start||b.end-a.end);
+ return {tags:[],breaks:[],matched:false};
+}
+function structuredParagraphs(text,breaks,notes){
+ const points=new Map([[0,{pos:0,type:"start"}],[text.length,{pos:text.length,type:"end"}]]);
+ for(const b of breaks)if(!b.inNote&&!notes.some(n=>b.pos>n.start&&b.pos<n.end))points.set(b.pos,b);
+ const bounds=[...points.keys()].sort((a,b)=>a-b),out=[];
+ for(let i=0;i<bounds.length-1;i++){
+  const start=bounds[i],end=bounds[i+1];
+  if(!text.slice(start,end).trim()){if(out.length)out[out.length-1].end=end;continue;}
+  out.push({start,end,...points.get(start)});
+ }
+ if(out.length)out[0].start=0;
+ return out;
 }
 function paragraphs(text){const out=[];let at=0;for(const m of text.matchAll(/\n[ \t\r]*\n(?:[ \t\r]*\n)*/g)){const end=m.index+m[0].length;if(text.slice(at,end).trim())out.push({start:at,end});at=end;}if(at<text.length){if(text.slice(at).trim())out.push({start:at,end:text.length});else if(out.length)out[out.length-1].end=text.length;}return out.length?out:[{start:0,end:text.length}];}
 function excerpt(s,max=90){const t=s.trim().replace(/\s+/g," ");if(t.length<=max)return t;const i=t.lastIndexOf(" ",max);return t.slice(0,i>25?i:max)+"…";}
@@ -45,53 +88,76 @@ function plan(body,entry,author,navigation){
   const text=String(body||"");const sections=validNavigation(navigation,entry)?navigation.sections.map(s=>({start:s.start,end:s.end,label:s.heading,kind:"exposition"})):[];
   return {text,sections:sections.length?sections:[{start:0,end:text.length,label:"",kind:"plain"}],notes:[],tags:[],valid:true};
  }
- const text=String(body||"").trim(),tags=nativeSpans(text,entry),paras=paragraphs(text),notes=[],sections=[];
- const add=(start,end,label,kind="exposition")=>{if(end>start)sections.push({start,end,label,kind});};
+ const text=String(body||"").trim(),native=nativeSpans(text,entry),tags=native.tags,notes=[],sections=[];
+ const add=(start,end,label,kind="exposition",extra={})=>{if(end>start)sections.push({start,end,label,kind,...extra});};
  for(const t of tags.filter(t=>t.name==="note")){if(notes.some(n=>n.start<=t.start&&n.end>=t.end))continue;notes.push({...t,label:t.label||String(notes.length+1),kind:/^crossReference$/i.test(t.type)?"citation":"footnote"});}
- let end=text.length;
- // Gill's original HelloAO note tail: require ordered markers and matching earlier inline markers.
+ const paras=native.matched&&native.breaks.length?structuredParagraphs(text,native.breaks,notes):paragraphs(text);
+ let end=text.length,start=0;
+ // HelloAO Gill stores original literal paragraph breaks and lettered notes.
  if(author==="john-gill"&&Array.isArray(entry?.content_parts)){
   const tail=paras.find(p=>/^\s*\([a-z]\)\s+\S/.test(text.slice(p.start,p.end))&&p.start>0);
   if(tail){const ms=[...text.slice(tail.start).matchAll(/\(([a-z])\)\s+(?=\S)/g)];
-   if(ms.length&&ms.every((m,i)=>text.slice(0,tail.start).includes("("+m[1]+")")&&(!i||m[1].charCodeAt(0)===ms[i-1][1].charCodeAt(0)+1))){
-    end=tail.start;for(let i=0;i<ms.length;i++){const m=ms[i],start=i?tail.start+m.index:tail.start,stop=i+1<ms.length?tail.start+ms[i+1].index:text.length,body=text.slice(start,stop);
-     notes.push({start,end:stop,label:m[1],kind:/\b(?:Vid\.|Operibus|Miscell\.|lib\.|par\.|cap\.|c\.|l\.|p\.)/.test(body)&&body.length<180?"citation":"footnote",tail:true});}
+   if(ms.length&&ms.every((m,i)=>text.slice(0,tail.start).includes("("+m[1]+")")&&(!i||m[1]>ms[i-1][1]))){
+    end=tail.start;for(let i=0;i<ms.length;i++){const m=ms[i],a=i?tail.start+m.index:tail.start,b=i+1<ms.length?tail.start+ms[i+1].index:text.length,body=text.slice(a,b);
+     notes.push({start:a,end:b,label:m[1],kind:/\b(?:Vid\.|Operibus|Miscell\.|lib\.|par\.|cap\.|c\.|l\.|p\.|Ib\.|fol\.|sect\.)/.test(body)&&body.length<240?"citation":"footnote",tail:true});}
    }
   }
  }
- const ps=paras.filter(p=>p.start<end).map(p=>({...p,end:Math.min(p.end,end)}));let start=0;
- const title=tags.find(t=>t.name==="title"&&text.slice(0,t.start).trim()==="");
- if(title&&ps[0]&&title.end<=ps[0].end&&text.slice(title.end,ps[0].end).trim()===""){add(0,ps[0].end,"","title");start=ps[0].end;}
- if(author==="matthew-henry"&&tags.length){
-  const p=ps.find(p=>p.start===start);
-  if(p){const nums=tags.filter(t=>t.name==="hi"&&t.type==="super"&&t.start>=p.start&&t.end<=p.end).map(t=>Number(text.slice(t.start,t.end).trim())),a=Number(entry.start_verse),b=Number(entry.end_verse);
-   if(Number.isInteger(a)&&Number.isInteger(b)&&b>=a&&nums.length===b-a+1&&nums.every((n,i)=>n===a+i)&&new RegExp("^\\s*"+a+"\\s").test(text.slice(p.start,p.end))){add(p.start,p.end,"Scripture Quotation","quotation");start=p.end;}}
-  const pts=[...text.slice(start,end).matchAll(/(?:^|\s)([1-9]\d?)\.\s+That\b/g)];
-  if(pts.length>=2&&pts.every((m,i)=>Number(m[1])===i+1)){
-   const ix=pts.map(m=>start+m.index+(/\s/.test(m[0][0])?1:0));add(start,ix[0],"","plain");
-   ix.forEach((a,i)=>{const b=ix[i+1]??end,s=text.slice(a,b);add(a,b,excerpt(s.match(/^\d+\.\s+That\b[^;:.!?]{8,150}/)?.[0]||s));});start=end;
+ const ps=paras.filter(p=>p.start<end).map(p=>({...p,end:Math.min(p.end,end)}));
+ const outsideNote=t=>!notes.some(n=>n.start<=t.start&&n.end>=t.end);
+ const labelFor=(p)=>{
+  const s=text.slice(p.start,p.end).trim();
+  const leading=tags.filter(t=>outsideNote(t)&&t.start>=p.start&&t.end<=p.end&&["title","hi"].includes(t.name)&&t.start-p.start<16&&["bold","italic","x-s","x-s3"].includes(t.type));
+  if(leading.length){const h=leading.find(t=>t.type==="italic")||leading[0];if(text.slice(h.start,h.end).trim().length>2)return excerpt(text.slice(h.start,h.end));}
+  if(author==="adam-clarke"||author==="keil-delitzsch"){const phrase=s.match(/^(.{3,130}?)\s[-–—]\s/u)?.[1];if(phrase)return phrase;}
+  if(author==="john-gill"){const phrase=s.match(/^([\p{L}][^.!?\n]{2,130}?)(?:,\s*\.{2,}|[;:]\s|[.]\s)/u)?.[1];if(phrase)return phrase;}
+  const outline=s.match(/^((?:[IVXLCDM]+\.|\d+\.|\(\d+\.?\)|\[\d+\.?\])\s+[^;:.!?]{3,125})/u)?.[1];
+  return excerpt(outline||s);
+ };
+ for(const p of ps){
+  if(p.start!==start)break;
+  const title=tags.find(t=>t.name==="title"&&t.start>=p.start&&t.end<=p.end&&text.slice(p.start,t.start).trim()===""&&text.slice(t.end,p.end).trim()==="");
+  if(title){add(p.start,p.end,"","title",{align:title.align||title.rend});start=p.end;continue;}
+  if(author==="matthew-henry"){
+   const nums=tags.filter(t=>t.name==="hi"&&t.type==="super"&&t.start>=p.start&&t.end<=p.end).map(t=>Number(text.slice(t.start,t.end).trim())),a=Number(entry.start_verse),b=Number(entry.end_verse);
+   if(Number.isInteger(a)&&Number.isInteger(b)&&b>=a&&nums.length===b-a+1&&nums.every((n,i)=>n===a+i)&&new RegExp("^\\s*"+a+"\\s").test(text.slice(p.start,p.end))){add(p.start,p.end,"Scripture Quotation","quotation");start=p.end;continue;}
   }
+  const standalone=tags.find(t=>outsideNote(t)&&["hi","reference"].includes(t.name)&&t.start>=p.start&&t.end<=p.end&&text.slice(p.start,t.start).trim()===""&&text.slice(t.end,p.end).trim()==="");
+  if(standalone&&(/^(?:Verse\s+\d+|\d+(?:-\d+)?\.?)$/i.test(text.slice(p.start,p.end).trim())||standalone.name==="reference"&&author==="keil-delitzsch")){add(p.start,p.end,"","title");start=p.end;continue;}
+  break;
  }
  if(start<end){
-  const remaining=ps.filter(p=>p.end>start).map(p=>({start:Math.max(start,p.start),end:p.end}));
-  if(author==="john-gill"){
-   let a=start;const blocks=[];for(const p of remaining){const s=text.slice(p.start,p.end).trim();if(p.start>a&&/^[\p{L}][^.!?\n]{2,105}(?:,\s*\.{2,}|:\s)/u.test(s)){blocks.push({start:a,end:p.start});a=p.start;}}blocks.push({start:a,end});
-   for(const p of blocks){const s=text.slice(p.start,p.end).trim();add(p.start,p.end,s.match(/^([\p{L}][^.!?\n]{2,105}?)(?:,\s*\.{2,}|:\s)/u)?.[1]||excerpt(s));}
-  }else if(author==="john-calvin"){
-   const opening=tags.find(t=>t.name==="hi"&&t.type==="italic"&&t.start-start<40&&!notes.some(n=>n.start<=t.start&&n.end>=t.end));add(start,end,opening?excerpt(text.slice(opening.start,opening.end)):"",opening&&end-start>=850?"exposition":"plain");
-  }else if(remaining.length>1&&end-start>=850&&(tags.length||author==="jacob-lannom")){
-   // Standalone verse/short native header remains open, never a tiny empty-looking disclosure.
-   for(const p of remaining){
-    const s=text.slice(p.start,p.end).trim(),heading=tags.find(t=>t.start>=p.start&&t.start-p.start<10&&(t.name==="title"||t.name==="hi"&&t.type==="bold"));
-    const phrase=author==="adam-clarke"||author==="keil-delitzsch"?s.match(/^([^!?\n]{4,100}?)\s[-–—]\s/)?.[1]:null;
-    add(p.start,p.end,heading?excerpt(text.slice(heading.start,heading.end)):phrase||excerpt(s),s.length<80?"plain":"exposition");
+  const remaining=ps.filter(p=>p.end>start).map(p=>({...p,start:Math.max(start,p.start)}));
+  if(author==="matthew-henry"&&native.matched&&remaining.length===1){
+   // Explicit printed sequential outline within a single native paragraph.
+   const pts=[...text.slice(start,end).matchAll(/(?:^|\s)([1-9]\d?)\.\s+That\b/g)];
+   if(pts.length>=2&&pts.every((m,i)=>Number(m[1])===i+1)){
+    const ix=pts.map(m=>start+m.index+(/\s/.test(m[0][0])?1:0));add(start,ix[0],"","plain");
+    ix.forEach((a,i)=>{const b=ix[i+1]??end,s=text.slice(a,b);add(a,b,excerpt(s.match(/^\d+\.\s+That\b[^;:.!?]{8,150}/)?.[0]||s));});start=end;
    }
-  }else add(start,end,"","plain");
+  }
+  if(start<end){
+   if(remaining.length>1&&end-start>=850){
+    const groups=[];
+    for(const p of remaining){
+     const s=text.slice(p.start,p.end).trim();
+     const heading=tags.some(t=>outsideNote(t)&&t.start>=p.start&&t.start-p.start<16&&(t.name==="title"||t.name==="hi"&&["bold","italic"].includes(t.type)));
+     const numbered=/^(?:[IVXLCDM]+\.|\d+\.|\(\d+\.?\)|\[\d+\.?\])\s/u.test(s);
+     const explicit=heading||numbered||author==="john-gill"&&/^[\p{L}][^.!?\n]{2,130}(?:,\s*\.{2,}|[;:]\s|[.]\s)/u.test(s);
+     if(groups.length&&!explicit&&s.length<320){groups[groups.length-1].end=p.end;continue;}
+     groups.push({...p,label:labelFor(p),explicit});
+    }
+    for(const p of groups){
+     const s=text.slice(p.start,p.end).trim(),isTitle=tags.some(t=>t.name==="title"&&t.start>=p.start&&t.end<=p.end&&text.slice(p.start,t.start).trim()===""&&text.slice(t.end,p.end).trim()==="");
+     add(p.start,p.end,isTitle?"":p.label,isTitle?"title":s.length<80?"plain":"exposition",{level:/^\[/.test(s)?3:/^\(/.test(s)?2:/^\d+\./.test(s)&&author==="matthew-henry"?1:0,align:p.align||p.rend});
+    }
+   }else add(start,end,"","plain");
+  }
  }
  const ranges=[...sections,...notes.filter(n=>n.tail)].sort((a,b)=>a.start-b.start);let cursor=0,ok=true;
  for(const r of ranges){if(r.start!==cursor||r.end<=r.start||r.end>text.length){ok=false;break;}cursor=r.end;}
- if(!ok||cursor!==text.length||ranges.map(r=>text.slice(r.start,r.end)).join("")!==text||notes.some((n,i)=>n.start<0||n.end>text.length||n.end<=n.start||(i&&n.start<notes[i-1].end)||!n.tail&&!sections.some(s=>s.start<=n.start&&s.end>=n.end)))return {text,sections:[{start:0,end:text.length,label:"",kind:"plain"}],notes:[],tags:[],valid:false};
- return {text,sections,notes,tags,valid:true};
+ if(!ok||cursor!==text.length||ranges.map(r=>text.slice(r.start,r.end)).join("")!==text||notes.some((n,i)=>n.start<0||n.end>text.length||n.end<=n.start||(i&&n.start<notes[i-1].end)||!n.tail&&!sections.some(s=>s.start<=n.start&&s.end>=n.end)))return {text,sections:[{start:0,end:text.length,label:"",kind:"plain"}],notes:[],tags:[],breaks:[],valid:false,sourceStructured:false};
+ return {text,sections,notes,tags,breaks:native.matched?native.breaks:paras.map(p=>({pos:p.start,type:"paragraph"})),valid:true,sourceStructured:native.matched};
 }
 function scopes(ref){
  const tokens=String(ref||"").replace(/^Bible:/i,"").trim().split(/\s+/),out=[];
@@ -136,7 +202,23 @@ function render(unit,bodyText,entry,author,navigation){
    if(n){if(start===n.start)marker(parent,n);continue;}
    const ref=refs.find(r=>r.start<=start&&r.end>=end);if(ref){if(start===ref.start)link(parent,p.text.slice(ref.start,ref.end),ref.ref);continue;}
    const styles=p.tags.filter(t=>t.start<=start&&t.end>=end&&["hi","foreign"].includes(t.name));if(!styles.length){textNodes(parent,raw,insideNote);continue;}
-   let node=doc.createTextNode(raw);for(const t of styles){const type=t.name==="foreign"?"span":({italic:"em",bold:"strong",super:"sup",sub:"sub","small-caps":"span"})[t.type];if(!type)continue;const el=make(type,t.type==="small-caps"?"native-smallcaps":"");if(t.lang&&/^[a-z]{2,8}(?:-[a-z0-9]+)*$/i.test(t.lang))el.lang=t.lang;el.append(node);node=el;}parent.append(node);
+   let node=doc.createTextNode(raw);for(const t of styles){const type=t.name==="foreign"?"span":({italic:"em",bold:"strong",super:"sup",sub:"sub","small-caps":"span",underline:"u","line-through":"s",strike:"s"})[t.type];if(!type)continue;const el=make(type,t.type==="small-caps"?"native-smallcaps":"");if(t.lang&&/^[a-z]{2,8}(?:-[a-z0-9]+)*$/i.test(t.lang))el.lang=t.lang;el.append(node);node=el;}parent.append(node);
+  }
+ }
+ function sourceRange(parent,a,b,insideNote=false){
+  if(author==="jacob-lannom"){slice(parent,a,b,insideNote);return;}
+  const boundaries=(p.breaks||[]).filter(x=>x.pos>a&&x.pos<b&&(insideNote||!x.inNote&&!p.notes.some(n=>x.pos>n.start&&x.pos<n.end)));
+  const cuts=[a,...boundaries.map(x=>x.pos),b];
+  if(cuts.length===2){slice(parent,a,b,insideNote);return;}
+  for(let i=0;i<cuts.length-1;i++){
+   const start=cuts[i],end=cuts[i+1],raw=p.text.slice(start,end);
+   if(!raw.trim()){parent.append(doc.createTextNode(raw));continue;}
+   const q=make("div","native-source-paragraph");
+   const meta=(p.breaks||[]).find(x=>x.pos===start);
+   if(meta&&["center","right","left","justify"].includes(meta.align||meta.rend))q.style.textAlign=meta.align||meta.rend;
+   if(meta?.type==="x-indent")q.classList.add("native-source-indent");
+   if(meta?.type==="line"||meta?.type==="l")q.classList.add("native-source-line");
+   slice(q,start,end,insideNote);parent.append(q);
   }
  }
  const exp=p.sections.filter(s=>s.kind==="exposition"&&s.label),compact=exp.length>0&&(author==='jacob-lannom'||p.text.length>=850);
@@ -146,12 +228,12 @@ function render(unit,bodyText,entry,author,navigation){
  for(const s of p.sections){let target=mount;
   if(s.kind==="title"){target=make("h4","native-source-title");mount.append(target);}
   else if(s.kind==="quotation")target=detail(mount,s.label,"quotation").c;
-  else if(s.kind==="exposition"&&compact){const d=detail(mount,s.label,"exposition",author!=="matthew-henry"&&!disclosures.length);disclosures.push(d.d);target=d.c;}
-  const copy=make(s.kind==="title"?"span":"div","copy native-copy");slice(copy,s.start,s.end);target.append(copy);
+  else if(s.kind==="exposition"&&compact){const d=detail(mount,s.label,"exposition",author==="jacob-lannom"&&!disclosures.length);if(author!=="jacob-lannom"&&s.level)d.d.dataset.outlineLevel=String(s.level);disclosures.push(d.d);target=d.c;}
+  const copy=make(s.kind==="title"?"span":"div","copy native-copy");if(author!=="jacob-lannom"&&["center","right","left","justify"].includes(s.align))target.style.textAlign=s.align;sourceRange(copy,s.start,s.end);target.append(copy);
  }
  for(const [kind,label] of [["footnote","Footnotes"],["citation","Citation notes"]]){
   const ns=p.notes.filter(n=>n.kind===kind);if(!ns.length)continue;const group=detail(mount,label+" ("+ns.length+")","notes");
-  for(const n of ns){const item=detail(group.c,"Note "+n.label,"note");targets.set(n,{group:group.d,item:item.d});const copy=make("div","copy native-copy");slice(copy,n.start,n.end,true);item.c.append(copy);}
+  for(const n of ns){const item=detail(group.c,"Note "+n.label,"note");targets.set(n,{group:group.d,item:item.d});const copy=make("div","copy native-copy");sourceRange(copy,n.start,n.end,true);item.c.append(copy);}
  }
  unit.append(mount);return p;
 }

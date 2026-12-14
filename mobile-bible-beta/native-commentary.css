@@ -33,3 +33,11 @@ body.mobile-beta #studyOverlayBody .native-commentary .native-scripture-link .di
 body.mobile-beta #studyOverlayBody .native-commentary .native-scripture-link .discovery-inline-preview{
  display:block!important;white-space:normal;margin:.5rem 0;
 }
+
+/* Native source paragraph, line and outline formatting. */
+.native-commentary .native-source-paragraph{margin:.55em 0;white-space:pre-line}
+.native-commentary .native-source-line{margin:.12em 0}
+.native-commentary .native-source-indent{margin-inline-start:1.1em}
+.native-commentary .native-exposition[data-outline-level="1"]{margin-inline-start:.45rem}
+.native-commentary .native-exposition[data-outline-level="2"]{margin-inline-start:.9rem}
+.native-commentary .native-exposition[data-outline-level="3"]{margin-inline-start:1.25rem}
