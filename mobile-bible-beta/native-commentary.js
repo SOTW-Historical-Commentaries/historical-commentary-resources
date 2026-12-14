@@ -275,7 +275,7 @@ function render(unit,bodyText,entry,author,navigation){
  for(const [index,s] of p.sections.entries()){const parent=author!=="jacob-lannom"&&Number.isInteger(s.parent)?sectionContents.get(s.parent)||mount:mount;let target=parent;
   if(s.kind==="title"){target=make("h4","native-source-title");parent.append(target);}
   else if(s.kind==="quotation")target=detail(parent,s.label,"quotation").c;
-  else if(s.kind==="exposition"&&compact){const d=detail(parent,s.label,"exposition",author==="jacob-lannom"&&!disclosures.length);if(author!=="jacob-lannom"&&s.depth)d.d.dataset.outlineLevel=String(s.depth);disclosures.push(d.d);target=d.c;sectionContents.set(index,target);}
+  else if(s.kind==="exposition"&&compact){const d=detail(parent,s.label,"exposition");if(author!=="jacob-lannom"&&s.depth)d.d.dataset.outlineLevel=String(s.depth);disclosures.push(d.d);target=d.c;sectionContents.set(index,target);}
   const copy=make(s.kind==="title"?"span":"div","copy native-copy");if(author!=="jacob-lannom"&&["center","right","left","justify"].includes(s.align))target.style.textAlign=s.align;sourceRange(copy,s.start,s.end);target.append(copy);
  }
  for(const [kind,label] of [["footnote","Footnotes"],["citation","Citation notes"]]){

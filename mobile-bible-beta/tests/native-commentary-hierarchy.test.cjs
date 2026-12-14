@@ -29,6 +29,7 @@ function verify(root,sets,check){
    const mount=doc.createElement("div");root.SOTWNativeCommentary.render(mount,body,e,id);
    const nodes=flatten(mount),exp=nodes.filter(n=>n.className.includes("native-exposition")&&n.tagName==="details"),plan=p.sections.filter(s=>s.kind==="exposition");
    fail(exp.length===plan.length,"disclosures "+id+" "+book+" "+e.start_verse);
+   fail(nodes.filter(n=>n.tagName==="details").every(n=>!n.open),"initially collapsed "+id+" "+book+" "+e.start_verse);
    const byIndex=new Map();p.sections.forEach((s,i)=>{if(s.kind==="exposition")byIndex.set(i,exp[plan.indexOf(s)]);});
    for(const [i,s] of p.sections.entries())if(s.parent!==undefined){const child=byIndex.get(i),parent=byIndex.get(s.parent);let cur=child?.parentElement;while(cur&&cur!==parent)cur=cur.parentElement;fail(cur===parent,"DOM ancestry "+id+" "+s.label);}
    const control=nodes.find(n=>n.className==="native-expand-all");

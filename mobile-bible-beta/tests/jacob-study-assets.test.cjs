@@ -1,4 +1,4 @@
-/* Node regression: real published data, scope routing, restricted study and optional fallback. */
+/* Archived study routing remains testable; neither public reader loads the withdrawn consumer. */
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),base=path.join(__dirname,'..'),root={};
 new Function('globalThis',fs.readFileSync(path.join(base,'jacob-scripture-links.js'),'utf8'))(root);
 new Function('globalThis',fs.readFileSync(path.join(base,'jacob-study-assets.js'),'utf8'))(root);
@@ -17,10 +17,11 @@ assert.deepEqual(api.select(eighteen,docs,books).discover.map(q=>q.id),['media-w
 for(const p of ['index.html','../mobile-bible-sotw/index.html']){
  const html=fs.readFileSync(path.join(base,p),'utf8');
  assert(html.includes("section('Referenced Scriptures'"));
- assert(html.indexOf('   appendJacobScriptureReferences(container,entry,true,true);')<html.indexOf('SOTWJacobStudy?.append(container'));
+ assert(html.includes('   appendJacobScriptureReferences(container,entry);'));
+ assert(!html.includes('SOTWJacobStudy')&&!html.includes('jacob-study-assets.js'));
  const fn=html.slice(html.indexOf('function appendJacobScriptureReferences'),html.indexOf('function renderJacob()'));
  assert(fn.indexOf('li.append(reason)')<fn.indexOf('renderCitation?.(li'));
- assert(fn.includes('group.open=featured'));
+ assert(fn.includes('group.open=false'));
  for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi))if(m[2].trim()){if(m[1].includes('application/ld+json'))JSON.parse(m[2]);else new Function(m[2]);}
 }
 api.prepare([entry],async()=>{throw Error('offline')},books).then(m=>{assert.equal(m.size,0);console.log('Jacob study routing, permission and missing-data checks PASS');}).catch(e=>{console.error(e);process.exitCode=1;});

@@ -806,10 +806,9 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 <p class="foot">This is a read-only research and comparison interface, not an editorial statement that the authors agree. Historical verse records use the source's original KJV-linked indexing; selecting ASV, BSB or Webster changes the Bible text, not the attribution or original commentary. Chapter introductions and other P material are separate from verse exposition. A missing entry means no published or indexed entry here, not that the author never wrote about the subject. Only currently published Jacob commentary is shown; drafts are not displayed.</p>
 </main>
 <link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261214e">
-<script src="../mobile-bible-beta/native-commentary.js?v=20261214b"></script>
+<script src="../mobile-bible-beta/native-commentary.js?v=20261214f"></script>
 <script src="../mobile-bible-beta/commentary-verse-nav.js?v=20261214c"></script>
 <script src="./jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
-<script src="../mobile-bible-beta/jacob-study-assets.js?v=20261214e"></script>
 <script>
 'use strict';
 /* Snapshot routes below were inspected against SOTW Historical Commentaries main on 2026-11-16.
@@ -932,7 +931,7 @@ function jacobDirectAt(e,verse){const p=parseScope(e.scopeKey);return !!(p&&p.bo
 function matchingJacob(e){return jacobDirectAt(e,state.verse)||jacobChapterIntro(e);}
 /* Expose only references attached to entries in the reconciled, published
    Jacob collection. No draft/coverage/staged source is used to build links. */
-function appendJacobScriptureReferences(parent,entry,showIncoming=true,featured=false){
+function appendJacobScriptureReferences(parent,entry,showIncoming=true){
  const routing=globalThis.SOTWJacobLinks;
  if(!routing||!entry||!Array.isArray(state.jacob))return;
  // The chapter/book introductions have dedicated navigation above.
@@ -951,7 +950,7 @@ function appendJacobScriptureReferences(parent,entry,showIncoming=true,featured=
  }
  function section(heading,rows){
   if(!rows.length)return;
-  const group=document.createElement('details');group.className='jacob-scripture-group jacob-scripture-disclosure';group.open=featured;
+  const group=document.createElement('details');group.className='jacob-scripture-group jacob-scripture-disclosure';group.open=false;
   const title=document.createElement('summary');title.textContent=heading;group.append(title);
   const list=document.createElement('ul');list.className='jacob-scripture-list';
   for(const record of rows){
@@ -1381,7 +1380,6 @@ async function historicalReadSection(route){
 /* Reader-only navigation: published original text remains the authority. */
 const historicalPrefacePlans={"eccee10bd47b77e5533e79bc5b2041036c960139c47fbfee4e310f03efb64a0b":[19,[[0,"Purpose of the undertaking"],[4,"I. Religion and humanity’s duty"],[5,"II. The necessity of divine revelation"],[6,"III. Revelation in the Scriptures"],[7,"IV. Scripture for our learning"],[8,"V. Scripture as the rule of faith and practice"],[9,"VI. Searching Scripture and the minister’s role"],[10,"The value of helping readers study Scripture"],[11,"Earlier expositors and resources"],[12,"Henry’s method of exposition"],[13,"The honour of God’s Word"],[14,"Closing prayer and appeal"],[15,"The Bible as a whole"],[16,"The Old Testament"],[17,"The Pentateuch"],[18,"The book of Genesis"]]],"55aae99795c47ab5311a1a96180d3328e0842e93191b799ea2479594c35fb49a":[12,[[0,"Purpose of the second volume"],[4,"I. The value of history"],[5,"II. True history"],[6,"III. Ancient history"],[7,"IV. Church history"],[8,"V. Inspired history"],[9,"The intended readers and purpose"],[10,"The historical books of the Jewish nation"],[11,"Connection with the five books of Moses"]]],"010add452a627537054de9e9c46b9a35e90af9f511b56e657bed540a34858b13":[32,[[0,"General introduction"],[1,null],[8,"The divisions of the Old Testament canon"],[10,null],[13,null],[17,"Internal evidence and historical setting"],[22,"Testimony to Mosaic authorship"],[25,"Objections to Mosaic authorship"],[28,null],[30,"Historical contents of Genesis"]]],"89fc25bb7d24aeced2f1d9d890a6b59c14e7305937b1040be5f2b1009b1b187a":[51,[[0,"Purpose of the translator’s preface"],[4,"Erasmus and the Reformation"],[6,"Luther and Calvin"],[12,"Calvin’s doctrine and approach to Scripture"],[14,"Expository method and literary style"],[17,"Piety in the commentaries"],[18,"The translator’s method and earlier English edition"],[21,"Calvin’s Bible translation and editorial notes"],[23,"Investigation of Calvin’s Latin version"],[24,"Genesis 1:1–6: comparison of Latin versions"],[39,"French and Geneva Bible versions"],[44,"Chronology of Calvin’s commentaries"],[48,"Facsimiles, medals and closing date"]]],"c99179d04c6ff7489fa7df3c25f4ff177fb9617ddadea8724702e3594fa34795":[7,[[0,"Mosaic authorship"],[2,"Possible later additions"],[3,"Name and contents of Genesis"],[4,"Transmission of the historical record"],[6,"The days of creation"]]],"539074c824eb6cf2cfb472df08f2ce3a36cbd9765367eae3efaac4d907513015":[19,[[0,"The Pentateuch"],[3,"Mosaic origin"],[4,"Inspiration and authority"],[5,"Genesis"],[6,"Exodus"],[7,"Leviticus"],[8,"Numbers"],[9,"Deuteronomy"],[10,"Joshua"],[11,"Judges"],[12,"Ruth"],[13,"Samuel"],[14,"Kings"],[15,"Chronicles"],[16,"Ezra"],[17,"Nehemiah"],[18,"Esther"]]],"109ce38540ba4849e8beced6b9338ae38fe847437c5ebed0c31a4523b92872fc":[18,[[0,"Hebrew poetry and its early examples"],[4,"Devotion, worship and Psalmody"],[6,"The spirit of revenge in the Psalms"],[7,"Acrostics and parallelism"],[9,"Characteristics and forms of Hebrew poetry"],[11,"Psalms and epic poetry"],[13,"Drama and alternate recitation"],[15,"Concluding characteristics and arrangement"]]],"4bc153805ba7ea77c4e066e74acfa02f0d20e2efc48e4ca7ea1282fafc5cef0e":[9,[[0,"The prophetical books"],[3,"Forms of inspiration"],[4,"Symbolic actions and marks of a true prophet"],[6,"Promulgation and arrangement"],[8,"The Messiah in prophecy"]]],"81ccb285690eb5b671914ec0b59c1c9e9a23a33fd1baeacf4aa4130ed587ec58":[18,[[0,"The prophetic gift and its source"],[4,"The patriarchal age"],[5,"Periods of the prophetic office"],[8,"Historical setting and restoration"],[10,"Ezra and Nehemiah"],[12,"From Malachi to the Messiah"],[13,"Parables"],[15,"Miracles"],[16,"Chronology of Acts"]]]};
 const historicalFlattenedPlan={"hash":"4d459178d023356511a6e3bc1342213946979b75cddd4b46d12174a656eab03e","length":43230,"anchors":[[null,"Purpose of the New Testament exposition"],["Now that these writings","Divine origin and harmony of the Testaments"],["Thus evident it is","The law and prophets as witnesses"],["The learned find much satisfaction","Christian apologetics and free inquiry"],["1. I cannot but think that the God","Reason, divine government and human happiness"],["5. I cannot but think that, without some special discovery","Revelation and reconciliation"],["7. I cannot but think that what I find in myself","Natural religion and the gospel"],["8. I cannot but think that the proofs","Evidence for the gospel"],["But while we are thus maintaining the divine origin","The New Testament canon and spurious writings"],["And the propositions are such as these","Controversy over Scripture and grace"],["I am willing to hope that those to whom","The purpose of the exposition and closing appeal"],["We have now before us, I. The New Testament","I. The New Testament"],["II. We have before us The Four Gospels","II. The Four Gospels"],["III. We have before us the Gospel according to St. Matthew","III. The Gospel according to Matthew"]]};
-const historicalPrefacePosition=new Map();
 function historicalPrefaceParts(section){
  if(Array.isArray(section.projectionParts))return section.projectionParts;
  const text=section.content_plain;
@@ -1425,9 +1423,7 @@ function historicalPrefaceDisplay(parent,section){
  toolbar.append(sectionButton,allButton);root.append(toolbar);
  const note=document.createElement('p');note.className='historical-preface-note';root.append(note);
  const content=document.createElement('div');content.className='historical-preface-sections';root.append(content);
- const key=section.section_id+'|'+section.source_fragment_sha256+'|'+(section.projectionKey||'original');
- const saved=historicalPrefacePosition.get(key)||{mode:'sections',index:null};
- const state={...saved};let generation=0;
+ const state={mode:'sections'};let generation=0;
  function render(){
   const current=++generation;const continuous=state.mode==='full';
   sectionButton.setAttribute('aria-pressed',String(!continuous));allButton.setAttribute('aria-pressed',String(continuous));
@@ -1440,12 +1436,11 @@ function historicalPrefaceDisplay(parent,section){
    const summary=document.createElement('summary');summary.textContent=part.label;
    const badge=document.createElement('span');badge.className='historical-preface-label';badge.textContent=part.original?'Original heading':'Editorial navigation';
    if(part.original)summary.append(badge);details.append(summary,makeText(part.text));entries.push(details);content.append(details);
-   details.addEventListener('toggle',()=>{if(current!==generation||!details.open)return;for(const other of entries)if(other!==details)other.open=false;state.index=i;historicalPrefacePosition.set(key,{...state});});
+   details.addEventListener('toggle',()=>{if(current!==generation||!details.open)return;for(const other of entries)if(other!==details)other.open=false;});
   }
-  if(Number.isInteger(state.index)&&entries[state.index])entries[state.index].open=true;
  }
- sectionButton.addEventListener('click',()=>{if(state.mode==='sections')return;state.mode='sections';historicalPrefacePosition.set(key,{...state});render();});
- allButton.addEventListener('click',()=>{if(state.mode==='full')return;state.mode='full';historicalPrefacePosition.set(key,{...state});render();});
+ sectionButton.addEventListener('click',()=>{if(state.mode==='sections')return;state.mode='sections';render();});
+ allButton.addEventListener('click',()=>{if(state.mode==='full')return;state.mode='full';render();});
  parent.append(root);render();
 }
 
@@ -2380,7 +2375,7 @@ async function openAuthorCommentary(author){
   const direct=published.filter(e=>!['CHAPTER_INTRODUCTION','BOOK_OVERVIEW'].includes(e.scopeType)&&(author.scopeKey?e.scopeKey===author.scopeKey:!author.chapterOnly&&jacobDirectAt(e,modernStudyVerse)));
   const navigation=new Map();
   const navEntries=[...new Map([...bookIntros,...intros,...direct].map(e=>[e.scopeKey,e])).values()];
-  const [,studyAssets]=await Promise.all([Promise.all(navEntries.map(async e=>{const n=await globalThis.SOTWNativeCommentary?.loadNavigation(e,getJson);if(n)navigation.set(e.scopeKey,n);})),globalThis.SOTWJacobStudy?.prepare(navEntries,getJson,BOOKS)]);
+  await Promise.all(navEntries.map(async e=>{const n=await globalThis.SOTWNativeCommentary?.loadNavigation(e,getJson);if(n)navigation.set(e.scopeKey,n);}));
   if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id)return;
   const body=createVisibleAuthorCard('Jacob Lannom','Pastoral Commentary');
   const ctx=commentaryContext(body);
@@ -2428,15 +2423,13 @@ async function openAuthorCommentary(author){
    const row=container.lastElementChild;row.style.justifyContent='space-between';row.prepend(h);h.style.margin='0';
    appendJacobDoctrineBadge(container,entry,gen);
    try{if(!globalThis.SOTWNativeCommentary)throw Error('Native reader unavailable');globalThis.SOTWNativeCommentary.render(container,entry.commentary,entry,'jacob-lannom',navigation.get(entry.scopeKey));}catch(e){appendVisibleCommentary(container,entry.commentary);console.warn('Native commentary fallback:',e.message);}
-   appendJacobScriptureReferences(container,entry,true,true);
-   globalThis.SOTWJacobStudy?.append(container,studyAssets?.get(entry.scopeKey),BOOKS);
+   appendJacobScriptureReferences(container,entry);
   }
   let bookControl,chapterControl;
   if(bookIntros.length){bookControl=commentaryIntroControl(ctx,'Book Introduction');for(const entry of bookIntros)renderJacobEntry(bookControl.content,entry,bookIntros.length>1);}
   if(intros.length){chapterControl=commentaryIntroControl(ctx,'Chapter Introduction');for(const entry of intros)renderJacobEntry(chapterControl.content,entry,intros.length>1);}
   if(bookControl&&bookIntros.some(e=>e.scopeKey===author.scopeKey))bookControl.setOpen(true);
-  else if(chapterControl&&(author.chapterOnly||intros.some(e=>e.scopeKey===author.scopeKey)||!direct.length&&!author.verseNavigation))chapterControl.setOpen(true);
-  else if(bookControl&&!direct.length&&!author.verseNavigation)bookControl.setOpen(true);
+  else if(chapterControl&&(author.chapterOnly||intros.some(e=>e.scopeKey===author.scopeKey)))chapterControl.setOpen(true);
   if(!direct.length){
    const note=document.createElement('p');note.className='modern-panel-desc';
    note.textContent=intros.length||bookIntros.length?'No verse commentary is published for this selection. Available introductions are above.':'No Jacob commentary is published for this selection.';
