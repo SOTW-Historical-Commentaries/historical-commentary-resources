@@ -805,8 +805,8 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 </div>
 <p class="foot">This is a read-only research and comparison interface, not an editorial statement that the authors agree. Historical verse records use the source's original KJV-linked indexing; selecting ASV, BSB or Webster changes the Bible text, not the attribution or original commentary. Chapter introductions and other P material are separate from verse exposition. A missing entry means no published or indexed entry here, not that the author never wrote about the subject. Only currently published Jacob commentary is shown; drafts are not displayed.</p>
 </main>
-<link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261213a">
-<script src="../mobile-bible-beta/native-commentary.js?v=20261213a"></script>
+<link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261213b">
+<script src="../mobile-bible-beta/native-commentary.js?v=20261213b"></script>
 <script src="./jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
 <script>
 'use strict';
@@ -2322,7 +2322,7 @@ function createVisibleAuthorCard(name,kind){
  c.el.querySelector('.source-chip').textContent=kind;
  $('voices').append(c.el);return c.body;
 }
-function openAuthorCommentary(author){
+async function openAuthorCommentary(author){
  activeAuthor=author;openStudyLayer('author',author.name);
  const voice=$('voices');studyOverlayBody.replaceChildren(voice);voice.replaceChildren();
  const gen=++state.generation;const verseKey=state.book+'.'+state.chapter;
@@ -2331,6 +2331,10 @@ function openAuthorCommentary(author){
   const intros=published.filter(e=>jacobChapterIntro(e));
   const bookIntros=published.filter(e=>e.scopeType==='BOOK_OVERVIEW'&&parseScope(e.scopeKey)?.book===state.book);
   const direct=published.filter(e=>!['CHAPTER_INTRODUCTION','BOOK_OVERVIEW'].includes(e.scopeType)&&(author.scopeKey?e.scopeKey===author.scopeKey:!author.chapterOnly&&jacobDirectAt(e,modernStudyVerse)));
+  const navigation=new Map();
+  const navEntries=[...new Map([...bookIntros,...intros,...direct].map(e=>[e.scopeKey,e])).values()];
+  await Promise.all(navEntries.map(async e=>{const n=await globalThis.SOTWNativeCommentary?.loadNavigation(e,getJson);if(n)navigation.set(e.scopeKey,n);}));
+  if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id)return;
   const body=createVisibleAuthorCard('Jacob Lannom','Pastoral Commentary');
   const ctx=commentaryContext(body);
   ctx.setPreviewScopes(direct.filter(e=>e.scopeType!=='BOOK_OVERVIEW').map(e=>({start:e.scopeKey,end:e.scopeKey})));
@@ -2376,7 +2380,7 @@ function openAuthorCommentary(author){
    appendJacobReferenceShare(container,entry,false);
    const row=container.lastElementChild;row.style.justifyContent='space-between';row.prepend(h);h.style.margin='0';
    appendJacobDoctrineBadge(container,entry,gen);
-   try{if(!globalThis.SOTWNativeCommentary)throw Error('Native reader unavailable');globalThis.SOTWNativeCommentary.render(container,entry.commentary,entry,'jacob-lannom');}catch(e){appendVisibleCommentary(container,entry.commentary);console.warn('Native commentary fallback:',e.message);}
+   try{if(!globalThis.SOTWNativeCommentary)throw Error('Native reader unavailable');globalThis.SOTWNativeCommentary.render(container,entry.commentary,entry,'jacob-lannom',navigation.get(entry.scopeKey));}catch(e){appendVisibleCommentary(container,entry.commentary);console.warn('Native commentary fallback:',e.message);}
    appendJacobScriptureReferences(container,entry);
   }
   let bookControl,chapterControl;

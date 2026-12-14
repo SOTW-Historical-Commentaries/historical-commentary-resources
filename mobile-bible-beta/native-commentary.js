@@ -23,7 +23,28 @@ function nativeSpans(text,entry){
 }
 function paragraphs(text){const out=[];let at=0;for(const m of text.matchAll(/\n[ \t\r]*\n(?:[ \t\r]*\n)*/g)){const end=m.index+m[0].length;if(text.slice(at,end).trim())out.push({start:at,end});at=end;}if(at<text.length){if(text.slice(at).trim())out.push({start:at,end:text.length});else if(out.length)out[out.length-1].end=text.length;}return out.length?out:[{start:0,end:text.length}];}
 function excerpt(s,max=90){const t=s.trim().replace(/\s+/g," ");if(t.length<=max)return t;const i=t.lastIndexOf(" ",max);return t.slice(0,i>25?i:max)+"…";}
-function plan(body,entry,author){
+function validNavigation(n,e){
+ if(!n||!e||n.schemaVersion!==1||n.scopeKey!==e.scopeKey||n.currentVersion!==e.currentVersion||!Array.isArray(n.sections)||!(/^[a-f0-9]{64}$/.test(n.commentarySHA256||"")))return false;
+ const t=e.commentary;if(typeof t!=="string")return false;
+ const boundary=i=>i===0||i===t.length||!(/[\uD800-\uDBFF]/.test(t[i-1])&&/[\uDC00-\uDFFF]/.test(t[i]));
+ let at=0;for(const s of n.sections){if(typeof s.heading!=="string"||!s.heading.trim()||!Number.isInteger(s.start)||!Number.isInteger(s.end)||s.start!==at||s.end<=at||s.end>t.length||!boundary(s.end))return false;at=s.end;}
+ return n.sections.length===0||at===t.length;
+}
+async function loadNavigation(entry,load){
+ try{
+  if(!entry||!(/^[A-Z0-9]+(?:\.\d+(?:-\d+)?)*$/.test(entry.scopeKey)))return null;
+  const n=await load("../api/jacob-lannom/v1/navigation/"+encodeURIComponent(entry.scopeKey)+".json");
+  if(!validNavigation(n,entry)||!root.crypto?.subtle)return null;
+  const digest=await root.crypto.subtle.digest("SHA-256",new TextEncoder().encode(entry.commentary));
+  const hex=Array.from(new Uint8Array(digest),x=>x.toString(16).padStart(2,"0")).join("");
+  return hex===n.commentarySHA256?n:null;
+ }catch(_){return null;}
+}
+function plan(body,entry,author,navigation){
+ if(author==="jacob-lannom"){
+  const text=String(body||"");const sections=validNavigation(navigation,entry)?navigation.sections.map(s=>({start:s.start,end:s.end,label:s.heading,kind:"exposition"})):[];
+  return {text,sections:sections.length?sections:[{start:0,end:text.length,label:"",kind:"plain"}],notes:[],tags:[],valid:true};
+ }
  const text=String(body||"").trim(),tags=nativeSpans(text,entry),paras=paragraphs(text),notes=[],sections=[];
  const add=(start,end,label,kind="exposition")=>{if(end>start)sections.push({start,end,label,kind});};
  for(const t of tags.filter(t=>t.name==="note")){if(notes.some(n=>n.start<=t.start&&n.end>=t.end))continue;notes.push({...t,label:t.label||String(notes.length+1),kind:/^crossReference$/i.test(t.type)?"citation":"footnote"});}
@@ -81,8 +102,8 @@ function scopes(ref){
  }
  return [...new Set(out)];
 }
-function render(unit,bodyText,entry,author){
- const p=plan(bodyText,entry,author),doc=unit.ownerDocument,mount=doc.createElement("div");mount.className="native-commentary";
+function render(unit,bodyText,entry,author,navigation){
+ const p=plan(bodyText,entry,author,navigation),doc=unit.ownerDocument,mount=doc.createElement("div");mount.className="native-commentary";
  const disclosures=[],targets=new Map(),make=(tag,cls,text)=>{const n=doc.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
  function detail(parent,label,kind,open=false){const d=make("details","commentary-section native-"+kind),s=make("summary","",label),c=make("div","commentary-section-content");d.open=open;d.append(s,c);parent.append(d);return {d,c};}
  function link(parent,raw,ref){const s=scopes(ref);if(!s.length||!root.SOTWDiscoveryCore?.renderCitation){parent.append(doc.createTextNode(raw));return;}
@@ -118,7 +139,7 @@ function render(unit,bodyText,entry,author){
    let node=doc.createTextNode(raw);for(const t of styles){const type=t.name==="foreign"?"span":({italic:"em",bold:"strong",super:"sup",sub:"sub","small-caps":"span"})[t.type];if(!type)continue;const el=make(type,t.type==="small-caps"?"native-smallcaps":"");if(t.lang&&/^[a-z]{2,8}(?:-[a-z0-9]+)*$/i.test(t.lang))el.lang=t.lang;el.append(node);node=el;}parent.append(node);
   }
  }
- const exp=p.sections.filter(s=>s.kind==="exposition"&&s.label),compact=exp.length>0&&p.text.length>=850;
+ const exp=p.sections.filter(s=>s.kind==="exposition"&&s.label),compact=exp.length>0&&(author==='jacob-lannom'||p.text.length>=850);
  if(compact&&exp.length>1){const bar=make("div","native-commentary-controls"),b=make("button","native-expand-all","Expand all");b.type="button";bar.append(b);mount.append(bar);
   const sync=()=>{b.textContent=disclosures.length&&disclosures.every(d=>d.open)?"Collapse all":"Expand all";};b.addEventListener("click",()=>{const open=!disclosures.every(d=>d.open);disclosures.forEach(d=>{d.open=open;});sync();});mount.addEventListener("toggle",sync,true);
  }
@@ -134,5 +155,5 @@ function render(unit,bodyText,entry,author){
  }
  unit.append(mount);return p;
 }
-root.SOTWNativeCommentary={plan,render,scopes};
+root.SOTWNativeCommentary={plan,render,scopes,loadNavigation,validNavigation};
 })(globalThis);

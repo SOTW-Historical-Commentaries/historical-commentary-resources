@@ -14,3 +14,22 @@
 .native-commentary .native-scripture-link,.native-commentary .native-scripture-link .discovery-reference-entry,.native-commentary .native-scripture-link .discovery-inline-heading{display:inline}
 .native-commentary .native-scripture-link .discovery-inline-trigger{display:inline;padding:0;margin:0;font:inherit;text-align:left;vertical-align:baseline}
 .native-commentary .native-scripture-link .discovery-inline-preview{display:block;white-space:normal;margin:.5rem 0}
+
+/* Keep citation triggers in the sentence; only an opened preview breaks the flow. */
+body.mobile-beta #studyOverlayBody .commentary-context .native-commentary .commentary-section>summary{
+ font:700 20px/1.4 system-ui,sans-serif!important;padding:7px 6px!important;min-height:40px;
+}
+.native-commentary .commentary-section{margin:.35rem 0;padding:.2rem .55rem}
+body.mobile-beta #studyOverlayBody .native-commentary .native-scripture-link{display:inline!important;white-space:normal}
+body.mobile-beta #studyOverlayBody .native-commentary .native-scripture-link :is(.discovery-reference-entry,.discovery-inline-heading){display:contents!important}
+body.mobile-beta #studyOverlayBody .native-commentary .native-scripture-link .discovery-inline-trigger{
+ display:inline!important;float:none!important;width:auto!important;min-width:0!important;max-width:none!important;height:auto!important;min-height:0!important;
+ padding:0!important;margin:0!important;border:0!important;background:transparent!important;box-shadow:none!important;
+ font:inherit!important;line-height:inherit!important;white-space:nowrap;vertical-align:baseline;overflow-wrap:normal;
+}
+body.mobile-beta #studyOverlayBody .native-commentary .native-scripture-link .discovery-inline-close{
+ display:inline-block!important;width:auto!important;min-width:0!important;min-height:0!important;margin:0 .2em!important;vertical-align:baseline;
+}
+body.mobile-beta #studyOverlayBody .native-commentary .native-scripture-link .discovery-inline-preview{
+ display:block!important;white-space:normal;margin:.5rem 0;
+}
