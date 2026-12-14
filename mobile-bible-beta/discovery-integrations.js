@@ -713,7 +713,7 @@ function createContextNavigation({pane,body,categoryHeading,closeCategory,catego
   let trail=[category,...parents,...(active?[name]:[])];
   if(footer.dataset.contextSurface==='overlay'&&studyView==='author'){
    const scope=readingUnit?.dataset.commentaryScope||active?.dataset.commentaryScope;
-   if(scope)trail=[category,scope,...(active&&!active.classList.contains('commentary-intro')&&name!==scope?[name]:[])];
+   if(scope)trail=[category,scope,...parents.filter(title=>title!==scope&&title!==category),...(active&&!active.classList.contains('commentary-intro')&&name!==scope?[name]:[])];
   }
   const location=trail.join(' › ');
   if(crumb.textContent!==location)crumb.textContent=location;

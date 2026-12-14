@@ -126,3 +126,12 @@ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .native-com
  color:var(--commentary-chevron);font:600 13px/1.4 system-ui;
  min-height:32px;padding:4px 3px;
 }
+
+/* True nested disclosures are inside the parent's content. Do not add
+   another full-width top-level accent bar or multiply indentation by depth. */
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body .native-commentary .native-exposition[data-outline-level]{
+ margin-inline-start:.35rem!important;
+}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body .native-commentary .native-exposition[data-outline-level]>summary{
+ font:700 15px/1.4 system-ui,sans-serif!important;letter-spacing:0;border-left:0!important;
+}

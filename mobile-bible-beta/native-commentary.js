@@ -83,6 +83,50 @@ async function loadNavigation(entry,load){
   return hex===n.commentarySHA256?n:null;
  }catch(_){return null;}
 }
+/* Keep the validated flat source ranges; parent pointers only control the
+ * rendered tree. Printed outlines are scoped to their actual lead-in or
+ * higher-level outline. Do not infer nesting from paragraph length. */
+function historicalHierarchy(sections,text,tags,breaks,author){
+ const mark=s=>{
+  const raw=text.slice(s.start,s.end).trim();
+  let m=raw.match(/^([IVXLCDM]+)\.\s/);if(m)return {rank:1,n:m[1],roman:true};
+  m=raw.match(/^(\d+)\.\s/);if(m)return {rank:2,n:+m[1]};
+  m=raw.match(/^\((\d+)\.?\)\s/);if(m)return {rank:3,n:+m[1]};
+  m=raw.match(/^\[(\d+)\.?\]\s/);if(m)return {rank:4,n:+m[1]};
+  m=raw.match(/^\(([a-z])\)\s/);if(m)return {rank:4,n:m[1]};
+  return null;
+ };
+ const markers=sections.map(mark);
+ const stack=[];
+ const promote=(i)=>{const s=sections[i];if(s.kind==="plain"){s.kind="exposition";s.label=excerpt(text.slice(s.start,s.end));}};
+ const attach=(i,parent)=>{if(parent<0||parent>=i)return;promote(parent);promote(i);sections[i].parent=parent;sections[i].depth=(sections[parent].depth||0)+1;};
+ const leadIn=s=>/\b(?:reasons?|points?|particulars?|observations?|things?|remarks?|considerations?|arguments?|heads?|instances?|cases?|questions?|ways?|divisions?)\s*[.:;—–-]?\s*$/i.test(text.slice(s.start,s.end).trim())||/[:—–]\s*$/.test(text.slice(s.start,s.end));
+ for(let i=0;i<sections.length;i++){
+  const s=sections[i],m=markers[i];
+  if(s.kind==="title"||s.kind==="quotation"){stack.length=0;continue;}
+  // Explicit list containment takes precedence over printed markers.
+  const list=tags.filter(t=>t.name==="list"&&t.start<=s.start&&t.end>=s.end).sort((a,b)=>(a.end-a.start)-(b.end-b.start))[0];
+  if(list){
+   const lead=sections.findIndex((p,j)=>j<i&&p.start<list.start&&p.end>=list.start&&p.kind!=="title"&&p.kind!=="quotation");
+   if(lead>=0){attach(i,lead);continue;}
+  }
+  if(!m){stack.length=0;continue;}
+  while(stack.length&&stack[stack.length-1].rank>=m.rank)stack.pop();
+  // Roman headings are top-level. Lower printed ranks belong to the
+  // preceding explicit outline, or to a lead-in announcing a sequence.
+  let parent=stack.length?stack[stack.length-1].index:-1;
+  if(m.rank===1)parent=-1;
+  if(m.rank===2&&parent<0){
+   const prev=sections[i-1],pm=markers[i-1],next=markers[i+1];
+   if(m.n===1&&prev&&!pm&&prev.kind!=="title"&&prev.kind!=="quotation"&&leadIn(prev)&&next?.rank===2&&next.n===2){
+    stack.push({rank:1,index:i-1});parent=i-1;
+   }
+  }
+  if(parent>=0)attach(i,parent);
+  stack.push({rank:m.rank,index:i});
+ }
+ return sections;
+}
 function plan(body,entry,author,navigation){
  if(author==="jacob-lannom"){
   const text=String(body||"");const sections=validNavigation(navigation,entry)?navigation.sections.map(s=>({start:s.start,end:s.end,label:s.heading,kind:"exposition"})):[];
@@ -151,9 +195,11 @@ function plan(body,entry,author,navigation){
      const s=text.slice(p.start,p.end).trim(),isTitle=tags.some(t=>t.name==="title"&&t.start>=p.start&&t.end<=p.end&&text.slice(p.start,t.start).trim()===""&&text.slice(t.end,p.end).trim()==="");
      add(p.start,p.end,isTitle?"":p.label,isTitle?"title":s.length<80?"plain":"exposition",{level:/^\[/.test(s)?3:/^\(/.test(s)?2:/^\d+\./.test(s)&&author==="matthew-henry"?1:0,align:p.align||p.rend});
     }
-   }else add(start,end,"","plain");
+   }else if(end-start>=850&&remaining.length===1)add(start,end,labelFor(remaining[0]),"exposition");
+   else add(start,end,"","plain");
   }
  }
+ if(end-start>=850||sections.some(s=>s.kind==="exposition"))historicalHierarchy(sections,text,tags,native.breaks,author);
  const ranges=[...sections,...notes.filter(n=>n.tail)].sort((a,b)=>a.start-b.start);let cursor=0,ok=true;
  for(const r of ranges){if(r.start!==cursor||r.end<=r.start||r.end>text.length){ok=false;break;}cursor=r.end;}
  if(!ok||cursor!==text.length||ranges.map(r=>text.slice(r.start,r.end)).join("")!==text||notes.some((n,i)=>n.start<0||n.end>text.length||n.end<=n.start||(i&&n.start<notes[i-1].end)||!n.tail&&!sections.some(s=>s.start<=n.start&&s.end>=n.end)))return {text,sections:[{start:0,end:text.length,label:"",kind:"plain"}],notes:[],tags:[],breaks:[],valid:false,sourceStructured:false};
@@ -225,10 +271,11 @@ function render(unit,bodyText,entry,author,navigation){
  if(compact&&exp.length>1){const bar=make("div","native-commentary-controls"),b=make("button","native-expand-all","Expand all");b.type="button";bar.append(b);mount.append(bar);
   const sync=()=>{b.textContent=disclosures.length&&disclosures.every(d=>d.open)?"Collapse all":"Expand all";};b.addEventListener("click",()=>{const open=!disclosures.every(d=>d.open);disclosures.forEach(d=>{d.open=open;});sync();});mount.addEventListener("toggle",sync,true);
  }
- for(const s of p.sections){let target=mount;
-  if(s.kind==="title"){target=make("h4","native-source-title");mount.append(target);}
-  else if(s.kind==="quotation")target=detail(mount,s.label,"quotation").c;
-  else if(s.kind==="exposition"&&compact){const d=detail(mount,s.label,"exposition",author==="jacob-lannom"&&!disclosures.length);if(author!=="jacob-lannom"&&s.level)d.d.dataset.outlineLevel=String(s.level);disclosures.push(d.d);target=d.c;}
+ const sectionContents=new Map();
+ for(const [index,s] of p.sections.entries()){const parent=author!=="jacob-lannom"&&Number.isInteger(s.parent)?sectionContents.get(s.parent)||mount:mount;let target=parent;
+  if(s.kind==="title"){target=make("h4","native-source-title");parent.append(target);}
+  else if(s.kind==="quotation")target=detail(parent,s.label,"quotation").c;
+  else if(s.kind==="exposition"&&compact){const d=detail(parent,s.label,"exposition",author==="jacob-lannom"&&!disclosures.length);if(author!=="jacob-lannom"&&s.depth)d.d.dataset.outlineLevel=String(s.depth);disclosures.push(d.d);target=d.c;sectionContents.set(index,target);}
   const copy=make(s.kind==="title"?"span":"div","copy native-copy");if(author!=="jacob-lannom"&&["center","right","left","justify"].includes(s.align))target.style.textAlign=s.align;sourceRange(copy,s.start,s.end);target.append(copy);
  }
  for(const [kind,label] of [["footnote","Footnotes"],["citation","Citation notes"]]){
