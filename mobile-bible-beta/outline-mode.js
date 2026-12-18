@@ -33,6 +33,7 @@ const style=node("style");style.textContent=
 ".mobile-beta #modernReaderHeader #sotwOutlineToggle:active{background:rgba(132,176,190,.16)!important}"+
 ".mobile-beta #modernReaderHeader .location-actions{display:flex;align-items:center}"+
 "body.mobile-beta #verses .reader-paragraph{font-size:clamp(20px,calc(4.85vw + 1px),23px)!important;-webkit-text-stroke:0.30px currentColor}"+
+"body.mobile-beta #verses .reader-verse .number{font-size:14px!important;vertical-align:baseline!important;position:relative;top:-0.28em}"+
 "@media(min-width:1100px) and (pointer:fine){body.mobile-beta #verses .reader-paragraph{font-size:21px!important}}"+
 ".mobile-beta #sotwOutlinePane{position:fixed;z-index:45;box-sizing:border-box;background:#11181f;color:#e0e6eb;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:16px 16px calc(24px + env(safe-area-inset-bottom));font:18px/1.5 'M PLUS 1p',system-ui,sans-serif;scrollbar-width:thin}"+
 ".mobile-beta.beta-light #sotwOutlinePane{background:#fff;color:#263c45}"+

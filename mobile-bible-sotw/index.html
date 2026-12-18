@@ -1862,7 +1862,7 @@ renderBible=function(){
        typeof e.commentary==='string'&&e.commentary.trim()))return;
     modernStudyVerse=number;chooseVerse(number);
     betaOpen(); // Mount the existing study panel, then immediately open Jacob.
-    openAuthorCommentary({id:'jacob-lannom',name:'Jacob Lannom',kind:'Pastoral Commentary'});
+    openAuthorCommentary({id:'jacob-lannom',name:'Jacob Lannom',kind:'Pastoral Commentary',entryRoute:'scripture'});
    });
    const group=document.createElement('span');group.className='jacob-verse-group';
    group.append(marker,btn);p.append(group,document.createTextNode(' '));
@@ -1979,7 +1979,7 @@ betaCloseSheet=function(){
  for(const target of readerView.querySelectorAll('.is-studying'))target.classList.remove('is-studying');
 };
 /* Capture close clicks before legacy beta listeners so the selection always clears. */
-betaClose.addEventListener('click',e=>{e.stopImmediatePropagation();if(studyView==='author'&&activeAuthor?.verseNavigation&&!document.body.classList.contains('desktop-workspace')){++state.generation;activeAuthor=null;hideStudyLayer();return;}betaCloseSheet()},{capture:true});
+betaClose.addEventListener('click',e=>{e.stopImmediatePropagation();if(studyView==='author'&&activeAuthor?.verseNavigation&&activeAuthor?.entryRoute!=='scripture'&&!document.body.classList.contains('desktop-workspace')){++state.generation;activeAuthor=null;hideStudyLayer();return;}betaCloseSheet()},{capture:true});
 betaShade.addEventListener('click',e=>{e.stopImmediatePropagation();betaCloseSheet()},{capture:true});
 // A scroll without preceding human movement may be caused by browser focus,
  // Playwright visibility or a verified Scripture jump. Do not treat it as
@@ -2104,13 +2104,19 @@ modernCommentaryMenu.before(studyOverlay);
 studyOverlayBody.append($('voices'));
 function openStudyLayer(view,title){
  studyView=view;studyOverlay.dataset.view=view;studyOverlay.classList.add('is-open');studyOverlayTitle.textContent=title;
+ const direct=view==='author'&&activeAuthor?.entryRoute==='scripture';
+ studyOverlayBack.textContent=direct?'← Scripture':'← Back';
+ studyOverlayBack.setAttribute('aria-label',direct?'Return to Scripture':'Back');
  positionSearchViewport();
  studyOverlayBody.scrollTop=0;
  if(view!=='author')studyOverlayBody.replaceChildren($('voices'));
 }
 function hideStudyLayer(){studyView='verse';studyOverlay.dataset.view='verse';studyOverlay.classList.remove('is-open');studyOverlayBody.replaceChildren($('voices'))}
 studyOverlayBack.addEventListener('click',()=>{
- if(studyView==='author'){displayCommentaryChooser();return;}
+ if(studyView==='author'){
+  if(activeAuthor?.entryRoute==='scripture'){betaCloseSheet();return;}
+  displayCommentaryChooser();return;
+ }
  hideStudyLayer();
 });
 
@@ -2805,6 +2811,6 @@ editionModal.veil.addEventListener('click',event=>{
 <script src="../mobile-bible-beta/desktop-prebeta.js?v=20261125-desk4"></script>
 <script src="../mobile-bible-beta/chapter-navigation.js?v=20261129-footer4"></script>
 <script src="../mobile-bible-beta/title-page.js?v=20261130-title4"></script>
-<script src="../mobile-bible-beta/outline-mode.js?v=20261218-outline5"></script>
+<script src="../mobile-bible-beta/outline-mode.js?v=20261218-outline6"></script>
 </body>
 </html>
