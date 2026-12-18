@@ -1899,9 +1899,9 @@ renderBible=function(){
     betaOpen(); // Mount the existing study panel, then immediately open Jacob.
     openAuthorCommentary({id:'jacob-lannom',name:'Jacob Lannom',kind:'Pastoral Commentary'});
    });
-   p.append(marker);
-  }
-  p.append(btn,document.createTextNode(' '));
+   const group=document.createElement('span');group.className='jacob-verse-group';
+   group.append(marker,btn);p.append(group,document.createTextNode(' '));
+  }else p.append(btn,document.createTextNode(' '));
  }
  readerView.scrollTop=keep;
  if(modernEditionAnchor)modernRestoreEditionAnchor();
@@ -2840,6 +2840,6 @@ editionModal.veil.addEventListener('click',event=>{
 <script src="./desktop-prebeta.js?v=20261125-desk4"></script>
 <script src="./chapter-navigation.js?v=20261129-footer4"></script>
 <script src="./title-page.js?v=20261130-title4"></script>
-<script src="./outline-mode.js?v=20261218-outline4"></script>
+<script src="./outline-mode.js?v=20261218-outline5"></script>
 </body>
 </html>
