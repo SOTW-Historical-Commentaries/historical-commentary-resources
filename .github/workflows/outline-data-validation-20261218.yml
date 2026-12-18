@@ -1,0 +1,23 @@
+name: One-off full Berean outline data gate
+on:
+  push:
+    branches: [outline-build-20261218]
+    paths:
+      - 'outline-build-input/**'
+      - '.github/workflows/outline-data-validation-20261218.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify source transport and actual canonical indexes, then build 66 books
+        run: python3 outline-build-input/validate_and_build.py
+      - name: Commit validated data only to isolated build branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add api/outlines/v1
+          git commit -m "Validate and build full Berean outline library"
+          git push origin HEAD:outline-build-20261218
