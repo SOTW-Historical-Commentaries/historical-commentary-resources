@@ -202,19 +202,19 @@ body.mobile-beta.beta-light .jacob-connection-title small,body.mobile-beta.beta-
 body.mobile-beta.beta-light #studyOverlayBody .jacob-connection-flag,body.mobile-beta.beta-light .jacob-connection-flag{color:#395d65!important;border-color:#a6bfc2!important}
 body.mobile-beta.beta-light #studyOverlayBody .jacob-connection-flag[aria-pressed="true"],body.mobile-beta.beta-light .jacob-connection-flag[aria-pressed="true"]{background:#dcebe9!important;color:#244b52!important;border-color:#719c9f!important}
 
-/* Related Doctrine: nested native disclosures, same connection palette and tap sizes. */
-body.mobile-beta .jacob-related-doctrine{margin:8px 4px 0;padding:0;border-top:1px solid rgba(130,165,170,.35)}
+/* Related Doctrine: independent peer of Connections, with nested category/book disclosures. */
+body.mobile-beta .jacob-related-doctrine>summary{display:flex!important;align-items:center;gap:10px;cursor:pointer;list-style:none}
+body.mobile-beta .jacob-related-doctrine .jacob-related-category:first-of-type{margin-top:3px}
 body.mobile-beta .jacob-related-category,body.mobile-beta .jacob-related-book{margin:0 0 0 10px;padding:0;border-top:1px solid rgba(130,165,170,.22)}
 body.mobile-beta #studyOverlayBody .jacob-doctrine-summary,body.mobile-beta .jacob-doctrine-summary{display:flex!important;align-items:center;gap:8px;min-height:44px;padding:7px 4px!important;list-style:none;cursor:pointer;white-space:normal;color:inherit}
 body.mobile-beta .jacob-doctrine-summary::-webkit-details-marker{display:none}
 body.mobile-beta .jacob-doctrine-summary::marker{content:''}
 body.mobile-beta .jacob-doctrine-summary::after{content:'⌄';color:var(--commentary-chevron,#9bc6c8);font:700 16px/1 system-ui;flex:none}
-body.mobile-beta :is(.jacob-related-doctrine,.jacob-related-category,.jacob-related-book)[open]>summary::after{content:'⌃'}
+body.mobile-beta :is(.jacob-related-category,.jacob-related-book)[open]>summary::after{content:'⌃'}
 body.mobile-beta .jacob-doctrine-summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 body.mobile-beta .jacob-doctrine-summary-copy{display:grid;gap:2px;min-width:0;flex:1;overflow-wrap:anywhere}
 body.mobile-beta .jacob-doctrine-summary-copy strong{font:650 14px/1.35 system-ui;color:inherit}
 body.mobile-beta .jacob-doctrine-summary-copy small,body.mobile-beta .jacob-doctrine-reference-note{font:400 12px/1.4 system-ui;color:#b9cbd2}
 body.mobile-beta.beta-light .jacob-doctrine-summary-copy small,body.mobile-beta.beta-light .jacob-doctrine-reference-note{color:#526f76}
 body.mobile-beta .jacob-doctrine-references{margin:0 0 0 8px!important}
-body.mobile-beta .jacob-doctrine-references a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
 body.mobile-beta .jacob-doctrine-reference-note{display:block;margin:0 0 3px}

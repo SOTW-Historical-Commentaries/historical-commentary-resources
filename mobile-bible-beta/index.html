@@ -840,11 +840,11 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 </div>
 <p class="foot">This is a read-only research and comparison interface, not an editorial statement that the authors agree. Historical verse records use the source's original KJV-linked indexing; selecting ASV, BSB or Webster changes the Bible text, not the attribution or original commentary. Chapter introductions and other P material are separate from verse exposition. A missing entry means no published or indexed entry here, not that the author never wrote about the subject. Only currently published Jacob commentary is shown; drafts are not displayed.</p>
 </main>
-<link rel="stylesheet" href="./native-commentary.css?v=20261218-doctrine1">
+<link rel="stylesheet" href="./native-commentary.css?v=20261218-doctrine2">
 <script src="./native-commentary.js?v=20261214f"></script>
 <script src="./commentary-verse-nav.js?v=20261214c"></script>
 <script src="./jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
-<script src="../mobile-bible-beta/related-doctrine.js?v=20261218-doctrine1"></script>
+<script src="../mobile-bible-beta/related-doctrine.js?v=20261218-doctrine2"></script>
 <script>
 'use strict';
 /* Snapshot routes below were inspected against SOTW Historical Commentaries main on 2026-11-16.
@@ -1040,12 +1040,15 @@ function appendJacobScriptureReferences(parent,entry,showIncoming=true){
  const doctrine=globalThis.SOTWRelatedDoctrine;
  if(doctrine){
   const generation=state.generation,edition=state.edition,verse=state.verse;
-  getJson('../mobile-bible-beta/data/related-doctrine.v1.json').then(data=>{
-   if(generation!==state.generation||!parent.isConnected||state.edition!==edition)return;
+  // Reserve this entry's position after Connections, even during async loading.
+  // Related Doctrine is a sibling disclosure, not part of Connections.
+  const slot=document.createElement('div');slot.hidden=true;parent.append(slot);
+  return getJson('../mobile-bible-beta/data/related-doctrine.v1.json').then(data=>{
+   if(generation!==state.generation||!slot.isConnected||state.edition!==edition)return;
    const model=doctrine.plan(data,state.jacob,entry,verse,BOOKS,routing);
-   if(!doctrine.render(group,model,routing,edition))return;
-   if(!categories.length){label.lastElementChild.textContent='Systematic theology connections';parent.append(group);}
-  }).catch(()=>{/* Missing or stale doctrine data must not alter existing connections. */});
+   if(doctrine.render(slot,model,routing,edition))slot.replaceWith(...slot.childNodes);
+  }).catch(()=>{/* Missing or stale doctrine data must not alter existing connections. */})
+    .finally(()=>slot.remove());
  }
 }
 function renderJacob(){const matches=state.jacob.filter(matchingJacob);if(!matches.length)return;const c=voiceCard('Jacob Lannom','jacob');$('voices').append(c.el);const pass=matches.filter(e=>!['CHAPTER_INTRODUCTION','BOOK_OVERVIEW'].includes(e.scopeType));const intros=matches.filter(e=>['CHAPTER_INTRODUCTION','BOOK_OVERVIEW'].includes(e.scopeType));if(!matches.length){para(c.body,`There is no Jacob commentary for ${bookInfo().name} ${state.chapter}:${state.verse}. This does not affect other historical sources.`);return}for(const e of pass){para(c.body,e.title,'title');plainContent(c.body,e.commentary);appendJacobScriptureReferences(c.body,e);para(c.body,'Scope: '+formatScope(e.scopeKey)+' · passage commentary','meta')}
@@ -2450,7 +2453,7 @@ async function openAuthorCommentary(author){
   const intros=published.filter(e=>jacobChapterIntro(e));
   const bookIntros=published.filter(e=>e.scopeType==='BOOK_OVERVIEW'&&parseScope(e.scopeKey)?.book===state.book);
   const direct=published.filter(e=>!['CHAPTER_INTRODUCTION','BOOK_OVERVIEW'].includes(e.scopeType)&&(author.scopeKey?e.scopeKey===author.scopeKey:!author.chapterOnly&&jacobDirectAt(e,modernStudyVerse)));
-  const navigation=new Map();
+  const navigation=new Map(),doctrineReady=[];
   const navEntries=[...new Map([...bookIntros,...intros,...direct].map(e=>[e.scopeKey,e])).values()];
   await Promise.all(navEntries.map(async e=>{const n=await globalThis.SOTWNativeCommentary?.loadNavigation(e,getJson);if(n)navigation.set(e.scopeKey,n);}));
   if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id)return;
@@ -2500,7 +2503,7 @@ async function openAuthorCommentary(author){
    const row=container.lastElementChild;row.style.justifyContent='space-between';row.prepend(h);h.style.margin='0';
    appendJacobDoctrineBadge(container,entry,gen);
    try{if(!globalThis.SOTWNativeCommentary)throw Error('Native reader unavailable');globalThis.SOTWNativeCommentary.render(container,entry.commentary,entry,'jacob-lannom',navigation.get(entry.scopeKey));}catch(e){appendVisibleCommentary(container,entry.commentary);console.warn('Native commentary fallback:',e.message);}
-   appendJacobScriptureReferences(container,entry);
+   doctrineReady.push(appendJacobScriptureReferences(container,entry));
   }
   let bookControl,chapterControl;
   if(bookIntros.length){bookControl=commentaryIntroControl(ctx,'Book Introduction');for(const entry of bookIntros)renderJacobEntry(bookControl.content,entry,bookIntros.length>1);}
@@ -2513,6 +2516,8 @@ async function openAuthorCommentary(author){
    ctx.passage.append(note);
   }
   for(const entry of direct)renderJacobEntry(ctx.passage,entry,direct.length>1||entry.scopeType==='BOOK_OVERVIEW');
+  // Trail restoration must wait for the same disclosures and preview buttons.
+  await Promise.all(doctrineReady);
   return;
  }
  const inds=state.index?.verse_routes?.[String(modernStudyVerse)]?.[author.id]||[];

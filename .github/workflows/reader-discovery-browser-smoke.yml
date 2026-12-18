@@ -47,6 +47,9 @@ on:
       - "mobile-bible-beta/tests/jacob-search-browser.test.cjs"
       - "mobile-bible-beta/tests/jacob-doctrine.test.cjs"
       - "mobile-bible-beta/tests/jacob-doctrine-browser.test.cjs"
+      - "mobile-bible-beta/tests/related-doctrine-browser.test.cjs"
+      - "mobile-bible-beta/related-doctrine.js"
+      - "mobile-bible-beta/native-commentary.css"
       - "mobile-bible-beta/data/verse-doctrine-tags.v1.json"
       - "mobile-bible-beta/tests/jacob-scripture-browser.test.cjs"
       - "mobile-bible-beta/tests/exodus-link-browser.test.cjs"
@@ -86,6 +89,9 @@ jobs:
             if curl -fsS http://127.0.0.1:8765/mobile-bible-beta/ >/dev/null; then break; fi
             sleep 1
           done
+      - name: Verify Related Doctrine sibling disclosure and same-document navigation in both brands
+        if: ${{ !cancelled() && steps.serve.outcome == 'success' }}
+        run: node mobile-bible-beta/tests/related-doctrine-browser.test.cjs
       - name: Verify inline and Word by Word lexical link parity
         if: ${{ !cancelled() && steps.serve.outcome == 'success' }}
         run: node mobile-bible-beta/tests/word-link-parity-browser.test.cjs

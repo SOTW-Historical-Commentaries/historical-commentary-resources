@@ -53,35 +53,7 @@ const {chromium}=require('playwright-core');
   assert.match(content,/Pneumatology/);
   assert.match(content,/not a separate verse-by-verse exposition/i);
 
-  // Related Doctrine is appended after the existing connection panels; both
-  // branded readers use the same exact-scope projection and responsive DOM.
-  for(const brand of ['mobile-bible-beta','mobile-bible-sotw']){
-   for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
-    const context=await browser.newContext({viewport,serviceWorkers:'block'});
-    const p=await context.newPage();p.setDefaultTimeout(45000);
-    try{
-     await p.goto('http://127.0.0.1:8765/'+brand+'/?book=ROM&chapter=12&verse=19&translation=BSB',{waitUntil:'domcontentloaded'});
-     const mark=p.locator('#verses .jacob-verse-marker[data-jacob-verse="19"]');
-     await mark.waitFor({state:'visible'});await mark.click();
-     const section=p.locator('#studyOverlay .jacob-related-doctrine');
-     await section.waitFor({state:'attached'});
-     assert.equal(await section.evaluate(el=>el.open),false);
-     assert.equal(await section.evaluate(el=>el.parentElement.lastElementChild===el),true);
-     const connections=section.locator('xpath=..');
-     if(!await connections.evaluate(el=>el.open))await connections.locator(':scope > summary').click();
-     await section.locator(':scope > summary').click();
-     const category=section.locator('.jacob-related-category');
-     assert.equal(await category.count(),1);assert.match(await category.locator(':scope > summary').innerText(),/Theology Proper[\s\S]*Who God Is/);
-     await category.locator(':scope > summary').click();
-     const book=category.locator('.jacob-related-book').first();
-     assert.match(await book.locator(':scope > summary').innerText(),/Psalms/);
-     await book.locator(':scope > summary').click();
-     const passage=book.locator('a');assert.match(await passage.innerText(),/Psalms 51:4/);
-     assert.match(await passage.getAttribute('href'),/book=PSA&chapter=51&verse=4&translation=BSB/);
-    }finally{await context.close();}
-   }
-  }
-  console.log('PASS: Related Doctrine in both brands at mobile and desktop viewport widths');
+  // Related Doctrine placement and navigation are covered by the dedicated two-brand browser test.
 
   assert.deepEqual(errors,[],'No JavaScript errors');
   console.log('PASS: Jacob-only accepted doctrine/alias badge, untagged Romans, scoped Acts 2 passage theme');

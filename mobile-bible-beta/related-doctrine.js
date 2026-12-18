@@ -46,7 +46,7 @@
   }
   return result;
  }
- function render(group,model,routing,edition){
+ function render(parent,model,routing,edition){
   if(!model.length)return false;
   const make=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;};
   const fold=(cls,label,description,count)=>{
@@ -57,26 +57,37 @@
    summary.append(copy);if(count!==undefined)summary.append(make('span','jacob-connection-count',String(count)));
    d.append(summary);return d;
   };
-  const section=fold('jacob-related-doctrine','Related Doctrine','Systematic theology connections');
+  const section=make('details','jacob-scripture-group jacob-scripture-disclosure jacob-related-doctrine');
+  section.open=false;
+  const summary=make('summary','jacob-connection-summary jacob-doctrine-section-summary');
+  const pillars=make('span','jacob-connection-branch');
+  pillars.innerHTML='<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12 L20 4 L36 12 Z M7 15 H33 M10 17 V30 M20 17 V30 M30 17 V30 M6 32 H34 M4 36 H36"/></svg>';
+  const title=make('span','jacob-connection-title');
+  title.append(make('strong','','Related Doctrine'),make('small','','Systematic theology connections'));
+  summary.append(pillars,title);section.append(summary);
   for(const category of model){
    const doctrine=fold('jacob-related-category',category.formal,category.plainLabel,category.count);
    for(const book of category.books){
     const bookFold=fold('jacob-related-book',book.name,null,book.references.length);
     const list=make('ul','jacob-scripture-list jacob-doctrine-references');
     for(const ref of book.references){
-     const href=routing.bibleHref(ref.scope,edition,'./');if(!href)continue;
-     const li=make('li','');const a=make('a','jacob-passage-link',routing.label(ref.scope));a.href=href;
-     a.setAttribute('aria-label','Read '+routing.label(ref.scope));
-     li.append(a);
+     const scope=routing.parse(ref.scope);if(!scope?.hasVerse)continue;
+     const li=make('li','');
      if(ref.current)li.append(make('small','jacob-doctrine-reference-note','This passage'));
      if(ref.contextual)li.append(make('small','jacob-doctrine-reference-note','Passage theme from chapter introduction'));
+     const scopes=Array.from({length:scope.endVerse-scope.verse+1},(_,i)=>scope.book+'.'+scope.chapter+'.'+(scope.verse+i));
+     // Use the actual Connections renderer: translation-aware inline text,
+     // close control, and book icon handled by the existing in-app return router.
+     // No direct href fallback that could open Safari from the installed PWA.
+     const rendered=root.SOTWReaderReturn&&root.SOTWDiscoveryCore?.renderCitation?.(li,{raw:routing.label(ref.scope),scopes});
+     if(!rendered)li.append(make('span','jacob-doctrine-reference-note',routing.label(ref.scope)+' (preview unavailable)'));
      list.append(li);
     }
     bookFold.append(list);doctrine.append(bookFold);
    }
    section.append(doctrine);
   }
-  group.append(section);return true;
+  parent.append(section);return true;
  }
  root.SOTWRelatedDoctrine={eligibleRows,plan,render};
 })(typeof globalThis==='object'?globalThis:this);
