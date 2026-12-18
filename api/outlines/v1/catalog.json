@@ -1,0 +1,22 @@
+{
+  "schema": "sotw-outline-catalog/1.0.0",
+  "source_id": "berean-book-outlines",
+  "source_title": "Berean Book Outlines",
+  "source_url": "https://bereanbible.com/bsb_book_outlines.pdf",
+  "terms_url": "https://berean.bible/terms.htm",
+  "source_sha256": "a3a648d85ce85bf0f7d2404769ebfcb73e6e3e3dd880eb8122b2d4d0318ff0e0",
+  "translation_independent": true,
+  "coverage": {
+    "available": 1,
+    "total": 66
+  },
+  "books": [
+    {
+      "book_code": "GEN",
+      "book_name": "Genesis",
+      "path": "genesis.json",
+      "node_count": 95,
+      "git_blob_sha": "c1a681a61335dc48f9f492f9a2b1b9f589d17ad2"
+    }
+  ]
+}
