@@ -218,3 +218,20 @@ body.mobile-beta .jacob-doctrine-summary-copy small,body.mobile-beta .jacob-doct
 body.mobile-beta.beta-light .jacob-doctrine-summary-copy small,body.mobile-beta.beta-light .jacob-doctrine-reference-note{color:#526f76}
 body.mobile-beta .jacob-doctrine-references{margin:0 0 0 8px!important}
 body.mobile-beta .jacob-doctrine-reference-note{display:block;margin:0 0 3px}
+
+/* Owner-approved compact spacing: commentary connections and theology only.
+   Remove stacked disclosure padding and duplicate preview separators, not text or touch area. */
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body :is(.jacob-connections,.jacob-related-doctrine){margin:8px 0 4px!important;padding:0!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body .jacob-connections+.jacob-related-doctrine{margin-top:4px!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody :is(.jacob-connections,.jacob-related-doctrine)>summary{padding:5px 5px!important;min-height:48px}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body :is(.jacob-related-category,.jacob-related-book){padding:0!important;margin-block:0!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body :is(.jacob-related-category,.jacob-related-book)>summary{box-sizing:border-box;min-height:44px;padding:4px 4px!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody :is(.jacob-connections,.jacob-related-doctrine) .jacob-scripture-list>li{padding:5px 4px 3px!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody :is(.jacob-connections,.jacob-related-doctrine) .discovery-inline-preview{padding:0 4px 2px!important;margin:0!important;border-bottom:0!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody :is(.jacob-connections,.jacob-related-doctrine) .discovery-inline-text p{margin:3px 0 5px!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody :is(.jacob-connections,.jacob-related-doctrine) .discovery-inline-book{box-sizing:border-box;min-height:44px;padding:0!important;margin:0!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody :is(.jacob-connections,.jacob-related-doctrine) .discovery-inline-trigger{min-height:44px}
+body.mobile-beta #studyOverlay[data-view="author"]>.shared-context-nav .shared-context-crumb{margin-bottom:0}
+body.mobile-beta #studyOverlay[data-view="author"]>.shared-context-nav .shared-context-actions{display:flex;flex-wrap:nowrap;gap:2px}
+body.mobile-beta #studyOverlay[data-view="author"]>.shared-context-nav .shared-context-action{box-sizing:border-box;min-width:44px;min-height:44px;flex:0 1 auto;padding:3px 5px!important;white-space:normal;overflow-wrap:normal;line-height:1.25}
+body.mobile-beta #studyOverlay[data-view="author"]>.shared-context-nav .shared-context-action:first-child{flex:0 0 auto}
