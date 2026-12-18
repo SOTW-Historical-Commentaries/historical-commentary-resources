@@ -10,11 +10,24 @@ let saved={};try{saved=JSON.parse(localStorage.getItem(key)||"{}")||{}}catch{}
 let active=false,busy=false,catalog=null,bookData=null,bookCode=null,readAnchor=null,generation=0,scrollTimer=0;
 let expanded=new Set(), children=new Map(), byId=new Map(), lastFocus=null;
 const node=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
-const toggle=node("button","outline-toggle","Outline");toggle.id="sotwOutlineToggle";toggle.type="button";toggle.setAttribute("aria-pressed","false");toggle.setAttribute("aria-controls","sotwOutlinePane");edition.before(toggle);
+const toggle=node("button","outline-toggle");toggle.id="sotwOutlineToggle";toggle.type="button";toggle.setAttribute("aria-controls","sotwOutlinePane");edition.before(toggle);
+function syncToggle(isOutline){
+ const label=isOutline?"Return to Scripture":"Show book outline";
+ toggle.setAttribute("aria-label",label);toggle.setAttribute("title",label);toggle.setAttribute("aria-pressed",String(isOutline));
+ const ns="http://www.w3.org/2000/svg",svg=document.createElementNS(ns,"svg");
+ for(const [name,value] of Object.entries({viewBox:"0 0 24 24",width:"23",height:"23",fill:"none",stroke:"currentColor","stroke-width":"1.85","stroke-linecap":"round","stroke-linejoin":"round","aria-hidden":"true",focusable:"false"}))svg.setAttribute(name,value);
+ const paths=isOutline?["M12 7v14","M3 4h3a6 6 0 0 1 6 3 6 6 0 0 1 6-3h3v14h-3a6 6 0 0 0-6 3 6 6 0 0 0-6-3H3z"]:["M3 4h6","M5 4v14h4","M5 11h4","M13 4h8","M13 11h8","M13 18h8"];
+ for(const d of paths){const p=document.createElementNS(ns,"path");p.setAttribute("d",d);svg.append(p)}toggle.replaceChildren(svg);
+}
+syncToggle(false);
 const style=node("style");style.textContent=
-".mobile-beta #sotwOutlineToggle{flex:none;white-space:nowrap;min-height:44px;border:0!important;background:transparent!important;color:inherit!important;padding:0 8px;font:650 14px/1.2 system-ui;cursor:pointer}"+
-".mobile-beta #sotwOutlineToggle[aria-pressed=true]{color:#a5cbd6!important}.mobile-beta.beta-light #sotwOutlineToggle[aria-pressed=true]{color:#28778b!important}"+
-".mobile-beta #modernReaderHeader .location-actions{display:flex;align-items:center;gap:4px}"+
+".mobile-beta #modernReaderHeader #sotwOutlineToggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;min-width:44px;max-width:44px;height:44px;min-height:44px;border:0!important;border-radius:9px;background:transparent!important;box-shadow:none!important;color:#d8e7ec!important;padding:0;cursor:pointer}"+
+"body.mobile-beta.beta-light #modernReaderHeader #sotwOutlineToggle{color:#234653!important}"+
+".mobile-beta #sotwOutlineToggle svg{display:block;flex:none;pointer-events:none}"+
+".mobile-beta #modernReaderHeader #sotwOutlineToggle:active{background:rgba(132,176,190,.16)!important}"+
+".mobile-beta #modernReaderHeader .location-actions{display:flex;align-items:center}"+
+"body.mobile-beta #verses .reader-paragraph{font-size:clamp(20px,calc(4.85vw + 1px),23px)!important;-webkit-text-stroke:0.30px currentColor}"+
+"@media(min-width:1100px) and (pointer:fine){body.mobile-beta #verses .reader-paragraph{font-size:21px!important}}"+
 ".mobile-beta #sotwOutlinePane{position:fixed;z-index:45;box-sizing:border-box;background:#11181f;color:#e0e6eb;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:16px 16px calc(24px + env(safe-area-inset-bottom));font:18px/1.5 'M PLUS 1p',system-ui,sans-serif;scrollbar-width:thin}"+
 ".mobile-beta.beta-light #sotwOutlinePane{background:#fff;color:#263c45}"+
 "#sotwOutlinePane[hidden]{display:none!important}"+
@@ -24,23 +37,23 @@ const style=node("style");style.textContent=
 "#sotwOutlinePane .outline-title{font-size:24px;font-weight:700;margin:0}"+
 "#sotwOutlinePane .outline-message{font-size:15px;color:inherit;opacity:.85;margin:0 0 12px}"+
 "#sotwOutlinePane .outline-message:empty{display:none}"+
-"#sotwOutlinePane .outline-row{position:relative;display:flex;align-items:flex-start;gap:2px;padding:3px 0 3px var(--outline-indent,0px);--tree-line:rgba(159,188,199,.40)}"+
-".beta-light #sotwOutlinePane .outline-row{--tree-line:rgba(61,102,118,.35)}"+
+"#sotwOutlinePane .outline-row{position:relative;display:flex;align-items:flex-start;gap:2px;padding:3px 0 3px var(--outline-indent,0px);--tree-line:rgba(159,188,199,.68)}"+
+".beta-light #sotwOutlinePane .outline-row{--tree-line:rgba(61,102,118,.60)}"+
 "#sotwOutlinePane .outline-row[data-depth='0']:not(:first-child){margin-top:14px}"+
-"#sotwOutlinePane .outline-rail{position:absolute;top:0;bottom:0;width:16px;border-left:1px solid var(--tree-line);pointer-events:none}"+
-"#sotwOutlinePane .outline-elbow{position:absolute;top:0;width:16px;height:100%;border-left:1px solid var(--tree-line);pointer-events:none}"+
+"#sotwOutlinePane .outline-rail{position:absolute;top:0;bottom:0;width:20px;border-left:2px solid var(--tree-line);pointer-events:none}"+
+"#sotwOutlinePane .outline-elbow{position:absolute;top:0;width:20px;height:100%;border-left:2px solid var(--tree-line);pointer-events:none}"+
 "#sotwOutlinePane .outline-elbow.last{height:26px}"+
-"#sotwOutlinePane .outline-elbow:after{content:'';position:absolute;left:0;top:25px;width:15px;border-top:1px solid var(--tree-line)}"+
+"#sotwOutlinePane .outline-elbow:after{content:'';position:absolute;left:0;top:25px;width:20px;border-top:2px solid var(--tree-line)}"+
 "#sotwOutlinePane button{color:inherit;background:transparent;border:0;border-radius:3px;font:inherit;cursor:pointer}"+
 "#sotwOutlinePane .outline-disclosure{width:44px;min-width:44px;min-height:46px;font-size:28px;line-height:1;font-weight:600;color:#9cbfcb;padding:0;display:grid;place-items:center}"+
 ".beta-light #sotwOutlinePane .outline-disclosure{color:#397489}"+
 "#sotwOutlinePane .outline-disclosure:disabled{visibility:hidden}"+
-"#sotwOutlinePane .outline-link{flex:1;min-width:0;text-align:left;min-height:46px;padding:6px 2px 10px;overflow-wrap:anywhere;font-family:inherit;font-size:19px;line-height:1.45}"+
-"#sotwOutlinePane .outline-link strong{display:block;font-size:16px;font-weight:400}"+
-"#sotwOutlinePane .outline-row[data-depth='0'] .outline-link strong{font-size:22px;font-weight:700}"+
-"#sotwOutlinePane .outline-row[data-depth='1'] .outline-link strong{font-size:20px;font-weight:650}"+
-"#sotwOutlinePane .outline-row[data-depth='2'] .outline-link strong{font-size:18px;font-weight:600}"+
-"#sotwOutlinePane .outline-row[data-depth='3'] .outline-link strong{font-size:17px;font-weight:500}"+
+"#sotwOutlinePane .outline-link{flex:1;min-width:0;text-align:left;min-height:46px;padding:6px 2px 10px;overflow-wrap:anywhere;font-family:inherit;font-size:18px;line-height:1.45}"+
+"#sotwOutlinePane .outline-link strong{display:block;font-size:15px;font-weight:400}"+
+"#sotwOutlinePane .outline-row[data-depth='0'] .outline-link strong{font-size:21px;font-weight:700}"+
+"#sotwOutlinePane .outline-row[data-depth='1'] .outline-link strong{font-size:19px;font-weight:650}"+
+"#sotwOutlinePane .outline-row[data-depth='2'] .outline-link strong{font-size:17px;font-weight:600}"+
+"#sotwOutlinePane .outline-row[data-depth='3'] .outline-link strong{font-size:16px;font-weight:500}"+
 "#sotwOutlinePane .outline-link span{display:block;font-size:14px;color:#a9c0c9;margin-top:3px}"+
 "#sotwOutlinePane .outline-row[data-depth='0'] .outline-link span,#sotwOutlinePane .outline-row[data-depth='1'] .outline-link span{font-size:15px}"+
 ".beta-light #sotwOutlinePane .outline-link span{color:#496d7b}"+
@@ -56,16 +69,16 @@ panel.addEventListener("scroll",()=>{clearTimeout(scrollTimer);scrollTimer=setTi
 function readKey(){return state.book+"."+state.chapter+"."+state.verse+"."+state.edition}
 function hideStudy(){modernStudyVerse=0;betaCloseSheet();pane.querySelectorAll(".is-studying").forEach(el=>el.classList.remove("is-studying"))}
 function controls(inert){/* Keep ordinary Scripture selectors available; they exit outline before navigating. */}
-function close(restore=true,focus=true){if(!active)return;if(bookData)persist();clearTimeout(scrollTimer);++generation;active=false;panel.hidden=true;pane.inert=false;controls(false);document.body.classList.remove("outline-mode");toggle.textContent="Outline";toggle.setAttribute("aria-pressed","false");if(restore&&readAnchor?.key===readKey())pane.scrollTop=readAnchor.scroll;if(focus)toggle.focus({preventScroll:true});}
+function close(restore=true,focus=true){if(!active)return;if(bookData)persist();clearTimeout(scrollTimer);++generation;active=false;panel.hidden=true;pane.inert=false;controls(false);document.body.classList.remove("outline-mode");syncToggle(false);if(restore&&readAnchor?.key===readKey())pane.scrollTop=readAnchor.scroll;if(focus)toggle.focus({preventScroll:true});}
 async function json(url){const response=await fetch(url,{cache:"no-cache"});if(!response.ok)throw Error("HTTP "+response.status);return response.json()}
 function parseId(id){const m=/^([A-Z0-9]{3})\.(\d+)\.(\d+)$/.exec(id||"");if(!m)return null;return {book:m[1],chapter:Number(m[2]),verse:Number(m[3])}}
 function rank(p){return p.chapter*1000+p.verse}
 function visible(){const out=[];function visit(parent){for(const item of children.get(parent)||[]){out.push(item);if(expanded.has(item.id))visit(item.id)}}visit(null);return out}
 function render(){const scroll=panel.scrollTop;list.replaceChildren();for(const item of visible()){
- const row=node("div","outline-row");row.dataset.depth=String(item.depth);row.style.setProperty("--outline-indent",item.depth*16+"px");
+ const row=node("div","outline-row");row.dataset.depth=String(item.depth);row.style.setProperty("--outline-indent",item.depth*20+"px");
  const has=!!children.get(item.id)?.length;if(has)row.classList.add("has-children");
  const isLast=x=>children.get(x.parent_id)?.at(-1)?.id===x.id;
- if(item.depth>0){const elbow=node("i","outline-elbow"+(isLast(item)?" last":""));elbow.setAttribute("aria-hidden","true");elbow.style.left=((item.depth-1)*16+12)+"px";row.append(elbow);let ancestor=byId.get(item.parent_id);while(ancestor&&ancestor.depth>0){if(!isLast(ancestor)){const rail=node("i","outline-rail");rail.setAttribute("aria-hidden","true");rail.style.left=((ancestor.depth-1)*16+12)+"px";row.append(rail)}ancestor=byId.get(ancestor.parent_id)}}
+ if(item.depth>0){const elbow=node("i","outline-elbow"+(isLast(item)?" last":""));elbow.setAttribute("aria-hidden","true");elbow.style.left=((item.depth-1)*20+22)+"px";row.append(elbow);let ancestor=byId.get(item.parent_id);while(ancestor&&ancestor.depth>0){if(!isLast(ancestor)){const rail=node("i","outline-rail");rail.setAttribute("aria-hidden","true");rail.style.left=((ancestor.depth-1)*20+22)+"px";row.append(rail)}ancestor=byId.get(ancestor.parent_id)}}
  const disclosure=node("button","outline-disclosure",expanded.has(item.id)?"⌄":"›");disclosure.type="button";disclosure.disabled=!has;
  if(has){disclosure.setAttribute("aria-label",(expanded.has(item.id)?"Collapse ":"Expand ")+item.heading);disclosure.setAttribute("aria-expanded",String(expanded.has(item.id)));disclosure.addEventListener("click",()=>{if(expanded.has(item.id))expanded.delete(item.id);else expanded.add(item.id);render();persist();list.querySelector('[data-disclose="'+item.order+'"]')?.focus({preventScroll:true})});disclosure.dataset.disclose=String(item.order)}
  const link=node("button","outline-link");link.type="button";link.disabled=item.navigation?.status!=="canonical_index_verified";link.append(node("strong",null,item.number+". "+item.heading),node("span",null,item.reference));link.setAttribute("aria-label","Read "+bookData.book_name+" "+item.reference+": "+item.heading);link.addEventListener("click",()=>navigate(item));row.append(disclosure,link);list.append(row)
@@ -79,7 +92,7 @@ async function load(code){const token=++generation;const entry=catalog.books.fin
  msg.textContent="";
  render();panel.scrollTop=Number(remembered?.scroll)||0;persist()
  }catch(e){if(token===generation&&active)msg.textContent="Could not load this outline. Select Read and reopen to retry."}}
-async function open(){if(active)return;active=true;readAnchor={key:readKey(),book:state.book,chapter:state.chapter,verse:state.verse,scroll:pane.scrollTop};bookData=null;hideStudy();pane.inert=true;controls(true);document.body.classList.add("outline-mode");panel.hidden=false;toggle.textContent="Read";toggle.setAttribute("aria-pressed","true");fit();title.textContent=(BOOKS.find(b=>b.code===state.book)?.name||state.book)+" Outline";msg.textContent="Loading outline…";list.replaceChildren();
+async function open(){if(active)return;active=true;readAnchor={key:readKey(),book:state.book,chapter:state.chapter,verse:state.verse,scroll:pane.scrollTop};bookData=null;hideStudy();pane.inert=true;controls(true);document.body.classList.add("outline-mode");panel.hidden=false;syncToggle(true);fit();title.textContent=(BOOKS.find(b=>b.code===state.book)?.name||state.book)+" Outline";msg.textContent="Loading outline…";list.replaceChildren();
  try{if(!catalog)catalog=await json(new URL("catalog.json",root));if(!active)return;if(catalog.source_id!=="berean-book-outlines"||!Array.isArray(catalog.books)||!catalog.books.length)throw Error("Invalid outline catalog");await load(state.book)}catch(e){if(active)msg.textContent="Outlines unavailable. Select Read to return to Scripture."}}
 async function navigate(item){if(busy||!active)return;const start=parseId(item.range?.start_verse_id),end=parseId(item.range?.end_verse_id);const book=BOOKS.find(b=>b.code===start?.book);if(!book||!end||end.book!==start.book||rank(end)<rank(start)||start.chapter<1||end.chapter>book.chapterCount||start.verse<1||end.verse<1){msg.textContent="This source reference cannot be opened.";return}
  busy=true;toggle.disabled=true;panel.setAttribute("aria-busy","true");msg.textContent="Opening "+book.name+" "+item.reference+"…";
