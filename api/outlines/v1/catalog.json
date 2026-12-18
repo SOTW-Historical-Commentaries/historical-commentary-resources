@@ -86,7 +86,7 @@
       "book_name": "1 Kings",
       "path": "first-kings.json",
       "node_count": 132,
-      "git_blob_sha": "a7703c9da45ecece175742e941e7adffcc88436e"
+      "git_blob_sha": "f136096571cdb5f3b4f7c43ddbcb4eef0216a9a5"
     },
     {
       "book_code": "2KI",
@@ -310,14 +310,14 @@
       "book_name": "John",
       "path": "john.json",
       "node_count": 112,
-      "git_blob_sha": "46d1b4439cb24002a98a472b3178511bca69e318"
+      "git_blob_sha": "ea57ba66e6f324610eea620af8eeec7cc85b7980"
     },
     {
       "book_code": "ACT",
       "book_name": "Acts",
       "path": "acts.json",
       "node_count": 149,
-      "git_blob_sha": "9247e771432025b69563ed3f2f386ce6296fb910"
+      "git_blob_sha": "f9a96d2fb099702a9767b7ee3462d95b69ac0edc"
     },
     {
       "book_code": "ROM",

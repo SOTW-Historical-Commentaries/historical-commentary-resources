@@ -25,7 +25,7 @@
         "pdf_page": 100,
         "raw_line": "1. Introduction  ( 1:1⁠–⁠26 )",
         "bbox": [
-          36.0,
+          36,
           89.16,
           167.6,
           105.55
@@ -224,7 +224,7 @@
         "raw_line": "i. The Holy Spirit at Pentecost  ( 2:1⁠–⁠13 )",
         "bbox": [
           69.03,
-          233.0,
+          233,
           269.14,
           249.29
         ],
@@ -680,7 +680,7 @@
       "depth": 2,
       "number": "iii",
       "heading": "Second Controversy at the Temple",
-      "reference": "5:12–",
+      "reference": "5:12–42",
       "source": {
         "pdf_page": 100,
         "raw_line": "iii. Second Controversy at the Temple  ( 5:12⁠–⁠ )",
@@ -701,20 +701,35 @@
               497.41
             ]
           }
-        ]
+        ],
+        "correction": {
+          "original_reference": "5:12–",
+          "corrected_reference": "5:12–42",
+          "original_range": {
+            "start_verse_id": "ACT.5.12",
+            "end_verse_id": null
+          },
+          "corrected_range": {
+            "start_verse_id": "ACT.5.12",
+            "end_verse_id": "ACT.5.42"
+          },
+          "authorization": "Owner authorized correction of all three unresolved outline ranges on 2026-12-18",
+          "reason": "Four original child entries span 5:12–42; the next sibling begins 6:1.",
+          "validation": "Corrected endpoints checked against pinned SOTW canonical chapter indexes."
+        }
       },
       "range": {
         "start_verse_id": "ACT.5.12",
-        "end_verse_id": null
+        "end_verse_id": "ACT.5.42"
       },
       "navigation": {
         "book": "ACT",
         "chapter": 5,
         "verse": 12,
-        "end_chapter": null,
-        "end_verse": null,
+        "end_chapter": 5,
+        "end_verse": 42,
         "reader_query": "?book=ACT&chapter=5&verse=12",
-        "status": "unresolved_source_range"
+        "status": "canonical_index_verified"
       }
     },
     {
@@ -993,7 +1008,7 @@
         "pdf_page": 100,
         "raw_line": "a. Patriarchal Narratives  ( 7:1⁠–⁠19 )",
         "bbox": [
-          102.0,
+          102,
           634.8,
           290.26,
           652.31
@@ -1026,7 +1041,7 @@
         "pdf_page": 100,
         "raw_line": "i. The Call of Abraham  ( 7:1⁠–⁠8 )",
         "bbox": [
-          102.0,
+          102,
           653.16,
           280.9,
           670.67
@@ -1059,7 +1074,7 @@
         "pdf_page": 100,
         "raw_line": "ii. Joseph Sold into Egypt  ( 7:9⁠–⁠14 )",
         "bbox": [
-          102.0,
+          102,
           671.4,
           302.98,
           688.91
@@ -1092,7 +1107,7 @@
         "pdf_page": 100,
         "raw_line": "iii. Israel Oppressed in Egypt  ( 7:15⁠–⁠19 )",
         "bbox": [
-          102.0,
+          102,
           689.76,
           327.58,
           707.27
@@ -1125,8 +1140,8 @@
         "pdf_page": 100,
         "raw_line": "b. Moses Narrative  ( 7:20⁠–⁠38 )",
         "bbox": [
-          102.0,
-          708.0,
+          102,
+          708,
           268.9,
           725.51
         ],
@@ -1158,7 +1173,7 @@
         "pdf_page": 100,
         "raw_line": "i. The Birth and Adoption of Moses  ( 7:20⁠–⁠22 )",
         "bbox": [
-          102.0,
+          102,
           726.36,
           359.02,
           743.87
@@ -1191,7 +1206,7 @@
         "pdf_page": 101,
         "raw_line": "ii. The Rejection and Flight of Moses  ( 7:23⁠–⁠29 )",
         "bbox": [
-          102.0,
+          102,
           35.52,
           368.98,
           53.03
@@ -1224,7 +1239,7 @@
         "pdf_page": 101,
         "raw_line": "iii. The Call of Moses  ( 7:30⁠–⁠38 )",
         "bbox": [
-          102.0,
+          102,
           53.76,
           286.3,
           71.27
@@ -1257,7 +1272,7 @@
         "pdf_page": 101,
         "raw_line": "c. The Rebellion of Israel  ( 7:39⁠–⁠43 )",
         "bbox": [
-          102.0,
+          102,
           72.12,
           300.94,
           89.63
@@ -1290,7 +1305,7 @@
         "pdf_page": 101,
         "raw_line": "d. The Tabernacle of the Testimony  ( 7:44⁠–⁠50 )",
         "bbox": [
-          102.0,
+          102,
           90.36,
           357.58,
           107.87
@@ -1323,7 +1338,7 @@
         "pdf_page": 101,
         "raw_line": "e. The Accused becomes the Accuser  ( 7:51⁠–⁠53 )",
         "bbox": [
-          102.0,
+          102,
           108.72,
           370.42,
           126.23
@@ -1422,7 +1437,7 @@
         "pdf_page": 101,
         "raw_line": "3. Witnesses in Judea and Samaria  ( 8:4⁠–⁠12:25 )",
         "bbox": [
-          36.0,
+          36,
           174.6,
           289.88,
           190.99
@@ -1884,7 +1899,7 @@
         "pdf_page": 101,
         "raw_line": "iii. Cornelius, the God-Fearing Gentile  ( 10:1⁠–⁠11:18 )",
         "bbox": [
-          69.0,
+          69,
           436.42,
           330.8,
           452.71
@@ -2216,7 +2231,7 @@
         "bbox": [
           69.04,
           622.26,
-          285.0,
+          285,
           638.54
         ],
         "embedded_uri": "https://biblehub.com/bsb/acts/12.htm#1"
@@ -2412,7 +2427,7 @@
         "pdf_page": 102,
         "raw_line": "ii. On Cyprus  ( 13:4⁠–⁠12 )",
         "bbox": [
-          69.0,
+          69,
           35.38,
           194.47,
           51.67
@@ -2445,7 +2460,7 @@
         "pdf_page": 102,
         "raw_line": "iii. In Pisidian Antioch  ( 13:13⁠–⁠52 )",
         "bbox": [
-          69.0,
+          69,
           52.42,
           241.51,
           68.7
@@ -2478,7 +2493,7 @@
         "pdf_page": 102,
         "raw_line": "iv. At Iconium  ( 14:1⁠–⁠7 )",
         "bbox": [
-          69.0,
+          69,
           69.57,
           190.88,
           85.86
@@ -2842,7 +2857,7 @@
         "raw_line": "iv. The Believers at Antioch Rejoice  ( 15:30⁠–⁠35 )",
         "bbox": [
           69.04,
-          265.0,
+          265,
           310.08,
           281.29
         ],
@@ -3204,7 +3219,7 @@
         "pdf_page": 102,
         "raw_line": "vi. The Uproar in Thessalonica  ( 17:1⁠–⁠9 )",
         "bbox": [
-          69.0,
+          69,
           460.41,
           274.03,
           476.69
@@ -3765,7 +3780,7 @@
         "pdf_page": 103,
         "raw_line": "v. From Troas to Miletus  ( 20:13⁠–⁠16 )",
         "bbox": [
-          69.0,
+          69,
           35.38,
           255.08,
           51.67
@@ -4327,7 +4342,7 @@
         "raw_line": "2. Tertullus Prosecutes Paul  ( 24:1⁠–⁠9 )",
         "bbox": [
           85.65,
-          341.0,
+          341,
           277.85,
           357.11
         ],

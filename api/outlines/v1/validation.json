@@ -3,13 +3,11 @@
   "source_sha256": "a3a648d85ce85bf0f7d2404769ebfcb73e6e3e3dd880eb8122b2d4d0318ff0e0",
   "reader_baseline": "995e05e7aed0cef618d795b141e41c6ed30df9f8",
   "status": "COMPLETE_EXTRACTION_CANONICAL_ENDPOINTS_CHECKED",
-  "scope": "Source fidelity and canonical chapter identity / verse bounds only; no editorial or theological review; active translation checked by existing reader on use. Unresolved printed ranges preserved and disabled.",
+  "scope": "Source extraction fidelity and canonical chapter identity / verse bounds. No theological or general editorial review. Three owner-authorized reference corrections preserve original source lines, original ranges and embedded hyperlinks. Active translation checked by existing reader on use.",
   "book_count": 66,
   "node_count": 3474,
   "navigation_status_counts": {
-    "canonical_index_verified": 3471,
-    "unresolved_canonical_range": 2,
-    "unresolved_source_range": 1
+    "canonical_index_verified": 3474
   },
   "canonical_chapter_indexes_checked": 1034,
   "chapter_index_evidence": {
@@ -5315,8 +5313,7 @@
       "book_code": "1KI",
       "node_count": 132,
       "navigation_status_counts": {
-        "canonical_index_verified": 131,
-        "unresolved_canonical_range": 1
+        "canonical_index_verified": 132
       },
       "source_pages": [
         29,
@@ -5324,7 +5321,7 @@
         31,
         32
       ],
-      "git_blob_sha": "a7703c9da45ecece175742e941e7adffcc88436e"
+      "git_blob_sha": "f136096571cdb5f3b4f7c43ddbcb4eef0216a9a5"
     },
     {
       "book_code": "2KI",
@@ -5704,22 +5701,20 @@
       "book_code": "JHN",
       "node_count": 112,
       "navigation_status_counts": {
-        "canonical_index_verified": 111,
-        "unresolved_canonical_range": 1
+        "canonical_index_verified": 112
       },
       "source_pages": [
         97,
         98,
         99
       ],
-      "git_blob_sha": "46d1b4439cb24002a98a472b3178511bca69e318"
+      "git_blob_sha": "ea57ba66e6f324610eea620af8eeec7cc85b7980"
     },
     {
       "book_code": "ACT",
       "node_count": 149,
       "navigation_status_counts": {
-        "canonical_index_verified": 148,
-        "unresolved_source_range": 1
+        "canonical_index_verified": 149
       },
       "source_pages": [
         100,
@@ -5727,7 +5722,7 @@
         102,
         103
       ],
-      "git_blob_sha": "9247e771432025b69563ed3f2f386ce6296fb910"
+      "git_blob_sha": "f9a96d2fb099702a9767b7ee3462d95b69ac0edc"
     },
     {
       "book_code": "ROM",
@@ -5978,44 +5973,7 @@
       "git_blob_sha": "d2580e1b5473b9a8fc0906d9289d55e892977c45"
     }
   ],
-  "unresolved_navigation": [
-    {
-      "book_code": "1KI",
-      "node_id": "bsb-outline:1KI:3.b.iv.1",
-      "reference": "15:33–6:5",
-      "heading": "Baasha the Evil King",
-      "start_verse_id": "1KI.15.33",
-      "end_verse_id": "1KI.6.5",
-      "start_exists": true,
-      "end_exists": true,
-      "status": "unresolved_canonical_range",
-      "source_page": 31
-    },
-    {
-      "book_code": "JHN",
-      "node_id": "bsb-outline:JHN:4.c.vi",
-      "reference": "18:41–19:15",
-      "heading": "The Soldiers Mock Jesus",
-      "start_verse_id": "JHN.18.41",
-      "end_verse_id": "JHN.19.15",
-      "start_exists": false,
-      "end_exists": true,
-      "status": "unresolved_canonical_range",
-      "source_page": 99
-    },
-    {
-      "book_code": "ACT",
-      "node_id": "bsb-outline:ACT:2.b.iii",
-      "reference": "5:12–",
-      "heading": "Second Controversy at the Temple",
-      "start_verse_id": "ACT.5.12",
-      "end_verse_id": null,
-      "start_exists": true,
-      "end_exists": false,
-      "status": "unresolved_source_range",
-      "source_page": 100
-    }
-  ],
+  "unresolved_navigation": [],
   "genesis_unchanged": true,
   "source_extraction": {
     "source_pdf_pages": 131,
@@ -6038,5 +5996,61 @@
       "59254b22d750037e818bbf0cb0f609ed37296cf5a6a30bacf64aceae13e8e866",
       "b3290c19824d600151fa8e773c6604b4e15dd45596ff414420b486049bd0a3ca"
     ]
-  }
+  },
+  "authorized_corrections": [
+    {
+      "node_id": "bsb-outline:1KI:3.b.iv.1",
+      "book_code": "1KI",
+      "source_page": 31,
+      "original_reference": "15:33–6:5",
+      "corrected_reference": "15:33–16:5",
+      "original_range": {
+        "start_verse_id": "1KI.15.33",
+        "end_verse_id": "1KI.6.5"
+      },
+      "corrected_range": {
+        "start_verse_id": "1KI.15.33",
+        "end_verse_id": "1KI.16.5"
+      },
+      "authorization": "Owner authorized correction of all three unresolved outline ranges on 2026-12-18",
+      "reason": "Correct missing digit 1; endpoint precedes next child 16:6 and lies within parent 15:33–16:7.",
+      "validation": "Corrected endpoints checked against pinned SOTW canonical chapter indexes."
+    },
+    {
+      "node_id": "bsb-outline:JHN:4.c.vi",
+      "book_code": "JHN",
+      "source_page": 99,
+      "original_reference": "18:41–19:15",
+      "corrected_reference": "19:1–15",
+      "original_range": {
+        "start_verse_id": "JHN.18.41",
+        "end_verse_id": "JHN.19.15"
+      },
+      "corrected_range": {
+        "start_verse_id": "JHN.19.1",
+        "end_verse_id": "JHN.19.15"
+      },
+      "authorization": "Owner authorized correction of all three unresolved outline ranges on 2026-12-18",
+      "reason": "John 18 ends at 40, the preceding entry ends there, and the next entry starts at 19:16.",
+      "validation": "Corrected endpoints checked against pinned SOTW canonical chapter indexes."
+    },
+    {
+      "node_id": "bsb-outline:ACT:2.b.iii",
+      "book_code": "ACT",
+      "source_page": 100,
+      "original_reference": "5:12–",
+      "corrected_reference": "5:12–42",
+      "original_range": {
+        "start_verse_id": "ACT.5.12",
+        "end_verse_id": null
+      },
+      "corrected_range": {
+        "start_verse_id": "ACT.5.12",
+        "end_verse_id": "ACT.5.42"
+      },
+      "authorization": "Owner authorized correction of all three unresolved outline ranges on 2026-12-18",
+      "reason": "Four original child entries span 5:12–42; the next sibling begins 6:1.",
+      "validation": "Corrected endpoints checked against pinned SOTW canonical chapter indexes."
+    }
+  ]
 }

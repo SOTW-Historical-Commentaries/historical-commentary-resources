@@ -24,7 +24,7 @@
         "pdf_page": 97,
         "raw_line": "1. The Beginning of Jesus’ Ministry  ( 1:1⁠–⁠51 )",
         "bbox": [
-          36.0,
+          36,
           89.16,
           275.83,
           105.55
@@ -225,7 +225,7 @@
           68.99,
           221.72,
           255.66,
-          238.0
+          238
         ],
         "embedded_uri": "https://biblehub.com/bsb/john/1.htm#29"
       },
@@ -288,7 +288,7 @@
         "pdf_page": 97,
         "raw_line": "i. The First Disciples  ( 1:35⁠–⁠42 )",
         "bbox": [
-          69.0,
+          69,
           263.35,
           229.39,
           279.64
@@ -321,7 +321,7 @@
         "pdf_page": 97,
         "raw_line": "ii. Jesus Calls Philip and Nathanael  ( 1:43⁠–⁠51 )",
         "bbox": [
-          69.0,
+          69,
           280.51,
           302.72,
           296.79
@@ -717,9 +717,9 @@
         "pdf_page": 97,
         "raw_line": "c. Many Samaritans Believe  ( 4:39⁠–⁠42 )",
         "bbox": [
-          102.0,
+          102,
           504.52,
-          299.0,
+          299,
           520.63
         ],
         "embedded_uri": "https://biblehub.com/bsb/john/4.htm#39"
@@ -1179,7 +1179,7 @@
         "pdf_page": 98,
         "raw_line": "iii. The Feast of Tabernacles  ( 7:1⁠–⁠10:21 )",
         "bbox": [
-          69.0,
+          69,
           35.38,
           279.55,
           51.67
@@ -1245,7 +1245,7 @@
         "pdf_page": 98,
         "raw_line": "a. Jesus Goes to Jerusalem in Secret  ( 7:1⁠–⁠24 )",
         "bbox": [
-          102.0,
+          102,
           69.75,
           339.42,
           85.86
@@ -1278,7 +1278,7 @@
         "pdf_page": 98,
         "raw_line": "b. Is Jesus the Christ?  ( 7:25⁠–⁠36 )",
         "bbox": [
-          102.0,
+          102,
           86.78,
           271.51,
           102.89
@@ -1311,7 +1311,7 @@
         "pdf_page": 98,
         "raw_line": "c. Living Water  ( 7:37⁠–⁠39 )",
         "bbox": [
-          102.0,
+          102,
           103.94,
           235.39,
           120.05
@@ -1741,7 +1741,7 @@
         "raw_line": "5. Jesus the Good Shepherd  ( 10:1⁠–⁠21 )",
         "bbox": [
           85.59,
-          326.0,
+          326,
           286.42,
           342.11
         ],
@@ -1872,7 +1872,7 @@
         "pdf_page": 98,
         "raw_line": "3. Raising Lazarus  ( 11:1⁠–⁠12:11 )",
         "bbox": [
-          36.0,
+          36,
           405.36,
           209.84,
           421.75
@@ -2301,7 +2301,7 @@
         "pdf_page": 98,
         "raw_line": "i. Jesus Washes His Disciples’ Feet  ( 13:1⁠–⁠17 )",
         "bbox": [
-          69.0,
+          69,
           698.82,
           303.91,
           715.1
@@ -2334,7 +2334,7 @@
         "pdf_page": 98,
         "raw_line": "ii. Jesus Predicts His Betrayal  ( 13:18⁠–⁠30 )",
         "bbox": [
-          69.0,
+          69,
           715.85,
           281.95,
           732.14
@@ -2367,7 +2367,7 @@
         "pdf_page": 98,
         "raw_line": "iii. The Farewell Discourse  ( 13:31⁠–⁠16:33 )",
         "bbox": [
-          69.0,
+          69,
           732.89,
           281.84,
           749.17
@@ -2864,7 +2864,7 @@
         "bbox": [
           102.09,
           274.65,
-          307.0,
+          307,
           290.76
         ],
         "embedded_uri": "https://biblehub.com/bsb/john/16.htm#23"
@@ -2962,7 +2962,7 @@
         "raw_line": "2. Prayer for the Disciples  ( 17:6⁠–⁠19 )",
         "bbox": [
           85.66,
-          326.0,
+          326,
           272.33,
           342.11
         ],
@@ -3126,7 +3126,7 @@
         "pdf_page": 99,
         "raw_line": "iii. Jesus before the High Priest  ( 18:19⁠–⁠24 )",
         "bbox": [
-          69.0,
+          69,
           418.78,
           289.27,
           435.06
@@ -3159,7 +3159,7 @@
         "pdf_page": 99,
         "raw_line": "iv. Peter’s Second and Third Denials  ( 18:25⁠–⁠27 )",
         "bbox": [
-          69.0,
+          69,
           435.81,
           314.95,
           452.1
@@ -3192,7 +3192,7 @@
         "pdf_page": 99,
         "raw_line": "v. Jesus before Pilate  ( 18:28⁠–⁠40 )",
         "bbox": [
-          69.0,
+          69,
           452.97,
           241.51,
           469.25
@@ -3220,30 +3220,45 @@
       "depth": 2,
       "number": "vi",
       "heading": "The Soldiers Mock Jesus",
-      "reference": "18:41–19:15",
+      "reference": "19:1–15",
       "source": {
         "pdf_page": 99,
         "raw_line": "vi. The Soldiers Mock Jesus  ( 18:41⁠–⁠19:15 )",
         "bbox": [
-          69.0,
-          470.0,
+          69,
+          470,
           289.28,
           486.29
         ],
-        "embedded_uri": "https://biblehub.com/bsb/john/18.htm#41"
+        "embedded_uri": "https://biblehub.com/bsb/john/18.htm#41",
+        "correction": {
+          "original_reference": "18:41–19:15",
+          "corrected_reference": "19:1–15",
+          "original_range": {
+            "start_verse_id": "JHN.18.41",
+            "end_verse_id": "JHN.19.15"
+          },
+          "corrected_range": {
+            "start_verse_id": "JHN.19.1",
+            "end_verse_id": "JHN.19.15"
+          },
+          "authorization": "Owner authorized correction of all three unresolved outline ranges on 2026-12-18",
+          "reason": "John 18 ends at 40, the preceding entry ends there, and the next entry starts at 19:16.",
+          "validation": "Corrected endpoints checked against pinned SOTW canonical chapter indexes."
+        }
       },
       "range": {
-        "start_verse_id": "JHN.18.41",
+        "start_verse_id": "JHN.19.1",
         "end_verse_id": "JHN.19.15"
       },
       "navigation": {
         "book": "JHN",
-        "chapter": 18,
-        "verse": 41,
+        "chapter": 19,
+        "verse": 1,
         "end_chapter": 19,
         "end_verse": 15,
-        "reader_query": "?book=JHN&chapter=18&verse=41",
-        "status": "unresolved_canonical_range"
+        "reader_query": "?book=JHN&chapter=19&verse=1",
+        "status": "canonical_index_verified"
       }
     },
     {
@@ -3261,7 +3276,7 @@
           52.57,
           494.62,
           212.84,
-          511.0
+          511
         ],
         "embedded_uri": "https://biblehub.com/bsb/john/19.htm#16"
       },

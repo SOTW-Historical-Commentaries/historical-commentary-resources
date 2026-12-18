@@ -93,7 +93,7 @@
         "bbox": [
           69.01,
           130.94,
-          216.0,
+          216,
           147.22
         ],
         "embedded_uri": "https://biblehub.com/bsb/1_kings/1.htm#1"
@@ -883,7 +883,7 @@
         "pdf_page": 29,
         "raw_line": "a. Construction Begins  ( 6:1⁠–⁠4 )",
         "bbox": [
-          102.0,
+          102,
           586.07,
           258.39,
           602.18
@@ -916,7 +916,7 @@
         "pdf_page": 29,
         "raw_line": "b. The Chambers  ( 6:5⁠–⁠10 )",
         "bbox": [
-          102.0,
+          102,
           603.23,
           238.72,
           619.34
@@ -949,7 +949,7 @@
         "pdf_page": 29,
         "raw_line": "c. God’s Promise to Solomon  ( 6:11⁠–⁠13 )",
         "bbox": [
-          102.0,
+          102,
           620.26,
           302.91,
           636.37
@@ -982,7 +982,7 @@
         "pdf_page": 29,
         "raw_line": "d. The Temple’s Interior  ( 6:14⁠–⁠22 )",
         "bbox": [
-          102.0,
+          102,
           637.3,
           275.84,
           653.41
@@ -1015,7 +1015,7 @@
         "pdf_page": 29,
         "raw_line": "e. The Cherubim  ( 6:23⁠–⁠30 )",
         "bbox": [
-          102.0,
+          102,
           654.46,
           241.7,
           670.56
@@ -1048,7 +1048,7 @@
         "pdf_page": 29,
         "raw_line": "f. The Doors  ( 6:31⁠–⁠35 )",
         "bbox": [
-          102.0,
+          102,
           671.49,
           223.67,
           687.6
@@ -1081,7 +1081,7 @@
         "pdf_page": 29,
         "raw_line": "g. The Courtyard  ( 6:36⁠–⁠38 )",
         "bbox": [
-          102.0,
+          102,
           688.53,
           242.23,
           704.63
@@ -1223,7 +1223,7 @@
         "bbox": [
           85.56,
           35.56,
-          233.0,
+          233,
           51.67
         ],
         "embedded_uri": "https://biblehub.com/bsb/1_kings/7.htm#23"
@@ -1586,7 +1586,7 @@
         "bbox": [
           85.59,
           223.43,
-          315.0,
+          315,
           239.53
         ],
         "embedded_uri": "https://biblehub.com/bsb/1_kings/9.htm#1"
@@ -1914,7 +1914,7 @@
         "pdf_page": 30,
         "raw_line": "vi. The Death of Solomon  ( 11:41⁠–⁠43 )",
         "bbox": [
-          69.0,
+          69,
           416.74,
           258.08,
           433.03
@@ -1947,7 +1947,7 @@
         "pdf_page": 30,
         "raw_line": "3. A Nation Divided  ( 12:1⁠–⁠16:34 )",
         "bbox": [
-          36.0,
+          36,
           444.96,
           210.33,
           461.34
@@ -2508,7 +2508,7 @@
         "pdf_page": 31,
         "raw_line": "iii. Nadab of Israel  ( 15:25⁠–⁠32 )",
         "bbox": [
-          69.0,
+          69,
           35.38,
           222.57,
           51.67
@@ -2635,7 +2635,7 @@
       "depth": 3,
       "number": "1",
       "heading": "Baasha the Evil King",
-      "reference": "15:33–6:5",
+      "reference": "15:33–16:5",
       "source": {
         "pdf_page": 31,
         "raw_line": "1. Baasha the Evil King  ( 15:33⁠–⁠6:5 )",
@@ -2645,20 +2645,35 @@
           266.13,
           120.05
         ],
-        "embedded_uri": "https://biblehub.com/bsb/1_kings/15.htm#33"
+        "embedded_uri": "https://biblehub.com/bsb/1_kings/15.htm#33",
+        "correction": {
+          "original_reference": "15:33–6:5",
+          "corrected_reference": "15:33–16:5",
+          "original_range": {
+            "start_verse_id": "1KI.15.33",
+            "end_verse_id": "1KI.6.5"
+          },
+          "corrected_range": {
+            "start_verse_id": "1KI.15.33",
+            "end_verse_id": "1KI.16.5"
+          },
+          "authorization": "Owner authorized correction of all three unresolved outline ranges on 2026-12-18",
+          "reason": "Correct missing digit 1; endpoint precedes next child 16:6 and lies within parent 15:33–16:7.",
+          "validation": "Corrected endpoints checked against pinned SOTW canonical chapter indexes."
+        }
       },
       "range": {
         "start_verse_id": "1KI.15.33",
-        "end_verse_id": "1KI.6.5"
+        "end_verse_id": "1KI.16.5"
       },
       "navigation": {
         "book": "1KI",
         "chapter": 15,
         "verse": 33,
-        "end_chapter": 6,
+        "end_chapter": 16,
         "end_verse": 5,
         "reader_query": "?book=1KI&chapter=15&verse=33",
-        "status": "unresolved_canonical_range"
+        "status": "canonical_index_verified"
       }
     },
     {
@@ -2808,7 +2823,7 @@
           85.6,
           188.89,
           378.62,
-          205.0
+          205
         ],
         "embedded_uri": "https://biblehub.com/bsb/1_kings/16.htm#9"
       },
@@ -2940,7 +2955,7 @@
           85.65,
           256.93,
           331.5,
-          272.0
+          272
         ],
         "embedded_uri": "https://biblehub.com/bsb/1_kings/16.htm#16"
       },
@@ -3960,7 +3975,7 @@
         "pdf_page": 32,
         "raw_line": "iv. Ahab and Naboth's Vineyard  ( 21:1⁠–⁠29 )",
         "bbox": [
-          69.0,
+          69,
           86.61,
           281.61,
           102.89
@@ -4291,7 +4306,7 @@
         "raw_line": "i. Jehoshaphat the Good King  ( 22:41⁠–⁠43 )",
         "bbox": [
           69.04,
-          265.0,
+          265,
           278.27,
           281.29
         ],
