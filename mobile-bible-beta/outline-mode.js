@@ -36,10 +36,13 @@ const style=node("style");style.textContent=
 ".beta-light #sotwOutlinePane .outline-disclosure{color:#397489}"+
 "#sotwOutlinePane .outline-disclosure:disabled{visibility:hidden}"+
 "#sotwOutlinePane .outline-link{flex:1;min-width:0;text-align:left;min-height:46px;padding:6px 2px 10px;overflow-wrap:anywhere;font-family:inherit;font-size:19px;line-height:1.45}"+
-"#sotwOutlinePane .outline-link strong{display:block;font-weight:500}"+
+"#sotwOutlinePane .outline-link strong{display:block;font-size:16px;font-weight:400}"+
 "#sotwOutlinePane .outline-row[data-depth='0'] .outline-link strong{font-size:22px;font-weight:700}"+
-"#sotwOutlinePane .outline-row.has-children:not([data-depth='0']) .outline-link strong{font-weight:650}"+
-"#sotwOutlinePane .outline-link span{display:block;font-size:15px;color:#a9c0c9;margin-top:3px}"+
+"#sotwOutlinePane .outline-row[data-depth='1'] .outline-link strong{font-size:20px;font-weight:650}"+
+"#sotwOutlinePane .outline-row[data-depth='2'] .outline-link strong{font-size:18px;font-weight:600}"+
+"#sotwOutlinePane .outline-row[data-depth='3'] .outline-link strong{font-size:17px;font-weight:500}"+
+"#sotwOutlinePane .outline-link span{display:block;font-size:14px;color:#a9c0c9;margin-top:3px}"+
+"#sotwOutlinePane .outline-row[data-depth='0'] .outline-link span,#sotwOutlinePane .outline-row[data-depth='1'] .outline-link span{font-size:15px}"+
 ".beta-light #sotwOutlinePane .outline-link span{color:#496d7b}"+
 "#sotwOutlinePane button:focus-visible,#sotwOutlinePane select:focus-visible,#sotwOutlineToggle:focus-visible{outline:2px solid #82b5c5;outline-offset:2px}"+
 "#sotwOutlinePane .outline-link:disabled{opacity:.65;cursor:default}";
@@ -76,7 +79,7 @@ async function load(code){const token=++generation;const entry=catalog.books.fin
  msg.textContent="";
  render();panel.scrollTop=Number(remembered?.scroll)||0;persist()
  }catch(e){if(token===generation&&active)msg.textContent="Could not load this outline. Select Read and reopen to retry."}}
-async function open(){if(active)return;active=true;readAnchor={key:readKey(),scroll:pane.scrollTop};hideStudy();pane.inert=true;controls(true);document.body.classList.add("outline-mode");panel.hidden=false;toggle.textContent="Read";toggle.setAttribute("aria-pressed","true");fit();title.textContent=(BOOKS.find(b=>b.code===state.book)?.name||state.book)+" Outline";msg.textContent="Loading outline…";list.replaceChildren();
+async function open(){if(active)return;active=true;readAnchor={key:readKey(),book:state.book,chapter:state.chapter,verse:state.verse,scroll:pane.scrollTop};bookData=null;hideStudy();pane.inert=true;controls(true);document.body.classList.add("outline-mode");panel.hidden=false;toggle.textContent="Read";toggle.setAttribute("aria-pressed","true");fit();title.textContent=(BOOKS.find(b=>b.code===state.book)?.name||state.book)+" Outline";msg.textContent="Loading outline…";list.replaceChildren();
  try{if(!catalog)catalog=await json(new URL("catalog.json",root));if(!active)return;if(catalog.source_id!=="berean-book-outlines"||!Array.isArray(catalog.books)||!catalog.books.length)throw Error("Invalid outline catalog");await load(state.book)}catch(e){if(active)msg.textContent="Outlines unavailable. Select Read to return to Scripture."}}
 async function navigate(item){if(busy||!active)return;const start=parseId(item.range?.start_verse_id),end=parseId(item.range?.end_verse_id);const book=BOOKS.find(b=>b.code===start?.book);if(!book||!end||end.book!==start.book||rank(end)<rank(start)||start.chapter<1||end.chapter>book.chapterCount||start.verse<1||end.verse<1){msg.textContent="This source reference cannot be opened.";return}
  busy=true;toggle.disabled=true;panel.setAttribute("aria-busy","true");msg.textContent="Opening "+book.name+" "+item.reference+"…";
@@ -92,8 +95,20 @@ async function navigate(item){if(busy||!active)return;const start=parseId(item.r
  }catch(e){if(state.edition===prior.edition&&state.book===start.book&&state.chapter===start.chapter&&prior.index&&prior.bible){Object.assign(state,prior);document.getElementById("book").value=prior.book;fillNumbers(document.getElementById("chapter"),BOOKS.find(b=>b.code===prior.book).chapterCount,prior.chapter);fillNumbers(document.getElementById("verse"),Number(prior.index.verse_count),prior.verse);chooseVerse(prior.verse);pane.scrollTop=prior.scroll}if(active)msg.textContent="This reference could not be opened in the selected translation. Your previous reading position is preserved."}
  finally{busy=false;toggle.disabled=false;panel.removeAttribute("aria-busy")}}
 toggle.addEventListener("click",()=>{if(!busy){if(active)close();else open()}});
-document.addEventListener("click",e=>{if(active&&!busy&&e.target.closest("#readerLocation,#modernSearchButton"))close(true,false)},true);
-document.addEventListener("change",e=>{if(active&&!busy&&e.target.closest("#desktopPassage"))close(true,false)},true);
+// Passage navigation is authoritative, regardless of whether it starts from
+// the mobile name, chevron, desktop selectors, search, or a programmatic route.
+// Merely opening the picker does not discard the outline; choosing a passage does.
+function exitForPassage(book,chapter,verse){
+ if(active&&!busy&&readAnchor&&(book!==readAnchor.book||Number(chapter)!==readAnchor.chapter||Number(verse)!==readAnchor.verse))close(false,false);
+}
+const previousLoadBook=loadBook;loadBook=function(...args){exitForPassage(state.book,state.chapter,state.verse);return previousLoadBook.apply(this,args)};
+const previousLoadChapter=loadChapter;loadChapter=function(...args){exitForPassage(state.book,state.chapter,state.verse);return previousLoadChapter.apply(this,args)};
+const previousChooseVerse=chooseVerse;chooseVerse=function(n,...args){if(Number.isInteger(Number(n))&&Number(n)>0&&Number(n)<=Number(state.index?.verse_count||state.bible?.verses?.length||0))exitForPassage(state.book,state.chapter,Number(n));return previousChooseVerse.call(this,n,...args)};
+document.addEventListener("change",e=>{if(!active||busy)return;const t=e.target;if(!t.matches?.("#book,#chapter,#verse,#desktop-book,#desktop-chapter,#desktop-verse"))return;
+ const current=t.id.endsWith("book")?state.book:t.id.endsWith("chapter")?String(state.chapter):String(state.verse);
+ if(t.value!==current)close(false,false)
+},true);
+document.addEventListener("click",e=>{if(active&&!busy&&e.target.closest?.("#readerNavModal .modern-primary,#modernSearchButton"))close(true,false)},true);
 document.addEventListener("keydown",e=>{if(active&&!busy&&e.key==="Escape"&&!document.querySelector(".modal-scrim.is-open")){e.preventDefault();close()}});
 const ro=new ResizeObserver(fit);ro.observe(pane);ro.observe(document.getElementById("modernReaderHeader"));window.addEventListener("resize",fit);window.visualViewport?.addEventListener("resize",fit);
 })();
