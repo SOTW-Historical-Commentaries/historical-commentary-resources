@@ -1,0 +1,385 @@
+{
+  "schema": "sotw-reader-related-doctrine-v1",
+  "editionNeutral": true,
+  "status": "LIMITED_EVIDENCE_SCOPED_COVERAGE",
+  "sourceCommit": {
+    "cgbc": "01db6b92839335d3fdb96b1f3aeef1eb279a8eb0",
+    "sotw": "ad5ed7f76c2c4820089c68a967ed177c88724c92"
+  },
+  "sourceCommentaryBlob": "cf99db9e6c8b14f2e3dd69e6edf603621871b3e6",
+  "sourceCommentaryRevision": 10,
+  "policy": "Reader-only projection of previously accepted reader mappings and explicit affirmed canonical doctrine classifications joined to exact published supporting sermon nodes and passage scopes. No sermon-wide tags, keyword inference, or chapter-wide extrapolation. Reference counts count distinct scoped references, not individual verses. Taxonomy category order and plain labels are owner supplied; unclassified subordinate topics are not inferred.",
+  "categories": [
+    {
+      "formal": "Prolegomena",
+      "plainLabel": "Theology Basics"
+    },
+    {
+      "formal": "Bibliology",
+      "plainLabel": "The Bible / God's Word"
+    },
+    {
+      "formal": "Theology Proper",
+      "plainLabel": "Who God Is"
+    },
+    {
+      "formal": "Christology",
+      "plainLabel": "Jesus Christ"
+    },
+    {
+      "formal": "Pneumatology",
+      "plainLabel": "The Holy Spirit"
+    },
+    {
+      "formal": "Anthropology",
+      "plainLabel": "Humanity / The Image of God"
+    },
+    {
+      "formal": "Hamartiology",
+      "plainLabel": "Sin and the Fall"
+    },
+    {
+      "formal": "Soteriology",
+      "plainLabel": "Salvation"
+    },
+    {
+      "formal": "Angelology",
+      "plainLabel": "Angels, Satan, and Demons"
+    },
+    {
+      "formal": "Ecclesiology",
+      "plainLabel": "The Church"
+    },
+    {
+      "formal": "Eschatology",
+      "plainLabel": "Last Things / End Times"
+    }
+  ],
+  "entries": [
+    {
+      "scopeKey": "ACT.2.1-4",
+      "evidenceScopeKey": "ACT.2",
+      "evidenceScopeType": "CHAPTER_INTRODUCTION",
+      "formal": "Pneumatology",
+      "evidenceLevel": "PASSAGE_THEME_IN_CHAPTER_CONTEXT",
+      "source": "mobile-bible-beta/data/verse-doctrine-tags.v1.json",
+      "aliases": [
+        "Holy Spirit",
+        "work of the Holy Spirit"
+      ]
+    },
+    {
+      "scopeKey": "ACT.2.37-41",
+      "evidenceScopeKey": "ACT.2.37-41",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Ecclesiology",
+      "evidenceLevel": "ACCEPTED_READER_SCOPE",
+      "source": "mobile-bible-beta/data/verse-doctrine-tags.v1.json",
+      "aliases": [
+        "church membership",
+        "local church"
+      ]
+    },
+    {
+      "scopeKey": "ACT.6.1-7",
+      "evidenceScopeKey": "ACT.6.1-7",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Ecclesiology",
+      "evidenceLevel": "ACCEPTED_READER_SCOPE",
+      "source": "mobile-bible-beta/data/verse-doctrine-tags.v1.json",
+      "aliases": [
+        "church leadership",
+        "deacons"
+      ]
+    },
+    {
+      "scopeKey": "HEB.13.17",
+      "evidenceScopeKey": "HEB.13.17",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Ecclesiology",
+      "evidenceLevel": "ACCEPTED_READER_SCOPE",
+      "source": "mobile-bible-beta/data/verse-doctrine-tags.v1.json",
+      "aliases": [
+        "church leadership",
+        "elders"
+      ]
+    },
+    {
+      "scopeKey": "EPH.4.11-16",
+      "evidenceScopeKey": "EPH.4.11-16",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Ecclesiology",
+      "evidenceLevel": "ACCEPTED_READER_SCOPE",
+      "source": "mobile-bible-beta/data/verse-doctrine-tags.v1.json",
+      "aliases": [
+        "body of Christ",
+        "church leadership"
+      ]
+    },
+    {
+      "scopeKey": "1CO.5.1-13",
+      "evidenceScopeKey": "1CO.5.1-13",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Ecclesiology",
+      "evidenceLevel": "ACCEPTED_READER_SCOPE",
+      "source": "mobile-bible-beta/data/verse-doctrine-tags.v1.json",
+      "aliases": [
+        "church discipline",
+        "local church"
+      ]
+    },
+    {
+      "scopeKey": "GAL.6.1",
+      "evidenceScopeKey": "GAL.6.1",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Ecclesiology",
+      "evidenceLevel": "ACCEPTED_READER_SCOPE",
+      "source": "mobile-bible-beta/data/verse-doctrine-tags.v1.json",
+      "aliases": [
+        "church life"
+      ]
+    },
+    {
+      "scopeKey": "REV.14.9-11",
+      "evidenceScopeKey": "REV.14.9-11",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Eschatology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n011",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "MAT.25.31-46",
+      "evidenceScopeKey": "MAT.25.31-46",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Eschatology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n017",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "JHN.14.6",
+      "evidenceScopeKey": "JHN.14.6",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Soteriology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n018",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "JHN.14.6",
+      "evidenceScopeKey": "JHN.14.6",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Christology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n018",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "ACT.4.12",
+      "evidenceScopeKey": "ACT.4.12",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Soteriology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n019",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "ACT.4.12",
+      "evidenceScopeKey": "ACT.4.12",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Christology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n019",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "PSA.51.4",
+      "evidenceScopeKey": "PSA.51.4",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Hamartiology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n020",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "PSA.51.4",
+      "evidenceScopeKey": "PSA.51.4",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Theology Proper",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n020",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "MAT.10.28",
+      "evidenceScopeKey": "MAT.10.28",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Eschatology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n021",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "REV.19.20",
+      "evidenceScopeKey": "REV.19.20",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Eschatology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n022",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "REV.20.10",
+      "evidenceScopeKey": "REV.20.10",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Eschatology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n023",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "REV.20.13-15",
+      "evidenceScopeKey": "REV.20.13-15",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Eschatology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n024",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "PHP.2.9-11",
+      "evidenceScopeKey": "PHP.2.9-11",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Christology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n025",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "PHP.2.9-11",
+      "evidenceScopeKey": "PHP.2.9-11",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Eschatology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n025",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "1CO.15.51-53",
+      "evidenceScopeKey": "1CO.15.51-53",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Eschatology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n026",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "LUK.16.19-31",
+      "evidenceScopeKey": "LUK.16.19-31",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Eschatology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n027",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "MRK.9.48",
+      "evidenceScopeKey": "MRK.9.48",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Eschatology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-f9oh8t.n028",
+      "sermonId": "media-f9oh8t",
+      "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
+      "sourceBlob": "73f6db03c4cc4c7140d7b8032b7149f2dfc9d832"
+    },
+    {
+      "scopeKey": "ROM.12.19",
+      "evidenceScopeKey": "ROM.12.19",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Theology Proper",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-lopbt8.n005",
+      "sermonId": "media-lopbt8",
+      "source": "knowledge/2026/2026-11-29_the-impact-of-the-gospel-in-relationships-pt-13-overcoming-evil-with-good.json",
+      "sourceBlob": "59478494aa073e77534c729590323005d5eb6445"
+    },
+    {
+      "scopeKey": "EPH.4.26-27",
+      "evidenceScopeKey": "EPH.4.26-27",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Hamartiology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-lopbt8.n007",
+      "sermonId": "media-lopbt8",
+      "source": "knowledge/2026/2026-11-29_the-impact-of-the-gospel-in-relationships-pt-13-overcoming-evil-with-good.json",
+      "sourceBlob": "59478494aa073e77534c729590323005d5eb6445"
+    },
+    {
+      "scopeKey": "ROM.12.20",
+      "evidenceScopeKey": "ROM.12.20",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Soteriology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-lopbt8.n011",
+      "sermonId": "media-lopbt8",
+      "source": "knowledge/2026/2026-11-29_the-impact-of-the-gospel-in-relationships-pt-13-overcoming-evil-with-good.json",
+      "sourceBlob": "59478494aa073e77534c729590323005d5eb6445"
+    },
+    {
+      "scopeKey": "EPH.4.32",
+      "evidenceScopeKey": "EPH.4.32",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Soteriology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-lopbt8.n013",
+      "sermonId": "media-lopbt8",
+      "source": "knowledge/2026/2026-11-29_the-impact-of-the-gospel-in-relationships-pt-13-overcoming-evil-with-good.json",
+      "sourceBlob": "59478494aa073e77534c729590323005d5eb6445"
+    },
+    {
+      "scopeKey": "ROM.12.21",
+      "evidenceScopeKey": "ROM.12.21",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Soteriology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-lopbt8.n014",
+      "sermonId": "media-lopbt8",
+      "source": "knowledge/2026/2026-11-29_the-impact-of-the-gospel-in-relationships-pt-13-overcoming-evil-with-good.json",
+      "sourceBlob": "59478494aa073e77534c729590323005d5eb6445"
+    }
+  ]
+}
