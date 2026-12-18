@@ -235,3 +235,14 @@ body.mobile-beta #studyOverlay[data-view="author"]>.shared-context-nav .shared-c
 body.mobile-beta #studyOverlay[data-view="author"]>.shared-context-nav .shared-context-actions{display:flex;flex-wrap:nowrap;gap:2px}
 body.mobile-beta #studyOverlay[data-view="author"]>.shared-context-nav .shared-context-action{box-sizing:border-box;min-width:44px;min-height:44px;flex:0 1 auto;padding:3px 5px!important;white-space:normal;overflow-wrap:normal;line-height:1.25}
 body.mobile-beta #studyOverlay[data-view="author"]>.shared-context-nav .shared-context-action:first-child{flex:0 0 auto}
+
+/* Doctrine only: remove legacy summary spacing and the separate empty-height
+   Bible-icon row. Keep Scripture line-height, full-width preceding verses,
+   close control and 44px navigation targets. */
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-related-doctrine :is(.jacob-related-category,.jacob-related-book)>summary{margin:0!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-related-doctrine .jacob-doctrine-references>li{padding:1px 4px 2px!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-related-doctrine .discovery-inline-preview{display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:end;column-gap:4px;row-gap:0;padding:0 0 0 4px!important;margin:0!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-related-doctrine .discovery-inline-text{display:contents}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-related-doctrine .discovery-inline-text>p{grid-column:1/-1;margin:0 0 4px!important;min-width:0}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-related-doctrine .discovery-inline-text>p:last-child{grid-column:1;margin:0!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-related-doctrine .discovery-inline-book{grid-column:2;align-self:end;justify-self:end;float:none!important;width:44px;min-width:44px;min-height:44px}
