@@ -15,7 +15,7 @@ const style=node("style");style.textContent=
 ".mobile-beta #sotwOutlineToggle{flex:none;white-space:nowrap;min-height:44px;border:0!important;background:transparent!important;color:inherit!important;padding:0 8px;font:650 14px/1.2 system-ui;cursor:pointer}"+
 ".mobile-beta #sotwOutlineToggle[aria-pressed=true]{color:#a5cbd6!important}.mobile-beta.beta-light #sotwOutlineToggle[aria-pressed=true]{color:#28778b!important}"+
 ".mobile-beta #modernReaderHeader .location-actions{display:flex;align-items:center;gap:4px}"+
-".mobile-beta #sotwOutlinePane{position:fixed;z-index:45;box-sizing:border-box;background:#11181f;color:#e0e6eb;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:16px 16px calc(24px + env(safe-area-inset-bottom));font:18px/1.5 M PLUS 1p,system-ui,sans-serif;scrollbar-width:thin}"+
+".mobile-beta #sotwOutlinePane{position:fixed;z-index:45;box-sizing:border-box;background:#11181f;color:#e0e6eb;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:16px 16px calc(24px + env(safe-area-inset-bottom));font:18px/1.5 'M PLUS 1p',system-ui,sans-serif;scrollbar-width:thin}"+
 ".mobile-beta.beta-light #sotwOutlinePane{background:#fff;color:#263c45}"+
 "#sotwOutlinePane[hidden]{display:none!important}"+
 "body.outline-mode #verses{visibility:hidden!important}body.outline-mode #chapterFooter{visibility:hidden!important}"+
@@ -74,7 +74,7 @@ async function load(code){const token=++generation;const entry=catalog.books.fin
  bookData=data;const remembered=saved.books?.[code];expanded=new Set(remembered?.expanded?.filter(id=>byId.has(id))||[]);
  if(!remembered){for(const item of data.nodes){if(item.depth===0)expanded.add(item.id);const a=parseId(item.range?.start_verse_id),b=parseId(item.range?.end_verse_id);if(a&&b&&state.book===code&&rank(a)<=state.chapter*1000+state.verse&&rank(b)>=state.chapter*1000+state.verse){let parent=item.parent_id;while(parent){expanded.add(parent);parent=byId.get(parent)?.parent_id}}}}
  msg.textContent="";
- render();requestAnimationFrame(()=>{if(active&&token===generation)panel.scrollTop=Number(remembered?.scroll)||0});persist()
+ render();panel.scrollTop=Number(remembered?.scroll)||0;persist()
  }catch(e){if(token===generation&&active)msg.textContent="Could not load this outline. Select Read and reopen to retry."}}
 async function open(){if(active)return;active=true;readAnchor={key:readKey(),scroll:pane.scrollTop};hideStudy();pane.inert=true;controls(true);document.body.classList.add("outline-mode");panel.hidden=false;toggle.textContent="Read";toggle.setAttribute("aria-pressed","true");fit();title.textContent=(BOOKS.find(b=>b.code===state.book)?.name||state.book)+" Outline";msg.textContent="Loading outline…";list.replaceChildren();
  try{if(!catalog)catalog=await json(new URL("catalog.json",root));if(!active)return;if(catalog.source_id!=="berean-book-outlines"||!Array.isArray(catalog.books)||!catalog.books.length)throw Error("Invalid outline catalog");await load(state.book)}catch(e){if(active)msg.textContent="Outlines unavailable. Select Read to return to Scripture."}}
