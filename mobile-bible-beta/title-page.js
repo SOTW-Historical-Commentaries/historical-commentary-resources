@@ -37,7 +37,7 @@ page.innerHTML=`<article class="title-leaf">
 <h2>Original Historical Bible Archive</h2><p>American Standard Version · 1901<br>Original Printed Bible Facsimile<br><em>Certified by Princeton Theological Seminary Library</em></p><hr>
 <h2>Public Domain Historical Commentaries</h2>
 <p>John Calvin · 1554 (Genesis)<br>Matthew Henry · 1706–1721<br>John Gill · 1746–1766<br>Adam Clarke · 1810–1826<br>Keil &amp; Delitzsch · 1861–1891<br>Jamieson, Fausset &amp; Brown · 1871</p><hr>
-<h2>Pastoral Commentary</h2><p>Jacob Lannom</p>
+<h2>Pastoral Commentary</h2><p>Jacob Lannom<br>Discover Scripture Connections<br>Related Doctrine · Systematic Theology Connections<br>Book &amp; Chapter Outlines</p>
 <hr><h2>Original Language Resources</h2><p>Hebrew · Greek · Aramaic<br>Strong’s References<br>Lexicons &amp; Morphology</p>
 <h2>Additional Study Resources</h2><p>Webster’s Dictionary · 1828<br>Bible Topics · Scripture Questions</p><hr>
 <p><em>Resources and study tools provided freely, without advertisements, by:<br>Servants of the Way</em></p>
