@@ -63,18 +63,20 @@
    for(const i of item.headings||[])if(headings[i])headings[i].open=true;
   }));
  }
- function render(parent,model,routing,edition,load){
-  if(!model.length)return false;
+ // Only accepted, verse/passage-level published commentary covering the full citation.
+ // Prefer exact scope, then the most narrowly covering passage; never chapter intros.
+ function commentaryForScope(entries,scope,routing){
+  const target=validScope(routing,scope);if(!target||!Array.isArray(entries))return null;
+  const matches=entries.flatMap(entry=>{
+   if(!entry?.commentary?.trim()||['CHAPTER_INTRODUCTION','BOOK_OVERVIEW'].includes(entry.scopeType))return [];
+   const p=validScope(routing,entry.scopeKey);
+   return p&&p.book===target.book&&p.chapter===target.chapter&&p.verse<=target.verse&&p.endVerse>=target.endVerse?[{entry,p}]:[];
+  });
+  matches.sort((a,b)=>(a.p.endVerse-a.p.verse)-(b.p.endVerse-b.p.verse)||Number(b.entry.scopeKey===scope)-Number(a.entry.scopeKey===scope)||a.entry.scopeKey.localeCompare(b.entry.scopeKey));
+  return matches[0]?.entry||null;
+ }
+ function appendInlineCommentary(li,entry,routing,load){
   const make=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;};
-  const fold=(cls,label,description,count)=>{
-   const d=make('details',cls);d.open=false;
-   const summary=make('summary','jacob-doctrine-summary');
-   const copy=make('span','jacob-doctrine-summary-copy');copy.append(make('strong','',label));
-   if(description)copy.append(make('small','',description));
-   summary.append(copy);if(count!==undefined)summary.append(make('span','jacob-connection-count',String(count)));
-   d.append(summary);return d;
-  };
-  function appendInlineCommentary(li,entry){
    if(!entry?.commentary?.trim())return;
    const d=make('details','jacob-doctrine-commentary');d.open=false;d.dataset.scopeKey=entry.scopeKey;d.dataset.introLabel='Jacob Lannom Commentary';
    const s=make('summary','jacob-doctrine-commentary-summary');
@@ -101,7 +103,19 @@
    };
    inlineLoaders.set(d,ensure);
    d.addEventListener('toggle',()=>{if(d.open)void ensure();});
+   return d;
   }
+ function render(parent,model,routing,edition,load){
+  if(!model.length)return false;
+  const make=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;};
+  const fold=(cls,label,description,count)=>{
+   const d=make('details',cls);d.open=false;
+   const summary=make('summary','jacob-doctrine-summary');
+   const copy=make('span','jacob-doctrine-summary-copy');copy.append(make('strong','',label));
+   if(description)copy.append(make('small','',description));
+   summary.append(copy);if(count!==undefined)summary.append(make('span','jacob-connection-count',String(count)));
+   d.append(summary);return d;
+  };
   const section=make('details','jacob-scripture-group jacob-scripture-disclosure jacob-related-doctrine');
   section.open=false;
   const summary=make('summary','jacob-connection-summary jacob-doctrine-section-summary');
@@ -126,7 +140,7 @@
      // No direct href fallback that could open Safari from the installed PWA.
      const rendered=root.SOTWReaderReturn&&root.SOTWDiscoveryCore?.renderCitation?.(li,{raw:routing.label(ref.scope),scopes});
      if(!rendered)li.append(make('span','jacob-doctrine-reference-note',routing.label(ref.scope)+' (preview unavailable)'));
-     if(ref.commentaryEntry?.scopeKey===ref.scope)appendInlineCommentary(li,ref.commentaryEntry);
+     if(ref.commentaryEntry?.scopeKey===ref.scope)appendInlineCommentary(li,ref.commentaryEntry,routing,load);
      list.append(li);
     }
     bookFold.append(list);doctrine.append(bookFold);
@@ -135,5 +149,5 @@
   }
   parent.append(section);return true;
  }
- root.SOTWRelatedDoctrine={eligibleRows,plan,render,outerDetails,snapshotInline,restoreInline};
+ root.SOTWRelatedDoctrine={eligibleRows,plan,render,commentaryForScope,appendInlineCommentary,outerDetails,snapshotInline,restoreInline};
 })(typeof globalThis==='object'?globalThis:this);
