@@ -5,9 +5,9 @@
   "source": {
     "repository": "joelpsadler/CGBC-Sermon-Player",
     "canonicalPath": "knowledge/2026/2026-11-18_the-tribulation-pt-19.json",
-    "canonicalCommit": "498327532830609909f2748d13e164a41525bd74",
-    "canonicalGitBlobSha": "15f2d4fb61558ed472dc5e51b73060786427e785",
-    "canonicalSHA256": "394d0dc8f7776d89b45c280d798d57774a4f3c0cf8fc6e80640a1ae186f056b0",
+    "canonicalCommit": "747dc28396a85bc5fa09d50a8769580e3d2387ef",
+    "canonicalGitBlobSha": "ecbfcb693c8c7c674383acf96c978becc229a4d8",
+    "canonicalSHA256": "29df9b2c1ab771749a32c5f3d1776ad42c53f72109ead3227ffc48cddad17dd0",
     "schemaVersion": "3.0"
   },
   "sermon": {
