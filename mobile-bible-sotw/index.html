@@ -809,7 +809,7 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 <script src="../mobile-bible-beta/native-commentary.js?v=20261214f"></script>
 <script src="../mobile-bible-beta/commentary-verse-nav.js?v=20261214c"></script>
 <script src="../mobile-bible-beta/jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
-<script src="../mobile-bible-beta/related-doctrine.js?v=20261218-doctrine3"></script>
+<script src="../mobile-bible-beta/related-doctrine.js?v=20261219-connections1"></script>
 <script>
 'use strict';
 /* Snapshot routes below were inspected against SOTW Historical Commentaries main on 2026-11-16.
@@ -995,6 +995,9 @@ function appendJacobScriptureReferences(parent,entry,showIncoming=true){
    const scopes=Array.from({length:scope.endVerse-scope.verse+1},(_,i)=>scope.book+'.'+scope.chapter+'.'+(scope.verse+i));
    for(const rationale of record.reasons){const reason=make('p','jacob-relation-note',rationale);li.append(reason);}
    const inline=globalThis.SOTWDiscoveryCore?.renderCitation?.(li,{raw:routing.label(record.scope),scopes});if(!inline)li.append(a);
+   const shared=globalThis.SOTWRelatedDoctrine;
+   const linked=shared?.commentaryForScope(passageEntries,record.scope,routing);
+   if(linked)shared.appendInlineCommentary(li,linked,routing,getJson,record.scope);
    list.append(li);
   }
   if(!list.childElementCount)continue;
