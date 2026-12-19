@@ -85,7 +85,7 @@ function qaSnapshot(anchor){
  scroll:document.querySelector('section[aria-label="Commentary comparison"]')?.scrollTop||0};
 }
 function capture(type,anchor){
- if(type==='commentary'&&studyView==='author'&&activeAuthor){const pane=document.getElementById('studyOverlayBody');return {kind:'commentary',label:activeAuthor.name,book:state.book,chapter:state.chapter,verse:Number(modernStudyVerse)||state.verse,edition:state.edition,author:{...activeAuthor},scroll:pane.scrollTop,connections:[...pane.querySelectorAll('.jacob-connections')].map(n=>n.dataset.connectionSelection||''),previews:[...pane.querySelectorAll('.discovery-inline-trigger')].map((n,i)=>n.getAttribute('aria-expanded')==='true'?i:-1).filter(i=>i>=0),details:[...pane.querySelectorAll('details')].map((n,i)=>n.open?i:-1).filter(i=>i>=0)};}
+ if(type==='commentary'&&studyView==='author'&&activeAuthor){const pane=document.getElementById('studyOverlayBody');return {kind:'commentary',label:activeAuthor.name,book:state.book,chapter:state.chapter,verse:Number(modernStudyVerse)||state.verse,edition:state.edition,author:{...activeAuthor},scroll:pane.scrollTop,connections:[...pane.querySelectorAll('.jacob-connections')].map(n=>n.dataset.connectionSelection||''),previews:[...pane.querySelectorAll('.discovery-inline-trigger')].map((n,i)=>n.getAttribute('aria-expanded')==='true'?i:-1).filter(i=>i>=0),details:(root.SOTWRelatedDoctrine?.outerDetails(pane)||[...pane.querySelectorAll('details')]).map((n,i)=>n.open?i:-1).filter(i=>i>=0),inlineDoctrine:root.SOTWRelatedDoctrine?.snapshotInline(pane)||[]};}
  if(type==='study-qa')return qaSnapshot(anchor);
  return type==='study-topic'?studyTopicSnapshot(anchor):
   type==='topic'?topicSnapshot():searchSnapshot();
@@ -116,7 +116,10 @@ async function restore(){
   modernStudyVerse=snap.verse;chooseVerse(snap.verse);betaOpen();await openAuthorCommentary(snap.author);
   const pane=document.getElementById('studyOverlayBody');
   if(studyView!=='author'||!pane.querySelector('.voice'))return false;
-  for(const i of snap.details)pane.querySelectorAll('details')[i]?.setAttribute('open','');
+  const outer=root.SOTWRelatedDoctrine?.outerDetails(pane)||[...pane.querySelectorAll('details')];
+  for(const i of snap.details)outer[i]?.setAttribute('open','');
+  await root.SOTWRelatedDoctrine?.restoreInline(pane,snap.inlineDoctrine);
+  if(studyView!=='author'||!pane.querySelector('.voice'))return false;
   for(const [i,name] of (snap.connections||[]).entries())if(name){const group=pane.querySelectorAll('.jacob-connections')[i];if(group&&group.dataset.connectionSelection!==name)[...group.querySelectorAll('.jacob-connection-flag')].find(b=>b.dataset.connectionType===name)?.click();}
   for(const i of snap.previews)pane.querySelectorAll('.discovery-inline-trigger')[i]?.click();
   requestAnimationFrame(()=>{pane.scrollTop=snap.scroll;});clear();return true;

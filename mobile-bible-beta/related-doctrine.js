@@ -20,6 +20,7 @@
  }
  function plan(data,entries,entry,selectedVerse,books,routing){
   const rows=eligibleRows(data,entries,routing);
+  const byScope=new Map(entries.filter(e=>e?.commentary?.trim()).map(e=>[e.scopeKey,e]));
   const matching=rows.filter(row=>{
    if(row.evidenceScopeKey!==entry?.scopeKey)return false;
    if(row.evidenceLevel!=='PASSAGE_THEME_IN_CHAPTER_CONTEXT')return true;
@@ -37,7 +38,7 @@
     if(row.formal!==category.formal||seen.has(row.scopeKey))continue;
     const parsed=validScope(routing,row.scopeKey);
     if(!parsed||!order.has(parsed.book))continue;
-    seen.set(row.scopeKey,{scope:row.scopeKey,parsed,contextual:row.evidenceLevel==='PASSAGE_THEME_IN_CHAPTER_CONTEXT',current:current.has(row.formal+'|'+row.scopeKey)});
+    seen.set(row.scopeKey,{scope:row.scopeKey,parsed,contextual:row.evidenceLevel==='PASSAGE_THEME_IN_CHAPTER_CONTEXT',current:current.has(row.formal+'|'+row.scopeKey),commentaryEntry:row.scopeKey===row.evidenceScopeKey?byScope.get(row.evidenceScopeKey):null});
    }
    const sorted=[...seen.values()].sort((a,b)=>order.get(a.parsed.book)-order.get(b.parsed.book)||a.parsed.chapter-b.parsed.chapter||a.parsed.verse-b.parsed.verse||a.parsed.endVerse-b.parsed.endVerse);
    const grouped=new Map();
@@ -46,7 +47,23 @@
   }
   return result;
  }
- function render(parent,model,routing,edition){
+ // Lazy mount only the exact accepted scope, using the existing validated navigation.
+ const inlineLoaders=new WeakMap();
+ function ensureInline(disclosure){return inlineLoaders.get(disclosure)?.()||Promise.resolve();}
+ function outerDetails(pane){return [...pane.querySelectorAll('details')].filter(d=>!d.parentElement.closest('.jacob-doctrine-commentary'));}
+ function snapshotInline(pane){
+  return [...pane.querySelectorAll('.jacob-doctrine-commentary')].flatMap((d,index)=>d.open?[{index,scope:d.dataset.scopeKey,headings:[...d.querySelectorAll('.native-commentary details')].flatMap((n,i)=>n.open?[i]:[])}]:[]);
+ }
+ async function restoreInline(pane,saved){
+  const hosts=[...pane.querySelectorAll('.jacob-doctrine-commentary')];
+  await Promise.all((saved||[]).map(async item=>{
+   const d=hosts[item.index];if(!d||d.dataset.scopeKey!==item.scope)return;
+   d.open=true;await ensureInline(d);
+   const headings=d.querySelectorAll('.native-commentary details');
+   for(const i of item.headings||[])if(headings[i])headings[i].open=true;
+  }));
+ }
+ function render(parent,model,routing,edition,load){
   if(!model.length)return false;
   const make=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;};
   const fold=(cls,label,description,count)=>{
@@ -57,6 +74,34 @@
    summary.append(copy);if(count!==undefined)summary.append(make('span','jacob-connection-count',String(count)));
    d.append(summary);return d;
   };
+  function appendInlineCommentary(li,entry){
+   if(!entry?.commentary?.trim())return;
+   const d=make('details','jacob-doctrine-commentary');d.open=false;d.dataset.scopeKey=entry.scopeKey;d.dataset.introLabel='Jacob Lannom Commentary';
+   const s=make('summary','jacob-doctrine-commentary-summary');
+   const diamond=make('span','jacob-doctrine-commentary-diamond');diamond.setAttribute('aria-hidden','true');
+   s.append(diamond,make('span','jacob-doctrine-commentary-label','Jacob Lannom Commentary'));
+   const content=make('div','jacob-doctrine-commentary-content');
+   d.append(s,content);li.append(d);
+   let task=null;
+   const ensure=()=>{
+    if(task)return task;
+    task=(async()=>{
+     content.textContent='Loading commentary…';
+     const native=root.SOTWNativeCommentary;
+     let nav=null;
+     try{if(typeof load==='function'&&native?.loadNavigation)nav=await native.loadNavigation(entry,load);}catch(_){}
+     if(!d.isConnected)return;
+     content.replaceChildren(make('h4','jacob-doctrine-commentary-title',entry.title||routing.label(entry.scopeKey)));
+     // Reuse the established renderer. No nested Connections or Related Doctrine.
+     try{if(!native?.render)throw Error('Native commentary unavailable');native.render(content,entry.commentary,entry,'jacob-lannom',nav);}
+     catch(_){content.querySelector('.native-commentary')?.remove();const fallback=make('div','native-commentary');fallback.append(make('div','copy native-copy',entry.commentary));content.append(fallback);}
+     d.dataset.commentaryReady='true';
+    })();
+    return task;
+   };
+   inlineLoaders.set(d,ensure);
+   d.addEventListener('toggle',()=>{if(d.open)void ensure();});
+  }
   const section=make('details','jacob-scripture-group jacob-scripture-disclosure jacob-related-doctrine');
   section.open=false;
   const summary=make('summary','jacob-connection-summary jacob-doctrine-section-summary');
@@ -81,6 +126,7 @@
      // No direct href fallback that could open Safari from the installed PWA.
      const rendered=root.SOTWReaderReturn&&root.SOTWDiscoveryCore?.renderCitation?.(li,{raw:routing.label(ref.scope),scopes});
      if(!rendered)li.append(make('span','jacob-doctrine-reference-note',routing.label(ref.scope)+' (preview unavailable)'));
+     if(ref.commentaryEntry?.scopeKey===ref.scope)appendInlineCommentary(li,ref.commentaryEntry);
      list.append(li);
     }
     bookFold.append(list);doctrine.append(bookFold);
@@ -89,5 +135,5 @@
   }
   parent.append(section);return true;
  }
- root.SOTWRelatedDoctrine={eligibleRows,plan,render};
+ root.SOTWRelatedDoctrine={eligibleRows,plan,render,outerDetails,snapshotInline,restoreInline};
 })(typeof globalThis==='object'?globalThis:this);

@@ -805,11 +805,11 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 </div>
 <p class="foot">This is a read-only research and comparison interface, not an editorial statement that the authors agree. Historical verse records use the source's original KJV-linked indexing; selecting ASV, BSB or Webster changes the Bible text, not the attribution or original commentary. Chapter introductions and other P material are separate from verse exposition. A missing entry means no published or indexed entry here, not that the author never wrote about the subject. Only currently published Jacob commentary is shown; drafts are not displayed.</p>
 </main>
-<link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261218-doctrine4">
+<link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261218-doctrine5">
 <script src="../mobile-bible-beta/native-commentary.js?v=20261214f"></script>
 <script src="../mobile-bible-beta/commentary-verse-nav.js?v=20261214c"></script>
 <script src="../mobile-bible-beta/jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
-<script src="../mobile-bible-beta/related-doctrine.js?v=20261218-doctrine2"></script>
+<script src="../mobile-bible-beta/related-doctrine.js?v=20261218-doctrine3"></script>
 <script>
 'use strict';
 /* Snapshot routes below were inspected against SOTW Historical Commentaries main on 2026-11-16.
@@ -1011,7 +1011,7 @@ function appendJacobScriptureReferences(parent,entry,showIncoming=true){
   return getJson('../mobile-bible-beta/data/related-doctrine.v1.json').then(data=>{
    if(generation!==state.generation||!slot.isConnected||state.edition!==edition)return;
    const model=doctrine.plan(data,state.jacob,entry,verse,BOOKS,routing);
-   if(doctrine.render(slot,model,routing,edition))slot.replaceWith(...slot.childNodes);
+   if(doctrine.render(slot,model,routing,edition,getJson))slot.replaceWith(...slot.childNodes);
   }).catch(()=>{/* Missing or stale doctrine data must not alter existing connections. */})
     .finally(()=>slot.remove());
  }
@@ -2819,7 +2819,7 @@ editionModal.veil.addEventListener('click',event=>{
 <script src="../mobile-bible-beta/discovery-integrations.js?v=20261214b"></script>
 <script src="../mobile-bible-beta/reader-return.js?v=20261128-finalnav1"></script>
 <script src="../mobile-bible-beta/jacob-search.js?v=20261124-jacobsearch6"></script>
-<script src="../mobile-bible-beta/reader-trail.js?v=20261214g"></script>
+<script src="../mobile-bible-beta/reader-trail.js?v=20261218-doctrine1"></script>
 <script src="../mobile-bible-beta/universal-search.js?v=20261206-questions1"></script>
 <script src="../mobile-bible-beta/approved-names-search.js?v=20261128-searchfinish1"></script>
 <script src="../mobile-bible-beta/search-coordinator.js?v=20261128-heading1"></script>

@@ -246,3 +246,19 @@ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-rela
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-related-doctrine .discovery-inline-text>p{grid-column:1/-1;margin:0 0 4px!important;min-width:0}
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-related-doctrine .discovery-inline-text>p:last-child{grid-column:1;margin:0!important}
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-related-doctrine .discovery-inline-book{grid-column:2;align-self:end;justify-self:end;float:none!important;width:44px;min-width:44px;min-height:44px}
+
+/* Related Doctrine: independently collapsed, exact-scope pastoral commentary.
+   Reuse native commentary prose and its accepted section controls. */
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body .jacob-doctrine-commentary{margin:0!important;padding:0!important;border:0!important;min-width:0}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-doctrine-commentary>summary{display:flex!important;align-items:center;gap:7px;box-sizing:border-box;min-height:44px;margin:0!important;padding:3px 4px!important;list-style:none;cursor:pointer;font:650 14px/1.35 system-ui;color:var(--commentary-chevron)}
+body.mobile-beta #studyOverlayBody .jacob-doctrine-commentary>summary::-webkit-details-marker{display:none}
+body.mobile-beta #studyOverlayBody .jacob-doctrine-commentary>summary::marker{content:''}
+body.mobile-beta #studyOverlayBody .jacob-doctrine-commentary>summary::after{content:'⌄';font:700 16px/1 system-ui;color:var(--commentary-chevron);margin-left:auto;flex:none}
+body.mobile-beta #studyOverlayBody .jacob-doctrine-commentary[open]>summary::after{content:'⌃'}
+body.mobile-beta #studyOverlayBody .jacob-doctrine-commentary>summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+body.mobile-beta #studyOverlayBody .jacob-doctrine-commentary-diamond{flex:none;width:10px;height:10px;background:#93b2ad;transform:rotate(45deg);margin:0 3px}
+body.mobile-beta.beta-light #studyOverlayBody .jacob-doctrine-commentary-diamond{background:#507c82}
+body.mobile-beta #studyOverlayBody .jacob-doctrine-commentary-label{text-decoration:underline;text-underline-offset:3px;min-width:0}
+body.mobile-beta #studyOverlayBody .jacob-doctrine-commentary-content{min-width:0;padding:0 4px 4px}
+body.mobile-beta #studyOverlayBody .jacob-doctrine-commentary-title{font:700 16px/1.4 system-ui;color:var(--commentary-heading);margin:3px 0 6px!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-doctrine-commentary .native-commentary{margin:0 0 4px}
