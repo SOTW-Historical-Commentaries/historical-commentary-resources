@@ -55,6 +55,8 @@ const {chromium}=require('playwright-core');
      const longer=roman.locator('.jacob-doctrine-commentary');
      await longer.locator(':scope > summary').click();
      await longer.locator('.native-commentary').waitFor({state:'visible'});
+     assert.equal(await longer.locator('.jacob-doctrine-commentary-title').textContent(),'Leave vengeance to God','Preserve published title capitalization');
+     assert.equal(await longer.locator('.jacob-doctrine-commentary-title').evaluate(el=>getComputedStyle(el).textTransform),'none','No inherited uppercase styling');
      assert.equal(await longer.locator('.commentary-section').count(),4,'Romans retains all four accepted headings');
      assert.equal(await longer.locator('.commentary-section[open]').count(),0);
      assert.equal(await longer.locator('.native-copy').evaluateAll(nodes=>nodes.map(n=>n.textContent).join('')),expected['ROM.12.19']);

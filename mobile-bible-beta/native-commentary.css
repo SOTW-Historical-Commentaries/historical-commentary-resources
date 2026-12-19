@@ -262,3 +262,6 @@ body.mobile-beta #studyOverlayBody .jacob-doctrine-commentary-label{text-decorat
 body.mobile-beta #studyOverlayBody .jacob-doctrine-commentary-content{min-width:0;padding:0 4px 4px}
 body.mobile-beta #studyOverlayBody .jacob-doctrine-commentary-title{font:700 16px/1.4 system-ui;color:var(--commentary-heading);margin:3px 0 6px!important}
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-doctrine-commentary .native-commentary{margin:0 0 4px}
+
+/* Preserve the published title's original capitalization in inline doctrine commentary. */
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body .jacob-doctrine-commentary-content .jacob-doctrine-commentary-title{text-transform:none!important;letter-spacing:normal!important}
