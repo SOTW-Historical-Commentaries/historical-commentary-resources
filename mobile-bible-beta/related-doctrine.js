@@ -75,7 +75,7 @@
   matches.sort((a,b)=>(a.p.endVerse-a.p.verse)-(b.p.endVerse-b.p.verse)||Number(b.entry.scopeKey===scope)-Number(a.entry.scopeKey===scope)||a.entry.scopeKey.localeCompare(b.entry.scopeKey));
   return matches[0]?.entry||null;
  }
- function appendInlineCommentary(li,entry,routing,load){
+ function appendInlineCommentary(li,entry,routing,load,targetScope=entry?.scopeKey){
   const make=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;};
    if(!entry?.commentary?.trim())return;
    const d=make('details','jacob-doctrine-commentary');d.open=false;d.dataset.scopeKey=entry.scopeKey;d.dataset.introLabel='Jacob Lannom Commentary';
@@ -94,6 +94,7 @@
      try{if(typeof load==='function'&&native?.loadNavigation)nav=await native.loadNavigation(entry,load);}catch(_){}
      if(!d.isConnected)return;
      content.replaceChildren(make('h4','jacob-doctrine-commentary-title',entry.title||routing.label(entry.scopeKey)));
+     if(targetScope!==entry.scopeKey)content.append(make('small','jacob-doctrine-reference-note','Commentary on '+routing.label(entry.scopeKey)));
      // Reuse the established renderer. No nested Connections or Related Doctrine.
      try{if(!native?.render)throw Error('Native commentary unavailable');native.render(content,entry.commentary,entry,'jacob-lannom',nav);}
      catch(_){content.querySelector('.native-commentary')?.remove();const fallback=make('div','native-commentary');fallback.append(make('div','copy native-copy',entry.commentary));content.append(fallback);}
