@@ -3,11 +3,11 @@
   "editionNeutral": true,
   "status": "LIMITED_EVIDENCE_SCOPED_COVERAGE",
   "sourceCommit": {
-    "cgbc": "498327532830609909f2748d13e164a41525bd74",
-    "sotw": "064038fd4aebb523bb6603d8ba99a5fbb8862fab"
+    "cgbc": "02e9e6401539e143b85c045ae25d1365209e4380",
+    "sotw": "f8fecd250a2f21857c41ed56fc2aff57617214a6"
   },
-  "sourceCommentaryBlob": "cf99db9e6c8b14f2e3dd69e6edf603621871b3e6",
-  "sourceCommentaryRevision": 10,
+  "sourceCommentaryBlob": "2166080cae5e4326c72794dc52cd2be882cc1e27",
+  "sourceCommentaryRevision": 11,
   "policy": "Reader-only projection of previously accepted reader mappings and explicit affirmed canonical doctrine classifications joined to exact published supporting sermon nodes and passage scopes. No sermon-wide tags, keyword inference, or chapter-wide extrapolation. Reference counts count distinct scoped references, not individual verses. Taxonomy category order and plain labels are owner supplied; unclassified subordinate topics are not inferred.",
   "categories": [
     {
@@ -1491,6 +1491,105 @@
       "sermonId": "media-14syhl",
       "source": "knowledge/2026/2026-12-13_the-impact-of-the-gospel-in-relation-to-the-government-pt-2.json",
       "sourceBlob": "332146875c7dd9c1743b70c36ff5126153e532b5"
+    },
+    {
+      "scopeKey": "ROM.13.5-7",
+      "evidenceScopeKey": "ROM.13",
+      "evidenceScopeType": "CHAPTER_INTRODUCTION",
+      "formal": "Bibliology",
+      "evidenceLevel": "PASSAGE_THEME_IN_CHAPTER_CONTEXT",
+      "nodeRef": "media-5ixxs5.n001",
+      "sermonId": "media-5ixxs5",
+      "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
+      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+    },
+    {
+      "scopeKey": "ROM.13.5-7",
+      "evidenceScopeKey": "ROM.13.5-7",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Anthropology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-5ixxs5.n002",
+      "sermonId": "media-5ixxs5",
+      "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
+      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+    },
+    {
+      "scopeKey": "ROM.13.5-7",
+      "evidenceScopeKey": "ROM.13.5-7",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Bibliology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-5ixxs5.n002",
+      "sermonId": "media-5ixxs5",
+      "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
+      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+    },
+    {
+      "scopeKey": "ACT.24.16",
+      "evidenceScopeKey": "ACT.24.16",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Anthropology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-5ixxs5.n003",
+      "sermonId": "media-5ixxs5",
+      "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
+      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+    },
+    {
+      "scopeKey": "MAT.22.17-21",
+      "evidenceScopeKey": "MAT.22.17-21",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Christology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-5ixxs5.n008",
+      "sermonId": "media-5ixxs5",
+      "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
+      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+    },
+    {
+      "scopeKey": "MAT.22.17-21",
+      "evidenceScopeKey": "MAT.22.17-21",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Bibliology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-5ixxs5.n008",
+      "sermonId": "media-5ixxs5",
+      "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
+      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+    },
+    {
+      "scopeKey": "1PE.2.13-17",
+      "evidenceScopeKey": "1PE.2.13-17",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Bibliology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-5ixxs5.n009",
+      "sermonId": "media-5ixxs5",
+      "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
+      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+    },
+    {
+      "scopeKey": "1PE.2.13-17",
+      "evidenceScopeKey": "1PE.2.13-17",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Anthropology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-5ixxs5.n009",
+      "sermonId": "media-5ixxs5",
+      "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
+      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+    },
+    {
+      "scopeKey": "NUM.18.21",
+      "evidenceScopeKey": "NUM.18.21",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Ecclesiology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-5ixxs5.n006",
+      "sermonId": "media-5ixxs5",
+      "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
+      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
     }
   ]
 }
