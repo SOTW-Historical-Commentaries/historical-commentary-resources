@@ -8,12 +8,15 @@
   const formal=new Set(data.categories.map(c=>c.formal));
   return data.entries.filter(row=>{
    const p=validScope(routing,row.scopeKey),e=byScope.get(row.evidenceScopeKey);
-   if(!p||!e||e.scopeType!==row.evidenceScopeType||!formal.has(row.formal))return false;
+   // An affirmed chapter-introduction node can seed doctrine categories,
+   // but must not be presented as a fabricated verse-level reference.
+   const chapterIntro=row.evidenceLevel==='EXACT_PUBLISHED_NODE_SCOPE'&&row.scopeKey===e?.scopeKey&&e?.scopeType==='CHAPTER_INTRODUCTION'&&routing.parse(row.scopeKey)?.hasChapter&&!routing.parse(row.scopeKey)?.hasVerse;
+   if((!p&&!chapterIntro)||!e||e.scopeType!==row.evidenceScopeType||!formal.has(row.formal))return false;
    if(row.evidenceLevel==='PASSAGE_THEME_IN_CHAPTER_CONTEXT'){
     const source=routing.parse(e.scopeKey);
     return e.scopeType==='CHAPTER_INTRODUCTION'&&source?.hasChapter&&!source.hasVerse&&source.book===p.book&&source.chapter===p.chapter;
    }
-   if(row.scopeKey!==e.scopeKey||['CHAPTER_INTRODUCTION','BOOK_OVERVIEW'].includes(e.scopeType))return false;
+   if(row.scopeKey!==e.scopeKey||e.scopeType==='BOOK_OVERVIEW'||(e.scopeType==='CHAPTER_INTRODUCTION'&&!chapterIntro))return false;
    if(row.evidenceLevel==='EXACT_PUBLISHED_NODE_SCOPE')return !!row.nodeRef&&e.supportingOccasions?.some(o=>o.nodeRef===row.nodeRef&&o.sermonId===row.sermonId&&Array.isArray(o.cueIds)&&o.cueIds.length);
    return row.evidenceLevel==='ACCEPTED_READER_SCOPE';
   });
@@ -23,7 +26,7 @@
   const byScope=new Map(entries.filter(e=>e?.commentary?.trim()).map(e=>[e.scopeKey,e]));
   const matching=rows.filter(row=>{
    if(row.evidenceScopeKey!==entry?.scopeKey)return false;
-   if(row.evidenceLevel!=='PASSAGE_THEME_IN_CHAPTER_CONTEXT')return true;
+   if(row.evidenceLevel!=='PASSAGE_THEME_IN_CHAPTER_CONTEXT'||entry?.scopeType==='CHAPTER_INTRODUCTION')return true;
    const p=routing.parse(row.scopeKey);
    return Number.isInteger(selectedVerse)&&selectedVerse>=p.verse&&selectedVerse<=p.endVerse;
   });
