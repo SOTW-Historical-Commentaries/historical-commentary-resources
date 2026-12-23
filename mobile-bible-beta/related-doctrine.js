@@ -128,7 +128,7 @@
   const title=make('span','jacob-connection-title');
   const subtitle=make('small','jacob-doctrine-topline');
   subtitle.append(
-   make('span','jacob-doctrine-subtitle-full','Explore the same theological subjects across Lannom’s commentary coverage'),
+   make('span','jacob-doctrine-subtitle-full','Across Lannom’s commentary coverage'),
    document.createTextNode(' · '+model.length+' '+(model.length===1?'doctrine':'doctrines'))
   );
   title.append(make('strong','','Discover Related Doctrine'),subtitle);
