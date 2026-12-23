@@ -182,10 +182,15 @@ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-stud
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-study-icon{width:27px;height:27px}
 
 /* Context divider between Jacob's exposition and deeper exploration. */
-body.mobile-beta .jacob-exposition-explore-divider{display:flex;align-items:center;gap:10px;margin:16px 0 10px;padding:0 2px;text-align:center;color:#9bc6c8;font:650 11px/1.4 system-ui,sans-serif;letter-spacing:.035em;text-transform:uppercase}
-body.mobile-beta .jacob-exposition-explore-divider::before,body.mobile-beta .jacob-exposition-explore-divider::after{content:'';flex:1;min-width:8px;border-top:1px solid rgba(130,165,170,.45)}
-body.mobile-beta .jacob-exposition-explore-divider span{flex:0 1 auto;min-width:0}
-body.mobile-beta.beta-light .jacob-exposition-explore-divider{color:#526f76}
+body.mobile-beta .jacob-exposition-explore-divider{
+ box-sizing:border-box;display:block;width:100%;margin:18px 0 10px;padding:11px 4px;
+ border-top:2px solid var(--commentary-rule,#4b6670);border-bottom:2px solid var(--commentary-rule,#4b6670);
+ text-align:center;color:var(--commentary-chevron,#9bc6c8);
+ font:750 13px/1.35 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;
+}
+body.mobile-beta .jacob-exposition-explore-divider::before,body.mobile-beta .jacob-exposition-explore-divider::after{content:none}
+body.mobile-beta .jacob-exposition-explore-divider span{display:inline}
+body.mobile-beta .jacob-exposition-explore-divider+:is(.jacob-connections,.jacob-related-doctrine){border-top:0!important}
 
 /* Jacob's authored commentary identity; no changes to the surrounding Bible navigation. */
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .commentary-reading-unit.jacob-expository-unit>.jacob-expository-masthead{
@@ -207,8 +212,20 @@ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expo
  color:var(--commentary-chevron);font:700 14px/1.4 "M PLUS 1p",system-ui,sans-serif;
 }
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-exposition-label{
- color:var(--commentary-chevron);font:650 11px/1.4 system-ui,sans-serif;
- text-align:center;text-transform:uppercase;letter-spacing:.035em;margin:10px 0 8px;
+ box-sizing:border-box;width:100%;padding:11px 4px;margin:14px 0 10px;
+ border-top:2px solid var(--commentary-rule);border-bottom:2px solid var(--commentary-rule);
+ color:var(--commentary-chevron);font:750 13px/1.35 system-ui,sans-serif;
+ text-align:center;text-transform:uppercase;letter-spacing:.04em;
+}
+
+/* Jacob's editorial title is distinct from the collapsible section headings. */
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-unit>.jacob-editorial-title{
+ color:var(--commentary-heading)!important;font:750 21px/1.32 system-ui,sans-serif!important;
+ text-align:center;overflow-wrap:anywhere;margin:12px 0 8px!important;
+}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-unit>.jacob-share-row{
+ display:flex!important;justify-content:flex-end!important;flex-wrap:nowrap!important;
+ margin:0 0 8px!important;
 }
 
 /* Discover Scripture Connections: existing typed relationships only. */
