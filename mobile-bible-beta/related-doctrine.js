@@ -126,7 +126,7 @@
   const pillars=make('span','jacob-connection-branch');
   pillars.innerHTML='<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12 L20 4 L36 12 Z M7 15 H33 M10 17 V30 M20 17 V30 M30 17 V30 M6 32 H34 M4 36 H36"/></svg>';
   const title=make('span','jacob-connection-title');
-  title.append(make('strong','','Related Doctrine'),make('small','','Systematic theology connections'));
+  title.append(make('strong','','Related Doctrine'),make('small','','Explore the same theological subjects'));
   summary.append(pillars,title);section.append(summary);
   for(const category of model){
    const doctrine=fold('jacob-related-category',category.formal,category.plainLabel,category.count);
