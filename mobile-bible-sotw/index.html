@@ -805,11 +805,11 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 </div>
 <p class="foot">This is a read-only research and comparison interface, not an editorial statement that the authors agree. Historical verse records use the source's original KJV-linked indexing; selecting ASV, BSB or Webster changes the Bible text, not the attribution or original commentary. Chapter introductions and other P material are separate from verse exposition. A missing entry means no published or indexed entry here, not that the author never wrote about the subject. Only currently published Jacob commentary is shown; drafts are not displayed.</p>
 </main>
-<link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261223-count1">
+<link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261223-explore1">
 <script src="../mobile-bible-beta/native-commentary.js?v=20261214f"></script>
 <script src="../mobile-bible-beta/commentary-verse-nav.js?v=20261214c"></script>
 <script src="../mobile-bible-beta/jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
-<script src="../mobile-bible-beta/related-doctrine.js?v=20261223-count1"></script>
+<script src="../mobile-bible-beta/related-doctrine.js?v=20261223-explore1"></script>
 <script>
 'use strict';
 /* Snapshot routes below were inspected against SOTW Historical Commentaries main on 2026-11-16.
@@ -1004,7 +1004,13 @@ function appendJacobScriptureReferences(parent,entry,showIncoming=true){
   panel.append(list);flags.append(flag);panels.append(panel);categories.push({name,flag,panel});
   flag.addEventListener('click',()=>select(name));
  }
- if(categories.length)parent.append(group);
+ function ensureExploreDivider(before=null){
+  if(parent.querySelector(':scope > .jacob-exposition-explore-divider'))return;
+  const divider=make('div','jacob-exposition-explore-divider');
+  divider.append(make('span','','Explore Jacob Lannom’s Exposition'));
+  parent.insertBefore(divider,before);
+ }
+ if(categories.length){ensureExploreDivider();parent.append(group);}
  const doctrine=globalThis.SOTWRelatedDoctrine;
  if(doctrine){
   const generation=state.generation,edition=state.edition,verse=state.verse;
@@ -1014,7 +1020,10 @@ function appendJacobScriptureReferences(parent,entry,showIncoming=true){
   return getJson('../mobile-bible-beta/data/related-doctrine.v1.json').then(data=>{
    if(generation!==state.generation||!slot.isConnected||state.edition!==edition)return;
    const model=doctrine.plan(data,state.jacob,entry,verse,BOOKS,routing);
-   if(doctrine.render(slot,model,routing,edition,getJson))slot.replaceWith(...slot.childNodes);
+   if(doctrine.render(slot,model,routing,edition,getJson)){
+    ensureExploreDivider(categories.length?group:slot);
+    slot.replaceWith(...slot.childNodes);
+   }
   }).catch(()=>{/* Missing or stale doctrine data must not alter existing connections. */})
     .finally(()=>slot.remove());
  }
