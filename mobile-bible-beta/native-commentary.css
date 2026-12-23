@@ -187,6 +187,30 @@ body.mobile-beta .jacob-exposition-explore-divider::before,body.mobile-beta .jac
 body.mobile-beta .jacob-exposition-explore-divider span{flex:0 1 auto;min-width:0}
 body.mobile-beta.beta-light .jacob-exposition-explore-divider{color:#526f76}
 
+/* Jacob's authored commentary identity; no changes to the surrounding Bible navigation. */
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .commentary-reading-unit.jacob-expository-unit>.jacob-expository-masthead{
+ display:grid;justify-items:center;gap:4px;margin:9px 0 12px!important;padding:8px 0 3px!important;text-align:center;
+}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-identity{
+ display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;
+ color:var(--commentary-chevron);font:650 12px/1.4 system-ui,sans-serif;letter-spacing:.03em;
+}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-diamond{
+ display:inline-block;flex:none;width:10px;height:10px;margin:0 3px;
+ background:#93b2ad;transform:rotate(45deg);
+}
+body.mobile-beta.beta-light #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-diamond{background:#507c82}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-reference{
+ color:var(--commentary-heading);font:750 17px/1.4 system-ui,sans-serif;letter-spacing:-.01em;
+}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-kind{
+ color:var(--commentary-chevron);font:700 14px/1.4 "M PLUS 1p",system-ui,sans-serif;
+}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-exposition-label{
+ color:var(--commentary-chevron);font:650 11px/1.4 system-ui,sans-serif;
+ text-align:center;text-transform:uppercase;letter-spacing:.035em;margin:10px 0 8px;
+}
+
 /* Discover Scripture Connections: existing typed relationships only. */
 body.mobile-beta .jacob-connections>summary{display:flex!important;align-items:center;gap:10px;cursor:pointer;list-style:none}
 body.mobile-beta .jacob-connection-branch{display:flex;flex:none;width:32px;height:32px;color:#9bc6c8}
