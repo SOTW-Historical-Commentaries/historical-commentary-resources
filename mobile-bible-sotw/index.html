@@ -805,7 +805,7 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 </div>
 <p class="foot">This is a read-only research and comparison interface, not an editorial statement that the authors agree. Historical verse records use the source's original KJV-linked indexing; selecting ASV, BSB or Webster changes the Bible text, not the attribution or original commentary. Chapter introductions and other P material are separate from verse exposition. A missing entry means no published or indexed entry here, not that the author never wrote about the subject. Only currently published Jacob commentary is shown; drafts are not displayed.</p>
 </main>
-<link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261223-explore1">
+<link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261223-identity1">
 <script src="../mobile-bible-beta/native-commentary.js?v=20261214f"></script>
 <script src="../mobile-bible-beta/commentary-verse-nav.js?v=20261214c"></script>
 <script src="../mobile-bible-beta/jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
@@ -2473,12 +2473,26 @@ async function openAuthorCommentary(author){
    const kind=entry.scopeType==='CHAPTER_INTRODUCTION'?'Chapter Introduction':entry.scopeType==='BOOK_OVERVIEW'?'Book Overview':parsed?.from!=null&&parsed.to!==parsed.from?'Passage Commentary':'Verse Commentary';
    const reference=formatScope(entry.scopeKey).replace(/-(\d+)$/, '–$1');
    const container=commentaryReadingUnit(parent,kind,reference);
+   container.classList.add('jacob-expository-unit');
+   // Identity and scope are presentational only. Preserve the original
+   // commentary scope dataset used by navigation and return breadcrumbs.
+   const masthead=container.firstElementChild;
+   masthead.classList.add('jacob-expository-masthead');
+   const identity=document.createElement('div');identity.className='jacob-expository-identity';
+   const diamond=document.createElement('span');diamond.className='jacob-expository-diamond';diamond.setAttribute('aria-hidden','true');
+   const identityText=document.createElement('span');identityText.textContent='Jacob Lannom · Expository Commentary';
+   identity.append(diamond,identityText);
+   const centeredReference=document.createElement('div');centeredReference.className='jacob-expository-reference';centeredReference.textContent=reference;
+   const centeredKind=document.createElement('div');centeredKind.className='jacob-expository-kind';centeredKind.textContent=kind;
+   masthead.replaceChildren(identity,centeredReference,centeredKind);
    const h=document.createElement('h4');h.textContent=jacobDisplayTitle(entry,'Commentary');
    // The scope label above identifies the exact entry; keep the title and
    // Share action on their existing compact row without repeating its reference.
    appendJacobReferenceShare(container,entry,false);
    const row=container.lastElementChild;row.style.justifyContent='space-between';row.prepend(h);h.style.margin='0';
    appendJacobDoctrineBadge(container,entry,gen);
+   const expositionLabel=document.createElement('div');expositionLabel.className='jacob-exposition-label';expositionLabel.textContent='The Exposition';
+   container.append(expositionLabel);
    try{if(!globalThis.SOTWNativeCommentary)throw Error('Native reader unavailable');globalThis.SOTWNativeCommentary.render(container,entry.commentary,entry,'jacob-lannom',navigation.get(entry.scopeKey));}catch(e){appendVisibleCommentary(container,entry.commentary);console.warn('Native commentary fallback:',e.message);}
    doctrineReady.push(appendJacobScriptureReferences(container,entry));
   }
