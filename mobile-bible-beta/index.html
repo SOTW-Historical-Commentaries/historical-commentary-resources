@@ -844,7 +844,7 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 <script src="./native-commentary.js?v=20261214f"></script>
 <script src="./commentary-verse-nav.js?v=20261214c"></script>
 <script src="./jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
-<script src="../mobile-bible-beta/related-doctrine.js?v=20261219-connections1"></script>
+<script src="../mobile-bible-beta/related-doctrine.js?v=20261223-subtitles1"></script>
 <script>
 'use strict';
 /* Snapshot routes below were inspected against SOTW Historical Commentaries main on 2026-11-16.
@@ -1005,7 +1005,7 @@ function appendJacobScriptureReferences(parent,entry,showIncoming=true){
  const summary=make('summary','jacob-connection-summary'),branch=make('span','jacob-connection-branch');
  branch.innerHTML='<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 32V23L8 12m12 11 12-11M20 23V7"/><circle cx="20" cy="35" r="3"/><circle cx="20" cy="23" r="3"/><circle cx="8" cy="12" r="3"/><circle cx="32" cy="12" r="3"/><circle cx="20" cy="5" r="3"/></svg>';
  const total=[...types.values()].reduce((n,refs)=>n+refs.size,0);
- const label=make('span','jacob-connection-title');label.append(make('strong','','Discover Scripture Connections'),make('small','',total+' Scripture '+(total===1?'connection':'connections')));
+ const label=make('span','jacob-connection-title');label.append(make('strong','','Discover Scripture Connections'),make('small','','How these Scriptures relate · '+total+' '+(total===1?'connection':'connections')));
  summary.append(branch,label);group.append(summary);
  const flags=make('div','jacob-connection-flags');flags.setAttribute('role','group');flags.setAttribute('aria-label','Scripture relationship types');group.append(flags);
  const panels=make('div','jacob-connection-panels');group.append(panels);
