@@ -181,6 +181,12 @@ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expl
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-study-summary{min-height:48px}
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-study-icon{width:27px;height:27px}
 
+/* Context divider between Jacob's exposition and deeper exploration. */
+body.mobile-beta .jacob-exposition-explore-divider{display:flex;align-items:center;gap:10px;margin:16px 0 10px;padding:0 2px;text-align:center;color:#9bc6c8;font:650 11px/1.4 system-ui,sans-serif;letter-spacing:.035em;text-transform:uppercase}
+body.mobile-beta .jacob-exposition-explore-divider::before,body.mobile-beta .jacob-exposition-explore-divider::after{content:'';flex:1;min-width:8px;border-top:1px solid rgba(130,165,170,.45)}
+body.mobile-beta .jacob-exposition-explore-divider span{flex:0 1 auto;min-width:0}
+body.mobile-beta.beta-light .jacob-exposition-explore-divider{color:#526f76}
+
 /* Discover Scripture Connections: existing typed relationships only. */
 body.mobile-beta .jacob-connections>summary{display:flex!important;align-items:center;gap:10px;cursor:pointer;list-style:none}
 body.mobile-beta .jacob-connection-branch{display:flex;flex:none;width:32px;height:32px;color:#9bc6c8}
