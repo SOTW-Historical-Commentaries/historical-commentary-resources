@@ -200,6 +200,7 @@ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expo
  display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;
  color:var(--commentary-chevron);font:650 12px/1.4 system-ui,sans-serif;letter-spacing:.03em;
 }
+body.mobile-beta #studyOverlayBody .jacob-expository-identity>span:last-child{font-size:14px;line-height:1.2}
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-diamond{
  display:inline-block;flex:none;width:10px;height:10px;margin:0 3px;
  background:#93b2ad;transform:rotate(45deg);
@@ -223,9 +224,25 @@ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expo
  color:var(--commentary-heading)!important;font:750 21px/1.32 system-ui,sans-serif!important;
  text-align:center;overflow-wrap:anywhere;margin:12px 0 8px!important;
 }
-body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-unit>.jacob-share-row{
- display:flex!important;justify-content:flex-end!important;flex-wrap:nowrap!important;
- margin:0 0 8px!important;
+/* Jacob's scoped Share sits alongside the existing Close / Clear action. */
+body.mobile-beta .tools>.jacob-share-action+#studyClose{margin-left:0!important}
+body.mobile-beta :is(#studyOverlayHeader,.tools)>.jacob-share-action{
+ margin-left:auto!important;min-height:36px;white-space:nowrap;touch-action:manipulation;
+ font-family:system-ui,"DejaVu Sans",sans-serif!important;
+}
+body.mobile-beta.beta-light :is(#studyOverlayHeader,.tools)>.jacob-share-action{
+ color:#1f3b44!important;background:#e1ebeb!important;border-color:#65818b!important;
+}
+@media (max-width:1099px), (pointer:coarse){
+ body.mobile-beta.study-open #studyOverlay.is-open>#studyOverlayHeader:has(>.jacob-share-action){
+  flex-wrap:nowrap;gap:5px;padding-right:79px!important;
+ }
+ body.mobile-beta.beta-light.study-open #studyOverlay.is-open>#studyOverlayHeader:has(>.jacob-share-action){padding-inline:18px 97px!important}
+ body.mobile-beta.study-open section:has(#studyOverlayHeader>.jacob-share-action)>.tools #studyClose{
+  min-height:44px!important;min-width:72px!important;width:72px;padding-inline:4px;
+ }
+ body.mobile-beta #studyOverlayHeader.jacob-search-author:has(>.jacob-share-action) :is(.jacob-back-search,#studyOverlayBack){min-width:0;white-space:normal;padding-inline:3px;flex:1 1 0;overflow-wrap:anywhere}
+ body.mobile-beta #studyOverlayHeader>.jacob-share-action{min-height:44px;padding-inline:6px!important}
 }
 
 /* Discover Scripture Connections: existing typed relationships only. */

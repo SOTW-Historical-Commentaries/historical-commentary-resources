@@ -765,9 +765,6 @@ body.mobile-beta.beta-light #studyOverlayBody .commentary-context .historical-pr
  body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice .voice-body{padding:0!important}
  body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .commentary-context{padding-top:44px;margin-bottom:8px}
  body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .commentary-scope-label{margin-bottom:6px}
- body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-reference-share{margin-bottom:8px!important;flex-wrap:nowrap!important;align-items:flex-start!important}
- body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-reference-share>h4{flex:1 1 0;min-width:0;overflow-wrap:anywhere}
- body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-reference-share>.jacob-share-action{flex:none;min-height:36px;touch-action:manipulation}
  body.mobile-beta.study-open #studyOverlay.is-open>.shared-context-nav{padding-top:4px;padding-bottom:max(4px,env(safe-area-inset-bottom,0px))}
  body.mobile-beta.study-open #studyOverlay.is-open>.shared-context-nav .shared-context-action{min-height:44px;touch-action:manipulation}
 }
@@ -2162,7 +2159,9 @@ const studyOverlayBody=document.createElement('div');studyOverlayBody.id='studyO
 studyOverlayHeader.append(studyOverlayBack,studyOverlayTitle);studyOverlay.append(studyOverlayHeader,studyOverlayBody);
 modernCommentaryMenu.before(studyOverlay);
 studyOverlayBody.append($('voices'));
+let clearJacobShare=()=>{};
 function openStudyLayer(view,title){
+ clearJacobShare();
  studyView=view;studyOverlay.dataset.view=view;studyOverlay.classList.add('is-open');studyOverlayTitle.textContent=title;
  const direct=view==='author'&&activeAuthor?.entryRoute==='scripture';
  studyOverlayBack.textContent=direct?'← Scripture':'← Back';
@@ -2171,7 +2170,7 @@ function openStudyLayer(view,title){
  studyOverlayBody.scrollTop=0;
  if(view!=='author')studyOverlayBody.replaceChildren($('voices'));
 }
-function hideStudyLayer(){studyView='verse';studyOverlay.dataset.view='verse';studyOverlay.classList.remove('is-open');studyOverlayBody.replaceChildren($('voices'))}
+function hideStudyLayer(){clearJacobShare();studyView='verse';studyOverlay.dataset.view='verse';studyOverlay.classList.remove('is-open');studyOverlayBody.replaceChildren($('voices'))}
 studyOverlayBack.addEventListener('click',()=>{
  if(studyView==='author'){
   if(activeAuthor?.entryRoute==='scripture'){betaCloseSheet();return;}
@@ -2332,7 +2331,7 @@ function commentaryIntroControl(ctx,title){
   const active=controls.find(c=>c.details.open)||null;
   ctx.passage.hidden=!!active;
   for(const c of controls)c.summary.textContent=c===active?ctx.returnLabel:c.label;
-  if(ctx.activeIntro!==active){ctx.activeIntro=active;ctx.closePreview();studyOverlayBody.scrollTop=0;}
+  if(ctx.activeIntro!==active){ctx.activeIntro=active;ctx.syncShare?.();ctx.closePreview();studyOverlayBody.scrollTop=0;}
  }
  intro.summary.addEventListener('click',event=>{event.preventDefault();intro.details.open=!intro.details.open;syncMode();});
  intro.details.addEventListener('toggle',syncMode);
@@ -2482,28 +2481,22 @@ async function openAuthorCommentary(author){
    const trimmed=title.replace(pattern,'').trim();
    return trimmed||title;
   }
-  // Display each verified published scope beside its own compact Share action.
-  function appendJacobReferenceShare(container,entry,showScope){
+  const shares=new Map();
+  function makeJacobShare(entry){
    const parsed=parseScope(entry.scopeKey);
    const isBook=entry.scopeType==='BOOK_OVERVIEW';
    const isChapter=entry.scopeType==='CHAPTER_INTRODUCTION';
    const reference=formatScope(entry.scopeKey).replace(/-(\d+)$/, '–$1');
    const description=reference+(isBook?' · Book Overview':isChapter?' · Chapter Introduction':'');
-   const line=document.createElement('div');line.className='jacob-reference-share';
-   line.style.cssText='display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:0 0 15px';
-   const label=document.createElement('strong');label.className='jacob-passage-reference';
-   label.textContent=description;
-   label.style.cssText='font:700 17px/1.35 system-ui;color:inherit';
    const share=document.createElement('button');share.type='button';share.className='jacob-share-action';
    share.textContent='↗ Share';
    share.setAttribute('aria-label','Share Jacob Lannom commentary on '+description);
    share.style.cssText='flex:none;margin:0;padding:5px 9px;border-radius:8px;border:1px solid #668a90;background:#2d4b54;color:#ecf7f8;font:600 12px system-ui;cursor:pointer';
    share.addEventListener('click',()=>readerShare(parsed?.from||1,entry.scopeKey));
-   if(showScope)line.append(label);
    share.title='Share '+description;
-   line.append(share);if(!showScope)line.style.justifyContent='flex-end';container.append(line);
+   return share;
   }
-  function renderJacobEntry(parent,entry,showScope){
+  function renderJacobEntry(parent,entry){
    const parsed=parseScope(entry.scopeKey);
    const kind=entry.scopeType==='CHAPTER_INTRODUCTION'?'Chapter Introduction':entry.scopeType==='BOOK_OVERVIEW'?'Book Overview':parsed?.from!=null&&parsed.to!==parsed.from?'Passage Commentary':'Verse Commentary';
    const reference=formatScope(entry.scopeKey).replace(/-(\d+)$/, '–$1');
@@ -2521,11 +2514,8 @@ async function openAuthorCommentary(author){
    const centeredKind=document.createElement('div');centeredKind.className='jacob-expository-kind';centeredKind.textContent=kind;
    masthead.replaceChildren(identity,centeredReference,centeredKind);
    const h=document.createElement('h4');h.className='jacob-editorial-title';h.textContent=jacobDisplayTitle(entry,'Commentary');
-   // Give the authored title its own centered line; keep the existing Share
-   // action and its exact reading scope, below the title.
-   appendJacobReferenceShare(container,entry,false);
-   const shareRow=container.lastElementChild;shareRow.classList.add('jacob-share-row');
-   container.insertBefore(h,shareRow);
+   container.append(h);
+   shares.set(container,makeJacobShare(entry));
    appendJacobDoctrineBadge(container,entry,gen);
    const expositionLabel=document.createElement('div');expositionLabel.className='jacob-exposition-label';expositionLabel.textContent='The Exposition';
    container.append(expositionLabel);
@@ -2533,8 +2523,8 @@ async function openAuthorCommentary(author){
    doctrineReady.push(appendJacobScriptureReferences(container,entry));
   }
   let bookControl,chapterControl;
-  if(bookIntros.length){bookControl=commentaryIntroControl(ctx,'Book Introduction');for(const entry of bookIntros)renderJacobEntry(bookControl.content,entry,bookIntros.length>1);}
-  if(intros.length){chapterControl=commentaryIntroControl(ctx,'Chapter Introduction');for(const entry of intros)renderJacobEntry(chapterControl.content,entry,intros.length>1);}
+  if(bookIntros.length){bookControl=commentaryIntroControl(ctx,'Book Introduction');for(const entry of bookIntros)renderJacobEntry(bookControl.content,entry);}
+  if(intros.length){chapterControl=commentaryIntroControl(ctx,'Chapter Introduction');for(const entry of intros)renderJacobEntry(chapterControl.content,entry);}
   if(bookControl&&bookIntros.some(e=>e.scopeKey===author.scopeKey))bookControl.setOpen(true);
   else if(chapterControl&&(author.chapterOnly||intros.some(e=>e.scopeKey===author.scopeKey)))chapterControl.setOpen(true);
   if(!direct.length){
@@ -2542,7 +2532,35 @@ async function openAuthorCommentary(author){
    note.textContent=intros.length||bookIntros.length?'No verse commentary is published for this selection. Available introductions are above.':'No Jacob commentary is published for this selection.';
    ctx.passage.append(note);
   }
-  for(const entry of direct)renderJacobEntry(ctx.passage,entry,direct.length>1||entry.scopeType==='BOOK_OVERVIEW');
+  for(const entry of direct)renderJacobEntry(ctx.passage,entry);
+  // Keep each verified entry's own action. Only mount the current one.
+  const desktop=matchMedia('(min-width:1100px) and (pointer:fine)');
+  let mounted=null;
+  function syncShare(){
+   const parent=ctx.activeIntro?.content||ctx.passage;
+   const units=[...parent.children].filter(unit=>shares.has(unit));
+   let unit=units[0];
+   if(units.length>1){
+    const top=studyOverlayBody.getBoundingClientRect().top;
+    unit=units.find(item=>item.getBoundingClientRect().bottom>top)||units.at(-1);
+   }
+   const next=shares.get(unit);
+   if(next===mounted&&next?.parentNode===(desktop.matches?betaClose.parentNode:studyOverlayHeader))return;
+   mounted?.remove();mounted=next;
+   if(!mounted)return;
+   if(desktop.matches)betaClose.before(mounted);
+   else studyOverlayHeader.append(mounted);
+  }
+  ctx.syncShare=syncShare;
+  const stacked=[...shares.keys()].some(unit=>unit.nextElementSibling?.matches('.jacob-expository-unit'));
+  if(stacked)studyOverlayBody.addEventListener('scroll',syncShare);
+  desktop.addEventListener('change',syncShare);
+  clearJacobShare=()=>{
+   desktop.removeEventListener('change',syncShare);
+   studyOverlayBody.removeEventListener('scroll',syncShare);
+   mounted?.remove();ctx.syncShare=null;clearJacobShare=()=>{};
+  };
+  syncShare();
   // Trail restoration must wait for the same disclosures and preview buttons.
   await Promise.all(doctrineReady);
   return;
