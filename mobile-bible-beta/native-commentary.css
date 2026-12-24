@@ -313,3 +313,15 @@ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-doct
 
 /* Preserve the published title's original capitalization in inline doctrine commentary. */
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body .jacob-doctrine-commentary-content .jacob-doctrine-commentary-title{text-transform:none!important;letter-spacing:normal!important}
+
+/* Only existing Scripture preview buttons in commentary. */
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody button.discovery-inline-trigger[data-raw-citation]:enabled,
+.native-commentary .native-scripture-link button.discovery-inline-trigger:enabled {
+ text-decoration:underline solid currentColor 1px!important;
+ text-underline-offset:.16em;
+ cursor:pointer;
+}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody button.discovery-inline-trigger:focus-visible {
+ outline:2px solid currentColor!important;
+ outline-offset:2px;
+}
