@@ -284,5 +284,55 @@ function render(unit,bodyText,entry,author,navigation){
  }
  unit.append(mount);return p;
 }
-root.SOTWNativeCommentary={plan,render,scopes,loadNavigation,validNavigation};
+// Reuse the reading modes and selected-verse preview owned by commentaryContext.
+function mountJacobTabs(ctx,book,chapter){
+ const root=ctx.root,doc=root.ownerDocument;
+ const element=(tag,cls,text)=>{
+  const n=doc.createElement(tag);n.className=cls;if(text)n.textContent=text;return n;
+ };
+ const tabs=element('div','jacob-tabs');
+ tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label','Commentary scope');
+ const row=element('div','jacob-scope-heading');
+ const ref=root.querySelector('.commentary-context-reference');
+ const nav=root.querySelector('.commentary-verse-nav');
+ const name=element('span','jacob-scope-name');
+ const diamond=element('span','jacob-expository-diamond');
+ diamond.setAttribute('aria-hidden','true');
+ const center=element('div','jacob-scope-center');
+ center.append(diamond,ref,name);row.append(center);if(nav)row.append(nav);
+ root.prepend(tabs,row);root.classList.add('jacob-tabbed');
+ const items=[];
+ for(const [label,intro] of [['Verse',null],['Chapter',chapter],['Book',book]]){
+  const tab=element('button','jacob-tab',label);tab.type='button';tab.setAttribute('role','tab');
+  const panel=intro?.content||ctx.passage;
+  if(intro===undefined)tab.disabled=true;
+  else{
+   tab.id='jacob-tab-'+label;panel.id='jacob-panel-'+label;
+   tab.setAttribute('aria-controls',panel.id);panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby',tab.id);
+   tab.addEventListener('click',()=>{
+    if(intro)intro.setOpen(true);else ctx.activeIntro?.setOpen(false);
+    sync();
+   });
+  }
+  if(items.length){const dot=element('span','jacob-tab-dot','·');dot.setAttribute('aria-hidden','true');tabs.append(dot)}
+  items.push({tab,intro,panel});tabs.append(tab);
+ }
+ tabs.addEventListener('keydown',event=>{
+  const enabled=items.filter(i=>!i.tab.disabled);
+  const index=enabled.findIndex(i=>i.tab===event.target);
+  const next={ArrowLeft:index-1,ArrowRight:index+1,Home:0,End:enabled.length-1}[event.key];
+  if(next===undefined)return;
+  event.preventDefault();const {tab}=enabled[(next+enabled.length)%enabled.length];tab.focus();tab.click();
+ });
+ function sync(){
+  const active=ctx.activeIntro||null;
+  for(const {tab,intro} of items){
+   tab.setAttribute('aria-selected',String(active===intro));tab.tabIndex=active===intro?0:-1;
+  }
+  row.classList.toggle('is-introduction',!!active);
+  name.textContent=active?.content.querySelector('.jacob-expository-reference')?.textContent||'';
+ }
+ ctx.syncTabs=sync;sync();
+}
+root.SOTWNativeCommentary={mountJacobTabs,plan,render,scopes,loadNavigation,validNavigation};
 })(globalThis);

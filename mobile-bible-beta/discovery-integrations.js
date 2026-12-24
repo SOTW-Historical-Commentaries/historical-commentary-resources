@@ -702,7 +702,8 @@ function createContextNavigation({pane,body,categoryHeading,closeCategory,catego
    const intro=body.querySelector('.commentary-intro[open]');
    active=[...open].reverse().find(d=>d!==intro&&(!readingUnit||d.contains(readingUnit)||readingUnit.contains(d))&&crossing.includes(d))||intro||null;
   }
-  const next=active?active.querySelector(':scope > summary'):readingUnit?.querySelector(':scope > .commentary-scope-label')||categoryHeading;
+  const scopeTab=readingUnit?.classList.contains('jacob-expository-unit')&&(!active||active.classList.contains('commentary-intro'))&&body.querySelector('.jacob-tabs [aria-selected="true"]');
+  const next=scopeTab||(active?active.querySelector(':scope > summary'):readingUnit?.querySelector(':scope > .commentary-scope-label')||categoryHeading);
   if(next!==heading){observer?.disconnect();heading=next;if(typeof IntersectionObserver==='function'&&pane.contains(heading)){observer=new IntersectionObserver(()=>{back.hidden=visible(heading);},{root:pane,threshold:[0,1]});observer.observe(heading);}}
   back.hidden=heading===categoryHeading&&!pane.contains(heading)?pane.scrollTop<=2:visible(heading);
   const category=typeof categoryName==='function'?categoryName():categoryName;

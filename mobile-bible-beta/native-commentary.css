@@ -194,26 +194,22 @@ body.mobile-beta .jacob-exposition-explore-divider+:is(.jacob-connections,.jacob
 
 /* Jacob's authored commentary identity; no changes to the surrounding Bible navigation. */
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .commentary-reading-unit.jacob-expository-unit>.jacob-expository-masthead{
- display:grid;justify-items:center;gap:4px;margin:9px 0 12px!important;padding:8px 0 3px!important;text-align:center;
+ display:grid;justify-items:center;gap:1px;margin:0!important;padding:9px 0 0!important;text-align:center;
 }
-body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-identity{
- display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;
- color:var(--commentary-chevron);font:650 12px/1.4 system-ui,sans-serif;letter-spacing:.03em;
-}
-body.mobile-beta #studyOverlayBody .jacob-expository-identity>span:last-child{font-size:14px;line-height:1.2}
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-diamond{
  display:inline-block;flex:none;width:10px;height:10px;margin:0 3px;
  background:#93b2ad;transform:rotate(45deg);
 }
 body.mobile-beta.beta-light #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-diamond{background:#507c82}
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-reference{
+ display:flex;align-items:center;justify-content:center;gap:7px;
  color:var(--commentary-heading);font:750 17px/1.4 system-ui,sans-serif;letter-spacing:-.01em;
 }
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-kind{
  color:var(--commentary-chevron);font:700 14px/1.4 "M PLUS 1p",system-ui,sans-serif;
 }
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-exposition-label{
- box-sizing:border-box;width:100%;padding:11px 4px;margin:14px 0 10px;
+ box-sizing:border-box;width:100%;padding:8px 4px;margin:10px 0 6px;
  border-top:2px solid var(--commentary-rule);border-bottom:2px solid var(--commentary-rule);
  color:var(--commentary-chevron);font:750 13px/1.35 system-ui,sans-serif;
  text-align:center;text-transform:uppercase;letter-spacing:.04em;
@@ -221,28 +217,96 @@ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expo
 
 /* Jacob's editorial title is distinct from the collapsible section headings. */
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-unit>.jacob-editorial-title{
- color:var(--commentary-heading)!important;font:750 21px/1.32 system-ui,sans-serif!important;
- text-align:center;overflow-wrap:anywhere;margin:12px 0 8px!important;
+ color:var(--commentary-heading)!important;font:750 19px/1.3 system-ui,sans-serif!important;
+ text-align:center;overflow-wrap:anywhere;margin:0 0 8px!important;
 }
-/* Jacob's scoped Share sits alongside the existing Close / Clear action. */
+/* Keep the full tap areas while drawing the navigation labels closer together. */
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody:has(.jacob-expository-unit){
+ padding-top:0!important;
+}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice.jacob:has(.jacob-expository-unit)>.voice-title{display:none!important}
+/* Search uses the toolbar for return actions instead of an author label. */
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayHeader.jacob-search-author~#studyOverlayBody .voice.jacob:has(.jacob-expository-unit)>.voice-title{display:flex!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .commentary-context.jacob-tabbed{
+ padding:0;margin:0;border:0;
+}
+body.mobile-beta #studyOverlayBody .jacob-tabbed>.commentary-intro>summary,
+body.mobile-beta #studyOverlayBody .jacob-tabbed .commentary-verse-nav-label,
+body.mobile-beta #studyOverlayBody .jacob-tabbed .is-introduction :is(.commentary-context-reference,.commentary-verse-nav),
+body.mobile-beta #studyOverlayBody .jacob-tabbed .jacob-scope-name:empty,
+body.mobile-beta #studyOverlayBody .jacob-tabbed .jacob-expository-masthead,
+body.mobile-beta #studyOverlayBody .jacob-tabbed+.commentary-passage-mode .jacob-expository-masthead{display:none!important}
+body.mobile-beta #studyOverlayBody .jacob-tabs{
+ display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--commentary-rule);color:var(--commentary-chevron);
+}
+body.mobile-beta #studyOverlayBody .jacob-tabs .jacob-tab{
+ position:relative;flex:1;max-width:116px;min-height:44px;padding:0 4px;margin:0;background:none;border:0;color:inherit;
+ font:600 15px/1.25 system-ui;cursor:pointer;
+}
+body.mobile-beta #studyOverlayBody .jacob-tabs .jacob-tab[aria-selected="true"]{color:var(--commentary-heading);font-weight:750}
+body.mobile-beta #studyOverlayBody .jacob-tabs .jacob-tab[aria-selected="true"]::after{
+ content:"";position:absolute;inset:auto 16% -1px;height:3px;border-radius:3px;background:var(--commentary-chevron);
+}
+body.mobile-beta #studyOverlayBody .jacob-tabs .jacob-tab:disabled{opacity:.5;cursor:default}
+body.mobile-beta #studyOverlayBody .jacob-tab-dot{font:700 18px system-ui;opacity:.72}
+body.mobile-beta #studyOverlayBody .jacob-scope-heading{
+ position:relative;display:grid;place-items:center;min-height:44px;padding:0 44px;
+}
+body.mobile-beta #studyOverlayBody .jacob-scope-heading .commentary-verse-nav{
+ inset:0;justify-content:space-between;max-width:none;pointer-events:none;
+}
+body.mobile-beta #studyOverlayBody .jacob-scope-heading .commentary-verse-step{pointer-events:auto}
+body.mobile-beta #studyOverlayBody .jacob-scope-center{
+ display:flex;align-items:center;gap:7px;min-width:0;color:var(--commentary-heading);font:750 18px/1.25 system-ui;
+}
+body.mobile-beta #studyOverlayBody .jacob-scope-center .commentary-context-reference{
+ position:static;display:inline-flex!important;justify-content:center;min-width:0;max-width:100%!important;
+ font:inherit!important;color:inherit!important;white-space:normal;text-align:center;padding:0!important;overflow-wrap:anywhere;
+}
+body.mobile-beta #studyOverlayBody .jacob-tabbed :is(.jacob-tab,.commentary-context-reference):focus-visible{outline:2px solid currentColor;outline-offset:-2px}
+body.mobile-beta #studyOverlay.is-open[data-view="author"]:has(.jacob-expository-unit) #studyOverlayTitle{
+ flex:1;min-width:0;text-align:center;font-size:19px!important;font-weight:700!important;
+}
+
+/* Jacob actions share one treatment, even though Close belongs to the study tools. */
+body.mobile-beta.study-open section:has(.jacob-share-action){
+ --jacob-button-ink:#a5cbd6;
+}
+body.mobile-beta.beta-light.study-open section:has(.jacob-share-action){
+ --jacob-button-ink:#355f6d;
+}
+body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action) :is(#studyClose,button.jacob-share-action){
+ display:inline-flex!important;align-items:center;justify-content:center;box-sizing:border-box;flex:none;
+ width:44px!important;min-width:44px!important;height:44px!important;min-height:44px!important;
+ background:transparent!important;color:var(--jacob-button-ink)!important;border:0!important;box-shadow:none!important;
+ border-radius:7px!important;padding:0!important;white-space:nowrap;cursor:pointer;touch-action:manipulation;
+ font:600 13px/1 system-ui,"DejaVu Sans",sans-serif!important;
+}
+body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action) :is(#studyClose,button.jacob-share-action):focus-visible{outline:2px solid currentColor!important;outline-offset:-3px}
+body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action) :is(#studyClose,button.jacob-share-action):active{opacity:.72}
+@supports (mask-image:none) or (-webkit-mask-image:none){
+ body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action) :is(#studyClose,button.jacob-share-action){font-size:0!important}
+ body.mobile-beta .jacob-share-action{
+  --jacob-glyph:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 15V2m-4 4 4-4 4 4M7 10H5a1.5 1.5 0 0 0-1.5 1.5v9A1.5 1.5 0 0 0 5 22h14a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 19 10h-2'/%3E%3C/svg%3E");
+ }
+ body.mobile-beta section:has(.jacob-share-action) #studyClose{
+  --jacob-glyph:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round'%3E%3Cpath d='M5 5l14 14M19 5 5 19'/%3E%3C/svg%3E");
+ }
+ body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action) :is(#studyClose,button.jacob-share-action)::before{
+  content:"";width:23px;height:23px;background:currentColor;forced-color-adjust:none;
+  -webkit-mask:var(--jacob-glyph) center/contain no-repeat;
+  mask:var(--jacob-glyph) center/contain no-repeat;
+ }
+}
 body.mobile-beta .tools>.jacob-share-action+#studyClose{margin-left:0!important}
-body.mobile-beta :is(#studyOverlayHeader,.tools)>.jacob-share-action{
- margin-left:auto!important;min-height:36px;white-space:nowrap;touch-action:manipulation;
- font-family:system-ui,"DejaVu Sans",sans-serif!important;
-}
-body.mobile-beta.beta-light :is(#studyOverlayHeader,.tools)>.jacob-share-action{
- color:#1f3b44!important;background:#e1ebeb!important;border-color:#65818b!important;
-}
+body.mobile-beta :is(#studyOverlayHeader,.tools)>.jacob-share-action{margin:0 0 0 auto!important}
 @media (max-width:1099px), (pointer:coarse){
  body.mobile-beta.study-open #studyOverlay.is-open>#studyOverlayHeader:has(>.jacob-share-action){
-  flex-wrap:nowrap;gap:5px;padding-right:79px!important;
+  flex-wrap:nowrap;gap:5px;padding-right:48px!important;
  }
- body.mobile-beta.beta-light.study-open #studyOverlay.is-open>#studyOverlayHeader:has(>.jacob-share-action){padding-inline:18px 97px!important}
- body.mobile-beta.study-open section:has(#studyOverlayHeader>.jacob-share-action)>.tools #studyClose{
-  min-height:44px!important;min-width:72px!important;width:72px;padding-inline:4px;
- }
+ body.mobile-beta.beta-light.study-open #studyOverlay.is-open>#studyOverlayHeader:has(>.jacob-share-action){padding-inline:18px 66px!important}
  body.mobile-beta #studyOverlayHeader.jacob-search-author:has(>.jacob-share-action) :is(.jacob-back-search,#studyOverlayBack){min-width:0;white-space:normal;padding-inline:3px;flex:1 1 0;overflow-wrap:anywhere}
- body.mobile-beta #studyOverlayHeader>.jacob-share-action{min-height:44px;padding-inline:6px!important}
+
 }
 
 /* Discover Scripture Connections: existing typed relationships only. */
@@ -341,4 +405,40 @@ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody button.disc
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody button.discovery-inline-trigger:focus-visible {
  outline:2px solid currentColor!important;
  outline-offset:2px;
+}
+
+/* Balance the 92px action group against Back. Yield the extra space on narrow headers. */
+body.mobile-beta #studyOverlayHeader:has(>.jacob-share-action) #studyOverlayTitle{
+ margin-inline-start:clamp(0px,100vw - 335px,37px);
+}
+@media (max-width:389px){
+ body.mobile-beta #studyOverlay.is-open[data-view="author"]:has(.jacob-expository-unit) #studyOverlayTitle{
+  font-size:clamp(16px,5vw,19px)!important;line-height:1.15;overflow-wrap:normal;
+ }
+}
+@media (min-width:1100px) and (pointer:fine){
+ body.mobile-beta #studyOverlay[data-view="author"]:has(.jacob-expository-unit) #studyOverlayHeader{padding-block:3px!important}
+ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice.jacob:has(.jacob-expository-unit){padding-top:0!important}
+}
+
+/* Use the existing desktop actions beside the author on the same line. */
+@media (min-width:1100px) and (pointer:fine){
+ body.mobile-beta.desktop-workspace.study-open .layout>section[aria-label="Commentary comparison"]:has(>.tools>.jacob-share-action):has(#studyOverlayHeader:not(.jacob-search-author)){
+  container-type:inline-size;
+ }
+ body.mobile-beta.desktop-workspace.study-open .layout>section[aria-label="Commentary comparison"]:has(#studyOverlayHeader:not(.jacob-search-author))>.tools:has(>.jacob-share-action){
+  position:absolute!important;inset:0 18px auto auto!important;z-index:106;width:auto!important;
+  min-height:50px!important;padding:0!important;gap:4px!important;margin:0!important;background:none!important;border:0!important;
+ }
+ body.mobile-beta.desktop-workspace section:has(#studyOverlayHeader:not(.jacob-search-author))>.tools:has(>.jacob-share-action)::before{display:none}
+ body.mobile-beta.desktop-workspace.study-open section:has(>.tools>.jacob-share-action) #studyOverlay:has(#studyOverlayHeader:not(.jacob-search-author)){top:0!important}
+ body.mobile-beta.desktop-workspace.study-open section:has(>.tools>.jacob-share-action) #studyOverlayHeader:not(.jacob-search-author){
+  padding-inline:0 99px!important;margin-inline:0!important;gap:7px;min-height:50px;flex-wrap:nowrap;
+ }
+ body.mobile-beta.desktop-workspace section:has(>.tools>.jacob-share-action) #studyOverlayTitle{
+  margin-inline-start:clamp(0px,100cqw - 315px,37px);
+ }
+ @container (max-width:365px){
+  body.mobile-beta.desktop-workspace #studyOverlay.is-open[data-view="author"]:has(.jacob-expository-unit) #studyOverlayTitle{font-size:18px!important;line-height:1.15}
+ }
 }
