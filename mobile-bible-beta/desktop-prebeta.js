@@ -66,6 +66,16 @@ swap.addEventListener('click',()=>{
  const swapped=document.body.classList.toggle('panes-swapped');
  swap.setAttribute('aria-pressed',String(swapped));
 });
+// The header can wrap. Limit the study overlay to the remaining viewport.
+function fitStudy(){
+ if(!active||!document.body.classList.contains('study-open')||document.body.classList.contains('asv-desktop-open'))return;
+ const height=Math.floor(innerHeight-panel.getBoundingClientRect().top-12);
+ panel.style.setProperty('--study-height',Math.max(0,height)+'px');
+}
+const studySize=new ResizeObserver(fitStudy);
+studySize.observe(panel);studySize.observe(line.parentElement);
+window.addEventListener('resize',fitStudy);
+window.addEventListener('scroll',fitStudy,{passive:true});
 const observer=new MutationObserver(sync);
 function apply(){
  if(media.matches===active)return;

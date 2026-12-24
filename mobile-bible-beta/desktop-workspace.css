@@ -79,7 +79,7 @@
   }
   .mobile-beta.study-open .layout{
     display:grid!important;
-    grid-template-columns:minmax(0,1.42fr) minmax(390px,.92fr)!important;
+    grid-template-columns:minmax(0,1fr) max(406px,calc((100% - 28px) * 0.92 / 2.34 + 16px))!important;
     gap:28px!important;
     align-items:start!important;
   }
@@ -219,7 +219,7 @@
 .mobile-beta.desktop-workspace #desktopPassage{display:flex;align-items:center;gap:12px;margin-right:auto}
 .mobile-beta.desktop-workspace #desktopPassage select{appearance:auto;background:transparent;color:inherit;border:0;font:650 22px/1.25 system-ui;padding:4px;max-width:230px}
 .mobile-beta.desktop-workspace #desktopPassage option{color:#182c34;background:#fff}
-.mobile-beta.desktop-workspace .layout{display:grid!important;grid-template-columns:minmax(0,1.42fr) minmax(390px,.92fr)!important;gap:28px!important;align-items:start!important}
+.mobile-beta.desktop-workspace .layout{display:grid!important;grid-template-columns:minmax(0,1fr) max(406px,calc((100% - 28px) * 0.92 / 2.34 + 16px))!important;gap:28px!important;align-items:start!important}
 .mobile-beta.desktop-workspace .layout>.scripture{grid-column:1!important;grid-row:1!important;max-width:none!important;width:100%!important;margin:0!important;min-width:0!important}
 .mobile-beta.desktop-workspace .layout>section[aria-label="Commentary comparison"]{display:flex!important;flex-direction:column!important;grid-column:2!important;grid-row:1!important;position:sticky!important;inset:auto!important;top:20px!important;width:100%!important;max-width:none!important;height:auto!important;min-height:180px!important;max-height:calc(100svh - 145px)!important;padding:0 20px 16px!important;overflow:hidden!important;border:0!important;border-left:1px solid #567078!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;align-self:start!important}
 .mobile-beta.desktop-workspace:not(.study-open) #studyBodyScroll,.mobile-beta.desktop-workspace:not(.study-open) #studyClose,.mobile-beta.desktop-workspace:not(.study-open) #studyOverlay{display:none!important}
@@ -398,4 +398,14 @@ body.mobile-beta.beta-light #readerMoreModal .modern-panel-desc{color:#52666D!im
  body.mobile-beta.desktop-workspace.asv-desktop-open.panes-swapped .layout>:is(.scripture,section[aria-label="Commentary comparison"]){grid-column:1!important}
  body.mobile-beta.desktop-workspace.asv-desktop-open.panes-swapped #desktopAsvPane .asv-desktop-status:not(.asv-error){display:flex!important;font:13px system-ui}
  body.mobile-beta.desktop-workspace.asv-desktop-open.panes-swapped #desktopAsvPane .asv-desktop-status button{padding:6px!important;min-height:36px}
+}
+
+@media (min-width:1100px) and (pointer:fine){
+ body.mobile-beta.desktop-workspace.study-open #studyOverlay.is-open>.shared-context-nav{
+  padding-bottom:max(16px,env(safe-area-inset-bottom));box-sizing:border-box;
+ }
+ body.mobile-beta.desktop-workspace.study-open:not(.asv-desktop-open) .layout>section[aria-label="Commentary comparison"]:has(#studyOverlay.is-open){
+  min-height:min(680px,var(--study-height,calc(100svh - 180px)))!important;
+  max-height:var(--study-height,calc(100svh - 180px))!important;
+ }
 }

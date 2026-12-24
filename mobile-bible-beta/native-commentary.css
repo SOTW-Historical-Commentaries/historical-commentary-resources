@@ -290,7 +290,7 @@ body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jac
   --jacob-glyph:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 15V2m-4 4 4-4 4 4M7 10H5a1.5 1.5 0 0 0-1.5 1.5v9A1.5 1.5 0 0 0 5 22h14a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 19 10h-2'/%3E%3C/svg%3E");
  }
  body.mobile-beta section:has(.jacob-share-action,#studyOverlay.is-open[data-view="author"] .historical-nav) #studyClose{
-  --jacob-glyph:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round'%3E%3Cpath d='M5 5l14 14M19 5 5 19'/%3E%3C/svg%3E");
+  --jacob-glyph:var(--reader-dismiss-glyph);
  }
  body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action,#studyOverlay.is-open[data-view="author"] .historical-nav) :is(#studyClose,button.jacob-share-action)::before{
   content:"";width:23px;height:23px;background:currentColor;forced-color-adjust:none;
@@ -469,4 +469,45 @@ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice:has(
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice:has(.historical-nav)>.voice-title{display:none!important}
 @media (max-width:1099px), (pointer:coarse){
  body.mobile-beta.beta-light.study-open #studyOverlay.is-open[data-view="author"]:has(.historical-nav)>#studyOverlayHeader{padding-inline:18px 72px!important}
+}
+
+/* Keep the underlying dismiss buttons and their keyboard handlers. Clear and
+   contextual footer actions keep their descriptive text. */
+body.mobile-beta{
+ --reader-control-ink:#a5cbd6;
+  --reader-dismiss-glyph:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round'%3E%3Cpath d='M5 5l14 14M19 5 5 19'/%3E%3C/svg%3E");
+}
+body.mobile-beta.beta-light{--reader-control-ink:#355f6d}
+body.mobile-beta :is(#studyOverlayBack,.modal-head .modal-close,.word-sequence-nav button,.jacob-back-search,.desktop-asv-bar button,.commentary-preview-close,.discovery-inline-close,.verse-word-preview-close,#sotwReturnDismiss,#sotwTrailDismiss),
+body.mobile-beta.study-open section[aria-label="Commentary comparison"]>.tools #studyClose{
+ border:0!important;background:transparent!important;box-shadow:none!important;color:var(--reader-control-ink)!important;
+ min-height:44px!important;touch-action:manipulation;
+}
+body.mobile-beta :is(.modal-head .reader-dismiss,.desktop-asv-bar button,.commentary-preview-close,.discovery-inline-close,.verse-word-preview-close,#sotwReturnDismiss,#sotwTrailDismiss):not([hidden]),
+body.mobile-beta.study-open:not(.desktop-workspace) section[aria-label="Commentary comparison"]>.tools #studyClose{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box;
+ width:44px!important;min-width:44px!important;height:44px!important;flex:none!important;padding:0!important;
+ font:400 24px/1 system-ui!important;cursor:pointer;
+}
+@supports (mask-image:none) or (-webkit-mask-image:none){
+ body.mobile-beta :is(.modal-head .reader-dismiss,.desktop-asv-bar button,.commentary-preview-close,.discovery-inline-close,.verse-word-preview-close,#sotwReturnDismiss,#sotwTrailDismiss):not([hidden]),
+ body.mobile-beta.study-open:not(.desktop-workspace) section[aria-label="Commentary comparison"]>.tools #studyClose{font-size:0!important}
+ body.mobile-beta :is(.modal-head .reader-dismiss,.desktop-asv-bar button,.commentary-preview-close,.discovery-inline-close,.verse-word-preview-close,#sotwReturnDismiss,#sotwTrailDismiss)::before,
+ body.mobile-beta.study-open:not(.desktop-workspace) section[aria-label="Commentary comparison"]>.tools #studyClose::before{
+  content:""!important;position:static!important;width:23px;height:23px;background:currentColor!important;
+  -webkit-mask:var(--reader-dismiss-glyph) center/contain no-repeat;mask:var(--reader-dismiss-glyph) center/contain no-repeat;
+ }
+}
+body.mobile-beta :is(#studyOverlayBack,.modal-close,.word-sequence-nav button,.jacob-back-search,.desktop-asv-bar button,.commentary-preview-close,.discovery-inline-close,.verse-word-preview-close,#sotwReturnDismiss,#sotwTrailDismiss,#studyClose):focus-visible{outline:2px solid currentColor!important;outline-offset:-3px}
+body.mobile-beta #readerMoreModal .modal-close:not(.reader-dismiss)::before{content:none}
+body.mobile-beta #studyOverlayBody .word-sequence-nav button{font:600 24px/1 system-ui!important;padding:0!important}
+@media (max-width:1099px),(pointer:coarse){
+ body.mobile-beta.study-open #studyOverlay.is-open:not(:has(.jacob-share-action,.historical-nav))>#studyOverlayHeader{padding-right:52px!important}
+ body.mobile-beta.beta-light.study-open #studyOverlay.is-open:not(:has(.jacob-share-action,.historical-nav))>#studyOverlayHeader{padding-right:70px!important}
+}
+
+body.mobile-beta #studyOverlay #studyOverlayHeader :is(#studyOverlayBack,.jacob-back-search),
+body.mobile-beta #studyOverlay #studyOverlayBody .word-sequence-nav button,
+body.mobile-beta .modal-scrim .modal-head button.modal-close{
+ background:transparent!important;border:none!important;box-shadow:none!important;color:var(--reader-control-ink)!important;
 }

@@ -1185,7 +1185,7 @@ const modalLayer=(id,title)=>{
  const panel=document.createElement('div');panel.className='modal-content';panel.setAttribute('role','dialog');panel.setAttribute('aria-modal','true');
  const head=document.createElement('div');head.className='modal-head';
  const strong=document.createElement('strong');strong.textContent=title;
- const close=document.createElement('button');close.type='button';close.className='modal-close';close.textContent='✕ Close';close.addEventListener('click',()=>veil.classList.remove('is-open'));
+ const close=document.createElement('button');close.type='button';close.className='modal-close reader-dismiss';close.setAttribute('aria-label','Close '+title);close.title='Close '+title;close.textContent='×';close.addEventListener('click',()=>veil.classList.remove('is-open'));
  head.append(strong,close);panel.append(head);veil.append(panel);veil.addEventListener('click',e=>{if(e.target===veil)veil.classList.remove('is-open')});
  document.body.append(veil);return {veil,panel};
 };

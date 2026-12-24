@@ -97,7 +97,8 @@ function entryReference(entry,book){
  const p=typeof parseScope==='function'?parseScope(entry.scopeKey):null;
  const chapter=p?.chapter||1,verse=p?.from||1;
  return {book:book.code,chapter,verse,scope:entry.scopeKey,
-  display:book.name+(p?.chapter?' '+chapter+(p?.from?':'+p.from:''):' · Book overview')};
+  display:book.name+(p?.chapter?' '+chapter+(p.from?':'+p.from+(p.to>p.from?'–'+p.to:''):''):''),
+  kind:p?.from&&p.to>=p.from?(p.to===p.from?'Verse commentary':'Passage commentary'):'Commentary'};
 }
 async function openEntry(item,button){
  const entry=item.entry,p=entryReference(entry,item.book);
@@ -185,7 +186,7 @@ function render(results,query){
     targets:[{book:p.book,chapter:p.chapter,verse:p.verse}]}]);
   }
   caption.textContent=p.display+' · '+(item.entry.scopeType==='BOOK_OVERVIEW'?'Book overview':
-   item.entry.scopeType==='CHAPTER_INTRODUCTION'?'Chapter introduction':'Passage commentary');
+   item.entry.scopeType==='CHAPTER_INTRODUCTION'?'Chapter introduction':p.kind);
   b.append(name,caption);
   b.addEventListener('click',()=>openEntry(item,b));fragment.append(b);
  }
