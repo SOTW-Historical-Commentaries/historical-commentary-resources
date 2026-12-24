@@ -287,14 +287,13 @@ function render(unit,bodyText,entry,author,navigation){
 // Reuse the reading modes and selected-verse preview owned by commentaryContext.
 function mountHistoricalTabs(ctx,scopes,bookName){
  const control=slot=>ctx.introControls?.find(c=>c.details.dataset.introSlot===slot);
- const passage=scopes.some(s=>s.start&&s.end&&s.start!==s.end)?'Passage':'Verse';
- mountScopeTabs(ctx,control('book'),control('chapter'),{bookName,passage:scopes.length?passage:null});
+ mountScopeTabs(ctx,control('book'),control('chapter'),{bookName,hasDirect:scopes.length>0});
 }
 function mountJacobTabs(ctx,book,chapter){
  mountScopeTabs(ctx,book,chapter);
 }
 function mountScopeTabs(ctx,book,chapter,historical){
- const introOnly=historical&&!historical.passage;
+ const introOnly=historical&&!historical.hasDirect;
  const root=ctx.root,doc=root.ownerDocument;
  const element=(tag,cls,text)=>{
   const n=doc.createElement(tag);n.className=cls;if(text)n.textContent=text;return n;
@@ -313,7 +312,7 @@ function mountScopeTabs(ctx,book,chapter,historical){
  center.append(ref,name);row.append(center);if(nav)row.append(nav);
  root.prepend(tabs,row);root.classList.add('jacob-tabbed');
  const items=[];
- const options=[[historical?.passage||'Verse',null],['Chapter',chapter],['Book',book]];
+ const options=[[ctx.directLabel(),null],['Chapter',chapter],['Book',book]];
  if(introOnly)tabs.setAttribute('role','group');
  for(const [label,intro] of options){
   if(historical&&(intro===undefined||(!intro&&introOnly)))continue;

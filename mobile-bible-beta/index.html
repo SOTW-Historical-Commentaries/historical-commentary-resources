@@ -2312,7 +2312,9 @@ function commentaryContext(body){
  }
  function showPreview(open){preview.hidden=!open;ref.setAttribute('aria-expanded',String(open));if(open)renderPreview();else ++request;}
  ref.addEventListener('click',()=>showPreview(preview.hidden));close.addEventListener('click',()=>{showPreview(false);ref.focus({preventScroll:true});});
- return {root,passage,book,chapter,verse,edition,setPreviewScopes,closePreview:()=>showPreview(false),returnLabel:'Commentary'};
+ // Label the actual preview bounds after entry selection and overlap merging.
+ function directLabel(){return ranges.length===1&&ranges[0].start===ranges[0].end?'Verse':'Passage';}
+ return {root,passage,book,chapter,verse,edition,setPreviewScopes,directLabel,closePreview:()=>showPreview(false),returnLabel:'Commentary'};
 }
 function commentaryDisclosure(parent,title,cls='commentary-section'){
  const details=document.createElement('details');details.className=cls;
