@@ -285,7 +285,16 @@ function render(unit,bodyText,entry,author,navigation){
  unit.append(mount);return p;
 }
 // Reuse the reading modes and selected-verse preview owned by commentaryContext.
+function mountHistoricalTabs(ctx,scopes,bookName){
+ const control=slot=>ctx.introControls?.find(c=>c.details.dataset.introSlot===slot);
+ const passage=scopes.some(s=>s.start&&s.end&&s.start!==s.end)?'Passage':'Verse';
+ mountScopeTabs(ctx,control('book'),control('chapter'),{bookName,passage:scopes.length?passage:null});
+}
 function mountJacobTabs(ctx,book,chapter){
+ mountScopeTabs(ctx,book,chapter);
+}
+function mountScopeTabs(ctx,book,chapter,historical){
+ const introOnly=historical&&!historical.passage;
  const root=ctx.root,doc=root.ownerDocument;
  const element=(tag,cls,text)=>{
   const n=doc.createElement(tag);n.className=cls;if(text)n.textContent=text;return n;
@@ -299,25 +308,35 @@ function mountJacobTabs(ctx,book,chapter){
  const diamond=element('span','jacob-expository-diamond');
  diamond.setAttribute('aria-hidden','true');
  const center=element('div','jacob-scope-center');
- center.append(diamond,ref,name);row.append(center);if(nav)row.append(nav);
+ if(!historical)center.append(diamond);
+ else root.classList.add('historical-nav');
+ center.append(ref,name);row.append(center);if(nav)row.append(nav);
  root.prepend(tabs,row);root.classList.add('jacob-tabbed');
  const items=[];
- for(const [label,intro] of [['Verse',null],['Chapter',chapter],['Book',book]]){
+ const options=[[historical?.passage||'Verse',null],['Chapter',chapter],['Book',book]];
+ if(introOnly)tabs.setAttribute('role','group');
+ for(const [label,intro] of options){
+  if(historical&&(intro===undefined||(!intro&&introOnly)))continue;
   const tab=element('button','jacob-tab',label);tab.type='button';tab.setAttribute('role','tab');
   const panel=intro?.content||ctx.passage;
   if(intro===undefined)tab.disabled=true;
   else{
-   tab.id='jacob-tab-'+label;panel.id='jacob-panel-'+label;
+   const prefix=historical?'historical':'jacob';
+   tab.id=prefix+'-tab-'+label;panel.id=prefix+'-panel-'+label;
    tab.setAttribute('aria-controls',panel.id);panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby',tab.id);
+   if(introOnly){tab.removeAttribute('role');panel.setAttribute('role','region');}
    tab.addEventListener('click',()=>{
-    if(intro)intro.setOpen(true);else ctx.activeIntro?.setOpen(false);
+    if(intro)intro.setOpen(!introOnly||!intro.details.open);else ctx.activeIntro?.setOpen(false);
     sync();
    });
   }
   if(items.length){const dot=element('span','jacob-tab-dot','·');dot.setAttribute('aria-hidden','true');tabs.append(dot)}
   items.push({tab,intro,panel});tabs.append(tab);
  }
- tabs.addEventListener('keydown',event=>{
+ if(historical&&!chapter&&!book){
+  tabs.remove();ctx.passage.removeAttribute('role');ctx.passage.removeAttribute('aria-labelledby');
+ }
+ if(!introOnly)tabs.addEventListener('keydown',event=>{
   const enabled=items.filter(i=>!i.tab.disabled);
   const index=enabled.findIndex(i=>i.tab===event.target);
   const next={ArrowLeft:index-1,ArrowRight:index+1,Home:0,End:enabled.length-1}[event.key];
@@ -327,12 +346,17 @@ function mountJacobTabs(ctx,book,chapter){
  function sync(){
   const active=ctx.activeIntro||null;
   for(const {tab,intro} of items){
+   if(introOnly){tab.setAttribute('aria-expanded',String(active===intro));continue;}
    tab.setAttribute('aria-selected',String(active===intro));tab.tabIndex=active===intro?0:-1;
   }
   row.classList.toggle('is-introduction',!!active);
+  if(historical){
+   name.textContent=active?historical.bookName+(active===chapter?' '+ctx.chapter:''):'';
+   return;
+  }
   name.textContent=active?.content.querySelector('.jacob-expository-reference')?.textContent||'';
  }
  ctx.syncTabs=sync;sync();
 }
-root.SOTWNativeCommentary={mountJacobTabs,plan,render,scopes,loadNavigation,validNavigation};
+root.SOTWNativeCommentary={mountHistoricalTabs,mountJacobTabs,plan,render,scopes,loadNavigation,validNavigation};
 })(globalThis);

@@ -243,8 +243,8 @@ body.mobile-beta #studyOverlayBody .jacob-tabs .jacob-tab{
  position:relative;flex:1;max-width:116px;min-height:44px;padding:0 4px;margin:0;background:none;border:0;color:inherit;
  font:600 15px/1.25 system-ui;cursor:pointer;
 }
-body.mobile-beta #studyOverlayBody .jacob-tabs .jacob-tab[aria-selected="true"]{color:var(--commentary-heading);font-weight:750}
-body.mobile-beta #studyOverlayBody .jacob-tabs .jacob-tab[aria-selected="true"]::after{
+body.mobile-beta #studyOverlayBody .jacob-tabs .jacob-tab:is([aria-selected="true"],[aria-expanded="true"]){color:var(--commentary-heading);font-weight:750}
+body.mobile-beta #studyOverlayBody .jacob-tabs .jacob-tab:is([aria-selected="true"],[aria-expanded="true"])::after{
  content:"";position:absolute;inset:auto 16% -1px;height:3px;border-radius:3px;background:var(--commentary-chevron);
 }
 body.mobile-beta #studyOverlayBody .jacob-tabs .jacob-tab:disabled{opacity:.5;cursor:default}
@@ -269,30 +269,30 @@ body.mobile-beta #studyOverlay.is-open[data-view="author"]:has(.jacob-expository
 }
 
 /* Jacob actions share one treatment, even though Close belongs to the study tools. */
-body.mobile-beta.study-open section:has(.jacob-share-action){
+body.mobile-beta.study-open section:has(.jacob-share-action,#studyOverlay.is-open[data-view="author"] .historical-nav){
  --jacob-button-ink:#a5cbd6;
 }
-body.mobile-beta.beta-light.study-open section:has(.jacob-share-action){
+body.mobile-beta.beta-light.study-open section:has(.jacob-share-action,#studyOverlay.is-open[data-view="author"] .historical-nav){
  --jacob-button-ink:#355f6d;
 }
-body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action) :is(#studyClose,button.jacob-share-action){
+body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action,#studyOverlay.is-open[data-view="author"] .historical-nav) :is(#studyClose,button.jacob-share-action){
  display:inline-flex!important;align-items:center;justify-content:center;box-sizing:border-box;flex:none;
  width:44px!important;min-width:44px!important;height:44px!important;min-height:44px!important;
  background:transparent!important;color:var(--jacob-button-ink)!important;border:0!important;box-shadow:none!important;
  border-radius:7px!important;padding:0!important;white-space:nowrap;cursor:pointer;touch-action:manipulation;
  font:600 13px/1 system-ui,"DejaVu Sans",sans-serif!important;
 }
-body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action) :is(#studyClose,button.jacob-share-action):focus-visible{outline:2px solid currentColor!important;outline-offset:-3px}
-body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action) :is(#studyClose,button.jacob-share-action):active{opacity:.72}
+body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action,#studyOverlay.is-open[data-view="author"] .historical-nav) :is(#studyClose,button.jacob-share-action):focus-visible{outline:2px solid currentColor!important;outline-offset:-3px}
+body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action,#studyOverlay.is-open[data-view="author"] .historical-nav) :is(#studyClose,button.jacob-share-action):active{opacity:.72}
 @supports (mask-image:none) or (-webkit-mask-image:none){
- body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action) :is(#studyClose,button.jacob-share-action){font-size:0!important}
+ body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action,#studyOverlay.is-open[data-view="author"] .historical-nav) :is(#studyClose,button.jacob-share-action){font-size:0!important}
  body.mobile-beta .jacob-share-action{
   --jacob-glyph:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 15V2m-4 4 4-4 4 4M7 10H5a1.5 1.5 0 0 0-1.5 1.5v9A1.5 1.5 0 0 0 5 22h14a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 19 10h-2'/%3E%3C/svg%3E");
  }
- body.mobile-beta section:has(.jacob-share-action) #studyClose{
+ body.mobile-beta section:has(.jacob-share-action,#studyOverlay.is-open[data-view="author"] .historical-nav) #studyClose{
   --jacob-glyph:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.75' stroke-linecap='round'%3E%3Cpath d='M5 5l14 14M19 5 5 19'/%3E%3C/svg%3E");
  }
- body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action) :is(#studyClose,button.jacob-share-action)::before{
+ body.mobile-beta.study-open section[aria-label="Commentary comparison"]:has(.jacob-share-action,#studyOverlay.is-open[data-view="author"] .historical-nav) :is(#studyClose,button.jacob-share-action)::before{
   content:"";width:23px;height:23px;background:currentColor;forced-color-adjust:none;
   -webkit-mask:var(--jacob-glyph) center/contain no-repeat;
   mask:var(--jacob-glyph) center/contain no-repeat;
@@ -441,4 +441,32 @@ body.mobile-beta #studyOverlayHeader:has(>.jacob-share-action) #studyOverlayTitl
  @container (max-width:365px){
   body.mobile-beta.desktop-workspace #studyOverlay.is-open[data-view="author"]:has(.jacob-expository-unit) #studyOverlayTitle{font-size:18px!important;line-height:1.15}
  }
+}
+
+/* Historical readers keep their own disclosures and original multi-entry labels. */
+body.mobile-beta #studyOverlayBody .historical-nav .commentary-reading-unit:only-of-type>.commentary-scope-label,
+body.mobile-beta #studyOverlayBody .historical-nav+.commentary-passage-mode>.commentary-reading-unit:only-of-type>.commentary-scope-label{display:none!important}
+body.mobile-beta #studyOverlayBody .historical-nav .jacob-scope-heading{border-bottom:1px solid var(--commentary-rule);margin-bottom:8px}
+body.mobile-beta #studyOverlay.is-open[data-view="author"]:has(.historical-nav) #studyOverlayTitle{
+ flex:1;min-width:0;text-align:center;font:700 clamp(16px,5vw,19px)/1.15 system-ui!important;white-space:normal;overflow-wrap:anywhere;
+}
+body.mobile-beta.study-open #studyOverlay.is-open[data-view="author"]:has(.historical-nav)>#studyOverlayHeader{
+ padding-right:54px!important;gap:4px;flex-wrap:nowrap;
+}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice:has(.historical-nav){padding-top:0!important}
+@media (min-width:1100px) and (pointer:fine){
+ body.mobile-beta.desktop-workspace.study-open section[aria-label="Commentary comparison"]:has(#studyOverlay.is-open[data-view="author"] .historical-nav)>.tools{
+  position:absolute!important;inset:28px 18px auto auto!important;z-index:106;width:auto!important;
+  min-height:50px!important;padding:0!important;margin:0!important;background:none!important;border:0!important;
+ }
+ body.mobile-beta.desktop-workspace section:has(#studyOverlay.is-open[data-view="author"] .historical-nav)>.tools::before{display:none}
+ body.mobile-beta.desktop-workspace.study-open #studyOverlay.is-open[data-view="author"]:has(.historical-nav){top:0!important;padding-top:28px!important}
+ body.mobile-beta.desktop-workspace #studyOverlay[data-view="author"]:has(.historical-nav) #studyOverlayBody{padding-top:0!important}
+ body.mobile-beta.desktop-workspace.study-open #studyOverlay.is-open[data-view="author"]:has(.historical-nav)>#studyOverlayHeader{
+  padding:3px 54px 3px 0!important;margin-inline:0!important;min-height:50px;
+ }
+}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice:has(.historical-nav)>.voice-title{display:none!important}
+@media (max-width:1099px), (pointer:coarse){
+ body.mobile-beta.beta-light.study-open #studyOverlay.is-open[data-view="author"]:has(.historical-nav)>#studyOverlayHeader{padding-inline:18px 72px!important}
 }
