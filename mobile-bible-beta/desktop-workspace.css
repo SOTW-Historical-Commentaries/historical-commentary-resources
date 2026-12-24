@@ -383,3 +383,19 @@ body.mobile-beta.beta-light :is(#modernReaderHeader,#studyOverlay,#readerSearchM
    behind the fixed chapter footer; restore readable About introduction. */
 :root:has(body.mobile-beta.beta-light){background:#EDF1EE!important;color-scheme:light}
 body.mobile-beta.beta-light #readerMoreModal .modern-panel-desc{color:#52666D!important}
+
+@media (min-width:1100px) and (pointer:fine) {
+ body.mobile-beta.desktop-workspace:not(.study-open):not(.asv-desktop-open) #modernReaderHeader #desktopSwap{display:none!important}
+ body.mobile-beta.desktop-workspace:is(.study-open,.asv-desktop-open) #modernReaderHeader #desktopSwap{
+  display:inline-flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;min-width:44px;max-width:44px;height:44px;padding:0;cursor:pointer;color:#d8e7ec!important
+ }
+ body.mobile-beta.desktop-workspace.beta-light #modernReaderHeader #desktopSwap{color:#234653!important}
+ body.mobile-beta.desktop-workspace.study-open.panes-swapped:not(.asv-desktop-open) .layout>.scripture{grid-column:2!important}
+ body.mobile-beta.desktop-workspace.study-open.panes-swapped:not(.asv-desktop-open) .layout>section[aria-label="Commentary comparison"]{grid-column:1!important}
+ body.mobile-beta.desktop-workspace.asv-desktop-open.panes-swapped #desktopAsvPane{
+  grid-column:2!important;padding:0 0 8px 12px;border-right:none;border-left:1px solid #526b75
+ }
+ body.mobile-beta.desktop-workspace.asv-desktop-open.panes-swapped .layout>:is(.scripture,section[aria-label="Commentary comparison"]){grid-column:1!important}
+ body.mobile-beta.desktop-workspace.asv-desktop-open.panes-swapped #desktopAsvPane .asv-desktop-status:not(.asv-error){display:flex!important;font:13px system-ui}
+ body.mobile-beta.desktop-workspace.asv-desktop-open.panes-swapped #desktopAsvPane .asv-desktop-status button{padding:6px!important;min-height:36px}
+}

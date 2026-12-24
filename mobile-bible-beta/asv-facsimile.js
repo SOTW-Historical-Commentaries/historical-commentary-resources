@@ -95,7 +95,7 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
   if(stale())return;
   holder.replaceChildren(canvas);
   status.textContent='Original scan ready';
-  if(!desktop && matchMedia('(pointer:coarse)').matches){
+  if(desktop ? document.body.classList.contains('panes-swapped') : matchMedia('(pointer:coarse)').matches){
    const w=parseFloat(canvas.style.width),h=parseFloat(canvas.style.height);
    let zoom=1,pinch=null,lastTap=null,tapStart=null,revision=0,timer=0,renderTask=null;
    const label=document.createElement('span'),fit=document.createElement('button');
@@ -113,9 +113,9 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
     const bottom=window.visualViewport?window.visualViewport.offsetTop+window.visualViewport.height:window.innerHeight;
     holder.style.maxHeight=Math.max(120,bottom-holder.getBoundingClientRect().top-status.offsetHeight-28)+'px';
    }
-   requestAnimationFrame(size);
+   if(!desktop)requestAnimationFrame(size);
    function apply(z,x,y,ax,ay){
-    zoom=Math.max(1,Math.min(5,z));ctx.mobileScanZoom=zoom;
+    zoom=Math.max(1,Math.min(5,z));if(!desktop)ctx.mobileScanZoom=zoom;
     canvas.style.width=w*zoom+'px';canvas.style.height=h*zoom+'px';
     canvas.style.margin=zoom>1?'0':'0 auto';
     holder.scrollLeft=zoom===1?0:ax*zoom-x;holder.scrollTop=zoom===1?0:ay*zoom-y;
@@ -150,6 +150,7 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
    // Directional scrolling with short, decaying momentum.
    let drag=null,frame=0;
    function stopGlide(){cancelAnimationFrame(frame);frame=0}
+   if(!desktop){
    holder.style.touchAction='none';
    holder.addEventListener('touchstart',e=>{
     stopGlide();
@@ -211,11 +212,12 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
    },{passive:false});
    holder.addEventListener('touchcancel',()=>{if(pinch)sharpen();pinch=null;tapStart=null;lastTap=null});
    for(const name of ['gesturestart','gesturechange'])holder.addEventListener(name,e=>e.preventDefault(),{passive:false});
+   }
    function preset(z,rightSide){stopGlide();apply(z,0,0,0,0);if(rightSide)holder.scrollLeft=holder.scrollWidth-holder.clientWidth;sharpen()}
    left.onclick=()=>preset(2.5,false);
    right.onclick=()=>preset(2.5,true);
    fit.onclick=()=>preset(1,false);
-   apply(ctx.mobileScanZoom||1,0,0,0,0);
+   apply(desktop?1:ctx.mobileScanZoom||1,0,0,0,0);
    if(zoom>1)sharpen();
   }
   if(fallback)fallback.hidden=true;
@@ -400,7 +402,7 @@ async function stepDesktopAsv(d){
 function drawDesktopAsv(){
  const x=desktopAsv;if(!x)return;const p=x.ctx.index.pages[x.index];if(!validDesktopPage(p))return;
  const serial=++desktopScanGeneration;x.meta.textContent='Page '+(p.printed_page??'unmarked');updateDesktopPageButtons(x);
- x.direct.href=asvScanUrl(x.ctx,p);x.direct.hidden=true;x.status.classList.remove('asv-error');x.status.textContent='';x.area.replaceChildren();x.area.scrollTop=0;
+ x.direct.href=asvScanUrl(x.ctx,p);x.direct.hidden=true;x.status.classList.remove('asv-error');x.status.removeAttribute('style');x.status.textContent='';x.area.replaceChildren();x.area.scrollTop=x.area.scrollLeft=0;
  renderAsvCanvas(x.ctx,p,x.area,x.status,1,0,x.direct,{stale:()=>desktopAsv!==x||serial!==desktopScanGeneration||!x.area.isConnected}).then(()=>{if(desktopAsv===x&&serial===desktopScanGeneration)x.status.classList.toggle('asv-error',!x.direct.hidden)});
 }
 async function followDesktopAsv(ref){

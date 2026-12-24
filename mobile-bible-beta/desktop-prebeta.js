@@ -54,18 +54,32 @@ controls.forEach((control,i)=>control.addEventListener('change',async()=>{
   if(generation===navigationGeneration){nav.removeAttribute('aria-busy');sync();}
  }
 }));
+const swap=document.createElement('button');
+swap.type='button';
+swap.id='desktopSwap';
+swap.className='header-icon';
+swap.title='Swap panes';
+swap.setAttribute('aria-label',swap.title);
+swap.setAttribute('aria-pressed','false');
+swap.innerHTML='<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18l-4-4M21 16H3l4 4"/></svg>';
+swap.addEventListener('click',()=>{
+ const swapped=document.body.classList.toggle('panes-swapped');
+ swap.setAttribute('aria-pressed',String(swapped));
+});
 const observer=new MutationObserver(sync);
 function apply(){
  if(media.matches===active)return;
  active=media.matches;document.body.classList.toggle('desktop-workspace',active);
  if(active){
  line.insertBefore(nav,line.firstChild);nav.hidden=false;nav.style.removeProperty('display');
+ edition.before(swap);
  panel.append(empty);empty.hidden=false;
  betaClose.textContent='✕ Clear';betaClose.setAttribute('aria-label','Clear selected verse and study tools');
  anchors.forEach(({node,marker})=>{node.before(marker);edition.before(node)});
  keys.forEach(key=>{const node=document.getElementById(key);if(node)observer.observe(node,{childList:true,subtree:true,attributes:true})});
  sync();
  }else{
+ swap.remove();
  observer.disconnect();nav.remove();empty.remove();betaClose.textContent='✕ Close';betaClose.setAttribute('aria-label','Close study tools and return to Scripture');anchors.forEach(({node,marker})=>{if(marker.parentNode)marker.replaceWith(node)});
  }
 }
