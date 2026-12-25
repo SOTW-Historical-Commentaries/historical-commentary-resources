@@ -16,5 +16,21 @@ async function resolve(books,p,count,delta,load){
  if(!data||!Number.isInteger(data.count)||data.count<1)throw Error("Destination chapter unavailable");
  return {...t,verse:t.verse==="last"?data.count:t.verse,chapterData:data};
 }
-root.SOTWCommentaryVerseNav={adjacent,resolve};
+// Use each published scope's first visible route. An overlap ending does
+// not introduce a new entry. Co-located entries open together in the reader.
+function chapterSteps(verse,count,entriesAt){
+ const steps={'-1':null,1:null};
+ if(!Number.isInteger(count)||!Number.isInteger(verse)||verse<1||verse>count)return steps;
+ const first=new Map();
+ for(let v=1;v<=count;v++){
+  for(const id of entriesAt(v))if(!first.has(id))first.set(id,v);
+ }
+ const anchor=Math.max(0,...entriesAt(verse).map(id=>first.get(id)))||verse;
+ for(const start of first.values()){
+  if(start<anchor)steps[-1]=start;
+  if(start>anchor){steps[1]=start;break;}
+ }
+ return steps;
+}
+root.SOTWCommentaryVerseNav={adjacent,resolve,chapterSteps};
 })(globalThis);

@@ -511,3 +511,10 @@ body.mobile-beta #studyOverlay #studyOverlayBody .word-sequence-nav button,
 body.mobile-beta .modal-scrim .modal-head button.modal-close{
  background:transparent!important;border:none!important;box-shadow:none!important;color:var(--reader-control-ink)!important;
 }
+
+@media (prefers-reduced-motion: no-preference){
+ body.mobile-beta #studyOverlayBody .jacob-tabs .jacob-tab.scope-moving[aria-selected="true"]::after{
+  animation:scope-underline 150ms ease-out;
+ }
+}
+@keyframes scope-underline{from{transform:translateX(var(--scope-offset))}to{transform:translateX(0)}}

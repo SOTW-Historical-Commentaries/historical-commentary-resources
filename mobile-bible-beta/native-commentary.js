@@ -325,8 +325,19 @@ function mountScopeTabs(ctx,book,chapter,historical){
    tab.setAttribute('aria-controls',panel.id);panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby',tab.id);
    if(introOnly){tab.removeAttribute('role');panel.setAttribute('role','region');}
    tab.addEventListener('click',()=>{
+    const previous=items.find(i=>i.tab.getAttribute('aria-selected')==='true')?.tab;
     if(intro)intro.setOpen(!introOnly||!intro.details.open);else ctx.activeIntro?.setOpen(false);
     sync();
+    if(!previous||previous===tab||tab.getAttribute('aria-selected')!=='true')return;
+    for(const item of items){
+     item.tab.classList.remove('scope-moving');
+     item.panel.getAnimations?.().filter(a=>a.id==='scope-in').forEach(a=>a.cancel());
+    }
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches||!panel.animate)return;
+    const shift=previous.getBoundingClientRect().left-tab.getBoundingClientRect().left;
+    tab.style.setProperty('--scope-offset',shift+'px');
+    tab.classList.add('scope-moving');
+    panel.animate([{opacity:.65},{opacity:1}],{id:'scope-in',duration:115,easing:'ease-out'});
    });
   }
   if(items.length){const dot=element('span','jacob-tab-dot','·');dot.setAttribute('aria-hidden','true');tabs.append(dot)}
