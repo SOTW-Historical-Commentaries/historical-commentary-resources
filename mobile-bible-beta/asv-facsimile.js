@@ -81,7 +81,10 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
   const page=await pdf.getPage(number);
   if(stale())return;
   const natural=page.getViewport({scale:1});
-  const baseWidth=desktop?Math.max(100,holder.clientWidth-2):Math.max(230,Math.min(window.innerWidth-58,680));
+  // Extra pane space expands the viewport only. Keep the original page
+  // width at every zoom level, including Double Column and manual zoom.
+  const room=desktop ? parseFloat(getComputedStyle(holder).getPropertyValue('--asv-column-room'))||0 : 0;
+  const baseWidth=desktop?Math.max(100,holder.clientWidth-Math.round(window.innerWidth*room/100)-2):Math.max(230,Math.min(window.innerWidth-58,680));
   const factor=Math.min(1.8,window.devicePixelRatio||1);
   const viewport=page.getViewport({scale:baseWidth/natural.width*scale*factor});
   const canvas=document.createElement('canvas');

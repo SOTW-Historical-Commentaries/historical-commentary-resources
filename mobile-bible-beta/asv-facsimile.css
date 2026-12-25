@@ -44,6 +44,10 @@
 @media(min-width:1100px) and (pointer:fine){
 .mobile-beta.asv-desktop-open main{max-width:none!important;padding:12px 20px 0!important}
 .mobile-beta.asv-desktop-open .layout{grid-template-columns:minmax(0,1fr) calc((100% - 16px) * .3 + 16px)!important;gap:16px!important;position:relative;align-items:start!important}
+.mobile-beta.asv-desktop-open.panes-swapped .layout{
+ --asv-column-room:5; /* percentage of viewport width reserved for panning */
+ grid-template-columns:minmax(0,1fr) calc((100% - 16px) * .3 + 16px + var(--asv-column-room) * 1vw)!important
+}
 .mobile-beta.asv-desktop-open #desktopAsvPane{grid-column:1;grid-row:1;min-width:0;display:flex;flex-direction:column;gap:4px;height:var(--asv-workspace-height,calc(100svh - 160px));overflow:hidden;padding:0 14px 8px 0;border-right:1px solid #526b75;box-sizing:border-box}
 .mobile-beta.asv-desktop-open .layout>.scripture{grid-column:2!important;grid-row:1!important;min-width:0!important}
 .mobile-beta.asv-desktop-open .layout>section[aria-label="Commentary comparison"]{display:none!important}
