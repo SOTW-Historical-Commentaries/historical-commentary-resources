@@ -276,13 +276,34 @@ if(typeof state==='undefined'||typeof searchInput==='undefined'||
  typeof betaOpen==='undefined'||typeof modernCommentaryMenu==='undefined')return;
 
 const cache=new Map();
-function sourceJson(url){
+// Persist only validated responses from this immutable Topics revision.
+async function readTopicFile(url,validate){
+ const pinned=/\/[a-f0-9]{40}\/data\/topics\/nave-torrey\/reader\/v1\/$/.test(TOPICS)&&
+  url.startsWith(TOPICS)&&/^[\w/-]+\.json$/.test(url.slice(TOPICS.length));
+ let store;
+ if(pinned){
+  try{
+   store=await caches.open('sotw-bible-topics-v1');
+   const saved=await store.match(url);
+   if(saved){
+    try{return validate(await saved.json())}
+    catch{await store.delete(url)}
+   }
+  }catch{/* Storage is optional. Continue with the original network path. */}
+ }
+ const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),18000);
+ try{
+  const response=await fetch(url,{cache:'no-store',signal:controller.signal});
+  if(!response.ok)throw Error('HTTP '+response.status);
+  const copy=store&&response.status===200&&!response.redirected&&response.url===url?response.clone():null;
+  const data=validate(await response.json());
+  if(copy)store.put(url,copy).catch(()=>{});
+  return data;
+ }finally{clearTimeout(timeout)}
+}
+function sourceJson(url,validate){
  if(!cache.has(url)){
-  const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),18000);
-  const pending=fetch(url,{cache:'no-store',signal:controller.signal}).then(r=>{
-   if(!r.ok)throw Error('HTTP '+r.status);
-   return r.json();
-  }).catch(e=>{cache.delete(url);throw e}).finally(()=>clearTimeout(timeout));
+  const pending=readTopicFile(url,validate).catch(e=>{cache.delete(url);throw e});
   cache.set(url,pending);
  }
  return cache.get(url);
@@ -290,18 +311,23 @@ function sourceJson(url){
 let topicIndex=null;
 async function reverseIndex(book){
  const path='index/by-scripture/'+book+'.json';
- const manifest=await sourceJson(TOPICS+'manifest.json');
- if(manifest.schema!=='sotw-topics-neuu-manifest/1.0.0'||!Array.isArray(manifest.files))throw Error('Unexpected topic manifest');
+ const manifest=await sourceJson(TOPICS+'manifest.json',manifest=>{
+  if(manifest.schema!=='sotw-topics-neuu-manifest/1.0.0'||!Array.isArray(manifest.files))throw Error('Unexpected topic manifest');
+  return manifest;
+ });
  if(!manifest.files.some(f=>f.path===path))return {schema:'sotw-topics-scripture-index/1.0.0',book_code:book,verses:{},chapter_scopes:{}};
- const data=await sourceJson(TOPICS+path);
- if(data.schema!=='sotw-topics-scripture-index/1.0.0'||data.book_code!==book||!data.verses)throw Error('Unexpected reverse index');
+ const data=await sourceJson(TOPICS+path,data=>{
+  if(data.schema!=='sotw-topics-scripture-index/1.0.0'||data.book_code!==book||!data.verses)throw Error('Unexpected reverse index');
+  return data;
+ });
  return data;
 }
 async function topicsIndex(){
  if(topicIndex)return topicIndex;
- const data=await sourceJson(TOPICS+'index/topics.json');
- if(data.schema!=='sotw-topics-search-index/1.0.0'||!Array.isArray(data.topics))
-  throw Error('Unexpected topics index');
+ const data=await sourceJson(TOPICS+'index/topics.json',data=>{
+  if(data.schema!=='sotw-topics-search-index/1.0.0'||!Array.isArray(data.topics))throw Error('Unexpected topics index');
+  return data;
+ });
  topicIndex=data.topics.filter(isReaderTopic);return topicIndex;
 }
 function el(tag,cls,value){
@@ -542,7 +568,11 @@ function expandList(parent,rows,render,visibleCount=4){
  }
 }
 async function loadTopicSections(member){
- const shard=await sourceJson(TOPICS+member.shard);
+ const shard=await sourceJson(TOPICS+member.shard,data=>{
+  if(data?.schema!=='sotw-topics-neuu-shard/1.0.0'||!Array.isArray(data.topics)||
+     !data.topics.some(t=>t.id===member.id))throw Error('Missing topic');
+  return data;
+ });
  const row=shard?.topics?.find(t=>t.id===member.id);
  if(shard?.schema!=='sotw-topics-neuu-shard/1.0.0'||!row)throw Error('Missing topic');
  return readerSections(row);

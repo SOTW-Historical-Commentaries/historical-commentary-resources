@@ -477,3 +477,10 @@
  .mobile-beta #sotwReturnGroup,.mobile-beta #sotwTrail{margin-top:0!important;margin-bottom:0!important;min-height:44px!important}
  .mobile-beta #sotwReturnToPassage,.mobile-beta #sotwTrailOpen,.mobile-beta #sotwReturnDismiss,.mobile-beta #sotwTrailDismiss{min-height:44px!important;padding-block:0!important}
 }
+
+/* Instant feedback only on controls. Leave text, scan surfaces and focus rings alone. */
+@media (max-width:1099px), (pointer:coarse) {
+ body.mobile-beta :is(button:enabled,summary):not([aria-disabled="true"],.reader-verse):active {
+  box-shadow:inset 0 0 0 100vmax rgba(70,155,225,.15)!important;
+ }
+}

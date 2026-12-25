@@ -561,7 +561,7 @@ body.mobile-beta{background:#10171c;color:#d4dce0;font-family:system-ui,-apple-s
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:wght@400&amp;family=M+PLUS+1p:wght@300;400;500;700&amp;display=swap">
 
 <link rel="stylesheet" href="./study-ux-repair.css?v=20261118-reader162">
-<link rel="stylesheet" href="./discovery-integrations.css?v=20261128-spacing1">
+<link rel="stylesheet" href="./discovery-integrations.css?v=20261224-polish1">
 <link rel="stylesheet" href="./universal-search.css?v=20261128-accent1">
 <link rel="stylesheet" href="./desktop-workspace.css?v=20261224-controls1">
 <link rel="stylesheet" href="./chapter-navigation.css?v=20261129-footer4">
@@ -1675,6 +1675,15 @@ function readerInfoShow(target){
 function openReaderInformation(path,origin){
  return openReaderInformationTarget(readerLibraryTargets.get(path),origin);
 }
+// Animate the existing scroll pane only after an in-place navigation succeeds.
+function readerLevelMotion(pane,back=false){
+ if(!pane.animate||document.body.classList.contains('desktop-workspace')||
+    matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ if(pane===studyOverlayBody&&studyOverlay.getAnimations().some(a=>a.playState==='running'))return;
+ pane.animate([{transform:'translateX('+(back?-9:9)+'px)',opacity:.88},
+               {transform:'translateX(0)',opacity:1}],
+              {id:'reader-level',duration:135,easing:'ease-out'});
+}
 function openReaderInformationTarget(target,origin){
  if(!target||!readerInfoScroll.contains(target))return false;
  const panel=readerInfoScroll;
@@ -1687,6 +1696,7 @@ function openReaderInformationTarget(target,origin){
  syncMoreAppearance();moreModal.veil.classList.add('is-open');
  target.querySelector(':scope > summary')?.focus({preventScroll:true});
  resetReaderInfoScroll(0,reset);
+ if(readerInfoTrail.length)readerLevelMotion(panel);
  return true;
 }
 function readerInfoGoBack(){
@@ -1696,6 +1706,7 @@ function readerInfoGoBack(){
   readerInfoShow(previous.target);
   previous.origin?.focus({preventScroll:true});
   resetReaderInfoScroll(previous.scroll,reset);
+  readerLevelMotion(readerInfoScroll,true);
  }
  else{
   moreModal.veil.classList.remove('is-open');
@@ -2221,7 +2232,9 @@ function hideStudyLayer(){clearJacobShare();studyView='verse';studyOverlay.datas
 studyOverlayBack.addEventListener('click',()=>{
  if(studyView==='author'){
   if(activeAuthor?.entryRoute==='scripture'){betaCloseSheet();return;}
-  displayCommentaryChooser();return;
+  displayCommentaryChooser();
+  if(studyView==='choices')readerLevelMotion(studyOverlayBody,true);
+  return;
  }
  hideStudyLayer();
 });
@@ -2456,7 +2469,7 @@ function displayCommentaryChooser(){
   const b=document.createElement('button');b.type='button';b.className='available-author';
   const left=document.createElement('span');left.textContent=author.name;
   const right=document.createElement('small');right.textContent=author.kind==='Pastoral Commentary'?'Pastoral':author.kind==='Chapter Introduction'?'Context':'Read';
-  b.append(left,right);b.addEventListener('click',()=>openAuthorCommentary(author));
+  b.append(left,right);b.addEventListener('click',()=>openAuthorCommentary(author,true));
   const row=document.createElement('div');row.className='commentary-author-row';row.append(b);studyOverlayBody.append(row);
  }
 
@@ -2504,7 +2517,7 @@ function createVisibleAuthorCard(name,kind){
  c.el.querySelector('.source-chip').textContent=kind;
  $('voices').append(c.el);return c.body;
 }
-async function openAuthorCommentary(author){
+async function openAuthorCommentary(author,fromChooser=false){
  activeAuthor=author;openStudyLayer('author',author.name);
  const voice=$('voices');studyOverlayBody.replaceChildren(voice);voice.replaceChildren();
  const gen=++state.generation;const verseKey=state.book+'.'+state.chapter;
@@ -2616,6 +2629,7 @@ async function openAuthorCommentary(author){
   };
   syncShare();
   globalThis.SOTWNativeCommentary?.mountJacobTabs?.(ctx,bookControl,chapterControl);
+  if(fromChooser&&body.querySelector('.native-commentary'))readerLevelMotion(studyOverlayBody);
   // Trail restoration must wait for the same disclosures and preview buttons.
   await Promise.all(doctrineReady);
   return;
@@ -2642,6 +2656,7 @@ async function openAuthorCommentary(author){
    scopes.push({start:entry.passage_start,end:entry.passage_end});
   }
   ctx.setPreviewScopes(scopes);
+  if(fromChooser&&scopes.length)readerLevelMotion(studyOverlayBody);
   if(scopes.length===1)ctx.returnLabel=commentaryPassageKind(scopes[0].start,scopes[0].end);
   globalThis.SOTWNativeCommentary?.mountHistoricalTabs?.(ctx,scopes,bookInfo().name);
   const toggle=ctx.root.querySelector('.commentary-intro[open]>summary');if(toggle)toggle.textContent=ctx.returnLabel;
@@ -2930,7 +2945,7 @@ function appendJacobDoctrineBadge(parent,entry,generation){
  }).catch(()=>{/* No validated mapping means no badge; never invent one. */});
 }
 </script>
-<script src="./asv-facsimile.js?v=20261224-width1"></script>
+<script src="./asv-facsimile.js?v=20261224-polish1"></script>
 <script>
 
 /* v0.7 translation-anchored dropdown matching passage navigation */
@@ -2952,7 +2967,7 @@ editionModal.veil.addEventListener('click',event=>{
 },true);
 </script>
 <script src="./study-ux-repair.js?v=20261207-sharelast"></script>
-<script src="./discovery-integrations.js?v=20261224-scopetabs1"></script>
+<script src="./discovery-integrations.js?v=20261224-polish1"></script>
 <script src="./reader-return.js?v=20261128-finalnav1"></script>
 <script src="./jacob-search.js?v=20261224-controls1"></script>
 <script src="./reader-trail.js?v=20261218-doctrine1"></script>

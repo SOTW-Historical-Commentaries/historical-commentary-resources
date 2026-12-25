@@ -65,7 +65,15 @@ function ensureAsvPdfLib(){
  }).catch(e=>{asvPdfLibPromise=null;throw e});
  return asvPdfLibPromise;
 }
-async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop=null){
+// Only cross a column boundary on an explicit single-column page turn.
+function asvTurnColumn(holder,d){
+ const column=holder.dataset.scanColumn;
+ if(d===1&&column==='2')return 1;
+ if(d===-1&&column==='1')return 2;
+ return 0;
+}
+async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop=null,turnColumn=0){
+ delete holder.dataset.scanColumn;
  const stale=()=>desktop?desktop.stale():serial!==asvRenderSerial||!holder.isConnected;
  try{
   const lib=await ensureAsvPdfLib();
@@ -118,6 +126,7 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
    }
    if(!desktop)requestAnimationFrame(size);
    function apply(z,x,y,ax,ay){
+    delete holder.dataset.scanColumn;
     zoom=Math.max(1,Math.min(5,z));if(!desktop)ctx.mobileScanZoom=zoom;
     canvas.style.width=w*zoom+'px';canvas.style.height=h*zoom+'px';
     canvas.style.margin=zoom>1?'0':'0 auto';
@@ -216,12 +225,22 @@ async function renderAsvCanvas(ctx,p,holder,status,scale,serial,fallback,desktop
    holder.addEventListener('touchcancel',()=>{if(pinch)sharpen();pinch=null;tapStart=null;lastTap=null});
    for(const name of ['gesturestart','gesturechange'])holder.addEventListener(name,e=>e.preventDefault(),{passive:false});
    }
-   function preset(z,rightSide){stopGlide();apply(z,0,0,0,0);if(rightSide)holder.scrollLeft=holder.scrollWidth-holder.clientWidth;sharpen()}
+   function preset(z,rightSide){
+    stopGlide();apply(z,0,0,0,0);
+    if(z===2.5)holder.dataset.scanColumn=rightSide?'2':'1';
+    if(rightSide)holder.scrollLeft=holder.scrollWidth-holder.clientWidth;
+    sharpen();
+   }
    left.onclick=()=>preset(2.5,false);
    right.onclick=()=>preset(2.5,true);
    fit.onclick=()=>preset(1,false);
-   apply(desktop?1:ctx.mobileScanZoom||1,0,0,0,0);
-   if(zoom>1)sharpen();
+   if(turnColumn)preset(2.5,turnColumn===2);
+   else{
+    apply(desktop?1:ctx.mobileScanZoom||1,0,0,0,0);
+    // The existing mobile restore starts on the left at the saved zoom.
+    if(!desktop&&zoom===2.5)holder.dataset.scanColumn='1';
+    if(zoom>1)sharpen();
+   }
   }
   if(fallback)fallback.hidden=true;
  }catch(err){
@@ -244,7 +263,7 @@ function asvHumanRange(from,to){
  if(a.name===b.name)return a.name+' '+a.chapter+':'+a.verse+' – '+b.chapter+':'+b.verse;
  return a.name+' '+a.chapter+':'+a.verse+' – '+b.name+' '+b.chapter+':'+b.verse;
 }
-function renderAsvScanPage(ctx,i){
+function renderAsvScanPage(ctx,i,turnColumn=0){
  const p=ctx.index.pages[i];
  if(!p||p.type!=='scripture'||!p.volume||!Number.isInteger(p.volume_pdf_page))return;
  const serial=++asvRenderSerial;
@@ -269,7 +288,7 @@ function renderAsvScanPage(ctx,i){
  async function step(d){
   if(busy)return;
   const target=d<0?before:after;
-  if(valid(target)){renderAsvScanPage(ctx,target);return}
+  if(valid(target)){renderAsvScanPage(ctx,target,asvTurnColumn(canvasArea,d));return}
   const book=BOOKS[bookPos+d];if(!book)return;
   busy=true;const oldPrev=prev.disabled,oldNext=next.disabled;prev.disabled=next.disabled=true;
   try{
@@ -278,7 +297,7 @@ function renderAsvScanPage(ctx,i){
    const ids=adjacent.index.pages.map((p,i)=>validDesktopPage(p)?i:-1).filter(i=>i>=0);
    const i=d>0?ids[0]:ids[ids.length-1];
    if(!Number.isInteger(i))throw Error('No mapped page');
-   renderAsvScanPage({...adjacent,mobileScanZoom:ctx.mobileScanZoom},i);
+   renderAsvScanPage({...adjacent,mobileScanZoom:ctx.mobileScanZoom},i,asvTurnColumn(canvasArea,d));
   }catch(_){if(root.isConnected){const error=document.createElement('p');error.className='asv-metadata';error.textContent='Adjacent book scan unavailable. Please retry.';nav.after(error)}}
   finally{busy=false;prev.disabled=oldPrev;next.disabled=oldNext}
  }
@@ -298,7 +317,7 @@ function renderAsvScanPage(ctx,i){
  root.append(meta,nav,canvasArea,status,direct);
  studyOverlayBody.append(root);
  ctx.pageIndex=i;
- renderAsvCanvas(ctx,p,canvasArea,status,1,serialRun,direct);
+ renderAsvCanvas(ctx,p,canvasArea,status,1,serialRun,direct,null,turnColumn);
 }
 asvScanButton.addEventListener('click',()=>{
  if(state.edition!=='ASV1901'||!activeAsvScan)return;
@@ -369,8 +388,17 @@ function openDesktopAsv(ctx){
  desktopAsvIndexes.set(ctx.index.book_code,ctx);
  desktopAsv={root,ctx,index:ctx.pageIndex,meta,prev,next,area,status,direct,observer,book:state.book,chapter:state.chapter,edition:state.edition,verse:modernStudyVerse,scroll:readerView.scrollTop,studyScroll:document.getElementById('studyBodyScroll')?.scrollTop||0,busy:false,moved:false};
  document.querySelector('.layout').prepend(root);document.body.classList.add('asv-desktop-open');
- function sizeWorkspace(){if(desktopAsv?.root!==root)return;document.body.style.setProperty('--asv-workspace-height',Math.max(240,window.innerHeight-root.getBoundingClientRect().top-4)+'px')}
- sizeWorkspace();width=area.clientWidth;observer.observe(area);markDesktopPages(desktopAsv);drawDesktopAsv();close.focus({preventScroll:true});
+ // The scan area has a fixed height, so observing it alone misses a
+ // height-only window resize. Let CSS track the viewport and remeasure
+ // the top inset when the reader header wraps.
+ const viewportUnit=CSS.supports('height','100dvh')?'100dvh':'100vh';
+ function sizeWorkspace(){
+  if(desktopAsv?.root!==root)return;
+  const inset=root.getBoundingClientRect().top+4;
+  document.body.style.setProperty('--asv-workspace-height','max(240px, calc('+viewportUnit+' - '+inset+'px))');
+ }
+ sizeWorkspace();width=area.clientWidth;observer.observe(area);observer.observe(modernHeader);
+ markDesktopPages(desktopAsv);drawDesktopAsv();close.focus({preventScroll:true});
 }
 function desktopAsvNeighbor(x,d){
  for(let i=x.index+d;i>=0&&i<x.ctx.index.pages.length;i+=d){if(validDesktopPage(x.ctx.index.pages[i]))return i}
@@ -397,16 +425,16 @@ async function stepDesktopAsv(d){
   if(prior.book!==book)await loadBook(false);else if(prior.chapter!==chapter){document.getElementById('chapter').value=String(chapter);await loadChapter(false)}
   if(desktopAsv!==x)return;
   if(!desktopReaderReady()||state.book!==book||state.chapter!==chapter||!modernSourceVerse(verse))throw Error('Mapped Scripture unavailable');
-  x.ctx=ctx;x.index=i;x.moved=true;markDesktopPages(x);chooseVerse(verse);modernJumpToVerse(verse);drawDesktopAsv();
+  x.ctx=ctx;x.index=i;x.moved=true;markDesktopPages(x);chooseVerse(verse);modernJumpToVerse(verse);drawDesktopAsv(asvTurnColumn(x.area,d));
  }catch(_){
   if(desktopAsv===x){if(changed&&state.edition===prior.edition){Object.assign(state,prior);document.getElementById('book').value=prior.book;fillNumbers(document.getElementById('chapter'),BOOKS.find(b=>b.code===prior.book).chapterCount,prior.chapter);fillNumbers(document.getElementById('verse'),Number(prior.index?.verse_count||prior.bible?.verses.length||1),prior.verse);renderBible();chooseVerse(prior.verse);readerView.scrollTop=prior.scroll}x.status.textContent='Could not open the mapped Scripture page.';x.status.classList.add('asv-error')}
  }finally{requestAnimationFrame(()=>requestAnimationFrame(()=>{if(desktopAsv===x){x.busy=false;updateDesktopPageButtons(x)}}))}
 }
-function drawDesktopAsv(){
+function drawDesktopAsv(turnColumn=0){
  const x=desktopAsv;if(!x)return;const p=x.ctx.index.pages[x.index];if(!validDesktopPage(p))return;
  const serial=++desktopScanGeneration;x.meta.textContent='Page '+(p.printed_page??'unmarked');updateDesktopPageButtons(x);
  x.direct.href=asvScanUrl(x.ctx,p);x.direct.hidden=true;x.status.classList.remove('asv-error');x.status.removeAttribute('style');x.status.textContent='';x.area.replaceChildren();x.area.scrollTop=x.area.scrollLeft=0;
- renderAsvCanvas(x.ctx,p,x.area,x.status,1,0,x.direct,{stale:()=>desktopAsv!==x||serial!==desktopScanGeneration||!x.area.isConnected}).then(()=>{if(desktopAsv===x&&serial===desktopScanGeneration)x.status.classList.toggle('asv-error',!x.direct.hidden)});
+ renderAsvCanvas(x.ctx,p,x.area,x.status,1,0,x.direct,{stale:()=>desktopAsv!==x||serial!==desktopScanGeneration||!x.area.isConnected},turnColumn).then(()=>{if(desktopAsv===x&&serial===desktopScanGeneration)x.status.classList.toggle('asv-error',!x.direct.hidden)});
 }
 async function followDesktopAsv(ref){
  const x=desktopAsv;if(!x||x.busy)return;
