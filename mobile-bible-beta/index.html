@@ -2239,7 +2239,13 @@ studyOverlayBack.addEventListener('click',()=>{
   if(studyView==='choices')readerLevelMotion(studyOverlayBody,true);
   return;
  }
+ const previous=studyView;
  hideStudyLayer();
+ if(['choices','source-forms','dictionary','lexical'].includes(previous)){
+  for(const item of [modernCommentaryMenu,$('originalLanguageEntry'),betaWordDetail]){
+   if(item?.offsetHeight)readerLevelMotion(item,true);
+  }
+ }
 });
 
 let historicalOpeningSequence=0;
@@ -2477,7 +2483,10 @@ renderVoices=function(){
  const name=document.createElement('strong');name.textContent='Commentary';
  const count=document.createElement('small');count.textContent=availableAuthors.length+' available  ›';
  launch.append(name,count);
- launch.addEventListener('click',()=>displayCommentaryChooser());
+ launch.addEventListener('click',()=>{
+  displayCommentaryChooser();
+  if(studyView==='choices')readerLevelMotion(studyOverlayBody);
+ });
  if(availableAuthors.length)modernCommentaryMenu.append(launch);
  historicalAddOpeningAuthors(openingSequence,state.book,state.chapter,launch,count);
 };
@@ -2724,7 +2733,7 @@ function renderFullLexical(){
  if(Array.isArray(longer)&&longer.length)appendLexicalLine(wrap,'Additional lexical details',longer.join('\n'));
  const supplemental=row.definitions?.supplemental_source_authored;
  if(typeof supplemental==='string')appendLexicalLine(wrap,'Additional notes',supplemental);
- studyOverlayBody.append(wrap);
+ studyOverlayBody.append(wrap);readerLevelMotion(studyOverlayBody);
 }
 /* Fetch only the selected word's linked Strong's entry. No raw Strong's list is displayed. */
 betaLexicon=async function(id,request,english){
@@ -2822,7 +2831,7 @@ function showWebsterDictionary(english){
  credit.append(document.createTextNode('Noah Webster (1828) · Digital transcription CC BY-SA 4.0 · '));
  const license=document.createElement('a');license.href=WEBSTER_1828_LICENSE;license.target='_blank';
  license.rel='noopener noreferrer';license.textContent='Source & license';
- credit.append(license);studyOverlayBody.append(credit);
+ credit.append(license);studyOverlayBody.append(credit);readerLevelMotion(studyOverlayBody);
 }
 function offerWebster1828(english,request){
  if(request!==modernStudyRequest||!document.body.classList.contains('study-open'))return;
@@ -2997,7 +3006,7 @@ editionModal.veil.addEventListener('click',event=>{
  if(event.target===editionModal.veil)event.stopImmediatePropagation();
 },true);
 </script>
-<script src="./study-ux-repair.js?v=20261207-sharelast"></script>
+<script src="./study-ux-repair.js?v=20261225-tools1"></script>
 <script src="./discovery-integrations.js?v=20261224-polish1"></script>
 <script src="./reader-return.js?v=20261128-finalnav1"></script>
 <script src="./jacob-search.js?v=20261224-controls1"></script>
@@ -3008,7 +3017,7 @@ editionModal.veil.addEventListener('click',event=>{
 <script src="./desktop-prebeta.js?v=20261224-controls1"></script>
 <script src="./chapter-navigation.js?v=20261129-footer4"></script>
 <script src="./title-page.js?v=20261130-title4"></script>
-<script src="./outline-mode.js?v=20261225-navigation1"></script>
+<script src="./outline-mode.js?v=20261225-tools1"></script>
 <script src="../mobile-bible-beta/verse-word-preview.js?v=20261218-preview1"></script>
 </body>
 </html>

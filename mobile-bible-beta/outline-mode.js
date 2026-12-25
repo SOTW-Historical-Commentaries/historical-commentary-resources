@@ -78,7 +78,7 @@ panel.addEventListener("scroll",()=>{clearTimeout(scrollTimer);scrollTimer=setTi
 function readKey(){return state.book+"."+state.chapter+"."+state.verse+"."+state.edition}
 function hideStudy(){modernStudyVerse=0;betaCloseSheet();pane.querySelectorAll(".is-studying").forEach(el=>el.classList.remove("is-studying"))}
 function controls(inert){/* Keep ordinary Scripture selectors available; they exit outline before navigating. */}
-function close(restore=true,focus=true){if(!active)return;turn?.cancel();if(bookData)persist();clearTimeout(scrollTimer);++generation;active=false;panel.hidden=true;pane.inert=false;controls(false);document.body.classList.remove("outline-mode");syncToggle(false);if(restore&&readAnchor?.key===readKey())pane.scrollTop=readAnchor.scroll;if(focus)toggle.focus({preventScroll:true});}
+function close(restore=true,focus=true){if(!active)return;turn?.cancel();top.style.visibility='';if(bookData)persist();clearTimeout(scrollTimer);++generation;active=false;panel.hidden=true;pane.inert=false;controls(false);document.body.classList.remove("outline-mode");syncToggle(false);if(restore&&readAnchor?.key===readKey())pane.scrollTop=readAnchor.scroll;if(focus)toggle.focus({preventScroll:true});}
 async function json(url){const response=await fetch(url,{cache:"no-cache"});if(!response.ok)throw Error("HTTP "+response.status);return response.json()}
 function parseId(id){const m=/^([A-Z0-9]{3})\.(\d+)\.(\d+)$/.exec(id||"");if(!m)return null;return {book:m[1],chapter:Number(m[2]),verse:Number(m[3])}}
 function rank(p){return p.chapter*1000+p.verse}
@@ -123,19 +123,26 @@ async function navigate(item){if(busy||!active)return;const start=parseId(item.r
 let turn;
 function revealPage(target,back){
  if(!target.animate||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
- const angle=back?-23:23,origin=back?'right center':'left center';
+ const angle=back?-23:23,origin=(back?'right':'left')+(document.body.classList.contains('desktop-workspace')?' center':' top');
  turn=target.animate([
   {transformOrigin:origin,transform:'perspective(1300px) rotateY('+angle+'deg)',opacity:.84},
   {transformOrigin:origin,transform:'perspective(1300px) rotateY(0deg)',opacity:1}
- ],{id:'outline-turn',duration:195,easing:'cubic-bezier(.2,.65,.25,1)'});
+ ],{id:'outline-turn',fill:'backwards',duration:195,easing:'cubic-bezier(.2,.65,.25,1)'});
 }
+let toggleRequest=0;
 toggle.addEventListener("click",async()=>{
  if(busy)return;
+ const request=++toggleRequest;
  turn?.cancel();
  if(active){close();revealPage(pane,true);return}
+ // Keep the status visible while fetching, but never paint a full-size title
+ // before the incoming page is positioned at the start of the turn.
  const start=generation;
+ top.style.visibility=document.body.classList.contains('desktop-workspace')?'':'hidden';
  await open();
- if(active&&bookData&&generation===start+1)revealPage(panel,false);
+ if(request!==toggleRequest||!active)return;
+ top.style.visibility='';
+ if(bookData&&generation===start+1)revealPage(panel,false);
 });
 // Passage navigation is authoritative, regardless of whether it starts from
 // the mobile name, chevron, desktop selectors, search, or a programmatic route.

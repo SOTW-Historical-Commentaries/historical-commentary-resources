@@ -18,6 +18,27 @@
   let languageGeneration=0;
   let currentSourceWord=null;
   let resumeWordByWord=false;
+  function revealWords(list){
+    if(!list.isConnected||!list.animate||document.body.classList.contains('desktop-workspace')||
+       matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    // One soft edge travels down the visible list. No timers or per-row delays.
+    const height=list.offsetHeight,span=Math.min(height,studyOverlayBody.clientHeight);
+    if(!span)return;
+    const frames=[{opacity:.28},{opacity:1}];
+    if(CSS.supports('mask-image','linear-gradient(black,transparent)')){
+      const maskImage='linear-gradient(black '+height+'px, transparent '+(height+span)+'px)';
+      const maskSize='100% '+(2*height+span)+'px';
+      Object.assign(frames[0],{maskImage,maskSize,maskPosition:'0px -'+(height+span)+'px'});
+      Object.assign(frames[1],{maskImage,maskSize,maskPosition:'0px '+(span-height)+'px'});
+    }
+    const reveal=list.animate(frames,{id:'word-reveal',duration:440,easing:'ease-out'});
+    const finish=()=>reveal.cancel();
+    list.addEventListener('focusin',finish,{once:true});
+    list.addEventListener('pointerdown',finish,{once:true});
+    reveal.finished.catch(()=>{}).then(()=>{
+      list.removeEventListener('focusin',finish);list.removeEventListener('pointerdown',finish);
+    });
+  }
   let dictionaryReturnToAtlas=false;
   let atlasReturn=null;
   // Publisher BSB IDs may include zero padding (G0591), while the SOTW
@@ -53,6 +74,10 @@
       languageButton.replaceChildren(name,meta);languageButton.hidden=false;
       if(resumeWordByWord){resumeWordByWord=false;renderSourceList();}
       return;
+    }
+    if(resumeWordByWord&&!document.body.classList.contains('desktop-workspace')){
+      openStudyLayer('source-forms','WORD by WORD');
+      studyOverlayBody.append(makeVerseNavigation(),verseBox());
     }
     try{
       const data=await getJson(chapterEvidenceUrl(book,chapter));
@@ -271,16 +296,26 @@
       .replace(/^\s*[¶§]+\s*/u,'');
     const passage=document.createElement('p');passage.className='word-sequence-verse';
     passage.textContent=displayed;studyOverlayBody.append(passage);
+    const mobile=!document.body.classList.contains('desktop-workspace');
+    const results=mobile?document.createElement('div'):studyOverlayBody;
     const caption=document.createElement('p');caption.className='word-sequence-caption';
-    caption.textContent='BSB word-by-word · English translation order';studyOverlayBody.append(caption);
+    caption.textContent='BSB word-by-word · English translation order';results.append(caption);
     const explanation=document.createElement('p');explanation.className='word-sequence-note';
     explanation.textContent='Aligned BSB English phrases supplied by Berean / HelloAO, with the corresponding original words. One phrase may contain several English words.';
-    studyOverlayBody.append(explanation);
+    results.append(explanation);
     const list=document.createElement('div');list.className='word-sequence-list';
     studyOverlayBody.append(list);
     const loading=document.createElement('p');loading.className='word-sequence-note';
     loading.textContent='Loading Berean interlinear words…';list.append(loading);
-    studyOverlayBody.append(makeVerseNavigation());
+    const bottom=makeVerseNavigation();
+    if(!mobile)studyOverlayBody.append(bottom);
+    function mountResults(){
+      if(mobile){
+        list.replaceWith(results);
+        results.append(list);
+        studyOverlayBody.append(bottom);
+      }
+    }
     const current=()=>gen===bsbWordByWordGeneration&&request===modernStudyRequest&&
       state.book===book&&state.chapter===chapter&&modernStudyVerse===verse&&state.edition===edition&&
       document.body.classList.contains('study-open')&&studyView==='source-forms';
@@ -301,6 +336,7 @@
         Number.isInteger(w.bsbPos)&&w.bsbPos>0&&typeof w.text==='string'&&w.text.trim())
         .sort((a,b)=>a.bsbPos-b.bsbPos||a.pos-b.pos);
       if(ordered.length!==words.length)throw Error('Interlinear word fields incomplete');
+      mountResults();
       list.replaceChildren();
       if(!ordered.length){
         const unavailable=document.createElement('p');unavailable.className='word-sequence-note';
@@ -321,11 +357,19 @@
       }
       const source=document.createElement('p');source.className='word-sequence-note';
       source.textContent='Source: Berean Standard Bible Interlinear via HelloAO. English phrase/order is publisher-provided; source-language position is separately retained.';
-      studyOverlayBody.append(source);
+      results.append(source);
+      if(mobile)revealWords(results);
     }catch(e){
       if(!current())return;
+      if(mobile&&!results.isConnected)mountResults();
       loading.textContent='The BSB interlinear could not be loaded. The original Bible verse is unchanged.';
     }finally{clearTimeout(timeout);}
+  }
+  function verseBox(){
+    const selected=modernSourceVerse(modernStudyVerse);
+    const verse=document.createElement('p');verse.className='word-sequence-verse';
+    verse.textContent=(typeof displayVerseText==='function'?displayVerseText(selected):(selected?.spans||[]).map(x=>x.text||'').join('')).replace(/^\s*[¶§]+\s*/u,'');
+    return verse;
   }
   function renderSourceList(){
     if(state.edition==='BSB'){renderBsbWordByWord();return;}
@@ -335,10 +379,8 @@
       if(child.id!=='voices')child.remove();
     }
     studyOverlayBody.append(makeVerseNavigation());
-    const selected=modernSourceVerse(modernStudyVerse);
-    const raw=(typeof displayVerseText==='function' ? displayVerseText(selected) : (selected?.spans||[]).map(x=>x.text||'').join('')).replace(/^\s*[¶§]+\s*/u,'');
-    const verse=document.createElement('p');verse.className='word-sequence-verse';
-    verse.textContent=raw;studyOverlayBody.append(verse);
+    const verse=verseBox(),raw=verse.textContent;
+    studyOverlayBody.append(verse);
     const section=document.createElement('p');section.className='word-sequence-caption';
     section.textContent='Read the verse word by word';studyOverlayBody.append(section);
     const sequence=document.createElement('div');sequence.className='word-sequence-list';
@@ -349,6 +391,11 @@
       sequence.append(row?makeAtlasCard(row,word):makeWordLine(word));
     });
     studyOverlayBody.append(sequence);
+    if(words.length&&!document.body.classList.contains('desktop-workspace')){
+      const results=document.createElement('div');
+      section.replaceWith(results);results.append(section,sequence);
+      revealWords(results);
+    }
     if(unpositioned.length&&state.edition==='BSB'){
       const sourceTitle=document.createElement('p');sourceTitle.className='word-sequence-caption';
       sourceTitle.textContent=BOOKS.findIndex(b=>b.code===state.book)>=39
@@ -473,11 +520,12 @@
   };
 
   studyOverlayBack.addEventListener('click',event=>{
+    if(studyView==='source-forms')resumeWordByWord=false;
     if(studyView==='dictionary'&&dictionaryReturnToAtlas){
       event.stopImmediatePropagation();
       dictionaryReturnToAtlas=false;
       const saved=atlasReturn;atlasReturn=null;
-      if(saved&&saved.request===modernStudyRequest){openStudyLayer('source-forms','WORD by WORD');studyOverlayBody.append(...saved.nodes);studyOverlayBody.scrollTop=saved.scroll;saved.focus?.focus({preventScroll:true});}
+      if(saved&&saved.request===modernStudyRequest){openStudyLayer('source-forms','WORD by WORD');studyOverlayBody.append(...saved.nodes);studyOverlayBody.scrollTop=saved.scroll;saved.focus?.focus({preventScroll:true});readerLevelMotion(studyOverlayBody,true);}
       else renderSourceList();
       return;
     }
@@ -495,7 +543,7 @@
   };
   const earlierClose=betaCloseSheet;
   betaCloseSheet=function(){
-    ++languageGeneration;languageEvidence=[];currentSourceWord=null;dictionaryReturnToAtlas=false;atlasReturn=null;
+    resumeWordByWord=false;++languageGeneration;languageEvidence=[];currentSourceWord=null;dictionaryReturnToAtlas=false;atlasReturn=null;
     languageButton.hidden=true;
     earlierClose();
   };
