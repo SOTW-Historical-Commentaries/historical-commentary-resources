@@ -1115,7 +1115,7 @@ let betaWordSeq=0;
 function betaStore(){try{localStorage.setItem('sotw.mobile.reader.sotw.v1',JSON.stringify({book:state.book,chapter:state.chapter,verse:state.verse,edition:state.edition,layout:document.body.classList.contains('as-paragraphs')?'paragraphs':'verses',theme:document.body.classList.contains('beta-light')?'light':'dark'}))}catch{}}
 function betaOpen(){betaSection.scrollTop=0;document.body.classList.add('study-open');betaHeading.textContent=bookInfo().name+' '+state.chapter+':'+state.verse;betaWords.replaceChildren();betaWordDetail.replaceChildren();betaLoadWords()}
 function betaCloseSheet(){document.body.classList.remove('study-open');betaWordSeq++;betaWordDetail.replaceChildren()}
-async function betaLoadWords(){const seq=++betaWordSeq;const isFirst=BOOKS.findIndex(b=>b.code===state.book)<19;const repo=isFirst?'SOTW-Original-Languages/original-language-resources':'SOTW-Original-Languages-2/original-language-resources';const url='https://raw.githubusercontent.com/'+repo+'/main/study-data/v1/chapters/'+state.book+'/'+String(state.chapter).padStart(2,'0')+'.json';const ids=[];try{const data=await getJson(url);if(seq!==betaWordSeq||!document.body.classList.contains('study-open'))return;const entries=data?.verses?.[state.book+'.'+state.chapter+'.'+state.verse]?.[state.edition]||[];for(const row of entries)for(const id of row.strongs_ids||[])if(!ids.includes(id))ids.push(id);if(!ids.length)return;const t=document.createElement('p');t.textContent='Original-language word links';t.style.color='#b8d2dc';t.style.fontSize='13px';betaWords.append(t);for(const id of ids){const b=document.createElement('button');b.type='button';b.textContent=id.replace('strongs:','');b.addEventListener('click',()=>betaLexicon(id,seq));betaWords.append(b)} }catch{/* no record; hide rather than display a false link */}}
+async function betaLoadWords(){const seq=++betaWordSeq;const isFirst=BOOKS.findIndex(b=>b.code===state.book)<19;const repo=isFirst?'SOTW-Original-Languages/original-language-resources':'SOTW-Original-Languages-2/original-language-resources';const url='https://raw.githubusercontent.com/'+repo+'/main/study-data/v2/chapters/'+state.book+'/'+String(state.chapter).padStart(2,'0')+'.json';const ids=[];try{const data=await getJson(url);if(seq!==betaWordSeq||!document.body.classList.contains('study-open'))return;const entries=data?.verses?.[state.book+'.'+state.chapter+'.'+state.verse]?.[state.edition]||[];for(const row of entries)for(const id of row.strongs_ids||[])if(!ids.includes(id))ids.push(id);if(!ids.length)return;const t=document.createElement('p');t.textContent='Original-language word links';t.style.color='#b8d2dc';t.style.fontSize='13px';betaWords.append(t);for(const id of ids){const b=document.createElement('button');b.type='button';b.textContent=id.replace('strongs:','');b.addEventListener('click',()=>betaLexicon(id,seq));betaWords.append(b)} }catch{/* no record; hide rather than display a false link */}}
 async function betaLexicon(id,seq){const m=id.match(/^strongs:([HG])(\d+)$/);if(!m)return;const type=m[1],number=Number(m[2]),limit=type==='H'?8674:5624;if(number<1||number>limit)return;const first=Math.floor((number-1)/250)*250+1,last=Math.min(first+249,limit);const pad=n=>String(n).padStart(5,'0');const url='https://raw.githubusercontent.com/SOTW-Original-Languages/original-language-resources/main/study-data/v1/lexicon/'+type+'/'+type+pad(first)+'-'+pad(last)+'.json';betaWordDetail.textContent='Loading '+id.replace('strongs:','')+'…';try{const data=await getJson(url);if(seq!==betaWordSeq)return;const row=data?.entries?.[id];if(!row){betaWordDetail.replaceChildren();return}betaWordDetail.replaceChildren();const title=document.createElement('strong');title.textContent=(row.headword||id)+'  '+(row.transliteration||'');const desc=document.createElement('p');desc.textContent=row.definitions?.concise_source_authored||'';betaWordDetail.append(title,desc);const expanded=(row.definitions?.numbered_expanded_source_authored||[]).join('\n');if(expanded){const d=document.createElement('details');const sm=document.createElement('summary');sm.textContent='Full Strong’s entry';const p=document.createElement('p');p.textContent=expanded;d.append(sm,p);betaWordDetail.append(d)}}catch{if(seq===betaWordSeq)betaWordDetail.replaceChildren()}}
 betaClose.addEventListener('click',betaCloseSheet);betaShade.addEventListener('click',betaCloseSheet);
 /* Verse selection is exclusively handled by the deliberate tap recognizer in v0.2. */
@@ -2003,7 +2003,7 @@ async function modernLoadAlignedWords(request){
  if(!['ASV1901','WEBSTER1833'].includes(state.edition))return;
  const bookIndex=BOOKS.findIndex(b=>b.code===state.book);
  const sourceRepo=bookIndex<19?'SOTW-Original-Languages/original-language-resources':'SOTW-Original-Languages-2/original-language-resources';
- const jsonUrl='https://raw.githubusercontent.com/'+sourceRepo+'/main/study-data/v1/chapters/'+state.book+'/'+String(state.chapter).padStart(2,'0')+'.json';
+ const jsonUrl='https://raw.githubusercontent.com/'+sourceRepo+'/main/study-data/v2/chapters/'+state.book+'/'+String(state.chapter).padStart(2,'0')+'.json';
  const verseId=state.book+'.'+state.chapter+'.'+modernStudyVerse;
  const edition=state.edition;
  try{
@@ -3003,7 +3003,7 @@ editionModal.veil.addEventListener('click',event=>{
  if(event.target===editionModal.veil)event.stopImmediatePropagation();
 },true);
 </script>
-<script src="../mobile-bible-beta/study-ux-repair.js?v=20261225-tools1"></script>
+<script src="../mobile-bible-beta/study-ux-repair.js?v=20261227-words2"></script>
 <script src="../mobile-bible-beta/book-display.js?v=20261226-reader1"></script>
 <script src="../mobile-bible-beta/discovery-integrations.js?v=20261226-reader1"></script>
 <script src="../mobile-bible-beta/reader-return.js?v=20261128-finalnav1"></script>
@@ -3019,6 +3019,6 @@ editionModal.veil.addEventListener('click',event=>{
 <script src="../mobile-bible-beta/reading-options.js?v=20261226-reader1"></script>
 <script src="../mobile-bible-beta/passage-tools.js?v=20261227-continuity1"></script>
 <script src="../mobile-bible-beta/outline-mode.js?v=20261226-reader1"></script>
-<script src="../mobile-bible-beta/verse-word-preview.js?v=20261218-preview1"></script>
+<script src="../mobile-bible-beta/verse-word-preview.js?v=20261227-words2"></script>
 </body>
 </html>

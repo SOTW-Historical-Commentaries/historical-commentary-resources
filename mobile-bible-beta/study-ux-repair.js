@@ -58,7 +58,7 @@
     const partition=BOOKS.findIndex(b=>b.code===book)<19
       ?'SOTW-Original-Languages/original-language-resources'
       :'SOTW-Original-Languages-2/original-language-resources';
-    return 'https://raw.githubusercontent.com/'+partition+'/main/study-data/v1/chapters/'+book+'/'+String(chapter).padStart(2,'0')+'.json';
+    return 'https://raw.githubusercontent.com/'+partition+'/main/study-data/v2/chapters/'+book+'/'+String(chapter).padStart(2,'0')+'.json';
   }
   async function populateSourceForms(){
     const request=modernStudyRequest,generation=++languageGeneration;
@@ -456,9 +456,51 @@
   /* Both English-token surfaces consume the SAME resolver. Retain published
      ASV/Webster offsets and the existing KJV atlas occurrence-count rule.
      BSB phrase glosses remain separate: they do not supply token offsets. */
+  // Only complete, ordered publisher gloss runs can supply BSB phrase boundaries.
+  async function bsbPhrases(request){
+    const {book,chapter}=state,verse=modernStudyVerse;
+    try{
+      const data=await getJson('https://raw.githubusercontent.com/SOTW-BSB/-bsb-resources/main/data/bsb/helloao-interlinear/v1/chapters/'+book+'/'+String(chapter).padStart(2,'0')+'.json');
+      if(request!==modernStudyRequest||state.edition!=='BSB'||state.book!==book||state.chapter!==chapter||modernStudyVerse!==verse||!document.body.classList.contains('study-open'))return;
+      if(data.schema!=='sotw-bsb-helloao-interlinear-source/1.0.0'||data.edition_id!=='BSB'||data.book_code!==book||Number(data.chapter)!==chapter)return;
+      const words=data.verses.find(v=>v.id===book+'.'+chapter+'.'+verse&&Number(v.verse)===verse)?.words;
+      if(!words?.length||new Set(words.map(w=>w.bsbPos)).size!==words.length)return;
+      const raw=displayVerseText(modernSourceVerse(verse)).replace(/^\s*[¶§]+\s*/u,'');
+      if(modernStudyCard.textContent!==raw||modernStudyCard.querySelector('.is-open')||modernStudyCard.contains(document.activeElement))return;
+      const tokens=Array.from(raw.matchAll(/\S+/gu)),links=[];
+      const trim=s=>s.replace(/^[“‘"'(]+|[”’"'),.;:!?]+$/gu,'');
+      let i=0;
+      for(const w of [...words].sort((a,b)=>a.bsbPos-b.bsbPos)){
+        if(!Number.isInteger(w.bsbPos)||w.bsbPos<1||!w.text)return;
+        if(w.gloss===null||w.gloss==='. . .')continue;
+        if(!w.gloss?.trim())return;
+        const supplied=/[[\]]/.test(w.gloss);
+        for(const part of w.gloss.trim().split(/\s+/u)){
+          if(!tokens[i]||trim(tokens[i][0])!==part.replace(/[[\]]/g,''))return;
+          if(!supplied&&/^[HG]\d{1,5}$/.test(w.strongs)&&Number(w.strongs.slice(1))>0)
+            links.push([i,w]);
+          i++;
+        }
+      }
+      if(i!==tokens.length||!links.length)return;
+      const fragment=document.createDocumentFragment();let end=0;
+      for(const [index,w] of links){
+        const token=tokens[index],id=w.strongs[0]+Number(w.strongs.slice(1));
+        const row={bsbPhrase:w.gloss,strongs_ids:['strongs:'+id],source_locator:{parsing_compact:w.parsingFull||w.parsing}};
+        const btn=modernWordButton(token[0],row,index,request);
+        btn.setAttribute('aria-label',token[0]+' — Study BSB phrase '+w.gloss);
+        fragment.append(raw.slice(end,token.index),btn);end=token.index+token[0].length;
+      }
+      fragment.append(raw.slice(end));
+      if(fragment.textContent!==raw)return;
+      modernStudyCard.replaceChildren(fragment);
+      if(typeof addEnglishWordTargets==='function')addEnglishWordTargets();
+    }catch{/* Keep the original, unlinked text on absent or malformed evidence. */}
+  }
   const previouslyAligned=modernLoadAlignedWords;
   modernLoadAlignedWords=async function(request){
     const edition=state.edition;
+    if(edition==='BSB')return bsbPhrases(request);
     if(!['KJV1769','ASV1901','WEBSTER1833'].includes(edition))return previouslyAligned(request);
     const book=state.book,chapter=state.chapter,verse=modernStudyVerse;
     try{

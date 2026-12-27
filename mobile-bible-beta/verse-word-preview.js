@@ -44,7 +44,7 @@ modernWordButton=function(token,row,index,request){
   const parsing=row.source_locator?.parsing_compact;
   const addMorphology=()=>{if(typeof parsing==='string'&&parsing.trim())appendText('p','word-summary-meta','Source morphology: '+parsing);};
   closeControl(btn);
-  appendText('p','word-summary-title',token+' · '+id.replace('strongs:',''));
+  appendText('p','word-summary-title',(row.bsbPhrase?'BSB phrase “'+row.bsbPhrase+'”':token)+' · '+id.replace('strongs:',''));
   addMorphology();
   const match=id.match(/^strongs:([HG])(\d+)$/);
   const language=match[1],num=Number(match[2]),first=Math.floor((num-1)/250)*250+1,last=Math.min(first+249,language==='H'?8674:5624);
@@ -57,7 +57,7 @@ modernWordButton=function(token,row,index,request){
    if(!entry)return;
    currentLexical={row:entry,id,english:token};
    betaWordDetail.replaceChildren();closeControl(btn);
-   appendText('span','word-summary-title',token+'  ·  '+id.replace('strongs:',''));
+   appendText('span','word-summary-title',(row.bsbPhrase?'BSB phrase “'+row.bsbPhrase+'”':token)+'  ·  '+id.replace('strongs:',''));
    appendText('span','word-summary-head',entry.headword);
    appendText('span','word-summary-meta',entry.transliteration);
    addMorphology();
