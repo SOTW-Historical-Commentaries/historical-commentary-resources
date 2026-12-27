@@ -84,7 +84,7 @@ function parseId(id){const m=/^([A-Z0-9]{3})\.(\d+)\.(\d+)$/.exec(id||"");if(!m)
 function rank(p){return p.chapter*1000+p.verse}
 function visible(){const out=[];function visit(parent){for(const item of children.get(parent)||[]){out.push(item);if(expanded.has(item.id))visit(item.id)}}visit(null);return out}
 function render(){const scroll=panel.scrollTop;list.replaceChildren();for(const item of visible()){
- const row=node("div","outline-row");row.dataset.depth=String(item.depth);row.style.setProperty("--outline-indent",item.depth*20+"px");
+ const row=node("div","outline-row");row.dataset.outlineId=item.id;row.dataset.depth=String(item.depth);row.style.setProperty("--outline-indent",item.depth*20+"px");
  const has=!!children.get(item.id)?.length;if(has)row.classList.add("has-children");
  const isLast=x=>children.get(x.parent_id)?.at(-1)?.id===x.id;
  if(item.depth>0){const elbow=node("i","outline-elbow"+(isLast(item)?" last":""));elbow.setAttribute("aria-hidden","true");elbow.style.left=((item.depth-1)*20+22)+"px";row.append(elbow);let ancestor=byId.get(item.parent_id);while(ancestor&&ancestor.depth>0){if(!isLast(ancestor)){const rail=node("i","outline-rail");rail.setAttribute("aria-hidden","true");rail.style.left=((ancestor.depth-1)*20+22)+"px";row.append(rail)}ancestor=byId.get(ancestor.parent_id)}}
@@ -129,10 +129,13 @@ function revealPage(target,back){
   {transformOrigin:origin,transform:'perspective(1300px) rotateY(0deg)',opacity:1}
  ],{id:'outline-turn',fill:'backwards',duration:195,easing:'cubic-bezier(.2,.65,.25,1)'});
 }
-let toggleRequest=0;
+let toggleRequest=0,focusId=null;
+globalThis.installPassageTools?.({pane,toggle,root,parseId,rank,revealPage,openAt(id){
+ focusId=active?null:id;toggle.click();
+}});
 toggle.addEventListener("click",async()=>{
  if(busy)return;
- const request=++toggleRequest;
+ const request=++toggleRequest,requested=focusId;focusId=null;
  turn?.cancel();
  if(active){close();revealPage(pane,true);return}
  // Keep the status visible while fetching, but never paint a full-size title
@@ -142,6 +145,17 @@ toggle.addEventListener("click",async()=>{
  await open();
  if(request!==toggleRequest||!active)return;
  top.style.visibility='';
+ if(requested&&bookData&&byId.has(requested)){
+  let item=byId.get(requested);
+  while(item.parent_id){expanded.add(item.parent_id);item=byId.get(item.parent_id)}
+  render();
+  const row=Array.from(list.children).find(r=>r.dataset.outlineId===requested);
+  if(row){
+   const link=row.querySelector('.outline-link');link.setAttribute('aria-current','location');
+   link.focus({preventScroll:true});
+   panel.scrollTop+=row.getBoundingClientRect().top-panel.getBoundingClientRect().top-16;
+  }
+ }
  if(bookData&&generation===start+1)revealPage(panel,false);
 });
 // Passage navigation is authoritative, regardless of whether it starts from

@@ -527,7 +527,7 @@ body.mobile-beta{background:#10171c;color:#d4dce0;font-family:system-ui,-apple-s
 <link rel="stylesheet" href="../mobile-bible-beta/study-ux-repair.css?v=20261118-reader162">
 <link rel="stylesheet" href="../mobile-bible-beta/discovery-integrations.css?v=20261224-polish1">
 <link rel="stylesheet" href="../mobile-bible-beta/universal-search.css?v=20261128-accent1">
-<link rel="stylesheet" href="../mobile-bible-beta/desktop-workspace.css?v=20261224-controls1">
+<link rel="stylesheet" href="../mobile-bible-beta/desktop-workspace.css?v=20261226-reader1">
 <link rel="stylesheet" href="../mobile-bible-beta/chapter-navigation.css?v=20261129-footer4">
 <link rel="stylesheet" href="../mobile-bible-beta/asv-facsimile.css?v=20261224-width1">
 <style id="reader-menu-flat-style">
@@ -1155,7 +1155,7 @@ let modernProgrammaticScroll=false;
 const modernOldHeader=document.querySelector('body.mobile-beta > header');
 if(modernOldHeader)modernOldHeader.setAttribute('hidden','');
 const modernHeader=document.createElement('header');modernHeader.id='modernReaderHeader';
-modernHeader.innerHTML='<div class="modern-inner"><div class="brand-line"><span class="reader-brandmark"><img class="sotw-header-art dark" src="../mobile-bible-sotw/branding/v1/SOTW_Bible_and_Name_Transparent.png" width="1420" height="420" alt="Servants of the Way" decoding="async"><img class="sotw-header-art light" src="../mobile-bible-sotw/branding/v1/Bible_and_Wordmark_Dark_Grey_4x_Transparent.png" width="2048" height="616" alt="" aria-hidden="true" decoding="async"></span><div class="header-actions"><button type="button" class="header-icon" id="modernSearchButton" aria-label="Find Scripture"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" width="24" height="24" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.6"></circle><path d="m16 16 5 5"></path></svg></button><button type="button" class="reader-more-button" id="modernMoreButton" aria-haspopup="dialog" aria-controls="readerMoreModal" aria-label="Open About & Sources menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" width="24" height="24" aria-hidden="true" focusable="false"><path d="M4 6.5h16M4 12h16M4 17.5h16"></path></svg></button></div></div><div class="location-line"><button type="button" id="readerLocation" aria-label="Choose book chapter or verse">Romans 12 <small>⌄</small></button><div class="location-actions"><button type="button" id="readerEdition" aria-label="Choose Bible translation">KJV ▾</button></div></div></div>';
+modernHeader.innerHTML='<div class="modern-inner"><div class="brand-line"><span class="reader-brandmark"><img class="sotw-header-art dark" src="../mobile-bible-sotw/branding/v1/SOTW_Bible_and_Name_Transparent.png" width="1420" height="420" alt="Servants of the Way" decoding="async"><img class="sotw-header-art light" src="../mobile-bible-sotw/branding/v1/Bible_and_Wordmark_Dark_Grey_4x_Transparent.png" width="2048" height="616" alt="" aria-hidden="true" decoding="async"></span><div class="header-actions"><button type="button" class="header-icon" id="modernSearchButton" aria-label="Find Scripture"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" width="24" height="24" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.6"></circle><path d="m16 16 5 5"></path></svg></button><button type="button" class="reader-more-button" id="modernMoreButton" aria-haspopup="dialog" aria-controls="readerMoreModal" aria-label="Open About & Sources menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" width="24" height="24" aria-hidden="true" focusable="false"><g fill="currentColor" stroke="none"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></g></svg></button></div></div><div class="location-line"><button type="button" id="readerLocation" aria-label="Choose book chapter or verse">Romans 12 <small>⌄</small></button><div class="location-actions"><button type="button" id="readerEdition" aria-label="Choose Bible translation">KJV ▾</button></div></div></div>';
 document.body.prepend(modernHeader);
 betaBar.remove();
 const readerView=$('verses');
@@ -1201,7 +1201,7 @@ const editionText={KJV1769:['King James Version','Standardized 1769 text'],ASV19
 for(const [edition,details] of Object.entries(editionText)){
  const btn=document.createElement('button');btn.type='button';btn.className='edition-option';btn.dataset.edition=edition;
  const words=document.createElement('div');const name=document.createElement('strong');name.textContent=details[0];const sub=document.createElement('span');sub.textContent=details[1];words.append(name,sub);
- const mark=document.createElement('span');mark.textContent='↗';btn.append(words,mark);
+ btn.append(words);
  btn.addEventListener('click',()=>{if(edition===state.edition){editionModal.veil.classList.remove('is-open');return;}modernCaptureEditionAnchor();$('edition').value=edition;state.edition=edition;modernStudyVerse=0;betaCloseSheet();editionModal.veil.classList.remove('is-open');loadChapter(false)});
  editionModal.panel.append(btn);
 }
@@ -2972,7 +2972,8 @@ editionModal.veil.addEventListener('click',event=>{
 },true);
 </script>
 <script src="../mobile-bible-beta/study-ux-repair.js?v=20261225-tools1"></script>
-<script src="../mobile-bible-beta/discovery-integrations.js?v=20261224-polish1"></script>
+<script src="../mobile-bible-beta/book-display.js?v=20261226-reader1"></script>
+<script src="../mobile-bible-beta/discovery-integrations.js?v=20261226-reader1"></script>
 <script src="../mobile-bible-beta/reader-return.js?v=20261128-finalnav1"></script>
 <script src="../mobile-bible-beta/jacob-search.js?v=20261224-controls1"></script>
 <script src="../mobile-bible-beta/reader-trail.js?v=20261218-doctrine1"></script>
@@ -2982,7 +2983,10 @@ editionModal.veil.addEventListener('click',event=>{
 <script src="../mobile-bible-beta/desktop-prebeta.js?v=20261224-controls1"></script>
 <script src="../mobile-bible-beta/chapter-navigation.js?v=20261129-footer4"></script>
 <script src="../mobile-bible-beta/title-page.js?v=20261130-title4"></script>
-<script src="../mobile-bible-beta/outline-mode.js?v=20261225-tools1"></script>
+<link rel="stylesheet" href="../mobile-bible-beta/reading-options.css?v=20261226-reader1">
+<script src="../mobile-bible-beta/reading-options.js?v=20261226-reader1"></script>
+<script src="../mobile-bible-beta/passage-tools.js?v=20261226-reader1"></script>
+<script src="../mobile-bible-beta/outline-mode.js?v=20261226-reader1"></script>
 <script src="../mobile-bible-beta/verse-word-preview.js?v=20261218-preview1"></script>
 </body>
 </html>

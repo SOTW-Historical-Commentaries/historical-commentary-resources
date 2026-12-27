@@ -414,6 +414,8 @@ function showDetail(heading){
 // Shared topic citation renderer: display mapped verses only; no inferred range.
 const shortBooks={GEN:'Gen',EXO:'Exo',LEV:'Lev',NUM:'Num',DEU:'Deu',JOS:'Jos',JDG:'Jdg',RUT:'Rut','1SA':'1 Sam','2SA':'2 Sam','1KI':'1 Kin','2KI':'2 Kin','1CH':'1 Chr','2CH':'2 Chr',EZR:'Ezr',NEH:'Neh',EST:'Est',JOB:'Job',PSA:'Psa',PRO:'Pro',ECC:'Ecc',SNG:'Son',ISA:'Isa',JER:'Jer',LAM:'Lam',EZK:'Eze',DAN:'Dan',HOS:'Hos',JOL:'Joe',AMO:'Amo',OBA:'Oba',JON:'Jon',MIC:'Mic',NAM:'Nah',HAB:'Hab',ZEP:'Zep',HAG:'Hag',ZEC:'Zec',MAL:'Mal',MAT:'Mat',MRK:'Mar',LUK:'Luk',JHN:'Joh',ACT:'Act',ROM:'Rom','1CO':'1 Cor','2CO':'2 Cor',GAL:'Gal',EPH:'Eph',PHP:'Phi',COL:'Col','1TH':'1 The','2TH':'2 The','1TI':'1 Tim','2TI':'2 Tim',TIT:'Tit',PHM:'Phm',HEB:'Heb',JAS:'Jam','1PE':'1 Pet','2PE':'2 Pet','1JN':'1 Joh','2JN':'2 Joh','3JN':'3 Joh',JUD:'Jud',REV:'Rev'};
 function shortBook(book){return shortBooks[book.code]||book.name.replace(/^(\d)\s*(\w{3}).*$/,'$1 $2').replace(/^([A-Za-z]{3})[A-Za-z]+$/,'$1');}
+// Retain shortBook for matching historical aliases, independent of display.
+function displayBook(book){return globalThis.readerBookDisplay?.(book.code)?.label||shortBook(book)}
 function citationLabel(ref,targets){
  const books=[...new Set(targets.map(t=>t.book))];
  const normalizeBook=x=>String(x).toLowerCase().replace(/[^a-z0-9]/g,'');
@@ -425,7 +427,7 @@ function citationLabel(ref,targets){
   const matches=books.filter(book=>normalizeBook(book.name).startsWith(key)||normalizeBook(shortBook(book))===key||normalizeBook(book.code)===key);
   const book=matches.length===1?matches[0]:seen===0?targets[0].book:null;
   seen++;
-  return book?sep+shortBook(book):all;
+  return book?sep+displayBook(book):all;
  });
 }
 // Close only the requested disclosure, then restore its own heading in
@@ -482,7 +484,7 @@ async function readTopicScope(targets,edition){
    const row=(bib.verses||[]).find(v=>Number(v.verse)===verse);
    const value=(row?.spans||[]).map(p=>p.text||'').join('').trim();
    if(!value)throw Error('Missing verse');
-   output.push({label:shortBook(book)+' '+chapter+':'+verse,text:value});
+   output.push({label:displayBook(book)+' '+chapter+':'+verse,text:value});
   }
  }
  return output;

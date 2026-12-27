@@ -102,6 +102,8 @@
     letter-spacing:.004em!important;
     color:#e0e7ea;
   }
+  /* Reserve space for the 3px study marker before selection, including wrapped lines. */
+  .mobile-beta #verses .reader-paragraph .reader-verse{padding-left:6px!important}
   .mobile-beta.study-open #verses .reader-verse.is-studying{
     background:rgba(107,170,189,.14)!important;
     box-shadow:inset 3px 0 #8ac0cd!important;

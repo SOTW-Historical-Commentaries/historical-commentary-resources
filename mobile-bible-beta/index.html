@@ -561,7 +561,7 @@ body.mobile-beta{background:#10171c;color:#d4dce0;font-family:system-ui,-apple-s
 <link rel="stylesheet" href="./study-ux-repair.css?v=20261118-reader162">
 <link rel="stylesheet" href="./discovery-integrations.css?v=20261224-polish1">
 <link rel="stylesheet" href="./universal-search.css?v=20261128-accent1">
-<link rel="stylesheet" href="./desktop-workspace.css?v=20261224-controls1">
+<link rel="stylesheet" href="./desktop-workspace.css?v=20261226-reader1">
 <link rel="stylesheet" href="./chapter-navigation.css?v=20261129-footer4">
 <link rel="stylesheet" href="./asv-facsimile.css?v=20261224-width1">
 <style id="reader-menu-flat-style">
@@ -1190,7 +1190,7 @@ let modernProgrammaticScroll=false;
 const modernOldHeader=document.querySelector('body.mobile-beta > header');
 if(modernOldHeader)modernOldHeader.setAttribute('hidden','');
 const modernHeader=document.createElement('header');modernHeader.id='modernReaderHeader';
-modernHeader.innerHTML='<div class="modern-inner"><div class="brand-line"><span class="reader-brandmark"><img src="./branding/v1/cgbc-sotw-full-header-900.png?v=20261117-reader159" width="900" height="187" alt="CGBC · Servants of the Way" decoding="async"></span><div class="header-actions"><button type="button" class="header-icon" id="modernSearchButton" aria-label="Find Scripture"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" width="24" height="24" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.6"></circle><path d="m16 16 5 5"></path></svg></button><button type="button" class="reader-more-button" id="modernMoreButton" aria-haspopup="dialog" aria-controls="readerMoreModal" aria-label="Open About & Sources menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" width="24" height="24" aria-hidden="true" focusable="false"><path d="M4 6.5h16M4 12h16M4 17.5h16"></path></svg></button></div></div><div class="location-line"><button type="button" id="readerLocation" aria-label="Choose book chapter or verse">Romans 12 <small>⌄</small></button><div class="location-actions"><button type="button" id="readerEdition" aria-label="Choose Bible translation">KJV ▾</button></div></div></div>';
+modernHeader.innerHTML='<div class="modern-inner"><div class="brand-line"><span class="reader-brandmark"><img src="./branding/v1/cgbc-sotw-full-header-900.png?v=20261117-reader159" width="900" height="187" alt="CGBC · Servants of the Way" decoding="async"></span><div class="header-actions"><button type="button" class="header-icon" id="modernSearchButton" aria-label="Find Scripture"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" width="24" height="24" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.6"></circle><path d="m16 16 5 5"></path></svg></button><button type="button" class="reader-more-button" id="modernMoreButton" aria-haspopup="dialog" aria-controls="readerMoreModal" aria-label="Open About & Sources menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" width="24" height="24" aria-hidden="true" focusable="false"><g fill="currentColor" stroke="none"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></g></svg></button></div></div><div class="location-line"><button type="button" id="readerLocation" aria-label="Choose book chapter or verse">Romans 12 <small>⌄</small></button><div class="location-actions"><button type="button" id="readerEdition" aria-label="Choose Bible translation">KJV ▾</button></div></div></div>';
 document.body.prepend(modernHeader);
 betaBar.remove();
 const readerView=$('verses');
@@ -1236,7 +1236,7 @@ const editionText={KJV1769:['King James Version','Standardized 1769 text'],ASV19
 for(const [edition,details] of Object.entries(editionText)){
  const btn=document.createElement('button');btn.type='button';btn.className='edition-option';btn.dataset.edition=edition;
  const words=document.createElement('div');const name=document.createElement('strong');name.textContent=details[0];const sub=document.createElement('span');sub.textContent=details[1];words.append(name,sub);
- const mark=document.createElement('span');mark.textContent='↗';btn.append(words,mark);
+ btn.append(words);
  btn.addEventListener('click',()=>{if(edition===state.edition){editionModal.veil.classList.remove('is-open');return;}modernCaptureEditionAnchor();$('edition').value=edition;state.edition=edition;modernStudyVerse=0;betaCloseSheet();editionModal.veil.classList.remove('is-open');loadChapter(false)});
  editionModal.panel.append(btn);
 }
@@ -3007,7 +3007,8 @@ editionModal.veil.addEventListener('click',event=>{
 },true);
 </script>
 <script src="./study-ux-repair.js?v=20261225-tools1"></script>
-<script src="./discovery-integrations.js?v=20261224-polish1"></script>
+<script src="./book-display.js?v=20261226-reader1"></script>
+<script src="./discovery-integrations.js?v=20261226-reader1"></script>
 <script src="./reader-return.js?v=20261128-finalnav1"></script>
 <script src="./jacob-search.js?v=20261224-controls1"></script>
 <script src="./reader-trail.js?v=20261218-doctrine1"></script>
@@ -3017,7 +3018,10 @@ editionModal.veil.addEventListener('click',event=>{
 <script src="./desktop-prebeta.js?v=20261224-controls1"></script>
 <script src="./chapter-navigation.js?v=20261129-footer4"></script>
 <script src="./title-page.js?v=20261130-title4"></script>
-<script src="./outline-mode.js?v=20261225-tools1"></script>
+<link rel="stylesheet" href="./reading-options.css?v=20261226-reader1">
+<script src="./reading-options.js?v=20261226-reader1"></script>
+<script src="./passage-tools.js?v=20261226-reader1"></script>
+<script src="./outline-mode.js?v=20261226-reader1"></script>
 <script src="../mobile-bible-beta/verse-word-preview.js?v=20261218-preview1"></script>
 </body>
 </html>
