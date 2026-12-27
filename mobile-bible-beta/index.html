@@ -1816,7 +1816,29 @@ const commentaryReferenceSection=document.createElement('section');
 commentaryReferenceSection.className='reader-commentary-reference';
 commentaryReferenceSection.setAttribute('aria-label','Commentators');
 // Individual author entries follow the translation menu directly.
+const discernmentByPath={
+ "commentators/matthew-henry/": "His Presbyterian and Reformed convictions include views on infant baptism that differ from the Baptist tradition. His enduring contribution to pastoral exposition, devotional study and practical Christian living extends far beyond these differences.",
+ "commentators/john-calvin/": "His teachings on baptism and the nature of Christ’s millennial kingdom remain subjects of theological discussion. His extensive work on biblical interpretation, divine grace and the authority of Scripture has profoundly influenced the Protestant Church.",
+ "commentators/adam-clarke/": "His Wesleyan understanding of election, free will and the perseverance of believers differs significantly from the Reformed tradition. His scholarship in biblical languages, history and ancient customs remains a valuable contribution to biblical study.",
+ "commentators/jamieson-fausset-brown/": "Certain interpretations of biblical prophecy and the timing of Christ’s return differ from other Protestant traditions. Their collaborative work remains an important resource for understanding the historical and literary context of Scripture.",
+ "commentators/keil-delitzsch/": "Certain interpretations of Old Testament prophecy, including the nature of Ezekiel’s future temple, remain debated. Their extensive scholarship in Hebrew, biblical history and Old Testament exposition continues to enrich the study of Scripture.",
+ "commentators/john-gill/": "His Particular Baptist convictions and interpretations of end-times events differ in certain respects from other Protestant traditions. His extensive exposition and engagement with Hebrew and Jewish literature remain valuable resources for the Church."
+};
+function appendDiscernment(overview,authorText){
+ const note=document.createElement('section');note.className='reader-library-content historical-discernment';
+ const heading=document.createElement('h2');heading.textContent='A Note on Theological Discernment';note.append(heading);
+ for(const text of [
+  'Throughout the history of the Church, faithful ministers and scholars have differed in their understanding of certain theological matters. Some of these differences remain significant and widely discussed today. Nevertheless, they represent only a portion of a vast body of scholarship that has profoundly shaped our understanding of Scripture and served generations of believers.',
+  'Their inclusion in this library reflects our appreciation for their enduring contributions, not an endorsement of every interpretation or doctrinal position. Readers are encouraged to approach each work with humility and discernment, examining all teaching in light of Scripture itself, following the example of the Bereans in Acts 17:11.',
+  authorText
+ ]){
+  if(text){const p=document.createElement('p');p.textContent=text;note.append(p);}
+ }
+ overview.append(note);
+}
 const commentaryDirectory=readerLibraryTargets.get('commentators/');
+const historicalOverview=commentaryDirectory?.querySelector(':scope > .reader-library-overview');
+if(historicalOverview)appendDiscernment(historicalOverview);
 if(commentaryDirectory){
  commentaryDirectory.classList.add('reader-commentary-directory');
  commentaryDirectory.before(commentaryReferenceSection);
@@ -1835,6 +1857,7 @@ for(const [path,label] of [
  item.classList.add('reader-author-profile');
  const overview=item.querySelector(':scope > .reader-library-overview');
  if(overview)summary.after(overview);
+ if(overview&&discernmentByPath[path])appendDiscernment(overview,discernmentByPath[path]);
  if(path==='jacob-lannom/'&&overview){
   // Keep the guide beside the library article so a retry never replaces it.
   const guide=document.createElement('section');
