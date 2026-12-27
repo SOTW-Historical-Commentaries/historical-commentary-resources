@@ -138,6 +138,7 @@ async function navigate(row,button){
   if(chapterIndex?.canonical_chapter!==book.code+"."+chapter||Number(chapterIndex.verse_count)<verse)
    throw Error("Target not in canonical published chapter");
   const trail=root.SOTWReaderTrail?.capture("search");
+  const follow=currentJacobView();
   const wasSame=state.book===book.code&&state.chapter===chapter;
   const before={book:state.book,chapter:state.chapter,verse:state.verse};
   state.book=book.code;state.chapter=chapter;state.verse=verse;
@@ -149,7 +150,7 @@ async function navigate(row,button){
    throw Error("Selected edition has no verified target");
   chooseVerse(verse);
   searchInput.blur();searchModal.veil.classList.remove("is-open");
-  modernJumpToVerse(verse);
+  jumpWithJacob(verse,follow);
   root.SOTWReaderTrail?.commit(trail);
   button.disabled=false; // Returning to search must allow reopening the same citation.
  }catch(error){

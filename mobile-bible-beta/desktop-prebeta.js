@@ -30,10 +30,10 @@ controls.forEach((control,i)=>control.addEventListener('change',async()=>{
  if(!active)return;
  const value=control.value,source=document.getElementById(keys[i]);
  if(!source||!value)return;
- const generation=++navigationGeneration;
+ const generation=++navigationGeneration,follow=currentJacobView();
  if(i===2){
   const n=Number(value);if(!modernSourceVerse(n)){sync();return;}
-  chooseVerse(n);modernJumpToVerse(n);sync();return;
+  if(!follow)chooseVerse(n);jumpWithJacob(n,follow);sync();return;
  }
  betaCloseSheet();
  // Use the existing verified book/chapter loaders, not a second data path.
@@ -49,7 +49,7 @@ controls.forEach((control,i)=>control.addEventListener('change',async()=>{
  nav.setAttribute('aria-busy','true');controls.forEach(c=>c.disabled=true);
  try{
   if(i===0)await loadBook(true);else await loadChapter(true);
-  if(active&&generation===navigationGeneration&&state.book===book&&state.chapter===chapter&&state.bible?.book_code===book&&Number(state.bible.chapter)===chapter)modernJumpToVerse(state.verse);
+  if(active&&generation===navigationGeneration&&state.book===book&&state.chapter===chapter&&state.bible?.book_code===book&&Number(state.bible.chapter)===chapter)jumpWithJacob(state.verse,follow);
  }finally{
   if(generation===navigationGeneration){nav.removeAttribute('aria-busy');sync();}
  }

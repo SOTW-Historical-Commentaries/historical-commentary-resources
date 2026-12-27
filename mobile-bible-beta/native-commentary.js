@@ -315,7 +315,7 @@ function mountScopeTabs(ctx,book,chapter,historical){
  const options=[[ctx.directLabel(),null],['Chapter',chapter],['Book',book]];
  if(introOnly)tabs.setAttribute('role','group');
  for(const [label,intro] of options){
-  if((historical&&(intro===undefined||(!intro&&introOnly)))||(ctx.jacobIntroOnly&&!intro))continue;
+  if(intro===undefined||(!intro&&(introOnly||ctx.jacobIntroOnly)))continue;
   const tab=element('button','jacob-tab',label);tab.type='button';tab.setAttribute('role','tab');
   const panel=intro?.content||ctx.passage;
   if(intro===undefined)tab.disabled=true;

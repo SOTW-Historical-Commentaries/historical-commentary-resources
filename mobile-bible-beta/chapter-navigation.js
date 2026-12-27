@@ -33,6 +33,7 @@ async function open(direction){
  const target=neighbor(direction);
  if(busy||!target||!valid())return;
  const prior={book:state.book,chapter:state.chapter,verse:state.verse,edition:state.edition,index:state.index,bible:state.bible,scroll:readerView.scrollTop};
+ const follow=currentJacobView();
  busy=true;decorate();
  try{
   modernStudyVerse=0;betaCloseSheet();modernPendingJump=null;
@@ -41,7 +42,7 @@ async function open(direction){
   if(prior.book===state.book){document.getElementById("chapter").value=String(state.chapter);await loadChapter(true);}
   else await loadBook(false);
   if(!valid()||state.book!==target.book.code||state.chapter!==target.chapter||state.edition!==prior.edition)throw Error("Chapter source unavailable");
-  modernStudyVerse=0;betaCloseSheet();
+  if(follow)selectStudyVerse(state.verse,follow);else{modernStudyVerse=0;betaCloseSheet();}
   modernProgrammaticScroll=true;readerView.scrollTop=0;
   requestAnimationFrame(()=>{modernProgrammaticScroll=false;modernGesture.moved=false;modernGesture.scrollTime=0;});
  }catch(_){

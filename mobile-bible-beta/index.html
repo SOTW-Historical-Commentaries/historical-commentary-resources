@@ -836,7 +836,7 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 <p class="foot">This is a read-only research and comparison interface, not an editorial statement that the authors agree. Historical verse records use the source's original KJV-linked indexing; selecting ASV, BSB or Webster changes the Bible text, not the attribution or original commentary. Chapter introductions and other P material are separate from verse exposition. A missing entry means no published or indexed entry here, not that the author never wrote about the subject. Only currently published Jacob commentary is shown; drafts are not displayed.</p>
 </main>
 <link rel="stylesheet" href="./native-commentary.css?v=20261225-navigation1">
-<script src="./native-commentary.js?v=20261226-reader2"></script>
+<script src="./native-commentary.js?v=20261227-continuity1"></script>
 <script src="./commentary-verse-nav.js?v=20261225-navigation1"></script>
 <script src="./jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
 <script src="../mobile-bible-beta/related-doctrine.js?v=20261223-hierarchy1"></script>
@@ -2122,8 +2122,19 @@ readerView.addEventListener('click',e=>{
  const node=e.target.closest('button.reader-verse');
  if(!node||(e.detail!==0&&(modernGesture.moved||Date.now()-modernGesture.scrollTime<160)))return;
  const n=Number(node.dataset.verse);if(!modernSourceVerse(n))return;
- modernStudyVerse=n;chooseVerse(n);betaOpen();
+ selectStudyVerse(n,currentJacobView());
 });
+function currentJacobView(){
+ return studyView==='author'&&activeAuthor?.id==='jacob-lannom'?{id:'jacob-lannom',name:'Jacob Lannom',kind:'Pastoral Commentary',entryRoute:activeAuthor.entryRoute}:null;
+}
+function selectStudyVerse(n,author){
+ modernStudyVerse=n;chooseVerse(n);betaOpen();
+ if(author)openAuthorCommentary(author);
+}
+function jumpWithJacob(n,author){
+ if(author)selectStudyVerse(n,author);
+ modernJumpToVerse(n,!!author);
+}
 /* Reader reference lookup v0.16.3: accept ordinary remembered references
    such as "Gen 3 14", "Gen. 3:14", "1 Thess 2:3", or "John 3:16".
    This does NOT change the current-chapter-only text search. */
@@ -2166,11 +2177,11 @@ function modernSearchRender(){
     }
     const trail=SOTWReaderTrail.capture('search');
     searchInput.blur();searchModal.veil.classList.remove('is-open');
-    modernStudyVerse=0;betaCloseSheet();
+    const follow=currentJacobView();modernStudyVerse=0;betaCloseSheet();
     const same=state.book===b.code&&state.chapter===chapter;
     state.book=b.code;state.chapter=chapter;state.verse=verse;$('book').value=b.code;
     if(!same)await loadBook();else chooseVerse(state.verse);
-    if(state.bible&&state.book===b.code&&state.chapter===chapter){modernJumpToVerse(state.verse);SOTWReaderTrail.commit(trail);}
+    if(state.bible&&state.book===b.code&&state.chapter===chapter){jumpWithJacob(state.verse,follow);SOTWReaderTrail.commit(trail);}
    }catch(_){button.textContent='Could not verify '+b.name+' '+chapter+'; try again';button.disabled=false;}
   });searchResults.append(button);return;
  }
@@ -2575,7 +2586,10 @@ async function openAuthorCommentary(author,fromChooser=false,prepared){
   const published=(state.jacob||[]).filter(e=>typeof e.commentary==='string'&&e.commentary.trim());
   const intros=published.filter(e=>jacobChapterIntro(e));
   const bookIntros=published.filter(e=>e.scopeType==='BOOK_OVERVIEW'&&parseScope(e.scopeKey)?.book===state.book);
-  const direct=published.filter(e=>!['CHAPTER_INTRODUCTION','BOOK_OVERVIEW'].includes(e.scopeType)&&(author.scopeKey?e.scopeKey===author.scopeKey:!author.chapterOnly&&jacobDirectAt(e,modernStudyVerse)));
+  const matches=published.filter(e=>jacobDirectAt(e,modernStudyVerse));
+  const specific=matches.filter(e=>e.scopeKey===author.scopeKey);
+  const direct=specific.length?specific:matches;
+  if(!direct.length&&!intros.length&&!bookIntros.length){activeAuthor=null;hideStudyLayer();return;}
   const navigation=prepared||await jacobNavigationFor([...bookIntros,...intros,...direct]);
   const doctrineReady=[];
   if(gen!==state.generation||studyView!=='author'||activeAuthor?.id!==author.id)return;
@@ -2636,12 +2650,8 @@ async function openAuthorCommentary(author,fromChooser=false,prepared){
   if(intros.length){chapterControl=commentaryIntroControl(ctx,'Chapter Introduction');for(const entry of intros)renderJacobEntry(chapterControl.content,entry);}
   if(bookControl&&bookIntros.some(e=>e.scopeKey===author.scopeKey))bookControl.setOpen(true);
   else if(chapterControl&&(author.chapterOnly||intros.some(e=>e.scopeKey===author.scopeKey)))chapterControl.setOpen(true);
-  ctx.jacobIntroOnly=!direct.length&&!!ctx.activeIntro;
-  if(!direct.length&&!ctx.jacobIntroOnly){
-   const note=document.createElement('p');note.className='modern-panel-desc';
-   note.textContent=intros.length||bookIntros.length?'No verse commentary is published for this selection. Available introductions are above.':'No Jacob commentary is published for this selection.';
-   ctx.passage.append(note);
-  }
+  else if(!direct.length)(chapterControl||bookControl).setOpen(true);
+  ctx.jacobIntroOnly=!direct.length;
   for(const entry of direct)renderJacobEntry(ctx.passage,entry);
   // Keep each verified entry's own action. Only mount the current one.
   const desktop=matchMedia('(min-width:1100px) and (pointer:fine)');
@@ -3023,15 +3033,15 @@ editionModal.veil.addEventListener('click',event=>{
 <script src="./reader-return.js?v=20261128-finalnav1"></script>
 <script src="./jacob-search.js?v=20261224-controls1"></script>
 <script src="./reader-trail.js?v=20261218-doctrine1"></script>
-<script src="./universal-search.js?v=20261206-questions1"></script>
+<script src="./universal-search.js?v=20261227-continuity1"></script>
 <script src="./approved-names-search.js?v=20261128-searchfinish1"></script>
 <script src="./search-coordinator.js?v=20261128-heading1"></script>
-<script src="./desktop-prebeta.js?v=20261224-controls1"></script>
-<script src="./chapter-navigation.js?v=20261129-footer4"></script>
+<script src="./desktop-prebeta.js?v=20261227-continuity1"></script>
+<script src="./chapter-navigation.js?v=20261227-continuity1"></script>
 <script src="./title-page.js?v=20261130-title4"></script>
 <link rel="stylesheet" href="./reading-options.css?v=20261226-reader2">
 <script src="./reading-options.js?v=20261226-reader1"></script>
-<script src="./passage-tools.js?v=20261226-reader2"></script>
+<script src="./passage-tools.js?v=20261227-continuity1"></script>
 <script src="./outline-mode.js?v=20261226-reader1"></script>
 <script src="../mobile-bible-beta/verse-word-preview.js?v=20261218-preview1"></script>
 </body>

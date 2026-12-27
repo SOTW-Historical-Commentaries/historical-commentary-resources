@@ -136,11 +136,11 @@ globalThis.installPassageTools=function({pane,toggle,root,parseId,rank,revealPag
         }catch(e){heading.textContent='Unable to verify this book. Tap Verse to retry.';return}
        }
        if(token!==request||!dialog.open||state.edition!==prior.edition)return;
-       betaCloseSheet();modernPendingJump=null;
-       if(state.book===book.code&&state.chapter===chapter){chooseVerse(v);modernJumpToVerse(v);dialog.close();return}
+       const follow=currentJacobView();betaCloseSheet();modernPendingJump=null;
+       if(state.book===book.code&&state.chapter===chapter){if(!follow)chooseVerse(v);jumpWithJacob(v,follow);dialog.close();return}
        state.book=book.code;state.chapter=chapter;state.verse=v;$('book').value=book.code;
        await loadBook(false);
-       if(state.bible?.book_code===book.code&&state.bible.chapter===chapter)modernJumpToVerse(v);
+       if(state.bible?.book_code===book.code&&state.bible.chapter===chapter)jumpWithJacob(v,follow);
        dialog.close();
       });
      }
