@@ -484,3 +484,27 @@
   box-shadow:inset 0 0 0 100vmax rgba(70,155,225,.15)!important;
  }
 }
+
+/* Keep outline destinations in the same visual hierarchy as topic rows. */
+.mobile-beta #readerSearchModal .outline-hits .search-hit {
+ display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;
+ position:relative;min-height:52px;box-sizing:border-box;
+ margin:8px 0 12px;padding:6px 3px 6px 8px;
+ background:transparent!important;border:0;border-left:3px solid #80c7d6!important;border-radius:0;
+ color:inherit;font:400 14px/1.35 system-ui;
+}
+.mobile-beta #readerSearchModal .outline-hits .search-hit strong {font:700 17px/1.3 system-ui;overflow-wrap:anywhere}
+.mobile-beta #readerSearchModal .outline-hits .search-hit br {display:none}
+.mobile-beta #readerSearchModal .outline-hits .search-hit span {grid-column:1;color:#a5cbd6}
+.mobile-beta #readerSearchModal .outline-hits .search-hit::after {
+ content:'›';grid-column:2;grid-row:1/3;align-self:center;color:#a5cbd6;font:700 21px/1 system-ui;
+}
+.mobile-beta #readerSearchModal .outline-hits .search-hit:not(:last-child)::before {
+ content:'';position:absolute;inset:auto 0 -6px -3px;border-bottom:1px solid #4b6670;
+}
+.mobile-beta.beta-light #readerSearchModal .outline-hits .search-hit {border-left-color:#347b90!important;color:#213f49}
+.mobile-beta.beta-light #readerSearchModal .outline-hits .search-hit span,
+.mobile-beta.beta-light #readerSearchModal .outline-hits .search-hit::after {color:#426b76}
+.mobile-beta.beta-light #readerSearchModal .outline-hits .search-hit:not(:last-child)::before {border-color:#b6cdd4}
+.mobile-beta #readerSearchModal #modernSearchResults {padding-bottom:16px;scroll-padding-block:8px 16px;box-sizing:border-box}
+.mobile-beta #readerSearchModal .shared-context-nav:not([hidden]) {margin-top:8px}
