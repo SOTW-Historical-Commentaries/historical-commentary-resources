@@ -836,7 +836,7 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 <p class="foot">This is a read-only research and comparison interface, not an editorial statement that the authors agree. Historical verse records use the source's original KJV-linked indexing; selecting ASV, BSB or Webster changes the Bible text, not the attribution or original commentary. Chapter introductions and other P material are separate from verse exposition. A missing entry means no published or indexed entry here, not that the author never wrote about the subject. Only currently published Jacob commentary is shown; drafts are not displayed.</p>
 </main>
 <link rel="stylesheet" href="./native-commentary.css?v=20261225-navigation1">
-<script src="./native-commentary.js?v=20261225-navigation1"></script>
+<script src="./native-commentary.js?v=20261226-reader2"></script>
 <script src="./commentary-verse-nav.js?v=20261225-navigation1"></script>
 <script src="./jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
 <script src="../mobile-bible-beta/related-doctrine.js?v=20261223-hierarchy1"></script>
@@ -2419,6 +2419,7 @@ function commentaryIntroControl(ctx,title){
  function syncMode(){
   if(intro.details.open)for(const other of controls)if(other!==intro&&other.details.open)other.details.open=false;
   const active=controls.find(c=>c.details.open)||null;
+  if(ctx.jacobIntroOnly&&!active&&ctx.root.isConnected){hideStudyLayer();return}
   ctx.passage.hidden=!!active;
   for(const c of controls)c.summary.textContent=c===active?ctx.returnLabel:c.label;
   if(ctx.activeIntro!==active){ctx.activeIntro=active;ctx.syncShare?.();ctx.syncTabs?.();ctx.closePreview();studyOverlayBody.scrollTop=0;}
@@ -2471,10 +2472,7 @@ renderVoices=function(){
  if(!modernStudyVerse||!state.index)return;
  const routes=state.index.verse_routes?.[String(modernStudyVerse)]||{};
  const hasDirect=(state.jacob||[]).some(e=>jacobDirectAt(e,modernStudyVerse)&&e.commentary?.trim());
- // Chapter-level pastoral context is available through the same author chooser.
- const hasChapterIntro=(state.jacob||[]).some(e=>jacobChapterIntro(e)&&e.commentary?.trim());
- const hasBookIntro=(state.jacob||[]).some(e=>e.scopeType==='BOOK_OVERVIEW'&&parseScope(e.scopeKey)?.book===state.book&&e.commentary?.trim());
- if(hasDirect||hasChapterIntro||hasBookIntro)availableAuthors.push({id:'jacob-lannom',name:'Jacob Lannom',kind:'Pastoral Commentary'});
+ if(hasDirect)availableAuthors.push({id:'jacob-lannom',name:'Jacob Lannom',kind:'Pastoral Commentary'});
  for(const [id,name] of HIST){
   if(state.index.authors?.find(a=>a.author_id===id)?.source_unavailable)continue;
   if(Array.isArray(routes[id])&&routes[id].length)availableAuthors.push({id,name,kind:'Historical Commentary'});
@@ -2488,6 +2486,18 @@ renderVoices=function(){
   if(studyView==='choices')readerLevelMotion(studyOverlayBody);
  });
  if(availableAuthors.length)modernCommentaryMenu.append(launch);
+ if(!hasDirect){
+  const intro=state.jacob?.find(e=>jacobChapterIntro(e)&&e.commentary?.trim())||
+   state.jacob?.find(e=>e.scopeType==='BOOK_OVERVIEW'&&parseScope(e.scopeKey)?.book===state.book&&e.commentary?.trim());
+  if(intro){
+   const context=document.createElement('button');context.type='button';context.className='study-launch';
+   const label=document.createElement('strong');label.textContent='Jacob Lannom';
+   const scope=document.createElement('small');scope.textContent=jacobChapterIntro(intro)?'Chapter Introduction':'Book Overview';
+   context.append(label,scope);
+   context.onclick=()=>openAuthorCommentary({id:'jacob-lannom',name:'Jacob Lannom',kind:'Pastoral Commentary',scopeKey:intro.scopeKey,entryRoute:'scripture'});
+   modernCommentaryMenu.append(context);
+  }
+ }
  historicalAddOpeningAuthors(openingSequence,state.book,state.chapter,launch,count);
 };
 function displayCommentaryChooser(){
@@ -2626,7 +2636,8 @@ async function openAuthorCommentary(author,fromChooser=false,prepared){
   if(intros.length){chapterControl=commentaryIntroControl(ctx,'Chapter Introduction');for(const entry of intros)renderJacobEntry(chapterControl.content,entry);}
   if(bookControl&&bookIntros.some(e=>e.scopeKey===author.scopeKey))bookControl.setOpen(true);
   else if(chapterControl&&(author.chapterOnly||intros.some(e=>e.scopeKey===author.scopeKey)))chapterControl.setOpen(true);
-  if(!direct.length){
+  ctx.jacobIntroOnly=!direct.length&&!!ctx.activeIntro;
+  if(!direct.length&&!ctx.jacobIntroOnly){
    const note=document.createElement('p');note.className='modern-panel-desc';
    note.textContent=intros.length||bookIntros.length?'No verse commentary is published for this selection. Available introductions are above.':'No Jacob commentary is published for this selection.';
    ctx.passage.append(note);
@@ -3018,9 +3029,9 @@ editionModal.veil.addEventListener('click',event=>{
 <script src="./desktop-prebeta.js?v=20261224-controls1"></script>
 <script src="./chapter-navigation.js?v=20261129-footer4"></script>
 <script src="./title-page.js?v=20261130-title4"></script>
-<link rel="stylesheet" href="./reading-options.css?v=20261226-reader1">
+<link rel="stylesheet" href="./reading-options.css?v=20261226-reader2">
 <script src="./reading-options.js?v=20261226-reader1"></script>
-<script src="./passage-tools.js?v=20261226-reader1"></script>
+<script src="./passage-tools.js?v=20261226-reader2"></script>
 <script src="./outline-mode.js?v=20261226-reader1"></script>
 <script src="../mobile-bible-beta/verse-word-preview.js?v=20261218-preview1"></script>
 </body>

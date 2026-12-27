@@ -40,7 +40,7 @@ globalThis.installPassageTools=function({pane,toggle,root,parseId,rank,revealPag
   current=headings.filter(n=>rank(n.start)<=state.chapter*1000+num).at(-1);
   const text=current?.heading||'Book Outlines';
   if(label.textContent!==text)label.textContent=text;
-  label.title=text;label.setAttribute('aria-label','Open outline · '+text);
+  label.title='Open book outline · '+text;label.setAttribute('aria-label','Open book outline');
  }
  function schedule(){if(!frame)frame=requestAnimationFrame(update)}
  pane.addEventListener('scroll',schedule,{passive:true});
@@ -64,7 +64,12 @@ globalThis.installPassageTools=function({pane,toggle,root,parseId,rank,revealPag
  const cancel=button('×',()=>dialog.close());cancel.setAttribute('aria-label','Cancel passage selection');steps.append(cancel);
  function fit(){
   if(!dialog.open)return;
-  if(document.body.classList.contains('desktop-workspace')){dialog.close();return}
+  if(document.body.classList.contains('desktop-workspace')){
+   const r=pane.getBoundingClientRect();
+   Object.assign(dialog.style,{left:r.left+'px',width:r.width+'px',top:r.top+'px',height:(Math.min(innerHeight,r.bottom)-r.top)+'px'});
+   return;
+  }
+  dialog.style.left=dialog.style.width='';
   const y=header.getBoundingClientRect().bottom;
   dialog.style.top=y+'px';dialog.style.height=Math.max(1,innerHeight-y)+'px';
  }
@@ -73,7 +78,7 @@ globalThis.installPassageTools=function({pane,toggle,root,parseId,rank,revealPag
  }
  dialog.onclose=finish;
  dialog.onclick=e=>{if(e.target===dialog&&e.clientY<dialog.getBoundingClientRect().top)dialog.close()};
- window.addEventListener('resize',fit);new ResizeObserver(fit).observe(header);
+ window.addEventListener('resize',fit);const resize=new ResizeObserver(fit);resize.observe(header);resize.observe(pane);
  grid.onclick=()=>{
   prior={book:state.book,chapter:state.chapter,verse:state.verse,edition:state.edition};
   book=bookInfo();chapter=state.chapter;
@@ -143,6 +148,6 @@ globalThis.installPassageTools=function({pane,toggle,root,parseId,rank,revealPag
    }
   }
   const selected=choices.querySelector('[aria-current]');
-  if(selected&&selected.getBoundingClientRect().bottom>innerHeight)dialog.scrollTop=selected.offsetTop-dialog.clientHeight/2;
+  if(selected&&selected.getBoundingClientRect().bottom>dialog.getBoundingClientRect().bottom)dialog.scrollTop=selected.offsetTop-dialog.clientHeight/2;
  }
 };
