@@ -2485,18 +2485,6 @@ renderVoices=function(){
   if(studyView==='choices')readerLevelMotion(studyOverlayBody);
  });
  if(availableAuthors.length)modernCommentaryMenu.append(launch);
- if(!hasDirect){
-  const intro=state.jacob?.find(e=>jacobChapterIntro(e)&&e.commentary?.trim())||
-   state.jacob?.find(e=>e.scopeType==='BOOK_OVERVIEW'&&parseScope(e.scopeKey)?.book===state.book&&e.commentary?.trim());
-  if(intro){
-   const context=document.createElement('button');context.type='button';context.className='study-launch';
-   const label=document.createElement('strong');label.textContent='Jacob Lannom';
-   const scope=document.createElement('small');scope.textContent=jacobChapterIntro(intro)?'Chapter Introduction':'Book Overview';
-   context.append(label,scope);
-   context.onclick=()=>openAuthorCommentary({id:'jacob-lannom',name:'Jacob Lannom',kind:'Pastoral Commentary',scopeKey:intro.scopeKey,entryRoute:'scripture'});
-   modernCommentaryMenu.append(context);
-  }
- }
  historicalAddOpeningAuthors(openingSequence,state.book,state.chapter,launch,count);
 };
 function displayCommentaryChooser(){
