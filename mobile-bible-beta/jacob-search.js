@@ -34,8 +34,10 @@ function search(entries,query,books){
   if(!book)continue;
   const title=normalize(entry.title),text=normalize(entry.commentary);
   const scope=normalize(entry.scopeKey),bookWords=normalize(book.name);
-  if(!tokens.every(t=>title.includes(t)||text.includes(t)||scope.includes(t)||bookWords.includes(t)))continue;
-  const score=tokens.reduce((n,t)=>n+(title.includes(t)?8:0)+(scope.includes(t)?5:0)+(text.includes(t)?1:0),0);
+  const terms=new Set((title+' '+text+' '+scope+' '+bookWords).split(' '));
+  if(!tokens.every(t=>terms.has(t)))continue;
+  const phrase=normalize(query);
+  const score=(title===phrase?70:title.includes(phrase)?48:text.includes(phrase)?28:0)+tokens.reduce((n,t)=>n+(title.includes(t)?8:0)+(scope.includes(t)?5:0)+(text.includes(t)?1:0),0);
   found.push({entry,book,score});
  }
  found.sort((a,b)=>b.score-a.score);
@@ -147,10 +149,11 @@ async function openEntry(item,button){
 }
 function render(results,query){
  if(!results.length)return;
- // Open the author category; only matching books receive a disclosure.
+
  searchResults.querySelectorAll(':scope > .jacob-search-results').forEach(n=>n.remove());
  const host=document.createElement('details');host.className='jacob-search-results';
- host.open=true;
+ host.open=false;
+ if(!/\b(lannom|jacob)\b/i.test(query))host.dataset.rank=Math.min(135,60+results[0].score);
  const title=document.createElement('summary');title.className='jacob-search-section';
  title.textContent='Lannom Commentary';
  title.setAttribute('aria-label','Toggle '+results.length+' published Jacob Lannom commentary results');
@@ -160,8 +163,8 @@ function render(results,query){
   if(!groups.has(item.book.code))groups.set(item.book.code,[]);
   groups.get(item.book.code).push(item);
  }
- for(const book of BOOKS){
-  const items=groups.get(book.code);if(!items?.length)continue;
+ for(const items of groups.values()){
+  const book=items[0].book;
   const group=document.createElement('details');group.className='jacob-search-book';
   const heading=document.createElement('summary');heading.textContent=book.name;
   group.append(heading);
@@ -206,7 +209,11 @@ searchInput.addEventListener('input',async()=>{
   const entries=await published();
   if(current!==generation||raw!==searchInput.value.trim()||
      !searchModal.veil.classList.contains('is-open'))return;
-  const results=search(entries,raw,BOOKS);
+  const range=raw.match(/^(.+?\d+:\d+)\s*[-–—]\s*(\d+)$/);
+  const start=range&&modernParseReference(range[1]);
+  const results=start?search(entries,'Lannom',BOOKS).filter(({entry})=>
+   entry.scopeKey===start.book.code+'.'+start.chapter+'.'+start.verse+'-'+Number(range[2]))
+   :search(entries,raw,BOOKS);
   render(results,raw);
  }catch(_){/* Search remains usable when the author catalog cannot be loaded. */}
 });

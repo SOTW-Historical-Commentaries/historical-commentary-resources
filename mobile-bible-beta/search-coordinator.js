@@ -28,14 +28,14 @@ function weight(type,query,caption,hasQuestions=false){
  if(type==="questions")return intent==="question"?122:q.length>=4&&s.includes(q)?105:94;
  if(type==="topic"){
   if(intent==="question"&&!hasQuestions)return 117;
-  return s===q?115:s.startsWith(q)?103:intent==="subject"?99:78;
+  return s===q?134:s.startsWith(q)?103:intent==="subject"?99:78;
  }
  return 0;
 }
 function order(groups,query){
  const hasQuestions=groups.some(g=>g.type==="questions");
  return groups.map((g,i)=>({...g,originalIndex:i,
-  priority:weight(g.type,query,g.caption,hasQuestions)}))
+  priority:Number(g.el?.dataset.rank)||weight(g.type,query,g.caption,hasQuestions)}))
   .sort((a,b)=>b.priority-a.priority||a.originalIndex-b.originalIndex);
 }
 // A source must explicitly supply this canonical Scripture destination.
@@ -107,6 +107,7 @@ css.textContent=".mobile-beta .sotw-search-topics-group{display:grid;gap:7px;min
 document.head.append(css);
 let pending=false,observer=null;
 function groupType(el){
+ if(el.classList.contains("outline-hits"))return "outline";
  if(el.classList.contains("reader-current-chapter-search"))return "scripture";
  if(el.classList.contains("universal-name-section"))return "name";
  if(el.classList.contains("universal-qa-section"))return "questions";
@@ -139,15 +140,15 @@ function wrapHistoricalTopics(){
  }
 }
 function makeExpandable(section,type,query){
- if(!["name","questions","topic","scripture"].includes(type)||
+ if(!["outline","name","questions","topic","scripture"].includes(type)||
     section.querySelector(":scope > .sotw-search-expandable"))return;
  const heading=section.querySelector(":scope > h4");
  if(!heading)return;
  const details=document.createElement("details");
  details.className="sotw-search-expandable";details.dataset.searchResource=type;
- // Keep existing Q&A and topic navigation visible until the reader folds it.
+
  // Incidental current-chapter hits begin folded and always rank last.
- details.open=type!=="scripture"; // fuzzy yet approved profiles stay visible too
+ details.open=false;
  const summary=document.createElement("summary");
  summary.className=heading.className;
  summary.textContent=heading.textContent;details.append(summary);
@@ -230,6 +231,63 @@ function passageSummary(query){
   if(exact)nameSection.after(host);else searchResults.prepend(host);
  }
 }
+// One lazy, shared heading index. Keep the publisher's display range intact.
+const outlineURL=new URL("outline-search.json",document.currentScript.src);
+let pendingIndex,outlineTimer,outlineRequest=0;
+function outlineIndex(){
+ return pendingIndex??=fetch(outlineURL).then(r=>{
+  if(!r.ok)throw Error("Outline index unavailable");
+  return r.json();
+ }).then(rows=>{
+  const books=new Map(BOOKS.map(b=>[b.code,b]));
+  return rows.map(([code,title,range,chapter,verse])=>{
+   const book=books.get(code);
+   return {title,range,book,chapter,verse,key:normalize(title),terms:new Set(normalize(title).split(" "))};
+  });
+ }).catch(e=>{pendingIndex=null;throw e});
+}
+searchInput.addEventListener("input",()=>{
+ const request=++outlineRequest;
+ clearTimeout(outlineTimer);
+ const query=searchInput.value.trim(),key=normalize(query);
+ if(key.length<3)return;
+ outlineTimer=setTimeout(async()=>{
+  const core=root.SOTWUniversalSearchCore,terms=core.words(query);
+  const ref=modernParseReference(query),range=query.match(/^(.+?\d)\s*[-–—]\s*(\d+(?::\d+)?)$/);
+  const start=range&&modernParseReference(range[1]);
+  let rows;
+  try{rows=await outlineIndex()}catch{return}
+  if(request!==outlineRequest||query!==searchInput.value.trim()||!searchModal.veil.classList.contains("is-open"))return;
+  const hits=[];
+  for(const row of rows){
+   let score=0;
+   if(ref||start){
+    const r=ref||start;
+    if(row.book.code!==r.book.code||row.chapter!==r.chapter||row.verse!==r.verse)continue;
+    if(start&&normalize(row.range)!==normalize(range[1].match(/\d+(?::\d+)?$/)[0]+" "+range[2]))continue;
+    score=140;
+   }else if(row.key===key)score=140;
+   else if(terms.length&&terms.every(t=>row.terms.has(t)))
+    score=((" "+row.key+" ").includes(" "+key+" ")?116:95)+terms.length/row.terms.size;
+   if(score)hits.push({row,score});
+  }
+  if(!hits.length)return;
+  hits.sort((a,b)=>b.score-a.score);
+  const host=document.createElement("section"),heading=document.createElement("h4");
+  host.className="outline-hits";host.dataset.rank=hits[0].score;
+  heading.className="discovery-search-label";heading.textContent="Book Outlines";host.append(heading);
+  for(const {row} of hits){
+   const button=addressHit(row.book,row.chapter,row.verse,true);
+   button.className="search-hit";
+   const title=document.createElement("strong"),label=document.createElement("span");
+   title.textContent=row.title;label.textContent=row.book.name+" "+row.range;
+   button.replaceChildren(title,document.createElement("br"),label);host.append(button);
+  }
+  makeExpandable(host,"outline",query);
+  searchResults.append(host);
+ },180);
+});
+
 function sync(){
  if(!searchModal.veil.classList.contains("is-open"))return;
  searchResults.querySelectorAll(':scope > .sotw-passage-evidence,:scope > .sotw-search-scripture,:scope > .reader-current-chapter-search').forEach(n=>n.remove());
@@ -267,7 +325,7 @@ function schedule(){
 }
 searchInput.addEventListener("input",schedule);
 if(typeof searchNote!=="undefined")
- searchNote.textContent="Find a Scripture address, Historical Bible Topic, Bible Question, People & Places, or published Jacob Lannom commentary.";
+ searchNote.textContent="Find a Scripture address, Book Outline, Historical Bible Topic, Bible Question, People & Places, or published Jacob Lannom commentary.";
 observer=new MutationObserver(schedule);
 observer.observe(searchResults,{childList:true});
 root.SOTWSearchCoordinator={version:"unified-intent-groups-v3",refresh:schedule};

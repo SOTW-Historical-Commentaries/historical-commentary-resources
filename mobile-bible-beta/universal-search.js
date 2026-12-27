@@ -36,8 +36,8 @@ function score(row,queryTerms,phrase){
   const qm=tokenMatch(term,qw),am=tokenMatch(term,aw),best=Math.max(qm,am);
   if(best){matched++;total+=Math.max(qm*9,am*4);}
  }
- const minimum=queryTerms.length<=2?1:Math.ceil(queryTerms.length*.5);
- if(matched<minimum)return 0;
+ const minimum=Math.ceil(queryTerms.length*2/3);
+
  if(phrase.length>=4&&q.includes(phrase))total+=26;
  else if(phrase.length>=4&&a.includes(phrase))total+=10;
  total+=matched*3;
@@ -50,6 +50,7 @@ function score(row,queryTerms,phrase){
  const raisedSerpentIntent=/\b(?:snake|serpent)\s+(?:on|upon)\s+(?:(?:a|the)\s+)?(?:stick|pole)\b/.test(phrase);
  if(raisedSerpentIntent&&/\bbronze serpent\b/.test(q+" "+a)&&
     /\bmoses\b/.test(q+" "+a))total+=28;
+ else if(matched<minimum)return 0;
  return Math.round(total*100)/100;
 }
 function rank(records,query,limit=20){
@@ -217,6 +218,7 @@ function render(matches){
  }
  const groups=[...clusters.values()];
  const host=textNode('section','universal-qa-section','');
+ host.dataset.rank=Math.min(133,55+matches[0].score);
  host.append(textNode('h4','universal-qa-heading','Bible Questions'));
  questionList(host,groups,5);
  shared.sourceLink(host,sourceDisclosure,'About the unfoldingWord source');

@@ -2180,11 +2180,7 @@ function modernParseReference(input){
  return book&&chapter>=1&&chapter<=book.chapterCount&&verse>=1&&verse<=176
   ?{book,chapter,verse,hasVerse:!!m[3]}:null;
 }
-function modernSearchRender(){
- searchResults.replaceChildren();const q=searchInput.value.trim().toLowerCase();if(!q)return;
- const ref=modernParseReference(q);
- if(ref){
-  const {book:b,chapter,verse,hasVerse}=ref;
+function addressHit(b,chapter,verse,hasVerse){
   const button=document.createElement('button');button.className='search-hit reader-address-hit';button.type='button';
   button.textContent=b.name+' '+chapter+(hasVerse?':'+verse:'');
   button.addEventListener('click',async()=>{
@@ -2206,7 +2202,14 @@ function modernSearchRender(){
     if(!same)await loadBook();else chooseVerse(state.verse);
     if(state.bible&&state.book===b.code&&state.chapter===chapter){jumpWithJacob(state.verse,follow);SOTWReaderTrail.commit(trail);}
    }catch(_){button.textContent='Could not verify '+b.name+' '+chapter+'; try again';button.disabled=false;}
-  });searchResults.append(button);return;
+  });return button;
+}
+function modernSearchRender(){
+ searchResults.replaceChildren();const q=searchInput.value.trim().toLowerCase();if(!q)return;
+ const ref=modernParseReference(q);
+ if(ref){
+  const {book:b,chapter,verse,hasVerse}=ref;
+  const button=addressHit(b,chapter,verse,hasVerse);searchResults.append(button);return;
  }
  const bookMatches=q.length<2?[]:BOOKS.filter(b=>b.name.toLowerCase().includes(q)||b.code.toLowerCase()===q).slice(0,5);
  for(const b of bookMatches){
@@ -3040,13 +3043,13 @@ editionModal.veil.addEventListener('click',event=>{
 </script>
 <script src="./study-ux-repair.js?v=20261227-words2"></script>
 <script src="./book-display.js?v=20261226-reader1"></script>
-<script src="./discovery-integrations.js?v=20261226-reader1"></script>
+<script src="./discovery-integrations.js?v=20261227-outline1"></script>
 <script src="./reader-return.js?v=20261128-finalnav1"></script>
-<script src="./jacob-search.js?v=20261224-controls1"></script>
+<script src="./jacob-search.js?v=20261227-outline1"></script>
 <script src="./reader-trail.js?v=20261218-doctrine1"></script>
-<script src="./universal-search.js?v=20261227-continuity1"></script>
+<script src="./universal-search.js?v=20261227-outline1"></script>
 <script src="./approved-names-search.js?v=20261128-searchfinish1"></script>
-<script src="./search-coordinator.js?v=20261128-heading1"></script>
+<script src="./search-coordinator.js?v=20261227-outline1"></script>
 <script src="./desktop-prebeta.js?v=20261227-continuity1"></script>
 <script src="./chapter-navigation.js?v=20261227-continuity1"></script>
 <script src="./title-page.js?v=20261130-title4"></script>

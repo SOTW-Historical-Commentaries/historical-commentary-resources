@@ -27,14 +27,18 @@ function rankTopics(rows,query,limit=8,linked=[],core=null){
  const result=literal.slice(0,limit),ids=new Set(result.map(t=>t.id));
  // Prioritize published Q&A-linked topics only when their original indexed
  // verse and title evidence was independently verified by the adapter.
+ const terms=typeof core?.words==='function'?core.words(query):[];
  for(const t of linked){
+  if(terms.length>1&&typeof core.tokenMatch==='function'){
+   const title=new Set(core.words(t.title));
+   if(!terms.some(term=>core.tokenMatch(term,title)>=.7))continue;
+  }
   if(result.length>=limit)break;
   if(valid(t)&&!ids.has(t.id)){result.push(t);ids.add(t.id)}
  }
  // A question without a matching Q&A still has access to Nave directly.
  // Match indexed source TITLES conservatively, not fabricated verse links.
  // Reserve room for linked evidence during the earlier asynchronous pass.
- const terms=typeof core?.words==='function'?core.words(query):[];
  if(terms.length>1&&typeof core?.tokenMatch==='function'){
   const candidates=[];
   for(const t of rows){
@@ -46,9 +50,9 @@ function rankTopics(rows,query,limit=8,linked=[],core=null){
     const match=core.tokenMatch(term,nameWords);
     if(match>=.7){count++;strength+=match;}
    }
-   // A single generic word may match a one-word topic; longer titles
+   // Multi-term queries need corroboration. Longer titles
    // require at least two independently matching terms.
-   if(count<(titleTerms.length>1?2:1))continue;
+   if(count<Math.max(2,Math.ceil(terms.length*2/3)))continue;
    candidates.push({topic:t,score:strength*10+count/titleTerms.length});
   }
   candidates.sort((a,b)=>b.score-a.score||a.topic.title.localeCompare(b.topic.title));
