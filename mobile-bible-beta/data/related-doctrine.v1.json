@@ -6,8 +6,8 @@
     "cgbc": "02e9e6401539e143b85c045ae25d1365209e4380",
     "sotw": "f8fecd250a2f21857c41ed56fc2aff57617214a6"
   },
-  "sourceCommentaryBlob": "2166080cae5e4326c72794dc52cd2be882cc1e27",
-  "sourceCommentaryRevision": 11,
+  "sourceCommentaryBlob": "ccae8bd89f8152230658f7032e6c5bb52a4f2a70",
+  "sourceCommentaryRevision": 12,
   "policy": "Reader-only projection of previously accepted reader mappings and explicit affirmed canonical doctrine classifications joined to exact published supporting sermon nodes and passage scopes. No sermon-wide tags, keyword inference, or chapter-wide extrapolation. Reference counts count distinct scoped references, not individual verses. Taxonomy category order and plain labels are owner supplied; unclassified subordinate topics are not inferred.",
   "categories": [
     {
@@ -1590,6 +1590,83 @@
       "sermonId": "media-5ixxs5",
       "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
       "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+    },
+    {
+      "scopeKey": "ROM.13.8-10",
+      "evidenceScopeKey": "ROM.13.8-10",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Ecclesiology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-s16yev.n002",
+      "sermonId": "media-s16yev",
+      "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
+      "sourceBlob": "e2a465cb10bfa90df338a2ff046c83e13aea0ab4"
+    },
+    {
+      "scopeKey": "ROM.13.11",
+      "evidenceScopeKey": "ROM.13.11",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Ecclesiology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-s16yev.n001",
+      "sermonId": "media-s16yev",
+      "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
+      "sourceBlob": "e2a465cb10bfa90df338a2ff046c83e13aea0ab4"
+    },
+    {
+      "scopeKey": "ROM.13.11",
+      "evidenceScopeKey": "ROM.13.11",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Theology Proper",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-s16yev.n001",
+      "sermonId": "media-s16yev",
+      "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
+      "sourceBlob": "e2a465cb10bfa90df338a2ff046c83e13aea0ab4"
+    },
+    {
+      "scopeKey": "JHN.13.34-35",
+      "evidenceScopeKey": "JHN.13.34-35",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Ecclesiology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-s16yev.n003",
+      "sermonId": "media-s16yev",
+      "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
+      "sourceBlob": "e2a465cb10bfa90df338a2ff046c83e13aea0ab4"
+    },
+    {
+      "scopeKey": "JHN.13.34-35",
+      "evidenceScopeKey": "JHN.13.34-35",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Soteriology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-s16yev.n003",
+      "sermonId": "media-s16yev",
+      "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
+      "sourceBlob": "e2a465cb10bfa90df338a2ff046c83e13aea0ab4"
+    },
+    {
+      "scopeKey": "LUK.10.25-37",
+      "evidenceScopeKey": "LUK.10.25-37",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Ecclesiology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-s16yev.n006",
+      "sermonId": "media-s16yev",
+      "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
+      "sourceBlob": "e2a465cb10bfa90df338a2ff046c83e13aea0ab4"
+    },
+    {
+      "scopeKey": "LUK.10.25-37",
+      "evidenceScopeKey": "LUK.10.25-37",
+      "evidenceScopeType": "PASSAGE",
+      "formal": "Hamartiology",
+      "evidenceLevel": "EXACT_PUBLISHED_NODE_SCOPE",
+      "nodeRef": "media-s16yev.n006",
+      "sermonId": "media-s16yev",
+      "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
+      "sourceBlob": "e2a465cb10bfa90df338a2ff046c83e13aea0ab4"
     }
   ]
 }
