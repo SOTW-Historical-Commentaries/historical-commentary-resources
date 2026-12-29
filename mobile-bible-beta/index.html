@@ -845,7 +845,7 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 <script src="./native-commentary.js?v=20261227-continuity1"></script>
 <script src="./commentary-verse-nav.js?v=20261225-navigation1"></script>
 <script src="./jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
-<script src="../mobile-bible-beta/related-doctrine.js?v=lens2"></script>
+<script src="../mobile-bible-beta/related-doctrine.js?v=themes1"></script>
 <script>
 'use strict';
 /* Snapshot routes below were inspected against SOTW Historical Commentaries main on 2026-11-16.
@@ -1000,13 +1000,13 @@ function appendJacobScriptureReferences(parent,entry,showIncoming=true){
  const make=(tag,cls,value)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n;};
  const icon=paths=>{const span=make('span','jacob-connection-icon');span.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'+paths+'</svg>';return span;};
  const group=make('details','jacob-scripture-group jacob-scripture-disclosure jacob-connections');group.open=false;
- group.dataset.introLabel='Scriptural Grounding';
+ group.dataset.introLabel='Discover Scripture Connections';
  group.dataset.connectionScope=entry.scopeKey;
  group.dataset.connectionSelection='';
  const summary=make('summary','jacob-connection-summary'),branch=make('span','jacob-connection-branch');
  branch.innerHTML='<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 32V23L8 12m12 11 12-11M20 23V7"/><circle cx="20" cy="35" r="3"/><circle cx="20" cy="23" r="3"/><circle cx="8" cy="12" r="3"/><circle cx="32" cy="12" r="3"/><circle cx="20" cy="5" r="3"/></svg>';
  const total=[...types.values()].reduce((n,refs)=>n+refs.size,0);
- const label=make('span','jacob-connection-title');label.append(make('strong','','Scriptural Grounding'),make('small','','How do other passages illuminate the teaching of this passage?'));
+ const label=make('span','jacob-connection-title');label.append(make('strong','','Discover Scripture Connections'));
  summary.append(branch,label);group.append(summary);
  const flags=make('div','jacob-connection-flags');flags.setAttribute('role','group');flags.setAttribute('aria-label','Scripture relationship types');group.append(flags);
  const panels=make('div','jacob-connection-panels');group.append(panels);
@@ -1040,24 +1040,17 @@ function appendJacobScriptureReferences(parent,entry,showIncoming=true){
   panel.append(list);flags.append(flag);panels.append(panel);categories.push({name,flag,panel});
   flag.addEventListener('click',()=>select(name));
  }
- function ensureExploreDivider(before=null){
-  if(parent.querySelector(':scope > .jacob-exposition-explore-divider'))return;
-  const divider=make('div','jacob-exposition-explore-divider');
-  divider.append(make('span','',routing.label(entry.scopeKey)));
-  parent.insertBefore(divider,before);
- }
- if(categories.length){ensureExploreDivider();parent.append(group);}
+ if(categories.length)parent.append(group);
  const doctrine=globalThis.SOTWRelatedDoctrine;
+ const slot=document.createElement('div');slot.hidden=true;
+ if(doctrine)parent.append(slot);
+
  if(doctrine){
   const generation=state.generation,edition=state.edition,verse=state.verse;
-  // Reserve this entry's position after Connections, even during async loading.
-  // Related Doctrine is a sibling disclosure, not part of Connections.
-  const slot=document.createElement('div');slot.hidden=true;parent.append(slot);
   return getJson('../mobile-bible-beta/data/related-doctrine.v1.json').then(data=>{
    if(generation!==state.generation||!slot.isConnected||state.edition!==edition)return;
    const model=doctrine.plan(data,state.jacob,entry,verse,BOOKS,routing);
-   if(doctrine.render(slot,model,routing,edition,getJson,name=>categories.find(x=>x.name===name)?.flag.cloneNode(true))){
-    ensureExploreDivider(categories.length?group:slot);
+   if(doctrine.render(slot,model)){
     slot.replaceWith(...slot.childNodes);
    }
   }).catch(()=>{/* Missing or stale doctrine data must not alter existing connections. */})
@@ -1870,7 +1863,7 @@ for(const [path,label] of [
   guide.className='reader-library-content jacob-reader-guide';
   const heading=text=>{const h=document.createElement('h2');h.textContent=text;guide.append(h);};
   const paragraph=text=>{const p=document.createElement('p');p.textContent=text;guide.append(p);};
-  heading('Scriptural Grounding');
+  heading('Discover Scripture Connections');
   paragraph('Choose a relationship to see the passages it connects. Select a reference to preview the Scripture. The choices vary by entry.');
   for(const [name,description] of [
    ['Supports','Gives further evidence for the teaching.'],
@@ -1885,10 +1878,10 @@ for(const [path,label] of [
    const p=document.createElement('p'),label=document.createElement('strong');
    label.textContent=name;p.append(label,' — '+description);guide.append(p);
   }
-  heading('Scriptural Grounding through a Doctrinal Lens');
-  paragraph('Choose a doctrine, then a relationship such as Explains. The number counts linked passages that share that doctrine with the passage you are reading. A doctrine without a matching link is shown without an arrow.');
+  heading('Theological & Doctrinal Themes');
+  paragraph('At the bottom of the exposition, the labels name the doctrines discussed in the commentary.');
   heading('Reading Jacob Lannom’s commentary');
-  paragraph('Select a verse, open Commentary and choose Jacob Lannom, or tap the diamond beside a verse. Below the exposition, Scriptural Grounding shows the outgoing links. The doctrinal lens groups those same links by shared teaching.');
+  paragraph('Select a verse, open Commentary and choose Jacob Lannom, or tap the diamond beside a verse. Below the exposition, Discover Scripture Connections shows the outgoing links.');
   paragraph('To explore the whole commentary index, search for Lannom and a doctrine, such as Lannom Soteriology. Open a Bible book, then select a reference to read the commentary. Use Back to Search to return.');
   overview.after(guide);
  }
@@ -3055,7 +3048,7 @@ editionModal.veil.addEventListener('click',event=>{
 <script src="./reader-trail.js?v=20261218-doctrine1"></script>
 <script src="./universal-search.js?v=20261227-outline1"></script>
 <script src="./approved-names-search.js?v=20261128-searchfinish1"></script>
-<script src="./search-coordinator.js?v=20261227-outline1"></script>
+<script src="./search-coordinator.js?v=themes1"></script>
 <script src="./desktop-prebeta.js?v=20261227-continuity1"></script>
 <script src="./chapter-navigation.js?v=20261227-continuity1"></script>
 <script src="./title-page.js?v=20261130-title4"></script>
