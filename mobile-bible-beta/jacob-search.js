@@ -234,7 +234,7 @@ root.mountTeaching=async(parent,entry,id)=>{
   const rows=(await teaching()).scopes.get(entry.scopeKey)?.filter(x=>entry.supportingOccasions.some(o=>o.sermonId===x.source));
   if(!rows?.length||!slot.isConnected)return;
   const title=el('div','jt-heading');
-  title.innerHTML='<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3H18Q22 3 22 7V14Q22 18 18 18H11L5 22V18Q2 17.5 2 14V7Q2 3 6 3Z M9.5 8C10 4.9 15 5.3 14.5 8.4C14 10 12 10 12 12 M12 14.8h.1"/></svg>Explore the Teaching';
+  title.innerHTML='<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3H18Q22 3 22 7V14Q22 18 18 18H11L5 22V18Q2 17.5 2 14V7Q2 3 6 3Z M9.5 8C10 4.9 15 5.3 14.5 8.4C14 10 12 10 12 12 M12 14.8h.1"/></svg>Q&amp;A';
   slot.append(title);slot.hidden=false;
   for(const x of rows){
    const btn=question(slot,x,id===x.id);
@@ -261,7 +261,7 @@ async function findTeaching(raw,entries,seq){
  hits.sort((a,b)=>b.score-a.score);
  const group=el('details','jt-results');
  group.dataset.rank=Math.min(132,hits[0].score+(author?14:0));
- group.append(el('summary','jacob-search-section','Lannom · Explore the Teaching ('+hits.length+')'));
+ group.append(el('summary','jacob-search-section','Jacob Lannom Q&A ('+hits.length+')'));
  let offset=0;
  const more=el('button','jt-question','More questions');
  function page(){
