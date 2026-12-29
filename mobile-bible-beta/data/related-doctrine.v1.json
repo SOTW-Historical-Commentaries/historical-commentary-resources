@@ -6,7 +6,7 @@
     "cgbc": "fd91b0adb2182a68a87d74fc08638d72747a14bf",
     "sotw": "b3364c9da653275d2bef6fca0d5bd83b38e6219d"
   },
-  "sourceCommentaryBlob": "dd72046e118663c3bcbf9a9ad339b2947b05908d",
+  "sourceCommentaryBlob": "7f1204d8c1facc8c13ef71959319ed8194cb5aa2",
   "sourceCommentaryRevision": 12,
   "policy": "Reader-only projection of previously accepted reader mappings and explicit affirmed canonical doctrine classifications joined to exact published supporting sermon nodes and passage scopes. No sermon-wide tags, keyword inference, or chapter-wide extrapolation. Reference counts count distinct scoped references, not individual verses. Taxonomy category order and plain labels are owner supplied; unclassified subordinate topics are not inferred.",
   "categories": [
@@ -65,7 +65,7 @@
       "nodeRef": "media-vo86yt.n006",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "PSA.51.4",
@@ -76,7 +76,7 @@
       "nodeRef": "media-f9oh8t.n020",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "ROM.12.19",
@@ -98,7 +98,7 @@
       "nodeRef": "media-vo86yt.n004",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "MAT.16.15-19",
@@ -109,7 +109,7 @@
       "nodeRef": "media-vo86yt.n001",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "MAT.28.18-20",
@@ -120,7 +120,7 @@
       "nodeRef": "media-vo86yt.n008",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "MRK.16.14-15",
@@ -131,7 +131,7 @@
       "nodeRef": "media-vo86yt.n007",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "JHN.14.6",
@@ -142,7 +142,7 @@
       "nodeRef": "media-f9oh8t.n018",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "JHN.15.12-13",
@@ -153,7 +153,7 @@
       "nodeRef": "media-vo86yt.n002",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "ACT.4.12",
@@ -164,7 +164,7 @@
       "nodeRef": "media-f9oh8t.n019",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "ROM.5.8",
@@ -175,7 +175,7 @@
       "nodeRef": "media-vo86yt.n003",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "ROM.10.9-15",
@@ -186,7 +186,7 @@
       "nodeRef": "media-vo86yt.n009",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "PHP.2.9-11",
@@ -197,7 +197,7 @@
       "nodeRef": "media-f9oh8t.n025",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "ACT.2.1-4",
@@ -220,7 +220,7 @@
       "nodeRef": "media-f9oh8t.n020",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "ROM.5.8",
@@ -231,7 +231,7 @@
       "nodeRef": "media-vo86yt.n003",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "ROM.12.9",
@@ -242,7 +242,7 @@
       "nodeRef": "media-vo86yt.n010",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "1CO.13.4-7",
@@ -253,7 +253,7 @@
       "nodeRef": "media-vo86yt.n005",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "EPH.2.1-5",
@@ -264,7 +264,7 @@
       "nodeRef": "media-vo86yt.n004",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "EPH.4.26-27",
@@ -286,7 +286,7 @@
       "nodeRef": "media-f9oh8t.n018",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "JHN.15.12-13",
@@ -297,7 +297,7 @@
       "nodeRef": "media-vo86yt.n002",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "ACT.4.12",
@@ -308,7 +308,7 @@
       "nodeRef": "media-f9oh8t.n019",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "ROM.5.8",
@@ -319,7 +319,7 @@
       "nodeRef": "media-vo86yt.n003",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "ROM.10.9-15",
@@ -330,7 +330,7 @@
       "nodeRef": "media-vo86yt.n009",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "ROM.12.20",
@@ -363,7 +363,7 @@
       "nodeRef": "media-vo86yt.n004",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "EPH.4.32",
@@ -385,7 +385,7 @@
       "nodeRef": "media-vo86yt.n001",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "MAT.28.18-20",
@@ -396,7 +396,7 @@
       "nodeRef": "media-vo86yt.n008",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "MRK.16.14-15",
@@ -407,7 +407,7 @@
       "nodeRef": "media-vo86yt.n007",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "ACT.2.37-41",
@@ -442,7 +442,7 @@
       "nodeRef": "media-vo86yt.n009",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "1CO.5.1-13",
@@ -465,7 +465,7 @@
       "nodeRef": "media-vo86yt.n005",
       "sermonId": "media-vo86yt",
       "source": "knowledge/2026/2026-09-20_relationships.json",
-      "sourceBlob": "5fb22ec794c0160497db49147ce2e0fa3a6fa489"
+      "sourceBlob": "c0d3616309025b51f8b422317e1d333c9209b930"
     },
     {
       "scopeKey": "GAL.6.1",
@@ -511,7 +511,7 @@
       "nodeRef": "media-f9oh8t.n021",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "MAT.25.31-46",
@@ -522,7 +522,7 @@
       "nodeRef": "media-f9oh8t.n017",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "MRK.9.48",
@@ -533,7 +533,7 @@
       "nodeRef": "media-f9oh8t.n028",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "LUK.16.19-31",
@@ -544,7 +544,7 @@
       "nodeRef": "media-f9oh8t.n027",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "1CO.15.51-53",
@@ -555,7 +555,7 @@
       "nodeRef": "media-f9oh8t.n026",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "PHP.2.9-11",
@@ -566,7 +566,7 @@
       "nodeRef": "media-f9oh8t.n025",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "REV.14.9-11",
@@ -577,7 +577,7 @@
       "nodeRef": "media-f9oh8t.n011",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "REV.19.20",
@@ -588,7 +588,7 @@
       "nodeRef": "media-f9oh8t.n022",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "REV.20.10",
@@ -599,7 +599,7 @@
       "nodeRef": "media-f9oh8t.n023",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "REV.20.13-15",
@@ -610,7 +610,7 @@
       "nodeRef": "media-f9oh8t.n024",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "1CO.15.51-53",
@@ -621,7 +621,7 @@
       "nodeRef": "media-f9oh8t.n026",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "1CO.5.1-13",
@@ -632,7 +632,7 @@
       "nodeRef": "media-daqi89.n015",
       "sermonId": "media-daqi89",
       "source": "knowledge/2026/2026-11-01_why-membership-matters.json",
-      "sourceBlob": "1b6f81275ef072767d62db3100f31da1b126ecff"
+      "sourceBlob": "3eab71d1a7c7769424aea0b71d22575c4a56c5c8"
     },
     {
       "scopeKey": "1PE.3.17",
@@ -654,7 +654,7 @@
       "nodeRef": "media-wqvm4d.n003",
       "sermonId": "media-wqvm4d",
       "source": "knowledge/2026/2026-11-15_the-impact-of-the-gospel-in-relationships-pt-12.json",
-      "sourceBlob": "5ea6429695c2872268318c7d242898d5734666a8"
+      "sourceBlob": "50aa13b1646bd07312088454623f46e86c33687a"
     },
     {
       "scopeKey": "1SA.24.3-7",
@@ -665,7 +665,7 @@
       "nodeRef": "media-wqvm4d.n003",
       "sermonId": "media-wqvm4d",
       "source": "knowledge/2026/2026-11-15_the-impact-of-the-gospel-in-relationships-pt-12.json",
-      "sourceBlob": "5ea6429695c2872268318c7d242898d5734666a8"
+      "sourceBlob": "50aa13b1646bd07312088454623f46e86c33687a"
     },
     {
       "scopeKey": "1SA.24.3-7",
@@ -676,7 +676,7 @@
       "nodeRef": "media-wqvm4d.n003",
       "sermonId": "media-wqvm4d",
       "source": "knowledge/2026/2026-11-15_the-impact-of-the-gospel-in-relationships-pt-12.json",
-      "sourceBlob": "5ea6429695c2872268318c7d242898d5734666a8"
+      "sourceBlob": "50aa13b1646bd07312088454623f46e86c33687a"
     },
     {
       "scopeKey": "1SA.8",
@@ -753,7 +753,7 @@
       "nodeRef": "media-daqi89.n011",
       "sermonId": "media-daqi89",
       "source": "knowledge/2026/2026-11-01_why-membership-matters.json",
-      "sourceBlob": "1b6f81275ef072767d62db3100f31da1b126ecff"
+      "sourceBlob": "3eab71d1a7c7769424aea0b71d22575c4a56c5c8"
     },
     {
       "scopeKey": "ACT.5.29-32",
@@ -764,7 +764,7 @@
       "nodeRef": "media-6xn8kf.n025",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "ACT.5.29-32",
@@ -775,7 +775,7 @@
       "nodeRef": "media-6xn8kf.n025",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "ACT.5.29-32",
@@ -786,7 +786,7 @@
       "nodeRef": "media-6xn8kf.n025",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "ACT.7.54-60",
@@ -797,7 +797,7 @@
       "nodeRef": "media-wqvm4d.n004",
       "sermonId": "media-wqvm4d",
       "source": "knowledge/2026/2026-11-15_the-impact-of-the-gospel-in-relationships-pt-12.json",
-      "sourceBlob": "5ea6429695c2872268318c7d242898d5734666a8"
+      "sourceBlob": "50aa13b1646bd07312088454623f46e86c33687a"
     },
     {
       "scopeKey": "DAN.2.20-21",
@@ -808,7 +808,7 @@
       "nodeRef": "media-6xn8kf.n009",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "DAN.4.17",
@@ -819,7 +819,7 @@
       "nodeRef": "media-6xn8kf.n010",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "EPH.4.11-16",
@@ -830,7 +830,7 @@
       "nodeRef": "media-daqi89.n014",
       "sermonId": "media-daqi89",
       "source": "knowledge/2026/2026-11-01_why-membership-matters.json",
-      "sourceBlob": "1b6f81275ef072767d62db3100f31da1b126ecff"
+      "sourceBlob": "3eab71d1a7c7769424aea0b71d22575c4a56c5c8"
     },
     {
       "scopeKey": "EPH.4.26-27",
@@ -863,7 +863,7 @@
       "nodeRef": "media-6xn8kf.n018",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "EXO.1.15-22",
@@ -874,7 +874,7 @@
       "nodeRef": "media-6xn8kf.n018",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "EXO.20.3",
@@ -907,7 +907,7 @@
       "nodeRef": "media-daqi89.n016",
       "sermonId": "media-daqi89",
       "source": "knowledge/2026/2026-11-01_why-membership-matters.json",
-      "sourceBlob": "1b6f81275ef072767d62db3100f31da1b126ecff"
+      "sourceBlob": "3eab71d1a7c7769424aea0b71d22575c4a56c5c8"
     },
     {
       "scopeKey": "GEN.45.1-8",
@@ -918,7 +918,7 @@
       "nodeRef": "media-wqvm4d.n002",
       "sermonId": "media-wqvm4d",
       "source": "knowledge/2026/2026-11-15_the-impact-of-the-gospel-in-relationships-pt-12.json",
-      "sourceBlob": "5ea6429695c2872268318c7d242898d5734666a8"
+      "sourceBlob": "50aa13b1646bd07312088454623f46e86c33687a"
     },
     {
       "scopeKey": "GEN.45.1-8",
@@ -929,7 +929,7 @@
       "nodeRef": "media-wqvm4d.n002",
       "sermonId": "media-wqvm4d",
       "source": "knowledge/2026/2026-11-15_the-impact-of-the-gospel-in-relationships-pt-12.json",
-      "sourceBlob": "5ea6429695c2872268318c7d242898d5734666a8"
+      "sourceBlob": "50aa13b1646bd07312088454623f46e86c33687a"
     },
     {
       "scopeKey": "HEB.13.11-13",
@@ -962,7 +962,7 @@
       "nodeRef": "media-6xn8kf.n012",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "JAS.1.19-20",
@@ -984,7 +984,7 @@
       "nodeRef": "media-6xn8kf.n017",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "JAS.4.7",
@@ -995,7 +995,7 @@
       "nodeRef": "media-6xn8kf.n017",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "JER.25.15-17",
@@ -1017,7 +1017,7 @@
       "nodeRef": "media-6xn8kf.n011",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "JHN.19.10-11",
@@ -1028,7 +1028,7 @@
       "nodeRef": "media-6xn8kf.n016",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "JHN.19.10-11",
@@ -1039,7 +1039,7 @@
       "nodeRef": "media-6xn8kf.n016",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "JHN.19.10-11",
@@ -1050,7 +1050,7 @@
       "nodeRef": "media-6xn8kf.n016",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "LUK.23.34",
@@ -1061,7 +1061,7 @@
       "nodeRef": "media-wqvm4d.n004",
       "sermonId": "media-wqvm4d",
       "source": "knowledge/2026/2026-11-15_the-impact-of-the-gospel-in-relationships-pt-12.json",
-      "sourceBlob": "5ea6429695c2872268318c7d242898d5734666a8"
+      "sourceBlob": "50aa13b1646bd07312088454623f46e86c33687a"
     },
     {
       "scopeKey": "LUK.23.34",
@@ -1072,7 +1072,7 @@
       "nodeRef": "media-wqvm4d.n004",
       "sermonId": "media-wqvm4d",
       "source": "knowledge/2026/2026-11-15_the-impact-of-the-gospel-in-relationships-pt-12.json",
-      "sourceBlob": "5ea6429695c2872268318c7d242898d5734666a8"
+      "sourceBlob": "50aa13b1646bd07312088454623f46e86c33687a"
     },
     {
       "scopeKey": "LUK.9.51-56",
@@ -1094,7 +1094,7 @@
       "nodeRef": "media-f9oh8t.n021",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "MAT.10.28",
@@ -1105,7 +1105,7 @@
       "nodeRef": "media-f9oh8t.n021",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "MAT.25.31-46",
@@ -1116,7 +1116,7 @@
       "nodeRef": "media-f9oh8t.n017",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "MAT.25.31-46",
@@ -1127,7 +1127,7 @@
       "nodeRef": "media-f9oh8t.n017",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "MAT.5.43-48",
@@ -1160,7 +1160,7 @@
       "nodeRef": "media-6xn8kf.n007",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "PHP.3.20",
@@ -1171,7 +1171,7 @@
       "nodeRef": "media-6xn8kf.n007",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "PRO.25.21-22",
@@ -1193,7 +1193,7 @@
       "nodeRef": "media-6xn8kf.n014",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "PSA.75.6-7",
@@ -1204,7 +1204,7 @@
       "nodeRef": "media-6xn8kf.n013",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "REV.14.1-5",
@@ -1325,7 +1325,7 @@
       "nodeRef": "media-f9oh8t.n011",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "REV.20.10",
@@ -1336,7 +1336,7 @@
       "nodeRef": "media-f9oh8t.n023",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "REV.20.13-15",
@@ -1347,7 +1347,7 @@
       "nodeRef": "media-f9oh8t.n024",
       "sermonId": "media-f9oh8t",
       "source": "knowledge/2026/2026-11-04_the-tribulation-pt-17.json",
-      "sourceBlob": "ce335f181ce556340004ada87b4e0c47570df4ba"
+      "sourceBlob": "3799f3be206efc274816192d1d6bb51f4c86143d"
     },
     {
       "scopeKey": "ROM.12.1-2",
@@ -1391,7 +1391,7 @@
       "nodeRef": "media-wqvm4d.n005",
       "sermonId": "media-wqvm4d",
       "source": "knowledge/2026/2026-11-15_the-impact-of-the-gospel-in-relationships-pt-12.json",
-      "sourceBlob": "5ea6429695c2872268318c7d242898d5734666a8"
+      "sourceBlob": "50aa13b1646bd07312088454623f46e86c33687a"
     },
     {
       "scopeKey": "ROM.12.19",
@@ -1435,7 +1435,7 @@
       "nodeRef": "media-6xn8kf.n003",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "ROM.13.1",
@@ -1446,7 +1446,7 @@
       "nodeRef": "media-6xn8kf.n003",
       "sermonId": "media-6xn8kf",
       "source": "knowledge/2026/2026-12-06_the-impact-of-the-gospel-in-relation-to-the-government-pt-1.json",
-      "sourceBlob": "148415a1c0f2dbd9c7886b13c8e57d04a41624c2"
+      "sourceBlob": "52f6c5176f7ae09d22534dd4fee1ae5366cc8f30"
     },
     {
       "scopeKey": "ROM.13.2",
@@ -1501,7 +1501,7 @@
       "nodeRef": "media-5ixxs5.n001",
       "sermonId": "media-5ixxs5",
       "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
-      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+      "sourceBlob": "fd24200ca5d0a5e957bfcdcb78caa601695b5869"
     },
     {
       "scopeKey": "ROM.13.5-7",
@@ -1512,7 +1512,7 @@
       "nodeRef": "media-5ixxs5.n002",
       "sermonId": "media-5ixxs5",
       "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
-      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+      "sourceBlob": "fd24200ca5d0a5e957bfcdcb78caa601695b5869"
     },
     {
       "scopeKey": "ROM.13.5-7",
@@ -1523,7 +1523,7 @@
       "nodeRef": "media-5ixxs5.n002",
       "sermonId": "media-5ixxs5",
       "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
-      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+      "sourceBlob": "fd24200ca5d0a5e957bfcdcb78caa601695b5869"
     },
     {
       "scopeKey": "ACT.24.16",
@@ -1534,7 +1534,7 @@
       "nodeRef": "media-5ixxs5.n003",
       "sermonId": "media-5ixxs5",
       "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
-      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+      "sourceBlob": "fd24200ca5d0a5e957bfcdcb78caa601695b5869"
     },
     {
       "scopeKey": "MAT.22.17-21",
@@ -1545,7 +1545,7 @@
       "nodeRef": "media-5ixxs5.n008",
       "sermonId": "media-5ixxs5",
       "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
-      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+      "sourceBlob": "fd24200ca5d0a5e957bfcdcb78caa601695b5869"
     },
     {
       "scopeKey": "MAT.22.17-21",
@@ -1556,7 +1556,7 @@
       "nodeRef": "media-5ixxs5.n008",
       "sermonId": "media-5ixxs5",
       "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
-      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+      "sourceBlob": "fd24200ca5d0a5e957bfcdcb78caa601695b5869"
     },
     {
       "scopeKey": "1PE.2.13-17",
@@ -1567,7 +1567,7 @@
       "nodeRef": "media-5ixxs5.n009",
       "sermonId": "media-5ixxs5",
       "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
-      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+      "sourceBlob": "fd24200ca5d0a5e957bfcdcb78caa601695b5869"
     },
     {
       "scopeKey": "1PE.2.13-17",
@@ -1578,7 +1578,7 @@
       "nodeRef": "media-5ixxs5.n009",
       "sermonId": "media-5ixxs5",
       "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
-      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+      "sourceBlob": "fd24200ca5d0a5e957bfcdcb78caa601695b5869"
     },
     {
       "scopeKey": "NUM.18.21",
@@ -1589,7 +1589,7 @@
       "nodeRef": "media-5ixxs5.n006",
       "sermonId": "media-5ixxs5",
       "source": "knowledge/2026/2026-12-20_the-impact-of-the-gospel-in-relation-to-the-government-pt-3-why-is-a-clean-conscience-important.json",
-      "sourceBlob": "e412429a5a9f8b454229d481de03e60ca15781bc"
+      "sourceBlob": "fd24200ca5d0a5e957bfcdcb78caa601695b5869"
     },
     {
       "scopeKey": "ROM.13.8-10",
@@ -1600,7 +1600,7 @@
       "nodeRef": "media-s16yev.n002",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
+      "sourceBlob": "a37a15a4525a35a9348e94d6d47acd05ceff49e4"
     },
     {
       "scopeKey": "ROM.13.8-10",
@@ -1611,7 +1611,7 @@
       "nodeRef": "media-s16yev.n004",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
+      "sourceBlob": "a37a15a4525a35a9348e94d6d47acd05ceff49e4"
     },
     {
       "scopeKey": "ROM.13.8-10",
@@ -1622,7 +1622,7 @@
       "nodeRef": "media-s16yev.n005",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
+      "sourceBlob": "a37a15a4525a35a9348e94d6d47acd05ceff49e4"
     },
     {
       "scopeKey": "ROM.13.8-10",
@@ -1633,7 +1633,7 @@
       "nodeRef": "media-s16yev.n005",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
+      "sourceBlob": "a37a15a4525a35a9348e94d6d47acd05ceff49e4"
     },
     {
       "scopeKey": "ROM.13.11",
@@ -1644,7 +1644,7 @@
       "nodeRef": "media-s16yev.n008",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
+      "sourceBlob": "a37a15a4525a35a9348e94d6d47acd05ceff49e4"
     },
     {
       "scopeKey": "ROM.13.11",
@@ -1655,7 +1655,7 @@
       "nodeRef": "media-s16yev.n008",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
+      "sourceBlob": "a37a15a4525a35a9348e94d6d47acd05ceff49e4"
     },
     {
       "scopeKey": "ROM.13.11",
@@ -1666,7 +1666,7 @@
       "nodeRef": "media-s16yev.n008",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
+      "sourceBlob": "a37a15a4525a35a9348e94d6d47acd05ceff49e4"
     },
     {
       "scopeKey": "JHN.13.34-35",
@@ -1677,7 +1677,7 @@
       "nodeRef": "media-s16yev.n003",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
+      "sourceBlob": "a37a15a4525a35a9348e94d6d47acd05ceff49e4"
     },
     {
       "scopeKey": "JHN.13.34-35",
@@ -1688,7 +1688,7 @@
       "nodeRef": "media-s16yev.n003",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
+      "sourceBlob": "a37a15a4525a35a9348e94d6d47acd05ceff49e4"
     },
     {
       "scopeKey": "LUK.10.25-37",
@@ -1699,7 +1699,7 @@
       "nodeRef": "media-s16yev.n006",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
+      "sourceBlob": "a37a15a4525a35a9348e94d6d47acd05ceff49e4"
     },
     {
       "scopeKey": "LUK.10.25-37",
@@ -1710,7 +1710,7 @@
       "nodeRef": "media-s16yev.n006",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
+      "sourceBlob": "a37a15a4525a35a9348e94d6d47acd05ceff49e4"
     }
   ]
 }

@@ -325,7 +325,7 @@ function schedule(){
 }
 searchInput.addEventListener("input",schedule);
 if(typeof searchNote!=="undefined")
- searchNote.textContent="Find Scripture references, book outlines, Bible topics, questions, people, places, and Jacob Lannom’s commentary and doctrinal themes.";
+ searchNote.textContent="Find Scripture references, book outlines, Bible topics, Bible questions, people and places. Search Jacob Lannom’s commentary, doctrinal themes and Explore the Teaching questions.";
 searchInput.placeholder="John 3:16, Faith, Lannom Soteriology";
 observer=new MutationObserver(schedule);
 observer.observe(searchResults,{childList:true});

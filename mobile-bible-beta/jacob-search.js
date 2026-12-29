@@ -130,7 +130,7 @@ async function openEntry(item,button){
   // or a book overview, which need not have a verse-level Jacob marker.
   modernStudyVerse=p.verse;betaOpen();
   openAuthorCommentary({id:'jacob-lannom',name:'Jacob Lannom',
-   kind:'Pastoral Commentary',scopeKey:entry.scopeKey});
+   kind:'Pastoral Commentary',scopeKey:entry.scopeKey,teachingId:item.teachingId});
   searchOrigin=origin;paintSearchOrigin();
   SOTWReaderTrail.commit(trail);
  }catch(_){
@@ -176,6 +176,113 @@ async function doctrineResults(entries,formal){
  }
  return [...found.values()].sort((a,b)=>a.i-b.i||a.p.chapter-b.p.chapter||a.p.verse-b.p.verse||a.p.endVerse-b.p.endVerse);
 }
+// A single public projection, keyed by accepted primary scope and source.
+let teachingLoad;
+function teaching(){
+ return teachingLoad ||= getJson('../mobile-bible-beta/data/teaching.v1.json').then(rows=>{
+  const scopes=new Map();
+  for(const x of rows){
+   if(!x.id||!x.q||!x.a||!Array.isArray(x.refs))throw Error('Invalid teaching row');
+   x.titleWords=normalize(x.q);x.words=new Set(tokenize(x.q+' '+x.a));
+   if(!x.scope)continue;
+   if(!scopes.has(x.scope))scopes.set(x.scope,[]);
+   scopes.get(x.scope).push(x);
+  }
+  return {rows,scopes};
+ }).catch(e=>{teachingLoad=null;throw e});
+}
+const el=(tag,cls,text)=>{
+ const n=document.createElement(tag);n.className=cls;if(text)n.textContent=text;return n;
+};
+function answer(x){
+ const panel=el('div','jt-answer');
+ panel.append(el('div','',x.a));
+ const refs=el('details','jt-refs');
+ refs.append(el('summary','','Scripture References'));
+ refs.addEventListener('toggle',()=>{
+  if(!refs.open){refs.querySelectorAll('.discovery-inline-close').forEach(b=>b.click());return}
+  if(refs.children.length>1)return;
+  for(const key of x.refs){
+   const [book,ch,verses]=key.split('.');
+   const [lo,hi=lo]=(verses||'').split('-').map(Number);
+   const scopes=verses?Array.from({length:hi-lo+1},(_,i)=>book+'.'+ch+'.'+(lo+i)):[key];
+   const raw=SOTWJacobLinks.label(key)||key;
+   if(!root.SOTWDiscoveryCore?.renderCitation?.(refs,{raw,scopes}))refs.append(el('div','',raw));
+  }
+ });
+ if(x.refs.length)panel.append(refs);
+ return panel;
+}
+function question(parent,x,open=false){
+ const row=el('div','jt-row'),btn=el('button','jt-question',x.q);
+ btn.type='button';btn.dataset.teachingId=x.id;btn.setAttribute('aria-expanded','false');
+ row.append(btn);parent.append(row);
+ btn.onclick=()=>{
+  const show=btn.getAttribute('aria-expanded')==='false';
+  for(const n of parent.querySelectorAll(':scope > .jt-row')){
+   n.querySelector('.jt-answer')?.remove();n.firstChild.setAttribute('aria-expanded','false');
+  }
+  if(show){btn.setAttribute('aria-expanded','true');row.append(answer(x))}
+ };
+ if(open)btn.click();
+ return btn;
+}
+root.mountTeaching=async(parent,entry,id)=>{
+ if(entry.scopeType!=='PASSAGE')return;
+ const slot=el('section','jt-section');slot.hidden=true;parent.append(slot);
+ try{
+  const rows=(await teaching()).scopes.get(entry.scopeKey)?.filter(x=>entry.supportingOccasions.some(o=>o.sermonId===x.source));
+  if(!rows?.length||!slot.isConnected)return;
+  const title=el('div','jt-heading');
+  title.innerHTML='<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3H18Q22 3 22 7V14Q22 18 18 18H11L5 22V18Q2 17.5 2 14V7Q2 3 6 3Z M9.5 8C10 4.9 15 5.3 14.5 8.4C14 10 12 10 12 12 M12 14.8h.1"/></svg>Explore the Teaching';
+  slot.append(title);slot.hidden=false;
+  for(const x of rows){
+   const btn=question(slot,x,id===x.id);
+   if(id===x.id)requestAnimationFrame(()=>{if(btn.isConnected){btn.scrollIntoView({block:'center'});btn.focus({preventScroll:true})}});
+  }
+ }catch(_){slot.remove()}
+};
+const stop=new Set('a an and about are as at be by can did do does for from give has how i in is it its of on or our should that the this to us we what when where who why with would you'.split(' '));
+async function findTeaching(raw,entries,seq){
+ const term=normalize(raw).replace(/\b(jacob|lannom|explore the teaching)\b/g,' ').trim();
+ const author=/\b(jacob|lannom)\b/i.test(raw);
+ const words=tokenize(term).filter(w=>!stop.has(w)&&w.length>1);
+ if(!words.length&&!(author&&!term))return;
+ const {rows}=await teaching();
+ if(seq!==generation||raw!==searchInput.value.trim()||!searchModal.veil.classList.contains('is-open'))return;
+ const hits=[];
+ for(const x of rows){
+  if(!words.every(w=>x.words.has(w)))continue;
+  const title=x.titleWords.split(' ');
+  const score=!term?55:x.titleWords===term?127:x.titleWords.includes(term)?107:words.every(w=>title.includes(w))?96:69;
+  hits.push({x,score});
+ }
+ if(!hits.length)return;
+ hits.sort((a,b)=>b.score-a.score);
+ const group=el('details','jt-results');
+ group.dataset.rank=Math.min(132,hits[0].score+(author?14:0));
+ group.append(el('summary','jacob-search-section','Lannom · Explore the Teaching ('+hits.length+')'));
+ let offset=0;
+ const more=el('button','jt-question','More questions');
+ function page(){
+  more.remove();
+  for(const {x} of hits.slice(offset,offset+10)){
+   const entry=x.scope&&entries.find(e=>e.scopeKey===x.scope&&e.supportingOccasions.some(o=>o.sermonId===x.source));
+   const book=entry&&BOOKS.find(b=>b.code===x.scope.split('.')[0]);
+   const btn=question(group,x);
+   if(book){
+    btn.onclick=()=>openEntry({entry,book,teachingId:x.id},btn);
+    btn.removeAttribute('aria-expanded');
+   }
+   btn.append(el('small','',book?entryReference(entry,book).display:x.main+' · '+x.date));
+  }
+  offset+=10;if(offset<hits.length)group.append(more);
+ }
+ more.onclick=page;
+ group.ontoggle=()=>{if(group.open&&!offset)page()};
+ searchResults.append(group);
+}
+
 function render(results,query,formal){
  if(!results.length)return;
 
@@ -245,6 +352,7 @@ searchInput.addEventListener('input',async()=>{
   const entries=await published();
   if(current!==generation||raw!==searchInput.value.trim()||
      !searchModal.veil.classList.contains('is-open'))return;
+  findTeaching(raw,entries,current).catch(()=>{});
   const formal=doctrineIntent(raw);
   if(formal){
    const hits=await doctrineResults(entries,formal).catch(()=>[]);
