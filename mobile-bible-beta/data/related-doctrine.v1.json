@@ -6,7 +6,7 @@
     "cgbc": "fd91b0adb2182a68a87d74fc08638d72747a14bf",
     "sotw": "b3364c9da653275d2bef6fca0d5bd83b38e6219d"
   },
-  "sourceCommentaryBlob": "f5e4044421fe9710253638de45361de3ef16fa5e",
+  "sourceCommentaryBlob": "dd72046e118663c3bcbf9a9ad339b2947b05908d",
   "sourceCommentaryRevision": 12,
   "policy": "Reader-only projection of previously accepted reader mappings and explicit affirmed canonical doctrine classifications joined to exact published supporting sermon nodes and passage scopes. No sermon-wide tags, keyword inference, or chapter-wide extrapolation. Reference counts count distinct scoped references, not individual verses. Taxonomy category order and plain labels are owner supplied; unclassified subordinate topics are not inferred.",
   "categories": [
@@ -1600,7 +1600,7 @@
       "nodeRef": "media-s16yev.n002",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "2c5acd7d28f65ec427da40cb063e87ae7e5e8bfd"
+      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
     },
     {
       "scopeKey": "ROM.13.8-10",
@@ -1611,7 +1611,7 @@
       "nodeRef": "media-s16yev.n004",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "2c5acd7d28f65ec427da40cb063e87ae7e5e8bfd"
+      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
     },
     {
       "scopeKey": "ROM.13.8-10",
@@ -1622,7 +1622,7 @@
       "nodeRef": "media-s16yev.n005",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "2c5acd7d28f65ec427da40cb063e87ae7e5e8bfd"
+      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
     },
     {
       "scopeKey": "ROM.13.8-10",
@@ -1633,7 +1633,7 @@
       "nodeRef": "media-s16yev.n005",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "2c5acd7d28f65ec427da40cb063e87ae7e5e8bfd"
+      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
     },
     {
       "scopeKey": "ROM.13.11",
@@ -1644,7 +1644,7 @@
       "nodeRef": "media-s16yev.n008",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "2c5acd7d28f65ec427da40cb063e87ae7e5e8bfd"
+      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
     },
     {
       "scopeKey": "ROM.13.11",
@@ -1655,7 +1655,7 @@
       "nodeRef": "media-s16yev.n008",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "2c5acd7d28f65ec427da40cb063e87ae7e5e8bfd"
+      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
     },
     {
       "scopeKey": "ROM.13.11",
@@ -1666,7 +1666,7 @@
       "nodeRef": "media-s16yev.n008",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "2c5acd7d28f65ec427da40cb063e87ae7e5e8bfd"
+      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
     },
     {
       "scopeKey": "JHN.13.34-35",
@@ -1677,7 +1677,7 @@
       "nodeRef": "media-s16yev.n003",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "2c5acd7d28f65ec427da40cb063e87ae7e5e8bfd"
+      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
     },
     {
       "scopeKey": "JHN.13.34-35",
@@ -1688,7 +1688,7 @@
       "nodeRef": "media-s16yev.n003",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "2c5acd7d28f65ec427da40cb063e87ae7e5e8bfd"
+      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
     },
     {
       "scopeKey": "LUK.10.25-37",
@@ -1699,7 +1699,7 @@
       "nodeRef": "media-s16yev.n006",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "2c5acd7d28f65ec427da40cb063e87ae7e5e8bfd"
+      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
     },
     {
       "scopeKey": "LUK.10.25-37",
@@ -1710,7 +1710,7 @@
       "nodeRef": "media-s16yev.n006",
       "sermonId": "media-s16yev",
       "source": "knowledge/2026/2026-12-27_the-impact-of-the-gospel-in-our-awareness-do-this-wake-up.json",
-      "sourceBlob": "2c5acd7d28f65ec427da40cb063e87ae7e5e8bfd"
+      "sourceBlob": "4cccf60971fe3bcaab491f1493285b78898ad1e5"
     }
   ]
 }

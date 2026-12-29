@@ -1,6 +1,6 @@
 /* Published Jacob Lannom commentary discovery in the SOTW mobile reader.
-   Searches only reconciled current-commentary.json. No synthetic concepts,
-   draft SPP records, doctrine tags or commentary source mutations. */
+   Uses current commentary and its published reader index. No synthetic concepts,
+   draft SPP records or commentary source mutations. */
 (function(root){
 'use strict';
 const normalize=s=>String(s||'').toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g,' ').trim();
@@ -147,15 +147,45 @@ async function openEntry(item,button){
   if(typeof setStatus==='function')setStatus('Unable to open this published passage. Try again.',true);
  }finally{opening=false;button.disabled=false;button.removeAttribute('aria-busy');}
 }
-function render(results,query){
+// Exact owner taxonomy aliases only, restricted to explicit Lannom queries.
+const doctrineTerms=new Map();
+for(const [formal,terms] of Object.entries({"Prolegomena": ["Theology Basics", "theology basics", "introduction to theology", "theological method", "how we study theology", "systematic theology", "doctrine basics"], "Bibliology": ["The Bible / God's Word", "Bible", "Scripture", "God's Word", "Word of God", "doctrine of Scripture", "doctrine of the Bible", "biblical authority", "authority of Scripture", "inspiration of Scripture", "inerrancy", "preservation of Scripture"], "Theology Proper": ["Who God Is", "doctrine of God", "God the Father", "nature of God", "character of God", "attributes of God", "perfections of God", "names of God", "Trinity", "providence", "creation", "sovereignty of God"], "Christology": ["Jesus Christ", "Jesus", "Jesus Christ", "Christ", "doctrine of Christ", "person of Christ", "work of Christ", "deity of Christ", "Son of God", "incarnation", "atonement", "resurrection of Christ", "ascension", "second coming"], "Pneumatology": ["The Holy Spirit", "Holy Spirit", "Spirit of God", "doctrine of the Holy Spirit", "person of the Holy Spirit", "work of the Holy Spirit", "indwelling", "filling of the Spirit", "fruit of the Spirit", "spiritual gifts", "illumination", "regeneration by the Spirit"], "Anthropology": ["Humanity / The Image of God", "humanity", "mankind", "man", "doctrine of man", "human nature", "image of God", "Imago Dei", "personhood", "body soul spirit", "human constitution", "creation of man"], "Hamartiology": ["Sin and the Fall", "sin", "doctrine of sin", "sinful condition", "sinful nature", "fallen humanity", "the Fall", "lost", "dead in sin", "total depravity", "consequences of sin", "old self"], "Soteriology": ["Salvation", "salvation", "doctrine of salvation", "redemption", "saving grace", "gospel", "atonement", "regeneration", "conversion", "justification", "adoption", "sanctification", "perseverance", "glorification", "union with Christ", "election", "call of the gospel"], "Angelology": ["Angels, Satan, and Demons", "angels", "holy angels", "doctrine of angels", "Satan", "devil", "demons", "demonic", "spiritual beings", "angel of the Lord", "demon possession", "spiritual warfare"], "Ecclesiology": ["The Church", "church", "doctrine of the church", "local church", "body of Christ", "church membership", "church leadership", "elders", "deacons", "church life", "fellowship", "worship", "church discipline", "spiritual gifts in the church", "evangelism", "mission of the church"], "Eschatology": ["Last Things / End Times", "end times", "last things", "future things", "Bible prophecy", "prophecy", "second coming", "return of Christ", "resurrection", "heaven", "hell", "kingdom of God", "millennium", "premillennialism", "future judgments", "rapture", "tribulation", "Daniel's seventy weeks"]})){
+ for(const term of [formal,...terms]){
+  const key=normalize(term);
+  if(key)doctrineTerms.set(key,doctrineTerms.has(key)&&doctrineTerms.get(key)!==formal?null:formal);
+ }
+}
+function doctrineIntent(raw){
+ const m=normalize(raw).match(/^(?:jacob )?lannom (.+)$/);
+ return m&&doctrineTerms.get(m[1]);
+}
+let indexPromise;
+async function doctrineResults(entries,formal){
+ if(!indexPromise)indexPromise=getJson('../mobile-bible-beta/data/related-doctrine.v1.json').catch(err=>{indexPromise=null;throw err});
+ const data=await indexPromise, routing=root.SOTWJacobLinks;
+ const rows=root.SOTWRelatedDoctrine.eligibleRows(data,entries,routing);
+ const books=new Map(BOOKS.map((b,i)=>[b.code,{book:b,i}]));
+ const byKey=new Map(entries.map(e=>[e.scopeKey,e])),found=new Map();
+ for(const row of rows){
+  if(row.formal!==formal)continue;
+  const entry=byKey.get(row.evidenceScopeKey),p=routing.parse(row.scopeKey),meta=books.get(p?.book);
+  if(!entry||!meta||!p.hasChapter)continue;
+  const prior=found.get(row.scopeKey);
+  if(prior&&!prior.contextual)continue;
+  found.set(row.scopeKey,{entry,...meta,p,scope:row.scopeKey,contextual:row.scopeKey!==row.evidenceScopeKey});
+ }
+ return [...found.values()].sort((a,b)=>a.i-b.i||a.p.chapter-b.p.chapter||a.p.verse-b.p.verse||a.p.endVerse-b.p.endVerse);
+}
+function render(results,query,formal){
  if(!results.length)return;
 
  searchResults.querySelectorAll(':scope > .jacob-search-results').forEach(n=>n.remove());
  const host=document.createElement('details');host.className='jacob-search-results';
- host.open=false;
+ host.open=!!formal;
+ if(formal)host.dataset.doctrine=formal;
  if(!/\b(lannom|jacob)\b/i.test(query))host.dataset.rank=Math.min(135,60+results[0].score);
  const title=document.createElement('summary');title.className='jacob-search-section';
- title.textContent='Lannom Commentary';
+ title.textContent=formal?'Lannom · '+formal+' ('+results.length+')':'Lannom Commentary';
  title.setAttribute('aria-label','Toggle '+results.length+' published Jacob Lannom commentary results');
  host.append(title);
  const groups=new Map();
@@ -166,7 +196,8 @@ function render(results,query){
  for(const items of groups.values()){
   const book=items[0].book;
   const group=document.createElement('details');group.className='jacob-search-book';
-  const heading=document.createElement('summary');heading.textContent=book.name;
+  const heading=document.createElement('summary');heading.textContent=book.name+(formal?' ('+items.length+')':'');
+  if(formal)heading.style.cssText='font-size:16px!important;min-height:44px!important;padding-block:7px!important';
   group.append(heading);
   const list=document.createElement('div');list.className='jacob-search-list';group.append(list);
   host.append(group);
@@ -190,6 +221,11 @@ function render(results,query){
   }
   caption.textContent=p.display+' · '+(item.entry.scopeType==='BOOK_OVERVIEW'?'Book overview':
    item.entry.scopeType==='CHAPTER_INTRODUCTION'?'Chapter introduction':p.kind);
+  if(formal){
+   const r=item.p;
+   name.textContent=(root.readerBookDisplay?.(r.book)?.label||r.book)+' '+r.chapter+(r.hasVerse?':'+r.verse+(r.endVerse>r.verse?'–'+r.endVerse:''):'');
+   caption.textContent=(item.contextual?'Chapter introduction · ':'')+item.entry.title;
+  }
   b.append(name,caption);
   b.addEventListener('click',()=>openEntry(item,b));fragment.append(b);
  }
@@ -209,6 +245,12 @@ searchInput.addEventListener('input',async()=>{
   const entries=await published();
   if(current!==generation||raw!==searchInput.value.trim()||
      !searchModal.veil.classList.contains('is-open'))return;
+  const formal=doctrineIntent(raw);
+  if(formal){
+   const hits=await doctrineResults(entries,formal).catch(()=>[]);
+   if(current!==generation||raw!==searchInput.value.trim()||!searchModal.veil.classList.contains('is-open'))return;
+   if(hits.length){render(hits,raw,formal);return}
+  }
   const range=raw.match(/^(.+?\d+:\d+)\s*[-–—]\s*(\d+)$/);
   const start=range&&modernParseReference(range[1]);
   const results=start?search(entries,'Lannom',BOOKS).filter(({entry})=>
