@@ -2733,23 +2733,6 @@ function sotwQuickDisplayMeaning(source,id){
  const excerpt=value.slice(0,94).replace(/\s+\S*$/u,'').trim();
  return excerpt?excerpt+'…':'';
 }
-function renderFullLexical(){
- if(!currentLexical)return;
- const {row,id,english}=currentLexical;
- openStudyLayer('lexical','Full Strong’s entry');
- const wrap=document.createElement('div');wrap.className='expanded-lexical';
- const title=document.createElement('h3');title.textContent=english+' · '+id.replace('strongs:','');
- const head=document.createElement('p');head.textContent=[row.headword,row.transliteration].filter(Boolean).join(' · ');
- wrap.append(title,head);
- appendLexicalLine(wrap,'Short definition',row.definitions?.concise_source_authored);
- appendLexicalLine(wrap,'Derivation',row.definitions?.derivation_source_authored);
- appendLexicalLine(wrap,'KJV renderings',row.definitions?.kjv_renderings_source_authored);
- const longer=row.definitions?.numbered_expanded_source_authored||[];
- if(Array.isArray(longer)&&longer.length)appendLexicalLine(wrap,'Additional lexical details',longer.join('\n'));
- const supplemental=row.definitions?.supplemental_source_authored;
- if(typeof supplemental==='string')appendLexicalLine(wrap,'Additional notes',supplemental);
- studyOverlayBody.append(wrap);readerLevelMotion(studyOverlayBody);
-}
 /* Fetch only the selected word's linked Strong's entry. No raw Strong's list is displayed. */
 betaLexicon=async function(id,request,english){
  const match=String(id).match(/^strongs:([HG])(\d+)$/);if(!match)return;
@@ -2770,7 +2753,7 @@ betaLexicon=async function(id,request,english){
   trans.textContent=row.transliteration||'';
   const short=document.createElement('p');short.className='word-summary-short';
   short.textContent=sotwQuickDisplayMeaning(row.definitions?.concise_source_authored||'',id);
-  betaWordDetail.append(label,original,trans,short);
+  betaWordDetail.append(label,original,trans,short);offerFullStrong(betaWordDetail,row,id,english);
   // Preserve all lexicon records, but do not expose expanded/copyright-sensitive prose here.
   /* Noah Webster 1828 is a separate dictionary. Do not display an empty
      lookup or substitute the Webster 1833 Bible for it. */
@@ -2851,13 +2834,10 @@ function showWebsterDictionary(english){
 function offerWebster1828(english,request){
  if(request!==modernStudyRequest||!document.body.classList.contains('study-open'))return;
  if(!websterDefinitionsFor(english).length)return;
- if(betaWordDetail.querySelector('.webster-lookup'))return;
- const btn=document.createElement('button');btn.type='button';btn.className='webster-lookup';
- const name=document.createElement('span');name.textContent='Noah Webster’s Dictionary';
- const meta=document.createElement('small');meta.textContent='1828  ›';
- btn.append(name,meta);
+ if(betaWordDetail.querySelector('.lex-webster'))return;
+ const btn=document.createElement('button');btn.type='button';btn.className='lex-webster';btn.textContent='Webster 1828 ›';
  btn.addEventListener('click',()=>showWebsterDictionary(english));
- betaWordDetail.append(btn);
+ lexicalActions(betaWordDetail).append(btn);
 }
 function selectWebsterEnglish(word,btn){
  // Data availability is authoritative, not the presence of a button.
@@ -3021,7 +3001,7 @@ editionModal.veil.addEventListener('click',event=>{
  if(event.target===editionModal.veil)event.stopImmediatePropagation();
 },true);
 </script>
-<script src="../mobile-bible-beta/study-ux-repair.js?v=20261227-words2"></script>
+<script src="../mobile-bible-beta/study-ux-repair.js?v=strong1"></script>
 <script src="../mobile-bible-beta/book-display.js?v=20261226-reader1"></script>
 <script src="../mobile-bible-beta/discovery-integrations.js?v=20261227-outline1"></script>
 <script src="../mobile-bible-beta/reader-return.js?v=20261128-finalnav1"></script>
@@ -3037,6 +3017,6 @@ editionModal.veil.addEventListener('click',event=>{
 <script src="../mobile-bible-beta/reading-options.js?v=20261226-reader1"></script>
 <script src="../mobile-bible-beta/passage-tools.js?v=20261227-continuity1"></script>
 <script src="../mobile-bible-beta/outline-mode.js?v=20261226-reader1"></script>
-<script src="../mobile-bible-beta/verse-word-preview.js?v=20261227-words2"></script>
+<script src="../mobile-bible-beta/verse-word-preview.js?v=strong1"></script>
 </body>
 </html>

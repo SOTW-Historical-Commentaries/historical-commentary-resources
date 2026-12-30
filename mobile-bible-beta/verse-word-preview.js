@@ -62,6 +62,7 @@ modernWordButton=function(token,row,index,request){
    appendText('span','word-summary-meta',entry.transliteration);
    addMorphology();
    appendText('p','word-summary-short',sotwQuickDisplayMeaning(entry.definitions?.concise_source_authored||'',id));
+   offerFullStrong(betaWordDetail,entry,id,token);
    if(sotwWebsterData)offerWebster1828(token,request);
    else getSotwWebster1828().then(()=>{if(active()&&currentLexical?.id===id)offerWebster1828(token,request);}).catch(()=>{});
   }catch{/* Keep the verified source identifier and available morphology, with dismiss control. */}

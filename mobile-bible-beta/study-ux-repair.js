@@ -215,7 +215,7 @@
         }
         const definition=entry?.definitions?.concise_source_authored;
         if(typeof definition==='string'&&definition.trim()){
-          short.textContent=sotwQuickDisplayMeaning(definition,id);
+          short.textContent=sotwQuickDisplayMeaning(definition,id);offerFullStrong(left,entry,id,displayWord||descriptor.word);
         }
       }).catch(()=>{});
     }
@@ -232,8 +232,8 @@
         if(!wrapper.isConnected||studyView!=='source-forms')return;
         if(!websterDefinitionsFor(englishWord).length)return;
         const dictionary=document.createElement('button');dictionary.type='button';
-        dictionary.className='word-sequence-dictionary';
-        dictionary.textContent='Webster 1828  ›';
+        dictionary.className='lex-webster';
+        dictionary.textContent='Webster 1828 ›';
         dictionary.setAttribute('aria-label','Read Webster’s 1828 dictionary definition for '+englishWord);
         dictionary.addEventListener('click',event=>{
           event.stopPropagation();
@@ -242,11 +242,7 @@
           atlasReturn={nodes:Array.from(studyOverlayBody.children).filter(n=>n.id!=='voices'),scroll:studyOverlayBody.scrollTop,request:modernStudyRequest,focus:dictionary};
           showWebsterDictionary(englishWord);
         });
-        // Reserve a small footer INSIDE the main card instead of placing a
-        // second 36px row below the meaning. The separately tappable dictionary
-        // button keeps its 36px target while visually sharing unused card space.
-        wrapper.classList.add('has-webster');
-        top.append(dictionary);
+        lexicalActions(left).append(dictionary);
       }).catch(()=>{/* Absent dictionary data must not display a dead control. */});
     }
     return wrapper;
@@ -589,4 +585,54 @@
     languageButton.hidden=true;
     earlierClose();
   };
+})();
+
+function lexicalActions(parent){
+ let bar=parent.querySelector('.lex-actions');
+ if(!bar){bar=document.createElement('div');bar.className='lex-actions';parent.append(bar);}
+ return bar;
+}
+function offerFullStrong(parent,row,id,english){
+ // Only the field already cleared for the quick view. Never read expanded prose.
+ const raw=row?.definitions?.concise_source_authored;
+ if(typeof raw!=='string'||!raw.trim()||id==='strongs:G2309')return;
+ const text=raw.trim().replace(/\s+/g,' ');
+ if(text===sotwQuickDisplayMeaning(text,id))return;
+ const btn=document.createElement('button');btn.type='button';btn.textContent='Full Strong’s ›';
+ btn.onclick=()=>renderFullLexical(btn,row,id,english,text);
+ lexicalActions(parent).prepend(btn);
+}
+function renderFullLexical(btn,row,id,english,text){
+ const atlas=studyView==='source-forms',scroll=studyOverlayBody.scrollTop;
+ const nodes=atlas?Array.from(studyOverlayBody.children).filter(n=>n.id!=='voices'):[];
+ const request=modernStudyRequest;
+ openStudyLayer('lexical','Full Strong’s');
+ const wrap=document.createElement('div');wrap.className='expanded-lexical';
+ const title=document.createElement('h3');title.textContent=english+' · '+id.replace('strongs:','');wrap.append(title);
+ const head=[row.headword,row.transliteration].filter(Boolean).join(' · ');
+ if(head){const line=document.createElement('p');line.textContent=head;wrap.append(line);}
+ appendLexicalLine(wrap,'Definition',text);
+ const credit=document.createElement('small');credit.textContent='Strong’s '+(id.includes(':G')?'Greek':'Hebrew')+' Dictionary'+(JSON.stringify(row).includes('strongs-greek-xml-1.9-cc0')?' · XML 1.9 · CC0':'');
+ wrap.append(credit);studyOverlayBody.append(wrap);
+ const stop=new AbortController();
+ const observer=new MutationObserver(()=>{if(!wrap.isConnected){stop.abort();observer.disconnect();}});
+ observer.observe(studyOverlayBody,{childList:true});
+ document.addEventListener('click',e=>{
+  if(studyView!=='lexical'||!wrap.isConnected||(!betaClose.contains(e.target)&&!studyOverlayBack.contains(e.target)))return;
+  e.stopPropagation();e.preventDefault();stop.abort();observer.disconnect();
+  if(atlas&&request===modernStudyRequest){
+   openStudyLayer('source-forms','WORD by WORD');studyOverlayBody.append(...nodes);studyOverlayBody.scrollTop=scroll;
+  }else hideStudyLayer();
+  btn.focus({preventScroll:true});
+ },{capture:true,signal:stop.signal});
+ studyOverlayBack.focus({preventScroll:true});
+}
+(()=>{
+ const css=document.createElement('style');
+ css.textContent=`
+ body.mobile-beta .lex-actions{display:flex!important;align-items:center;gap:4px;width:100%;grid-column:1/-1}
+ body.mobile-beta :is(#studyOverlayBody,#studyWordDetail) .lex-actions button{display:inline-flex!important;align-items:center;background:none!important;border:0!important;box-shadow:none!important;color:var(--accent)!important;font:600 clamp(12px,3.5vw,14px) system-ui!important;width:auto!important;min-height:36px;padding:0!important;white-space:nowrap;cursor:pointer}
+ body.mobile-beta .lex-actions button.lex-webster{margin-inline-start:auto!important}
+ body.mobile-beta #studyWordDetail:has(>.verse-word-preview-close) .lex-actions{width:calc(100% + 30px)}
+ `;document.head.append(css);
 })();
