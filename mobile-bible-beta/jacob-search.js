@@ -227,8 +227,93 @@ function question(parent,x,open=false){
  if(open)btn.click();
  return btn;
 }
+// One sparse, reader-only projection. Match the accepted occasion as well as the scope.
+const termsURL=new URL('key-terms.v1.json',document.currentScript.src);
+let termsRequest;
+const keyStyle=el('style','');
+keyStyle.textContent=`
+.kt-list,.kt-layer{--kt:#a6cbd7;--kt-line:#41535d}
+.beta-light .kt-list,.beta-light .kt-layer{--kt:#285c71;--kt-line:#bccdd4}
+.kt-list{margin:12px 0 2px;border-top:1px solid var(--kt-line)}
+.kt-list svg{color:var(--kt)}
+.kt-layer{background:#14212a;color:#e6f0f4;width:min(100%,640px);height:100dvh;max-height:100%;max-width:100%;border:0;margin:auto;padding:0;box-sizing:border-box;overscroll-behavior:contain;font:inherit}
+.beta-light .kt-layer{background:#f8faf9;color:#21353e}
+.kt-layer::backdrop{background:#081017bb}
+.kt-head{position:sticky;top:0;background:inherit;padding-top:env(safe-area-inset-top);border-bottom:1px solid var(--kt-line)}
+.kt-title{text-align:center;font-size:19px;font-weight:700;line-height:52px}
+.kt-row{display:flex;align-items:center;justify-content:center;color:var(--kt);gap:4px}
+.kt-layer button,.kt-list button{appearance:none;background:none;border:0;border-radius:0;color:var(--kt);font:600 15px system-ui;min-height:44px;padding:0 9px;cursor:pointer;box-shadow:none}
+.kt-row button[aria-pressed=true]{color:inherit;box-shadow:inset 0 -2px var(--kt)}
+.kt-layer .kt-close{position:absolute;right:6px;top:calc(4px + env(safe-area-inset-top));width:44px;font-size:26px}
+.kt-body{padding:0 20px calc(30px + env(safe-area-inset-bottom));line-height:1.55;font-size:16px}
+.kt-label{color:var(--kt);font-size:15px;font-weight:650;padding:15px 0 5px}
+.kt-block{padding-bottom:15px;border-bottom:1px solid var(--kt-line)}
+.kt-note{font-size:13px;color:var(--kt);margin-top:12px}
+.kt-note a{color:inherit;text-decoration:underline}
+`;
+document.head.append(keyStyle);
+function termRow(terms,selected,choose){
+ const row=el('div','kt-row');
+ for(const t of terms){
+  if(row.childElementCount)row.append(el('span','','·'));
+  const button=el('button','',t.term);button.type='button';
+  if(selected)button.setAttribute('aria-pressed',String(selected===t));
+  button.onclick=()=>choose(t,button);row.append(button);
+ }
+ return row;
+}
+function termLayer(data,terms,first,trigger){
+ const dialog=el('dialog','kt-layer'),head=el('div','kt-head'),close=el('button','kt-close','×'),body=el('div','kt-body');
+ dialog.setAttribute('aria-label','Key Terms');close.setAttribute('aria-label','Close Key Terms');
+ close.onclick=()=>dialog.close();
+ dialog.onclose=()=>{dialog.remove();trigger.focus({preventScroll:true})};
+ const tabs=termRow(terms,first,show);
+ head.append(el('div','kt-title','Key Terms'),close,tabs);dialog.append(head,body);
+ document.body.append(dialog);dialog.showModal();show(first);
+ function show(t){
+  tabs.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(terms[i]===t)));
+  body.replaceChildren();dialog.scrollTop=0;
+  for(const id of new Set(t.forms.map(x=>x.strong))){
+   const [lemma,meaning]=data.strongs[id];
+   body.append(el('div','kt-label','Strong’s '+id+' · '+lemma),el('div','kt-block',meaning));
+  }
+  const senses=data.webster[t.term];
+  if(senses){
+   body.append(el('div','kt-label','Webster’s 1828 · Applicable sense'+(senses.length>1?'s':'')));
+   const block=el('div','kt-block');
+   for(const s of senses)block.append(el('div','kt-note',s.pos+(s.number?' '+s.number:'')),el('div','',s.text));
+   body.append(block);
+  }
+  body.append(el('div','kt-label','Morphology · BSB'));
+  for(const x of t.forms){
+   const [book,ch,v]=x.verse.split('.');
+   const name={JHN:'John',ROM:'Romans',MRK:'Mark',MAT:'Matthew',REV:'Revelation'}[book];
+   body.append(el('div','',x.form+' · '+x.parse),el('div','kt-note',name+' '+ch+':'+v+' · '+x.strong));
+  }
+  const note=el('div','kt-note','Strong’s Greek · CC0');
+  if(senses){
+   const link=el('a','','Digital transcription CC BY-SA 4.0');
+   link.href=WEBSTER_1828_LICENSE;link.target='_blank';link.rel='noopener noreferrer';
+   note.append(el('br',''),'Noah Webster (1828) · ',link);
+  }
+  body.append(note);
+ }
+}
+async function mountTerms(parent,entry){
+ const slot=el('section','kt-list');slot.hidden=true;parent.append(slot);
+ try{
+  termsRequest??=fetch(termsURL,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).catch(e=>{termsRequest=null;throw e});
+  const data=await termsRequest;
+  const terms=data.scopes[entry.scopeKey]?.filter(t=>entry.supportingOccasions.some(o=>o.sermonId===t.sermon));
+  if(!terms?.length){slot.remove();return}
+  const title=el('div','jt-heading');
+  title.innerHTML='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="15" r="5"/><path d="M10.6 11.4 20 2m-2 2 3 3m-6 0 2 2"/></svg>Key Terms';
+  slot.append(title,termRow(terms,null,(t,b)=>termLayer(data,terms,t,b)));slot.hidden=false;
+ }catch(e){slot.remove();console.warn('Key Terms unavailable',e)}
+}
 root.mountTeaching=async(parent,entry,id)=>{
  if(entry.scopeType!=='PASSAGE')return;
+ const ready=mountTerms(parent,entry);
  const slot=el('section','jt-section');slot.hidden=true;parent.append(slot);
  try{
   const rows=(await teaching()).scopes.get(entry.scopeKey)?.filter(x=>entry.supportingOccasions.some(o=>o.sermonId===x.source));
@@ -240,7 +325,7 @@ root.mountTeaching=async(parent,entry,id)=>{
    const btn=question(slot,x,id===x.id);
    if(id===x.id)requestAnimationFrame(()=>{if(btn.isConnected){btn.scrollIntoView({block:'center'});btn.focus({preventScroll:true})}});
   }
- }catch(_){slot.remove()}
+ }catch(_){slot.remove()}finally{await ready}
 };
 const stop=new Set('a an and about are as at be by can did do does for from give has how i in is it its of on or our should that the this to us we what when where who why with would you'.split(' '));
 async function findTeaching(raw,entries,seq){

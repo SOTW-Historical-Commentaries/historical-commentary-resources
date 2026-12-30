@@ -1,0 +1,430 @@
+{
+  "version": 1,
+  "scopes": {
+    "JHN.15.12-13": [
+      {
+        "term": "Love",
+        "sermon": "media-vo86yt",
+        "forms": [
+          {
+            "verse": "JHN.15.12",
+            "ids": [
+              "BSB_SOURCE_TABLE:JHN.15.12:line_0633295"
+            ],
+            "strong": "G25",
+            "form": "ἀγαπᾶτε",
+            "parse": "V-PSA-2P"
+          },
+          {
+            "verse": "JHN.15.13",
+            "ids": [
+              "BSB_SOURCE_TABLE:JHN.15.13:line_0633311"
+            ],
+            "strong": "G26",
+            "form": "ἀγάπην",
+            "parse": "N-AFS"
+          }
+        ]
+      }
+    ],
+    "MRK.16.14-15": [
+      {
+        "term": "Preach",
+        "sermon": "media-vo86yt",
+        "forms": [
+          {
+            "verse": "MRK.16.15",
+            "ids": [
+              "BSB_SOURCE_TABLE:MRK.16.15:line_0583951"
+            ],
+            "strong": "G2784",
+            "form": "κηρύξατε",
+            "parse": "V-AMA-2P"
+          }
+        ]
+      }
+    ],
+    "REV.14.6-7": [
+      {
+        "term": "Gospel",
+        "sermon": "media-bgo90k",
+        "forms": [
+          {
+            "verse": "REV.14.6",
+            "ids": [
+              "BSB_SOURCE_TABLE:REV.14.6:line_0748789"
+            ],
+            "strong": "G2098",
+            "form": "εὐαγγέλιον",
+            "parse": "N-ANS"
+          }
+        ]
+      }
+    ],
+    "REV.14.9-11": [
+      {
+        "term": "Undiluted",
+        "sermon": "media-bgo90k",
+        "forms": [
+          {
+            "verse": "REV.14.10",
+            "ids": [
+              "BSB_SOURCE_TABLE:REV.14.10:line_0748946"
+            ],
+            "strong": "G194",
+            "form": "ἀκράτου",
+            "parse": "Adj-GMS"
+          }
+        ]
+      }
+    ],
+    "MAT.10.28": [
+      {
+        "term": "Destroy",
+        "sermon": "media-f9oh8t",
+        "forms": [
+          {
+            "verse": "MAT.10.28",
+            "ids": [
+              "BSB_SOURCE_TABLE:MAT.10.28:line_0545321"
+            ],
+            "strong": "G622",
+            "form": "ἀπολέσαι",
+            "parse": "V-ANA"
+          }
+        ]
+      }
+    ],
+    "ROM.12.17": [
+      {
+        "term": "Respect",
+        "sermon": "media-fie2dj",
+        "forms": [
+          {
+            "verse": "ROM.12.17",
+            "ids": [
+              "BSB_SOURCE_TABLE:ROM.12.17:line_0676840"
+            ],
+            "strong": "G4306",
+            "form": "προνοούμενοι",
+            "parse": "V-PPM-NMP"
+          }
+        ]
+      }
+    ],
+    "ROM.12.19": [
+      {
+        "term": "Revenge",
+        "sermon": "media-lopbt8",
+        "forms": [
+          {
+            "verse": "ROM.12.19",
+            "ids": [
+              "BSB_SOURCE_TABLE:ROM.12.19:line_0676875"
+            ],
+            "strong": "G1556",
+            "form": "ἐκδικοῦντες",
+            "parse": "V-PPA-NMP"
+          }
+        ]
+      }
+    ],
+    "ROM.12.1-2": [
+      {
+        "term": "Sacrifice",
+        "sermon": "media-14syhl",
+        "forms": [
+          {
+            "verse": "ROM.12.1",
+            "ids": [
+              "BSB_SOURCE_TABLE:ROM.12.1:line_0676454"
+            ],
+            "strong": "G2378",
+            "form": "θυσίαν",
+            "parse": "N-AFS"
+          }
+        ]
+      }
+    ],
+    "ROM.13.2": [
+      {
+        "term": "Resist",
+        "sermon": "media-14syhl",
+        "forms": [
+          {
+            "verse": "ROM.13.2",
+            "ids": [
+              "BSB_SOURCE_TABLE:ROM.13.2:line_0676987"
+            ],
+            "strong": "G498",
+            "form": "ἀντιτασσόμενος",
+            "parse": "V-PPM-NMS"
+          },
+          {
+            "verse": "ROM.13.2",
+            "ids": [
+              "BSB_SOURCE_TABLE:ROM.13.2:line_0676990"
+            ],
+            "strong": "G436",
+            "form": "ἀνθέστηκεν",
+            "parse": "V-RIA-3S"
+          },
+          {
+            "verse": "ROM.13.2",
+            "ids": [
+              "BSB_SOURCE_TABLE:ROM.13.2:line_0676997"
+            ],
+            "strong": "G436",
+            "form": "ἀνθεστηκότες",
+            "parse": "V-RPA-NMP"
+          }
+        ]
+      },
+      {
+        "term": "Ordinance",
+        "sermon": "media-14syhl",
+        "forms": [
+          {
+            "verse": "ROM.13.2",
+            "ids": [
+              "BSB_SOURCE_TABLE:ROM.13.2:line_0676994"
+            ],
+            "strong": "G1296",
+            "form": "διαταγῇ",
+            "parse": "N-DFS"
+          }
+        ]
+      }
+    ],
+    "MAT.5.43-48": [
+      {
+        "term": "Perfect",
+        "sermon": "media-14syhl",
+        "forms": [
+          {
+            "verse": "MAT.5.48",
+            "ids": [
+              "BSB_SOURCE_TABLE:MAT.5.48:line_0540788"
+            ],
+            "strong": "G5046",
+            "form": "τέλειοι",
+            "parse": "Adj-NMP"
+          }
+        ]
+      }
+    ],
+    "ROM.13.8-10": [
+      {
+        "term": "Owe",
+        "sermon": "media-s16yev",
+        "forms": [
+          {
+            "verse": "ROM.13.8",
+            "ids": [
+              "BSB_SOURCE_TABLE:ROM.13.8:line_0677169"
+            ],
+            "strong": "G3784",
+            "form": "ὀφείλετε",
+            "parse": "V-PMA-2P"
+          }
+        ]
+      },
+      {
+        "term": "Neighbor",
+        "sermon": "media-s16yev",
+        "forms": [
+          {
+            "verse": "ROM.13.9",
+            "ids": [
+              "BSB_SOURCE_TABLE:ROM.13.9:line_0677219"
+            ],
+            "strong": "G4139",
+            "form": "πλησίον",
+            "parse": "Adv"
+          }
+        ]
+      },
+      {
+        "term": "Love",
+        "sermon": "media-s16yev",
+        "forms": [
+          {
+            "verse": "ROM.13.8",
+            "ids": [
+              "BSB_SOURCE_TABLE:ROM.13.8:line_0677176"
+            ],
+            "strong": "G25",
+            "form": "ἀγαπᾶν",
+            "parse": "V-PNA"
+          },
+          {
+            "verse": "ROM.13.10",
+            "ids": [
+              "BSB_SOURCE_TABLE:ROM.13.10:line_0677233",
+              "BSB_SOURCE_TABLE:ROM.13.10:line_0677241"
+            ],
+            "strong": "G26",
+            "form": "ἀγάπη",
+            "parse": "N-NFS"
+          }
+        ]
+      }
+    ]
+  },
+  "strongs": {
+    "G25": [
+      "ἀγαπάω",
+      "to love (in a social or moral sense)"
+    ],
+    "G26": [
+      "ἀγάπη",
+      "love, i.e. affection or benevolence; specially (plural) a love-feast"
+    ],
+    "G2784": [
+      "κηρύσσω",
+      "to herald (as a public crier), especially divine truth (the gospel)"
+    ],
+    "G2098": [
+      "εὐαγγέλιον",
+      "a good message, i.e. the gospel"
+    ],
+    "G194": [
+      "ἄκρατος",
+      "undiluted"
+    ],
+    "G622": [
+      "ἀπόλλυμι",
+      "to destroy fully (reflexively, to perish, or lose), literally or figuratively"
+    ],
+    "G4306": [
+      "προνοέω",
+      "to consider in advance, i.e. look out for beforehand (actively, by way of maintenance for others; middle voice by way of circumspection for oneself)"
+    ],
+    "G1556": [
+      "ἐκδικέω",
+      "to vindicate, retaliate, punish"
+    ],
+    "G2378": [
+      "θυσία",
+      "sacrifice (the act or the victim, literally or figuratively)"
+    ],
+    "G498": [
+      "ἀντιτάσσομαι",
+      "to range oneself against, i.e. oppose"
+    ],
+    "G436": [
+      "ἀνθίστημι",
+      "to stand against, i.e. oppose"
+    ],
+    "G5046": [
+      "τέλειος",
+      "complete (in various applications of labor, growth, mental and moral character, etc.); neuter (as noun, with G3588) completeness"
+    ],
+    "G1296": [
+      "διαταγή",
+      "arrangement, i.e. institution"
+    ],
+    "G3784": [
+      "ὀφείλω",
+      "to owe (pecuniarily); figuratively, to be under obligation (ought, must, should); morally, to fail in duty"
+    ],
+    "G4139": [
+      "πλησίον",
+      "(adverbially) close by; as noun, a neighbor, i.e. fellow (as man, countryman, Christian or friend)"
+    ]
+  },
+  "webster": {
+    "Love": [
+      {
+        "record": 33194,
+        "pos": "Verb",
+        "number": 2,
+        "text": "To have benevolence or good will for."
+      }
+    ],
+    "Preach": [
+      {
+        "record": 41795,
+        "pos": "Verb",
+        "number": null,
+        "text": "To proclaim; to publish in religious discourses."
+      }
+    ],
+    "Respect": [
+      {
+        "record": 45951,
+        "pos": "Verb",
+        "number": 3,
+        "text": "To view or consider with some degree of reverence; to esteem as possessed of real worth."
+      },
+      {
+        "record": 45951,
+        "pos": "Verb",
+        "number": 1,
+        "text": "To regard; to have regard to in design or purpose."
+      }
+    ],
+    "Revenge": [
+      {
+        "record": 46227,
+        "pos": "Verb",
+        "number": 1,
+        "text": "To inflict pain or injury in return for an injury received."
+      }
+    ],
+    "Sacrifice": [
+      {
+        "record": 47142,
+        "pos": "Noun",
+        "number": 3,
+        "text": "Destruction, surrender or loss made or incurred for gaining some object, or for obliging another."
+      },
+      {
+        "record": 47142,
+        "pos": "Noun",
+        "number": 2,
+        "text": "The thing offered to God, or immolated by an act of religion."
+      }
+    ],
+    "Resist": [
+      {
+        "record": 45908,
+        "pos": "Verb",
+        "number": 1,
+        "text": "Literally, to stand against; to withstand; hence, to act in opposition, or to oppose."
+      }
+    ],
+    "Perfect": [
+      {
+        "record": 39855,
+        "pos": "Adjective",
+        "number": 3,
+        "text": "Complete in moral excellencies."
+      }
+    ],
+    "Ordinance": [
+      {
+        "record": 37958,
+        "pos": "Noun",
+        "number": 1,
+        "text": "A rule established by authority; a permanent rule of action."
+      }
+    ],
+    "Owe": [
+      {
+        "record": 38651,
+        "pos": "Verb",
+        "number": 1,
+        "text": "To be indebted; to be obliged or bound to pay."
+      }
+    ],
+    "Neighbor": [
+      {
+        "record": 36530,
+        "pos": "Noun",
+        "number": 5,
+        "text": "One of the human race; any one that needs our help, or to whom we have an opportunity of doing good."
+      }
+    ]
+  }
+}
