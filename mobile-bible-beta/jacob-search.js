@@ -537,6 +537,12 @@ function inlineTerms(slot,title,data,terms){
     body.append(row);
    }
   }
+  if(t.term==='Undiluted'&&t.forms[0]?.ids.includes('BSB_SOURCE_TABLE:REV.14.10:line_0748946')){
+   body.append(el('div','kt-form','Here, the adjective describes wine that has not been diluted. The KJV expresses this as ‘without mixture.’'));
+  }
+  if(t.term==='Resist'&&t.forms.map(x=>x.ids[0]).join('|')==='BSB_SOURCE_TABLE:ROM.13.2:line_0676987|BSB_SOURCE_TABLE:ROM.13.2:line_0676990|BSB_SOURCE_TABLE:ROM.13.2:line_0676997'){
+   body.append(el('div','kt-form','The KJV uses forms of ‘resist’ three times, moving Paul’s point forward: resisting authority, resisting God’s ordinance, and facing the consequence. The Greek wording shifts, but the basic idea stays the same.'));
+  }
   const note=el('div','kt-note','Strong’s Greek · CC0 · Greek forms and parsing from BSB');
   if(senses){
    const link=el('a','','Digital transcription CC BY-SA 4.0');
