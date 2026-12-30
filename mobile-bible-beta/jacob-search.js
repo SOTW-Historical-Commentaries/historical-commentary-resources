@@ -390,7 +390,7 @@ const explanations={
  ],
  "Adverb": [
   "Part of speech",
-  "can modify a verb, adjective or another adverb."
+  "An adverb usually modifies another word, but with a definite article it can also function as a noun."
  ],
  "Accusative": [
   "Case",
@@ -430,7 +430,7 @@ const explanations={
  ],
  "Aorist": [
   "Tense/aspect",
-  "views the action as a whole."
+  "views the action as a whole. In commands and infinitives, it does not indicate past time."
  ],
  "Perfect": [
   "Tense/aspect",
@@ -531,6 +531,9 @@ function inlineTerms(slot,title,data,terms){
     const [label,description]=explanations[value];
     const row=el('div','kt-form');
     row.append(el('b','',label+' · '+value),' — '+description);
+    if(value==='Adverb'&&x.ids.includes('BSB_SOURCE_TABLE:ROM.13.9:line_0677219')){
+     row.append(' Here, τὸν πλησίον means “the one nearby,” or “neighbor.”');
+    }
     body.append(row);
    }
   }
