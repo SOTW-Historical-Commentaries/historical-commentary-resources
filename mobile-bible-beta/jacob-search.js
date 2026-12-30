@@ -232,47 +232,265 @@ const termsURL=new URL('key-terms.v1.json',document.currentScript.src);
 let termsRequest;
 const keyStyle=el('style','');
 keyStyle.textContent=`
-.kt-list,.kt-layer{--kt:#a6cbd7;--kt-line:#41535d}
-.beta-light .kt-list,.beta-light .kt-layer{--kt:#285c71;--kt-line:#bccdd4}
-.kt-list{margin:12px 0 2px;border-top:1px solid var(--kt-line)}
+.kt-list{--kt:#a6cbd7;--kt-line:#41535d;margin:12px 0 2px;border-top:1px solid var(--kt-line);overflow-anchor:none}
+.beta-light .kt-list{--kt:#285c71;--kt-line:#bccdd4}
 .kt-list svg{color:var(--kt)}
-.kt-layer{background:#14212a;color:#e6f0f4;width:min(100%,640px);height:100dvh;max-height:100%;max-width:100%;border:0;margin:auto;padding:0;box-sizing:border-box;overscroll-behavior:contain;font:inherit}
-.beta-light .kt-layer{background:#f8faf9;color:#21353e}
-.kt-layer::backdrop{background:#081017bb}
-.kt-head{position:sticky;top:0;background:inherit;padding-top:env(safe-area-inset-top);border-bottom:1px solid var(--kt-line)}
-.kt-title{text-align:center;font-size:19px;font-weight:700;line-height:52px}
+.kt-list .jt-heading{position:relative;min-height:24px}
 .kt-row{display:flex;align-items:center;justify-content:center;color:var(--kt);gap:4px}
-.kt-layer button,.kt-list button{appearance:none;background:none;border:0;border-radius:0;color:var(--kt);font:600 15px system-ui;min-height:44px;padding:0 9px;cursor:pointer;box-shadow:none}
-.kt-row button[aria-pressed=true]{color:inherit;box-shadow:inset 0 -2px var(--kt)}
-.kt-layer .kt-close{position:absolute;right:6px;top:calc(4px + env(safe-area-inset-top));width:44px;font-size:26px}
-.kt-body{padding:0 20px calc(30px + env(safe-area-inset-bottom));line-height:1.55;font-size:16px}
+.kt-list button{appearance:none;background:none;border:0;border-radius:0;color:var(--kt);font:600 15px system-ui;min-height:44px;padding:0 9px;cursor:pointer;box-shadow:none}
+.kt-row button[aria-pressed=true]{box-shadow:inset 0 -2px var(--kt)}
+.kt-list .kt-close{position:absolute;right:0;top:0;width:44px;font-size:23px}
+.kt-list [hidden]{display:none!important}
+.kt-body{padding:0 6px 12px;line-height:1.45;font-size:16px}
+.kt-form{font-size:15px;line-height:1.45;margin:5px 0}.kt-form b{font-weight:600;color:var(--kt)}.kt-greek{margin:13px 0 7px;font-weight:650}
 .kt-label{color:var(--kt);font-size:15px;font-weight:650;padding:15px 0 5px}
 .kt-block{padding-bottom:15px;border-bottom:1px solid var(--kt-line)}
 .kt-note{font-size:13px;color:var(--kt);margin-top:12px}
 .kt-note a{color:inherit;text-decoration:underline}
 `;
 document.head.append(keyStyle);
-function termRow(terms,selected,choose){
- const row=el('div','kt-row');
- for(const t of terms){
-  if(row.childElementCount)row.append(el('span','','·'));
-  const button=el('button','',t.term);button.type='button';
-  if(selected)button.setAttribute('aria-pressed',String(selected===t));
-  button.onclick=()=>choose(t,button);row.append(button);
- }
- return row;
-}
-function termLayer(data,terms,first,trigger){
- const dialog=el('dialog','kt-layer'),head=el('div','kt-head'),close=el('button','kt-close','×'),body=el('div','kt-body');
- dialog.setAttribute('aria-label','Key Terms');close.setAttribute('aria-label','Close Key Terms');
- close.onclick=()=>dialog.close();
- dialog.onclose=()=>{dialog.remove();trigger.focus({preventScroll:true})};
- const tabs=termRow(terms,first,show);
- head.append(el('div','kt-title','Key Terms'),close,tabs);dialog.append(head,body);
- document.body.append(dialog);dialog.showModal();show(first);
+// BSB native parsing only. Unknown codes do not generate labels.
+const grammar=new Map(Object.entries({
+ "V-PSA-2P": [
+  "Verb",
+  "Present",
+  "Active",
+  "Subjunctive",
+  "Second",
+  "Plural"
+ ],
+ "N-AFS": [
+  "Noun",
+  "Accusative",
+  "Feminine",
+  "Singular"
+ ],
+ "V-AMA-2P": [
+  "Verb",
+  "Aorist",
+  "Active",
+  "Imperative",
+  "Second",
+  "Plural"
+ ],
+ "N-ANS": [
+  "Noun",
+  "Accusative",
+  "Neuter",
+  "Singular"
+ ],
+ "Adj-GMS": [
+  "Adjective",
+  "Genitive",
+  "Masculine",
+  "Singular"
+ ],
+ "V-ANA": [
+  "Verb",
+  "Aorist",
+  "Active",
+  "Infinitive"
+ ],
+ "V-PPM-NMP": [
+  "Verb",
+  "Present",
+  "Middle",
+  "Participle",
+  "Nominative",
+  "Masculine",
+  "Plural"
+ ],
+ "V-PPA-NMP": [
+  "Verb",
+  "Present",
+  "Active",
+  "Participle",
+  "Nominative",
+  "Masculine",
+  "Plural"
+ ],
+ "V-PPM-NMS": [
+  "Verb",
+  "Present",
+  "Middle",
+  "Participle",
+  "Nominative",
+  "Masculine",
+  "Singular"
+ ],
+ "V-RIA-3S": [
+  "Verb",
+  "Perfect",
+  "Active",
+  "Indicative",
+  "Third",
+  "Singular"
+ ],
+ "V-RPA-NMP": [
+  "Verb",
+  "Perfect",
+  "Active",
+  "Participle",
+  "Nominative",
+  "Masculine",
+  "Plural"
+ ],
+ "N-DFS": [
+  "Noun",
+  "Dative",
+  "Feminine",
+  "Singular"
+ ],
+ "Adj-NMP": [
+  "Adjective",
+  "Nominative",
+  "Masculine",
+  "Plural"
+ ],
+ "V-PMA-2P": [
+  "Verb",
+  "Present",
+  "Active",
+  "Imperative",
+  "Second",
+  "Plural"
+ ],
+ "Adv": [
+  "Adverb"
+ ],
+ "V-PNA": [
+  "Verb",
+  "Present",
+  "Active",
+  "Infinitive"
+ ],
+ "N-NFS": [
+  "Noun",
+  "Nominative",
+  "Feminine",
+  "Singular"
+ ]
+}));
+const explanations={
+ "Noun": [
+  "Part of speech",
+  "names a person, place, thing or idea."
+ ],
+ "Verb": [
+  "Part of speech",
+  "expresses an action or state."
+ ],
+ "Adjective": [
+  "Part of speech",
+  "describes a noun or pronoun."
+ ],
+ "Adverb": [
+  "Part of speech",
+  "can modify a verb, adjective or another adverb."
+ ],
+ "Accusative": [
+  "Case",
+  "often marks the direct object of a verb."
+ ],
+ "Nominative": [
+  "Case",
+  "often marks the subject of a verb."
+ ],
+ "Dative": [
+  "Case",
+  "often indicates to whom or for whom something is done."
+ ],
+ "Genitive": [
+  "Case",
+  "often shows possession or a relationship between nouns."
+ ],
+ "Singular": [
+  "Number",
+  "refers to one."
+ ],
+ "Plural": [
+  "Number",
+  "refers to more than one."
+ ],
+ "Second": [
+  "Person",
+  "addresses the listener or reader (“you”)."
+ ],
+ "Third": [
+  "Person",
+  "refers to someone or something being discussed."
+ ],
+ "Present": [
+  "Tense/aspect",
+  "presents an action from within, often as ongoing. Context helps establish timing."
+ ],
+ "Aorist": [
+  "Tense/aspect",
+  "views the action as a whole."
+ ],
+ "Perfect": [
+  "Tense/aspect",
+  "often highlights a state resulting from an earlier action."
+ ],
+ "Active": [
+  "Voice",
+  "the subject typically performs the action."
+ ],
+ "Middle": [
+  "Voice",
+  "the subject is directly involved in or affected by the action."
+ ],
+ "Subjunctive": [
+  "Mood",
+  "often expresses a possibility, purpose or desired action."
+ ],
+ "Imperative": [
+  "Mood",
+  "expresses a command or request."
+ ],
+ "Indicative": [
+  "Mood",
+  "presents something as a statement or asks about it."
+ ],
+ "Infinitive": [
+  "Verb form",
+  "names an action without marking person or number."
+ ],
+ "Participle": [
+  "Verb form",
+  "a verb form that can describe a noun or give context for another action."
+ ],
+ "Neuter": [
+  "Gender",
+  "neither masculine nor feminine. This category governs agreement with other words."
+ ],
+ "Feminine": [
+  "Gender",
+  "may reflect a person’s sex but also classifies objects and ideas. It does not identify the speaker’s sex."
+ ],
+ "Masculine": [
+  "Gender",
+  "may reflect a person’s sex but also classifies objects and ideas. It does not identify the speaker’s sex."
+ ]
+};
+function inlineTerms(slot,title,data,terms){
+ const tabs=el('div','kt-row'),close=el('button','kt-close','×'),body=el('div','kt-body');
+ close.type='button';close.setAttribute('aria-label','Collapse Key Terms');
+ close.hidden=body.hidden=true;
+ const buttons=terms.map(t=>{
+  if(tabs.childElementCount)tabs.append(el('span','','·'));
+  const b=el('button','',t.term);b.type='button';b.setAttribute('aria-pressed','false');
+  b.onclick=()=>show(t);tabs.append(b);return b;
+ });
+ close.onclick=()=>{
+  const active=buttons.find(b=>b.getAttribute('aria-pressed')==='true');
+  active?.focus({preventScroll:true});active?.setAttribute('aria-pressed','false');
+  body.replaceChildren();body.hidden=close.hidden=true;
+ };
+ title.append(close);slot.append(title,tabs,body);
  function show(t){
-  tabs.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(terms[i]===t)));
-  body.replaceChildren();dialog.scrollTop=0;
+  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(terms[i]===t)));
+  body.replaceChildren();body.hidden=close.hidden=false;
   for(const id of new Set(t.forms.map(x=>x.strong))){
    const [lemma,meaning]=data.strongs[id];
    body.append(el('div','kt-label','Strong’s '+id+' · '+lemma),el('div','kt-block',meaning));
@@ -284,13 +502,19 @@ function termLayer(data,terms,first,trigger){
    for(const s of senses)block.append(el('div','kt-note',s.pos+(s.number?' '+s.number:'')),el('div','',s.text));
    body.append(block);
   }
-  body.append(el('div','kt-label','Morphology · BSB'));
+  body.append(el('div','kt-label','Morphology'));
   for(const x of t.forms){
    const [book,ch,v]=x.verse.split('.');
    const name={JHN:'John',ROM:'Romans',MRK:'Mark',MAT:'Matthew',REV:'Revelation'}[book];
-   body.append(el('div','',x.form+' · '+x.parse),el('div','kt-note',name+' '+ch+':'+v+' · '+x.strong));
+   body.append(el('div','kt-greek',x.form+' · '+name+' '+ch+':'+v+' · '+x.strong));
+   for(const value of grammar.get(x.parse)||[]){
+    const [label,description]=explanations[value];
+    const row=el('div','kt-form');
+    row.append(el('b','',label+' · '+value),' — '+description);
+    body.append(row);
+   }
   }
-  const note=el('div','kt-note','Strong’s Greek · CC0');
+  const note=el('div','kt-note','Strong’s Greek · CC0 · Greek forms and parsing from BSB');
   if(senses){
    const link=el('a','','Digital transcription CC BY-SA 4.0');
    link.href=WEBSTER_1828_LICENSE;link.target='_blank';link.rel='noopener noreferrer';
@@ -307,8 +531,8 @@ async function mountTerms(parent,entry){
   const terms=data.scopes[entry.scopeKey]?.filter(t=>entry.supportingOccasions.some(o=>o.sermonId===t.sermon));
   if(!terms?.length){slot.remove();return}
   const title=el('div','jt-heading');
-  title.innerHTML='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="15" r="5"/><path d="M10.6 11.4 20 2m-2 2 3 3m-6 0 2 2"/></svg>Key Terms';
-  slot.append(title,termRow(terms,null,(t,b)=>termLayer(data,terms,t,b)));slot.hidden=false;
+  title.innerHTML='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M8 10V7a4.5 4.5 0 0 1 8.9-1M12 15v2"/></svg>Key Terms';
+  inlineTerms(slot,title,data,terms);slot.hidden=false;
  }catch(e){slot.remove();console.warn('Key Terms unavailable',e)}
 }
 root.mountTeaching=async(parent,entry,id)=>{

@@ -425,6 +425,14 @@
         "number": 5,
         "text": "One of the human race; any one that needs our help, or to whom we have an opportunity of doing good."
       }
+    ],
+    "Gospel": [
+      {
+        "record": 24762,
+        "pos": "Noun",
+        "number": null,
+        "text": "The history of the birth, life, actions, death, resurrection, ascension and doctrines of Jesus Christ; or a revelation of the grace of God to fallen man through a mediator, including the character, actions, and doctrines of Christ, with the whole scheme of salvation, as revealed by Christ and his apostles."
+      }
     ]
   }
 }
