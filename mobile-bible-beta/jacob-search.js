@@ -238,7 +238,11 @@ keyStyle.textContent=`
 .kt-list .jt-heading{position:relative;min-height:24px}
 .kt-row{display:flex;align-items:center;justify-content:center;color:var(--kt);gap:4px}
 .kt-list button{appearance:none;background:none;border:0;border-radius:0;color:var(--kt);font:600 15px system-ui;min-height:44px;padding:0 9px;cursor:pointer;box-shadow:none}
-.kt-row button[aria-pressed=true]{box-shadow:inset 0 -2px var(--kt)}
+.kt-row button[aria-pressed=true]{position:relative}
+.kt-row button[aria-pressed=true]::after{content:"";position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--kt)}
+@media (prefers-reduced-motion:no-preference){
+ .kt-row button.scope-moving[aria-pressed=true]::after{animation:scope-underline 150ms ease-out}
+}
 .kt-list .kt-close{position:absolute;right:0;top:0;width:44px;font-size:23px}
 .kt-list [hidden]{display:none!important}
 .kt-body{padding:0 6px 12px;line-height:1.45;font-size:16px}
@@ -482,13 +486,29 @@ function inlineTerms(slot,title,data,terms){
   const b=el('button','',t.term);b.type='button';b.setAttribute('aria-pressed','false');
   b.onclick=()=>show(t);tabs.append(b);return b;
  });
+ tabs.onkeydown=event=>{
+  const i=buttons.indexOf(event.target);
+  const next={ArrowLeft:i-1,ArrowRight:i+1,Home:0,End:buttons.length-1}[event.key];
+  if(i<0||next===undefined)return;
+  event.preventDefault();
+  const button=buttons[(next+buttons.length)%buttons.length];
+  button.focus({preventScroll:true});button.click();
+ };
+ function stopMotion(){
+  buttons.forEach(b=>b.classList.remove('scope-moving'));
+  body.getAnimations?.().filter(a=>a.id==='scope-in').forEach(a=>a.cancel());
+ }
  close.onclick=()=>{
+  stopMotion();
   const active=buttons.find(b=>b.getAttribute('aria-pressed')==='true');
   active?.focus({preventScroll:true});active?.setAttribute('aria-pressed','false');
   body.replaceChildren();body.hidden=close.hidden=true;
  };
  title.append(close);slot.append(title,tabs,body);
  function show(t){
+  const previous=buttons.find(b=>b.getAttribute('aria-pressed')==='true'),button=buttons[terms.indexOf(t)];
+  if(previous===button)return;
+  stopMotion();
   buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(terms[i]===t)));
   body.replaceChildren();body.hidden=close.hidden=false;
   for(const id of new Set(t.forms.map(x=>x.strong))){
@@ -521,6 +541,12 @@ function inlineTerms(slot,title,data,terms){
    note.append(el('br',''),'Noah Webster (1828) · ',link);
   }
   body.append(note);
+  // Match native-commentary scope motion without invoking its navigation or scroll handling.
+  if(!previous||!body.animate||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const shift=previous.getBoundingClientRect().left-button.getBoundingClientRect().left;
+  button.style.setProperty('--scope-offset',shift+'px');
+  button.classList.add('scope-moving');
+  body.animate([{opacity:.65},{opacity:1}],{id:'scope-in',duration:115,easing:'ease-out'});
  }
 }
 async function mountTerms(parent,entry){
