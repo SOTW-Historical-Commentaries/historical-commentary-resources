@@ -1,0 +1,60 @@
+{
+  "publisher": "Servants of the Way",
+  "scopes": {
+    "LUK.9.51-56": {
+      "sermon": "media-14syhl",
+      "evidence": [
+        "cgbc:evidence:media-14syhl:luke9:1",
+        "cgbc:context:media-14syhl:luke9:1",
+        "cgbc:evidence:media-14syhl:luke9:2",
+        "cgbc:context:media-14syhl:luke9:2",
+        "cgbc:evidence:media-14syhl:luke9:3",
+        "cgbc:context:media-14syhl:luke9:3",
+        "cgbc:evidence:media-14syhl:luke9:4",
+        "cgbc:context:media-14syhl:luke9:4"
+      ],
+      "title": "Why was there tension between Jews and Samaritans?",
+      "paragraphs": [
+        "When Assyria conquered Samaria, many Israelites were displaced and people from other nations settled in the region. After Jewish exiles later returned to Judah, differences between the Jews and Samaritans included where God should be worshiped.",
+        "The Jews worshiped in Jerusalem, while the Samaritans worshiped on Mount Gerizim. This helps explain why the Samaritan village refused to welcome Jesus on His way to Jerusalem."
+      ],
+      "scripture": [
+        "2KI.17.5-41",
+        "EZR.1.1-5",
+        "EZR.4.1-6",
+        "JHN.4.7-26",
+        "LUK.9.51-56"
+      ]
+    },
+    "ROM.13.1": {
+      "sermon": "media-6xn8kf",
+      "evidence": [
+        "media-6xn8kf.ev-tacitus",
+        "media-6xn8kf.ctx-rome"
+      ],
+      "title": "Roman rule and religious persecution.",
+      "paragraphs": [
+        "The Roman emperor Claudius ordered Jews to leave Rome, including Aquila and Priscilla. Later, another emperor, Nero, blamed Christians for a devastating fire in Rome and persecuted them. These events illustrate the difficulties believers sometimes faced under Roman rule."
+      ],
+      "scripture": [
+        "ACT.18.2"
+      ],
+      "citation": "Tacitus, Annals 15.38, 44"
+    },
+    "REV.14.9-11": {
+      "sermon": "media-bgo90k",
+      "evidence": [
+        "cgbc:evidence:media-bgo90k:jeremiah-cup-context",
+        "cgbc:context:media-bgo90k:jeremiah-cup-context"
+      ],
+      "title": "The cup of God’s wrath",
+      "paragraphs": [
+        "During the reign of King Jehoiakim of Judah, God used the image of a cup of wine to describe His coming judgment upon Judah and the surrounding nations. Revelation uses that same image of a cup to portray God's judgment."
+      ],
+      "scripture": [
+        "JER.25.1-29",
+        "REV.14.10"
+      ]
+    }
+  }
+}
