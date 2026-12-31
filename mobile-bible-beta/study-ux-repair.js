@@ -649,23 +649,26 @@
   };
 })();
 
-// Keep one Strong’s target in the verse. Only the English heading offers
+// Keep one Strong’s target in the verse. The rows below the definition offer
 // dictionary lookups, using the same word boundaries as addEnglishWordTargets.
 function linkPhraseHeadwords(heading,phrase,beforeOpen){
  if(!heading?.isConnected||!heading.textContent.startsWith(phrase))return;
- const suffix=heading.textContent.slice(phrase.length);
+ const parent=heading.closest('.word-atlas-text,#studyWordDetail');
+ if(!parent||parent.querySelector('.phrase-row'))return;
  const fragment=document.createDocumentFragment();
  for(const part of phrase.split(/(\p{L}+(?:['’]\p{L}+)*)/gu)){
-  if(!/^\p{L}/u.test(part)||!websterDefinitionsFor(part).length){fragment.append(part);continue;}
+  if(!/^\p{L}/u.test(part)||!websterDefinitionsFor(part).length)continue;
   const button=document.createElement('button');
-  button.type='button';button.className='phrase-headword';button.textContent=part;
+  button.type='button';button.className='lex-webster';button.textContent='Webster 1828 ›';
   button.setAttribute('aria-label','Read Noah Webster 1828 entry for '+part);
   button.addEventListener('click',event=>{
     event.stopPropagation();beforeOpen?.(button);showWebsterDictionary(part);
   });
-  fragment.append(button);
+  const row=document.createElement('div');row.className='phrase-row';
+  const word=document.createElement('span');word.textContent=part;
+  row.append(word,button);fragment.append(row);
  }
- heading.replaceChildren(fragment,suffix);
+ parent.append(fragment);
 }
 function lexicalActions(parent){
  let bar=parent.querySelector('.lex-actions');
@@ -710,10 +713,11 @@ function renderFullLexical(btn,row,id,english,text){
 (()=>{
  const css=document.createElement('style');
  css.textContent=`
- body.mobile-beta :is(#studyWordDetail,#studyOverlayBody) button.phrase-headword{display:inline!important;font:inherit!important;color:inherit!important;background:none!important;box-shadow:none!important;border:0!important;min-height:0!important;width:auto!important;padding:0!important;margin:0!important;text-decoration:underline dotted var(--accent)!important;text-underline-offset:3px;cursor:pointer}
- body.mobile-beta .lex-actions{display:flex!important;align-items:center;gap:4px;width:100%;grid-column:1/-1}
- body.mobile-beta :is(#studyOverlayBody,#studyWordDetail) .lex-actions button{display:inline-flex!important;align-items:center;background:none!important;border:0!important;box-shadow:none!important;color:var(--accent)!important;font:600 clamp(12px,3.5vw,14px) system-ui!important;width:auto!important;min-height:36px;padding:0!important;white-space:nowrap;cursor:pointer}
- body.mobile-beta .lex-actions button.lex-webster{margin-inline-start:auto!important}
- body.mobile-beta #studyWordDetail:has(>.verse-word-preview-close) .lex-actions{width:calc(100% + 30px)}
+ body.mobile-beta .phrase-row{border-top:1px solid #859fad33;font:500 16px system-ui;min-height:39px}
+ body.mobile-beta .phrase-row span{overflow-wrap:anywhere;min-width:0}
+ body.mobile-beta :is(.lex-actions,.phrase-row){display:flex!important;align-items:center;gap:4px;width:100%;grid-column:1/-1}
+ body.mobile-beta :is(#studyOverlayBody,#studyWordDetail) :is(.lex-actions,.phrase-row) button{display:inline-flex!important;align-items:center;background:none!important;border:0!important;box-shadow:none!important;color:var(--accent)!important;font:600 clamp(12px,3.5vw,14px) system-ui!important;width:auto!important;min-height:36px;padding:0!important;white-space:nowrap;cursor:pointer}
+ body.mobile-beta :is(.lex-actions,.phrase-row) button.lex-webster{margin-inline-start:auto!important}
+ body.mobile-beta #studyWordDetail:has(>.verse-word-preview-close) :is(.lex-actions,.phrase-row){width:calc(100% + 30px)}
  `;document.head.append(css);
 })();
