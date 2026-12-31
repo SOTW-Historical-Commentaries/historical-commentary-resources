@@ -131,9 +131,47 @@
   function normalizeAtlasWord(value){
     return String(value||'').toLocaleLowerCase().replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu,'');
   }
+  // KJV ordinals describe source tags, not English offsets. A phrase must
+  // occupy the same span in every complete ordered alignment of the verse.
+  function kjvGroups(words,rows,assigned,used,lengths){
+    if(!rows.some(r=>/\s/u.test(r.source_locator?.tagged_surface||'')))return;
+    if(!rows.every((r,i)=>r.edition_id==='KJV1769'&&r.association_type==='native_source_attested'&&
+      r.provenance?.source_kind==='native_kjv_usfm_tag'&&
+      r.source_location_kind==='tagged_word_ordinal_not_full_verse_token'&&
+      r.source_locator?.kind==='kjv_native_usfm_tagged_word_ordinal'&&r.source_locator.ordinal===i+1))return;
+    const tags=rows.map(r=>r.source_locator.tagged_surface.trim().split(/\s+/u).map(normalizeAtlasWord));
+    const tokens=words.map(normalizeAtlasWord);
+    if(tags.some(tag=>tag.some(w=>!w)))return;
+    const fits=(tag,i)=>tag.every((w,j)=>tokens[i+j]===w);
+    const first=[],last=[];
+    let left=0,right=words.length;
+    for(const tag of tags){
+      while(left+tag.length<=words.length&&!fits(tag,left))left++;
+      if(left+tag.length>words.length)return;
+      first.push(left);left+=tag.length;
+    }
+    for(let j=tags.length-1;j>=0;j--){
+      const tag=tags[j];right-=tag.length;
+      while(right>=0&&!fits(tag,right))right--;
+      if(right<0)return;
+      last[j]=right;
+    }
+    // Never displace a working single or turn an ambiguous single into a link.
+    for(const [i,row] of assigned){
+      const j=row.source_locator.ordinal-1;
+      if(first[j]!==i||last[j]!==i)return;
+    }
+    rows.forEach((row,j)=>{
+      const n=tags[j].length,i=first[j];
+      if(n<2||i!==last[j]||row.strongs_ids.length!==1)return;
+      const surface=row.source_locator.tagged_surface.trim().replace(/\s+/gu,' ');
+      if(normalizeAtlasWord(words.slice(i,i+n).join(' '))!==normalizeAtlasWord(surface))return;
+      assigned.set(i,row);used.add(row);lengths.set(i,n);
+    });
+  }
   function englishAtlasRows(pieces,evidence=languageEvidence){
     const rows=evidence.filter(sourceValidity);
-    const assigned=new Map(),used=new Set();
+    const assigned=new Map(),used=new Set(),lengths=new Map();
     const words=pieces.filter(piece=>!(/^\s+$/u.test(piece)));
     if(['ASV1901','WEBSTER1833'].includes(state.edition)){
       for(const row of rows){
@@ -167,10 +205,11 @@
         if(englishPositions.length!==records.length)continue;
         englishPositions.forEach((index,i)=>{assigned.set(index,records[i]);used.add(records[i]);});
       }
+      if(rows.length===evidence.length)kjvGroups(words,rows,assigned,used,lengths);
     }
-    return {words,assigned,unpositioned:rows.filter(row=>!used.has(row))};
+    return {words,assigned,lengths,unpositioned:rows.filter(row=>!used.has(row))};
   }
-  function makeAtlasCard(row,displayWord){
+  function makeAtlasCard(row,displayWord,grouped=false){
     const descriptor=sourceLabel(row);
     const id=(row.strongs_ids||[]).find(x=>/^strongs:[HG]\d+$/.test(x))||'';
     // Card is a container with two sibling actions. Never nest a dictionary
@@ -230,6 +269,13 @@
     if(englishWord&&typeof getSotwWebster1828==='function'){
       getSotwWebster1828().then(()=>{
         if(!wrapper.isConnected||studyView!=='source-forms')return;
+        if(grouped){
+          linkPhraseHeadwords(word,englishWord,button=>{
+            dictionaryReturnToAtlas=true;
+            atlasReturn={nodes:Array.from(studyOverlayBody.children).filter(n=>n.id!=='voices'),scroll:studyOverlayBody.scrollTop,request:modernStudyRequest,focus:button};
+          });
+          return;
+        }
         if(!websterDefinitionsFor(englishWord).length)return;
         const dictionary=document.createElement('button');dictionary.type='button';
         dictionary.className='lex-webster';
@@ -381,11 +427,14 @@
     section.textContent='Read the verse word by word';studyOverlayBody.append(section);
     const sequence=document.createElement('div');sequence.className='word-sequence-list';
     const pieces=raw.match(/\s+|\S+/gu)||[];
-    const {words,assigned,unpositioned}=englishAtlasRows(pieces);
-    words.forEach((word,index)=>{
+    const {words,assigned,lengths,unpositioned}=englishAtlasRows(pieces);
+    for(let index=0;index<words.length;){
+      const n=lengths.get(index)||1;
+      const word=words.slice(index,index+n).join(' ');
       const row=assigned.get(index);
-      sequence.append(row?makeAtlasCard(row,word):makeWordLine(word));
-    });
+      sequence.append(row?makeAtlasCard(row,word,n>1):makeWordLine(word));
+      index+=n;
+    }
     studyOverlayBody.append(sequence);
     if(words.length&&!document.body.classList.contains('desktop-workspace')){
       const results=document.createElement('div');
@@ -507,14 +556,27 @@
       const rows=evidence.verses?.[book+'.'+chapter+'.'+verse]?.[edition]||[];
       const raw=displayVerseText(modernSourceVerse(verse)).replace(/^\s*[¶§]+\s*/u,'');
       const pieces=raw.match(/\s+|\S+/gu)||[];
-      const {assigned}=englishAtlasRows(pieces,rows);
+      const {assigned,lengths}=englishAtlasRows(pieces,rows);
       let position=0;const fragment=document.createDocumentFragment();
-      for(const piece of pieces){
+      for(let i=0;i<pieces.length;i++){
+        const piece=pieces[i];
         if(/^\s+$/u.test(piece)){fragment.append(document.createTextNode(piece));continue;}
+        const n=lengths.get(position);
+        if(n){
+          const end=i+2*n-1,phrase=pieces.slice(i,end).join('');
+          const core=phrase.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu,'');
+          const start=phrase.indexOf(core);
+          const btn=modernWordButton(core,assigned.get(position),position,request);
+          btn.dataset.kjvGroup='true';
+          btn.setAttribute('aria-label','Study source-linked phrase '+core);
+          fragment.append(phrase.slice(0,start),btn,phrase.slice(start+core.length));
+          i=end-1;position+=n;continue;
+        }
         const row=assigned.get(position);
         fragment.append(row?modernWordButton(piece,row,position,request):document.createTextNode(piece));
         position++;
       }
+      if(fragment.textContent!==raw)return;
       modernStudyCard.replaceChildren(fragment);
       if(typeof addEnglishWordTargets==='function')addEnglishWordTargets();
     }catch{/* No supported association: keep the verse readable. */}
@@ -587,6 +649,24 @@
   };
 })();
 
+// Keep one Strong’s target in the verse. Only the English heading offers
+// dictionary lookups, using the same word boundaries as addEnglishWordTargets.
+function linkPhraseHeadwords(heading,phrase,beforeOpen){
+ if(!heading?.isConnected||!heading.textContent.startsWith(phrase))return;
+ const suffix=heading.textContent.slice(phrase.length);
+ const fragment=document.createDocumentFragment();
+ for(const part of phrase.split(/(\p{L}+(?:['’]\p{L}+)*)/gu)){
+  if(!/^\p{L}/u.test(part)||!websterDefinitionsFor(part).length){fragment.append(part);continue;}
+  const button=document.createElement('button');
+  button.type='button';button.className='phrase-headword';button.textContent=part;
+  button.setAttribute('aria-label','Read Noah Webster 1828 entry for '+part);
+  button.addEventListener('click',event=>{
+    event.stopPropagation();beforeOpen?.(button);showWebsterDictionary(part);
+  });
+  fragment.append(button);
+ }
+ heading.replaceChildren(fragment,suffix);
+}
 function lexicalActions(parent){
  let bar=parent.querySelector('.lex-actions');
  if(!bar){bar=document.createElement('div');bar.className='lex-actions';parent.append(bar);}
@@ -630,6 +710,7 @@ function renderFullLexical(btn,row,id,english,text){
 (()=>{
  const css=document.createElement('style');
  css.textContent=`
+ body.mobile-beta :is(#studyWordDetail,#studyOverlayBody) button.phrase-headword{display:inline!important;font:inherit!important;color:inherit!important;background:none!important;box-shadow:none!important;border:0!important;min-height:0!important;width:auto!important;padding:0!important;margin:0!important;text-decoration:underline dotted var(--accent)!important;text-underline-offset:3px;cursor:pointer}
  body.mobile-beta .lex-actions{display:flex!important;align-items:center;gap:4px;width:100%;grid-column:1/-1}
  body.mobile-beta :is(#studyOverlayBody,#studyWordDetail) .lex-actions button{display:inline-flex!important;align-items:center;background:none!important;border:0!important;box-shadow:none!important;color:var(--accent)!important;font:600 clamp(12px,3.5vw,14px) system-ui!important;width:auto!important;min-height:36px;padding:0!important;white-space:nowrap;cursor:pointer}
  body.mobile-beta .lex-actions button.lex-webster{margin-inline-start:auto!important}

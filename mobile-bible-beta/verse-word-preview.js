@@ -46,6 +46,11 @@ modernWordButton=function(token,row,index,request){
   closeControl(btn);
   appendText('p','word-summary-title',(row.bsbPhrase?'BSB phrase “'+row.bsbPhrase+'”':token)+' · '+id.replace('strongs:',''));
   addMorphology();
+  const grouped=btn.dataset.kjvGroup==='true';
+  const dictionaryHeading=()=>{
+   if(active())linkPhraseHeadwords(betaWordDetail.querySelector('.word-summary-title'),token);
+  };
+  if(grouped)getSotwWebster1828().then(dictionaryHeading).catch(()=>{});
   const match=id.match(/^strongs:([HG])(\d+)$/);
   const language=match[1],num=Number(match[2]),first=Math.floor((num-1)/250)*250+1,last=Math.min(first+249,language==='H'?8674:5624);
   const pad=n=>String(n).padStart(5,'0');
@@ -63,6 +68,7 @@ modernWordButton=function(token,row,index,request){
    addMorphology();
    appendText('p','word-summary-short',sotwQuickDisplayMeaning(entry.definitions?.concise_source_authored||'',id));
    offerFullStrong(betaWordDetail,entry,id,token);
+   if(grouped){if(sotwWebsterData)dictionaryHeading();return;}
    if(sotwWebsterData)offerWebster1828(token,request);
    else getSotwWebster1828().then(()=>{if(active()&&currentLexical?.id===id)offerWebster1828(token,request);}).catch(()=>{});
   }catch{/* Keep the verified source identifier and available morphology, with dismiss control. */}
