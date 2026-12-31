@@ -228,7 +228,7 @@ function question(parent,x,open=false){
  return btn;
 }
 // One sparse, reader-only projection. Match the accepted occasion as well as the scope.
-const termsURL=new URL('key-terms.v1.json',document.currentScript.src);
+const termsURL=new URL('key-terms.v1.json?v=kt7',document.currentScript.src);
 let termsRequest;
 const keyStyle=el('style','');
 keyStyle.textContent=`
@@ -554,10 +554,19 @@ function inlineTerms(slot,title,data,terms){
   for(const id of new Set(t.forms.map(x=>x.strong))){
    const [lemma,meaning]=data.strongs[id];
    body.append(el('div','kt-label','Strong’s '+id+' · '+greekLabel(lemma)),el('div','kt-block',meaning));
+   const info=data.strongsDetails?.[id];
+   if(info){
+    for(const [label,value] of [['Pronunciation',info.pronunciation],['Derivation',info.derivation?.replace(/;$/,'.')],['KJV',info.kjv?.replace(/^:--/,'')]]){
+     if(!value)continue;
+     const line=el('div','kt-form');
+     line.append(el('b','',label+' · '),value);body.append(line);
+    }
+   }
   }
-  const senses=data.webster[t.term];
+  const related=t.term==='Undiluted'&&t.forms[0]?.strong==='G194'?'Dilute':'';
+  const senses=data.webster[related||t.term];
   if(senses){
-   body.append(el('div','kt-label','Webster’s 1828 · Applicable sense'+(senses.length>1?'s':'')));
+   body.append(el('div','kt-label',related?'Webster’s 1828 · Related word: '+related:'Webster’s 1828 · Applicable sense'+(senses.length>1?'s':'')));
    const block=el('div','kt-block');
    for(const s of senses)block.append(el('div','kt-note',s.pos+(s.number?' '+s.number:'')),el('div','',s.text));
    body.append(block);

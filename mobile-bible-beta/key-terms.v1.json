@@ -433,6 +433,91 @@
         "number": null,
         "text": "The history of the birth, life, actions, death, resurrection, ascension and doctrines of Jesus Christ; or a revelation of the grace of God to fallen man through a mediator, including the character, actions, and doctrines of Christ, with the whole scheme of salvation, as revealed by Christ and his apostles."
       }
+    ],
+    "Dilute": [
+      {
+        "record": 15948,
+        "pos": "Verb transitive",
+        "number": 2,
+        "text": "To weaken, as spirit or an acid, by an admixture of water, which renderst the spirit or acid less concentrated. Thus, we dilute spirit, wine or a decoction by adding to it water."
+      }
     ]
+  },
+  "strongsDetails": {
+    "G25": {
+      "pronunciation": "ag-ap-ah'-o",
+      "derivation": "perhaps from ἄγαν (much) [or compare H5689];",
+      "kjv": ":--(be-)love(-ed)."
+    },
+    "G26": {
+      "pronunciation": "ag-ah'-pay",
+      "derivation": "from G25;",
+      "kjv": ":--(feast of) charity(-ably), dear, love."
+    },
+    "G2784": {
+      "pronunciation": "kay-roos'-so",
+      "derivation": "of uncertain affinity;",
+      "kjv": ":--preacher(-er), proclaim, publish."
+    },
+    "G2098": {
+      "pronunciation": "yoo-ang-ghel'-ee-on",
+      "derivation": "from the same as G2097;",
+      "kjv": ":--gospel."
+    },
+    "G194": {
+      "pronunciation": "ak'-rat-os",
+      "derivation": "from G1 (as a negative particle) and a presumed derivative of G2767;",
+      "kjv": ":--without mixture."
+    },
+    "G622": {
+      "pronunciation": "ap-ol'-loo-mee",
+      "derivation": "from G575 and the base of G3639;",
+      "kjv": ":--destroy, die, lose, mar, perish."
+    },
+    "G4306": {
+      "pronunciation": "pron-o-eh'-o",
+      "derivation": "from G4253 and G3539;",
+      "kjv": ":--provide (for)."
+    },
+    "G1556": {
+      "pronunciation": "ek-dik-eh'-o",
+      "derivation": "from G1558;",
+      "kjv": ":--a (re-)venge."
+    },
+    "G2378": {
+      "pronunciation": "thoo-see'-ah",
+      "derivation": "from G2380;",
+      "kjv": ":--sacrifice."
+    },
+    "G498": {
+      "pronunciation": "an-tee-tas'-som-ahee",
+      "derivation": "from G473 and the middle voice of G5021;",
+      "kjv": ":--oppose themselves, resist."
+    },
+    "G436": {
+      "pronunciation": "anth-is'-tay-mee",
+      "derivation": "from G473 and G2476;",
+      "kjv": ":--resist, withstand."
+    },
+    "G5046": {
+      "pronunciation": "tel'-i-os",
+      "derivation": "from G5056;",
+      "kjv": ":--of full age, man, perfect."
+    },
+    "G1296": {
+      "pronunciation": "dee-at-ag-ay'",
+      "derivation": "from G1299;",
+      "kjv": ":--instrumentality."
+    },
+    "G3784": {
+      "pronunciation": "of-i'-lo",
+      "derivation": "probably from the base of G3786 (through the idea of accruing);",
+      "kjv": ":--behove, be bound, (be) debt(-or), (be) due(-ty), be guilty (indebted), (must) need(-s), ought, owe, should."
+    },
+    "G4139": {
+      "pronunciation": "play-see'-on",
+      "derivation": "neuter of a derivative of πέλας (near);",
+      "kjv": ":--near, neighbour."
+    }
   }
 }
