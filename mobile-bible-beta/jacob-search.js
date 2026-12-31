@@ -466,17 +466,57 @@ const explanations={
  ],
  "Neuter": [
   "Gender",
-  "neither masculine nor feminine. This category governs agreement with other words."
+  "A grammatical category that helps related words agree in a sentence."
  ],
  "Feminine": [
   "Gender",
-  "may reflect a person’s sex but also classifies objects and ideas. It does not identify the speaker’s sex."
+  "A grammatical category that helps related words agree in a sentence."
  ],
  "Masculine": [
   "Gender",
-  "may reflect a person’s sex but also classifies objects and ideas. It does not identify the speaker’s sex."
+  "A grammatical category that helps related words agree in a sentence."
  ]
 };
+// Exact Strong’s lemmas (stress removed) and BSB occurrence transliterations.
+const greekLatin={
+ "ἀγαπάω": "agapaō",
+ "ἀγάπη": "agapē",
+ "κηρύσσω": "kēryssō",
+ "εὐαγγέλιον": "euangelion",
+ "ἄκρατος": "akratos",
+ "ἀπόλλυμι": "apollymi",
+ "προνοέω": "pronoeō",
+ "ἐκδικέω": "ekdikeō",
+ "θυσία": "thysia",
+ "ἀντιτάσσομαι": "antitassomai",
+ "ἀνθίστημι": "anthistēmi",
+ "τέλειος": "teleios",
+ "διαταγή": "diatagē",
+ "ὀφείλω": "opheilō",
+ "πλησίον": "plēsion",
+ "ἀγαπᾶτε": "agapate",
+ "ἀγάπην": "agapēn",
+ "κηρύξατε": "kēryxate",
+ "εὐαγγέλιον": "euangelion",
+ "ἀκράτου": "akratou",
+ "ἀπολέσαι": "apolesai",
+ "προνοούμενοι": "pronooumenoi",
+ "ἐκδικοῦντες": "ekdikountes",
+ "θυσίαν": "thysian",
+ "ἀντιτασσόμενος": "antitassomenos",
+ "ἀνθέστηκεν": "anthestēken",
+ "ἀνθεστηκότες": "anthestēkotes",
+ "διαταγῇ": "diatagē",
+ "τέλειοι": "teleioi",
+ "ὀφείλετε": "opheilete",
+ "πλησίον": "plēsion",
+ "ἀγαπᾶν": "agapan",
+ "ἀγάπη": "agapē"
+};
+function greekLabel(word){
+ const latin=greekLatin[word];
+ return latin?word+' ('+latin+')':word;
+}
 function inlineTerms(slot,title,data,terms){
  const tabs=el('div','kt-row'),close=el('button','kt-close','×'),body=el('div','kt-body');
  close.type='button';close.setAttribute('aria-label','Collapse Key Terms');
@@ -513,7 +553,7 @@ function inlineTerms(slot,title,data,terms){
   body.replaceChildren();body.hidden=close.hidden=false;
   for(const id of new Set(t.forms.map(x=>x.strong))){
    const [lemma,meaning]=data.strongs[id];
-   body.append(el('div','kt-label','Strong’s '+id+' · '+lemma),el('div','kt-block',meaning));
+   body.append(el('div','kt-label','Strong’s '+id+' · '+greekLabel(lemma)),el('div','kt-block',meaning));
   }
   const senses=data.webster[t.term];
   if(senses){
@@ -526,7 +566,7 @@ function inlineTerms(slot,title,data,terms){
   for(const x of t.forms){
    const [book,ch,v]=x.verse.split('.');
    const name={JHN:'John',ROM:'Romans',MRK:'Mark',MAT:'Matthew',REV:'Revelation'}[book];
-   body.append(el('div','kt-greek',x.form+' · '+name+' '+ch+':'+v+' · '+x.strong));
+   body.append(el('div','kt-greek',greekLabel(x.form)+' · '+name+' '+ch+':'+v+' · '+x.strong));
    for(const value of grammar.get(x.parse)||[]){
     const [label,description]=explanations[value];
     const row=el('div','kt-form');
@@ -538,7 +578,7 @@ function inlineTerms(slot,title,data,terms){
    }
   }
   if(t.term==='Undiluted'&&t.forms[0]?.ids.includes('BSB_SOURCE_TABLE:REV.14.10:line_0748946')){
-   body.append(el('div','kt-form','Here, the adjective describes wine that has not been diluted. The KJV expresses this as ‘without mixture.’'));
+   body.append(el('div','kt-form','Here, the wine represents God’s wrath at full strength, without anything mixed in to weaken it. The KJV renders this as ‘without mixture.’'));
   }
   if(t.term==='Resist'&&t.forms.map(x=>x.ids[0]).join('|')==='BSB_SOURCE_TABLE:ROM.13.2:line_0676987|BSB_SOURCE_TABLE:ROM.13.2:line_0676990|BSB_SOURCE_TABLE:ROM.13.2:line_0676997'){
    body.append(el('div','kt-form','The KJV uses forms of ‘resist’ three times, moving Paul’s point forward: resisting authority, resisting God’s ordinance, and facing the consequence. The Greek wording shifts, but the basic idea stays the same.'));

@@ -2673,7 +2673,6 @@ async function openAuthorCommentary(author,fromChooser=false,prepared){
    try{if(!globalThis.SOTWNativeCommentary)throw Error('Native reader unavailable');globalThis.SOTWNativeCommentary.render(container,entry.commentary,entry,'jacob-lannom',navigation.get(entry.scopeKey));}catch(e){appendVisibleCommentary(container,entry.commentary);console.warn('Native commentary fallback:',e.message);}
    doctrineReady.push(globalThis.mountTeaching?.(container,entry,author.teachingId));
    doctrineReady.push(appendJacobScriptureReferences(container,entry));
-   globalThis.SOTWHistoryCulture?.(container,entry);
   }
   let bookControl,chapterControl;
   if(bookIntros.length){bookControl=commentaryIntroControl(ctx,'Book Introduction');for(const entry of bookIntros)renderJacobEntry(bookControl.content,entry);}
@@ -3041,8 +3040,7 @@ editionModal.veil.addEventListener('click',event=>{
 <script src="./book-display.js?v=20261226-reader1"></script>
 <script src="./discovery-integrations.js?v=20261227-outline1"></script>
 <script src="./reader-return.js?v=20261128-finalnav1"></script>
-<script src="./jacob-search.js?v=kt5"></script>
-<script src="../mobile-bible-beta/history-culture.js?v=1"></script>
+<script src="./jacob-search.js?v=kt6"></script>
 <script src="./reader-trail.js?v=20261218-doctrine1"></script>
 <script src="./universal-search.js?v=20261227-outline1"></script>
 <script src="./approved-names-search.js?v=20261128-searchfinish1"></script>
