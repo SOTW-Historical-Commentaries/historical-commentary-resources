@@ -81,6 +81,7 @@
     }
     try{
       const data=await getJson(chapterEvidenceUrl(book,chapter));
+      if(edition==='ASV1901'||edition==='WEBSTER1833')await checkDerived(data,edition,book,chapter,verse);
       if(noLongerCurrent(request,generation,book,chapter,verse,edition))return;
       if(data.book_code!==book||Number(data.chapter)!==Number(chapter))return;
       const rows=data.verses?.[book+'.'+chapter+'.'+verse]?.[edition]||[];
@@ -107,6 +108,7 @@
   }
   function sourceLabel(row){
     const a=row.source_locator||{};
+    if(row.source_location_kind==='derived_target_phrase')return {word:a.target_surface,kind:'KJV-derived phrase'};
     if(row.source_location_kind==='source_table_original_language_row_not_english_token')
       return {word:a.original_form||'',secondary:a.transliteration||'',morph:a.parsing_compact||'',kind:'BSB original-language source form'};
     if(row.source_location_kind==='tagged_word_ordinal_not_full_verse_token')
@@ -169,6 +171,46 @@
       assigned.set(i,row);used.add(row);lengths.set(i,n);
     });
   }
+  // The compact projection contains reviewed KJV-derived associations only.
+  // Bind each set to its exact edition text, accepted links and KJV tags.
+  const derivedURL=new URL('derived-phrases.v1.json',document.currentScript.src);
+  let projection;
+  const checkedGroups=new WeakMap();
+  async function checkDerived(data,edition,book,chapter,verse){
+    if(!['ASV1901','WEBSTER1833'].includes(edition)||!['MAT','MRK','LUK','JHN','REV','ACT'].includes(book))return;
+    try{
+      const id=book+'.'+chapter+'.'+verse,source=data.verses[id],rows=source[edition];
+      const raw=displayVerseText(modernSourceVerse(verse)).replace(/^\s*[¶§]+\s*/u,'');
+      projection??=getJson(derivedURL.href).catch(()=>{projection=null;return null});
+      const index=await projection,entry=index?.[edition]?.[id];
+      if(index?.kind!=='supported_kjv_derived_phrase'||index.version!==1||!entry||!rows.length)return;
+      const [expected,links]=entry;
+      const bytes=new TextEncoder().encode(JSON.stringify([raw,rows,source.KJV1769,links]));
+      const digest=await crypto.subtle.digest('SHA-256',bytes);
+      if(Array.from(new Uint8Array(digest),x=>x.toString(16).padStart(2,'0')).join('')!==expected)return;
+      checkedGroups.set(rows[0],{links,text:raw.trim().replace(/\s+/gu,' ')});
+    }catch{/* Missing or changed evidence leaves the existing single links intact. */}
+  }
+  function addDerived(words,rows,assigned,lengths){
+    const checked=checkedGroups.get(rows[0]);
+    if(!checked||assigned.size!==rows.length||words.join(' ')!==checked.text)return;
+    const pending=[];let end=0;
+    for(const [start,surface,kjvStart,ordinal,strong,bounds] of checked.links){
+      const n=surface.split(' ').length;
+      if(n<2||start<end||words.slice(start,start+n).join(' ')!==surface)return;
+      for(let i=start;i<start+n;i++)if(assigned.has(i))return;
+      end=start+n;
+      pending.push([start,n,{edition_id:state.edition,verse_id:rows[0].verse_id,
+        association_type:'supported_kjv_derived_phrase',strongs_ids:[strong],
+        source_location_kind:'derived_target_phrase',source_locator:{target_surface:surface,
+        target_token_index_zero_based:start,kjv_source_token_index_zero_based:kjvStart},
+        provenance:{source_kind:'kjv_usfm_source_to_target_phrase',kjv_tag_ordinal:ordinal,
+          method:bounds?'exact_locally_anchored_phrase':'exact_ordered_verse_phrase',local_bounds:bounds},
+        english_word_to_original_occurrence_equivalence_asserted:false}]);
+    }
+    for(const [start,n,row] of pending){assigned.set(start,row);lengths.set(start,n);}
+  }
+
   function englishAtlasRows(pieces,evidence=languageEvidence){
     const rows=evidence.filter(sourceValidity);
     const assigned=new Map(),used=new Set(),lengths=new Map();
@@ -181,6 +223,7 @@
           normalizeAtlasWord(words[index])!==normalizeAtlasWord(row.source_locator?.target_surface))continue;
         if(!assigned.has(index)){assigned.set(index,row);used.add(row);}
       }
+      addDerived(words,rows,assigned,lengths);
     }else if(state.edition==='KJV1769'){
       const groups=new Map();
       for(const row of rows){
@@ -550,6 +593,7 @@
     const book=state.book,chapter=state.chapter,verse=modernStudyVerse;
     try{
       const evidence=await getJson(chapterEvidenceUrl(book,chapter));
+      if(edition==='ASV1901'||edition==='WEBSTER1833')await checkDerived(evidence,edition,book,chapter,verse);
       if(request!==modernStudyRequest||!document.body.classList.contains('study-open')||
          state.book!==book||state.chapter!==chapter||modernStudyVerse!==verse||state.edition!==edition)return;
       if(evidence.book_code!==book||Number(evidence.chapter)!==Number(chapter))return;
