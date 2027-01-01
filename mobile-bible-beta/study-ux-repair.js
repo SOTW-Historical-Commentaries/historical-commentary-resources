@@ -3,7 +3,24 @@
   const actualVerseTitle = () => {
     if(!modernStudyVerse)return;
     betaHeading.textContent=bookInfo().name+' '+state.chapter+' · Verse '+modernStudyVerse;
-    betaHeading.setAttribute('aria-label',bookInfo().name+' chapter '+state.chapter+', verse '+modernStudyVerse);
+    const title=document.createElement('span');
+    title.textContent=betaHeading.textContent;
+    function step(delta){
+      const btn=document.createElement('button');
+      btn.type='button';btn.textContent=delta<0?'‹':'›';
+      btn.setAttribute('aria-label',delta<0?'Previous verse':'Next verse');
+      btn.disabled=!modernSourceVerse(modernStudyVerse+delta);
+      btn.onclick=()=>{
+        const next=modernStudyVerse+delta;
+        if(!modernSourceVerse(next)||!btn.isConnected)return;
+        selectStudyVerse(next,null);
+        const target=betaHeading.querySelectorAll('button')[delta<0?0:1];
+        (target.disabled?betaHeading.querySelector('button:enabled'):target)?.focus({preventScroll:true});
+      };
+      return btn;
+    }
+    betaHeading.replaceChildren(step(-1),title,step(1));
+
   };
 
   // Doctrine tags belong on evidence-matched Jacob commentary entries,
@@ -329,8 +346,8 @@
     if(!websterDefinitionsFor(englishWord).length)return;
     const dictionary=document.createElement('button');dictionary.type='button';
     dictionary.className='lex-webster';
-    dictionary.textContent='Webster 1828 ›';
-    dictionary.setAttribute('aria-label','Read Webster’s 1828 dictionary definition for '+englishWord);
+    dictionary.textContent='W·1828 ›';
+    dictionary.setAttribute('aria-label','Read Noah Webster’s 1828 dictionary definition for '+englishWord);
     dictionary.addEventListener('click',event=>{
       event.stopPropagation();
       if(!websterDefinitionsFor(englishWord).length)return;
@@ -723,7 +740,7 @@ function linkPhraseHeadwords(heading,phrase,beforeOpen){
  for(const part of phrase.split(/(\p{L}+(?:['’-]\p{L}+)*)/gu)){
   if(!/^\p{L}/u.test(part)||!websterDefinitionsFor(part).length)continue;
   const button=document.createElement('button');
-  button.type='button';button.className='lex-webster';button.textContent='Webster 1828 ›';
+  button.type='button';button.className='lex-webster';button.textContent='W·1828 ›';
   button.setAttribute('aria-label','Read Noah Webster 1828 entry for '+part);
   button.addEventListener('click',event=>{
     event.stopPropagation();beforeOpen?.(button);showWebsterDictionary(part);
@@ -793,4 +810,27 @@ function renderFullLexical(btn,row,id,english,text){
  body.mobile-beta :is(.lex-actions,.phrase-row) button.lex-webster{margin-inline-start:auto!important}
  body.mobile-beta #studyWordDetail:has(>.verse-word-preview-close) :is(.lex-actions,.phrase-row){width:calc(100% + 30px)}
  `;document.head.append(css);
+})();
+
+(()=>{
+ const style=document.createElement('style');
+ style.textContent=`
+ body.mobile-beta.study-open #studyBodyScroll #studyHeading{display:flex!important;align-items:center;justify-content:center;gap:12px}
+ body.mobile-beta.study-open #studyHeading button{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;background:none;border:none;color:inherit;font:500 26px/1 system-ui;width:40px;height:38px;padding:0}
+ body.mobile-beta #studyHeading button:disabled{opacity:.3;cursor:default}
+ body.mobile-beta #modernStudyVerse button.quick-jacob{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;width:31px;height:32px;padding:0;margin:-3px 1px 0 -5px;border:none;background:transparent;color:#9ac6bb;cursor:pointer}
+ body.mobile-beta.beta-light #modernStudyVerse button.quick-jacob{color:#347c72}
+ .quick-jacob::before{content:"";width:9px;height:9px;background:currentColor;transform:rotate(45deg);border-radius:1px}
+ `;
+ document.head.append(style);
+ const sync=()=>{
+   if(!modernStudyVerse||modernStudyCard.querySelector('.quick-jacob'))return;
+   const author=availableAuthors.find(a=>a.id==='jacob-lannom');
+   if(!author||!state.jacob.some(e=>jacobDirectAt(e,modernStudyVerse)&&e.commentary?.trim()))return;
+   const btn=document.createElement('button');btn.type='button';btn.className='quick-jacob';
+   btn.setAttribute('aria-label','Read Jacob Lannom commentary on '+bookInfo().name+' '+state.chapter+':'+modernStudyVerse);
+   btn.onclick=event=>{event.stopPropagation();openAuthorCommentary({...author,entryRoute:"quick"})};
+   modernStudyCard.prepend(btn);
+ };
+ new MutationObserver(sync).observe(modernStudyCard,{childList:true});
 })();

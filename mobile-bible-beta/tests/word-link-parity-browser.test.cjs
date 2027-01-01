@@ -139,13 +139,40 @@ for(const brand of ['mobile-bible-beta','mobile-bible-sotw']){
  ['ones', 'one', 37700],
  ['yourselves', 'yourself', 62288],
  ['acts', 'act', 635],
- ['greater', 'great', 25024]]){
-  delete sotwWebsterData[base];
+ ['greater', 'great', 25024],
+ ['hearest', 'hear', 26035],
+ ['Hearest', 'hear', 26035],
+ ['knowest', 'know', 31715],
+ ['Knowest', 'know', 31715],
+ ['heareth', 'hear', 26035],
+ ['Heareth', 'hear', 26035],
+ ['bringeth', 'bring', 7321],
+ ['taketh', 'take', 53769],
+ ['speaketh', 'speak', 50810],
+ ['loveth', 'love', 33194],
+ ['endureth', 'endure', 19086],
+ ['eateth', 'eat', 18186],
+ ['dwelleth', 'dwell', 18064],
+ ['seeth', 'see', 48370],
+ ['goest', 'go', 24582],
+ ['keepeth', 'keep', 31479],
+ ['sitteth', 'sit', 49741],
+ ['believeth', 'believe', 5616],
+ ['seeketh', 'seek', 48388],
+ ['toucheth', 'touch', 55259],
+ ['walketh', 'walk', 60703],
+ ['receiveth', 'receive', 44531],
+ ['worketh', 'work', 61993],
+ ['causeth', 'cause', 8855],
+ ['abideth', 'abide', 118],
+ ['remaineth', 'remain', 45386]]){
+  delete sotwWebsterData[base];delete sotwWebsterData[word.toLowerCase()];
   assert.equal(lookup(word).length,0);
   sotwWebsterData[base]=[[base,'entry',id]];
   assert.equal(lookup(word+',')[0]?.[2],id);
-  assert.equal(lookup(word[0].toUpperCase()+word.slice(1)).length,0);
-  sotwWebsterData[word]=[[word,'exact',999]];
+  const cap=word[0].toUpperCase()+word.slice(1);
+  assert.equal(lookup(cap).length,['Hearest','Knowest','Heareth'].includes(cap)?1:0);
+  sotwWebsterData[word.toLowerCase()]=[[word,'exact',999]];
   assert.equal(lookup(word+'.')[0]?.[2],999);
  }
  console.log('PASS: '+brand+' Webster punctuation and exact eligibility');
