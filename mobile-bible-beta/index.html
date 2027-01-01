@@ -836,6 +836,10 @@ body.mobile-beta #studyOverlayBody .jacob-scripture-list .jacob-relation-note{ma
 .jt-refs>summary{cursor:pointer;padding:10px 0;color:var(--accent);font-size:14px;font-weight:600}
 </style><style>
 /* Lannom passage hierarchy */
+.jacob-exposition-label .cgbc-episode{display:flex;flex:none;align-items:center;height:0;margin-left:auto}
+.jacob-exposition-label .cgbc-episode a{display:grid;place-items:center;width:44px;height:44px;color:var(--commentary-chevron);text-decoration:none}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-unit .native-commentary .native-commentary-controls{justify-content:flex-start}
+
 body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body .jacob-expository-unit .jacob-exposition-label{
  display:flex;align-items:center;justify-content:center;gap:13px;border:0;padding:6px 0;margin:10px 0 0
 }
@@ -869,7 +873,7 @@ body.mobile-beta #studyOverlay[data-view="author"]:has(.jacob-expository-unit) #
 body.mobile-beta #studyOverlay[data-view="author"]:has(.jacob-expository-unit) #studyOverlayBody .voice-body .jacob-expository-unit .discussed>strong{display:block;margin-left:-30px}
 body.mobile-beta #studyOverlay[data-view="author"]:has(.jacob-expository-unit) #studyOverlayBody .voice-body .jacob-expository-unit .jacob-connection-summary{justify-content:space-between!important;font-size:21px!important}
 body.mobile-beta #studyOverlay[data-view="author"]:has(.jacob-expository-unit) #studyOverlayBody .voice-body .jacob-expository-unit .jacob-editorial-title{position:relative;isolation:isolate;padding-block:5px}
-body.mobile-beta #studyOverlay[data-view="author"]:has(.jacob-expository-unit) #studyOverlayBody .voice-body .jacob-expository-unit .jacob-editorial-title::before{content:"";position:absolute;pointer-events:none;z-index:-1;inset:-6px 14px -7px 0;
+body.mobile-beta #studyOverlay[data-view="author"]:has(.jacob-expository-unit) #studyOverlayBody .voice-body .jacob-expository-unit .jacob-editorial-title::before{content:"";position:absolute;pointer-events:none;z-index:-1;inset:auto 14px -7px 0;height:min(90px,calc(100% + 13px));
 background:linear-gradient(100deg,transparent 0%,var(--commentary-accent) 40%,var(--commentary-chevron) 86%,transparent);
 mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20360%20100%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M0%2096%20C142%2067%20232%2096%20360%200%20Q288%2094%200%2096Z%20M156%2098%20Q296%2077%20354%2018%20Q308%2086%20156%2098Z%22/%3E%3C/svg%3E") center/100% 100% no-repeat;opacity:0.39}
 body.mobile-beta #studyOverlay[data-view="author"]:has(.jacob-expository-unit) #studyOverlayTitle{font:normal 24px/1.1 Georgia,serif!important;letter-spacing:.01em}
@@ -2701,6 +2705,41 @@ async function openAuthorCommentary(author,fromChooser=false,prepared){
    share.title='Share '+description;
    return share;
   }
+  // CGBC only. Stable player IDs with both modes verified, pinned to sermon date.
+  function appendEpisodeActions(label,entry){
+   const episodes={
+    "media-14syhl": "2026-12-13",
+    "media-4vosdo": "2026-11-18",
+    "media-5ixxs5": "2026-12-20",
+    "media-6xn8kf": "2026-12-06",
+    "media-bgo90k": "2026-10-28",
+    "media-daqi89": "2026-11-01",
+    "media-f9oh8t": "2026-11-04",
+    "media-lopbt8": "2026-11-29",
+    "media-s16yev": "2026-12-27",
+    "media-vo86yt": "2026-09-20",
+    "media-wqvm4d": "2026-11-15"
+};
+   const sources=entry.supportingOccasions;
+   if(entry.scopeType!=='PASSAGE'||!Array.isArray(sources)||!sources.length)return;
+   const id=sources[0]?.sermonId;
+   if(!Object.hasOwn(episodes,id)||!sources.every(s=>s?.sermonId===id&&s.sermonDate===episodes[id]))return;
+   const group=document.createElement('span');
+   group.className='cgbc-episode';
+   for(const [name,path] of [['Watch','<circle cx="12" cy="12" r="9.6"/><path d="M10 7.8 16.5 12 10 16.2Z" fill="currentColor" stroke="none"/>'],['Listen','<path d="M3 15v-3a9 9 0 0 1 18 0v3"/><rect x="3" y="12" width="4.6" height="8" rx="1.6"/><rect x="16.4" y="12" width="4.6" height="8" rx="1.6"/>']]){
+    const a=document.createElement('a');
+    const url=new URL('https://joelpsadler.github.io/CGBC-Sermon-Player/');
+    url.search=new URLSearchParams({item:id,mode:name==='Watch'?'video':'audio',autoplay:'0'});
+    a.href=url.href;
+    a.target='_blank';
+    a.rel='noopener noreferrer';
+    a.title=name+' full episode (opens in a new tab)';
+    a.setAttribute('aria-label',a.title);
+    a.innerHTML='<svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">'+path+'</svg>';
+    group.append(a);
+   }
+   label.append(group);
+  }
   function renderJacobEntry(parent,entry){
    const parsed=parseScope(entry.scopeKey);
    const kind=entry.scopeType==='CHAPTER_INTRODUCTION'?'Chapter Introduction':entry.scopeType==='BOOK_OVERVIEW'?'Book Overview':parsed?.from!=null&&parsed.to!==parsed.from?'Passage Commentary':'Verse Commentary';
@@ -2722,6 +2761,7 @@ async function openAuthorCommentary(author,fromChooser=false,prepared){
    appendJacobDoctrineBadge(container,entry,gen);
    const expositionLabel=document.createElement('div');expositionLabel.className='jacob-exposition-label';expositionLabel.textContent=entry.scopeType==='BOOK_OVERVIEW'?'Book Introduction':
     entry.scopeType==='CHAPTER_INTRODUCTION'?'Chapter Introduction':'The Exposition';
+   appendEpisodeActions(expositionLabel,entry);
    container.append(expositionLabel);
    try{if(!globalThis.SOTWNativeCommentary)throw Error('Native reader unavailable');globalThis.SOTWNativeCommentary.render(container,entry.commentary,entry,'jacob-lannom',navigation.get(entry.scopeKey));}catch(e){appendVisibleCommentary(container,entry.commentary);console.warn('Native commentary fallback:',e.message);}
    doctrineReady.push(globalThis.mountTeaching?.(container,entry,author.teachingId));
