@@ -1,5 +1,22 @@
 "use strict";
-const assert=require("node:assert/strict"),{chromium}=require("playwright-core");
+const assert=require("node:assert/strict");
+// Run independently with --webster-only or before the browser parity checks.
+for(const brand of ['mobile-bible-beta','mobile-bible-sotw']){
+ const html=require('node:fs').readFileSync(require('node:path').join(__dirname,'../..',brand,'index.html'),'utf8');
+ const data={power:1,damnation:2,"one's":3,"well-being":4,"power.":5};
+ const sotwWebsterData=Object.fromEntries(Object.entries(data).map(([key,id])=>[key,[[key,'definition',id]]]));
+ const code=html.slice(html.indexOf('function normalizeWebsterHeadword('),html.indexOf('function showWebsterDictionary('));
+ const lookup=require('node:vm').runInNewContext(code+';websterDefinitionsFor',{sotwWebsterData});
+ for(const token of ['power','Power,','POWER:','power;','power?','power!','(power)','[power]','“power!”','"power"','‘power’',"'power'"])
+  assert.equal(lookup(token)[0]?.[2],1,brand+' '+token);
+ for(const [token,id] of [['damnation.',2],["one's,",3],['one’s!',3],['well-being.',4],['power.',5]])
+  assert.equal(lookup(token)[0]?.[2],id,brand+' '+token);
+ for(const token of ['powers','powered','power’s','power’','power-less','power less','wellbeing','ones','...'])
+  assert.equal(lookup(token).length,0,brand+' '+token);
+ console.log('PASS: '+brand+' Webster punctuation and exact eligibility');
+}
+if(process.argv.includes('--webster-only'))process.exit(0);
+const {chromium}=require("playwright-core");
 (async()=>{const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_PATH||"/usr/bin/google-chrome",args:["--no-sandbox","--disable-dev-shm-usage"]});
 try{for(const brand of ["mobile-bible-beta","mobile-bible-sotw"])for(const width of [390,1280])for(const [edition,expected] of [["KJV",10],["ASV",6],["WEBSTER1833",5]]){
  const ctx=await browser.newContext({viewport:{width,height:900},hasTouch:width===390,isMobile:width===390,serviceWorkers:"block"}),page=await ctx.newPage();page.setDefaultTimeout(50000);

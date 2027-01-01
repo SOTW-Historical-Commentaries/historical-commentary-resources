@@ -305,7 +305,7 @@
     // English headword is published in SOTW's 1828 dictionary.
     // Original-only BSB Greek/Hebrew rows have no claimed English token link.
     const englishWord=row.bsbInterlinear
-      ? (/^[A-Za-z]+(?:['’][A-Za-z]+)?$/.test(displayWord||'')?displayWord:'')
+      ? (/^[A-Za-z]+(?:['’-][A-Za-z]+)*$/.test(websterHeadword(displayWord))?displayWord:'')
       : (displayWord || (row.source_location_kind==='tagged_word_ordinal_not_full_verse_token' ||
         row.source_location_kind==='source_verified_target_english_token_index_zero_based'
           ?descriptor.word:''));
@@ -319,7 +319,7 @@
           });
           return;
         }
-        const dictionary=atlasDictionaryButton(englishWord);
+        const dictionary=atlasDictionaryButton(websterHeadword(englishWord));
         if(dictionary)lexicalActions(left).append(dictionary);
       }).catch(()=>{/* Absent dictionary data must not display a dead control. */});
     }
@@ -348,7 +348,7 @@
     // Use the same English word boundaries as the verse box. Never add Strong’s here.
     getSotwWebster1828().then(()=>{
       if(!line.isConnected||studyView!=='source-forms')return;
-      const words=Array.from(word.matchAll(/\p{L}+(?:['’]\p{L}+)*/gu));
+      const words=Array.from(word.matchAll(/\p{L}+(?:['’-]\p{L}+)*/gu));
       if(!words.some(m=>websterDefinitionsFor(m[0]).length))return;
       const fragment=document.createDocumentFragment();
       words.forEach((m,i)=>{
@@ -720,7 +720,7 @@ function linkPhraseHeadwords(heading,phrase,beforeOpen){
  const parent=heading.closest('.word-atlas-text,#studyWordDetail');
  if(!parent||parent.querySelector('.phrase-row'))return;
  const fragment=document.createDocumentFragment();
- for(const part of phrase.split(/(\p{L}+(?:['’]\p{L}+)*)/gu)){
+ for(const part of phrase.split(/(\p{L}+(?:['’-]\p{L}+)*)/gu)){
   if(!/^\p{L}/u.test(part)||!websterDefinitionsFor(part).length)continue;
   const button=document.createElement('button');
   button.type='button';button.className='lex-webster';button.textContent='Webster 1828 ›';
