@@ -2838,17 +2838,148 @@ async function getSotwWebster1828(){
 
 /* Only render an English dictionary affordance for a headword with an actual
    definition in SOTW's published 1828 transcription. No guessed stemming. */
+// Reviewed English forms only. Webster explicitly names the plurals under son and day,
+// and uses walked (Peter on the water) and knoweth (the Lord knows the way) as verb examples.
+const reviewedWebsterForms=new Map([['sons',['son',50513]],['days',['day',14218]],['walked',['walk',60703]],['knoweth',['know',31715]],
+ ['hath', ['have', 25924]],
+ ['has', ['have', 25924]],
+ ['things', ['thing', 54586]],
+ ['words', ['word', 61982]],
+ ['years', ['year', 62210]],
+ ['servants', ['servant', 48871]],
+ ['nations', ['nation', 36341]],
+ ['priests', ['priest', 42348]],
+ ['kings', ['king', 31589]],
+ ['enemies', ['enemy', 19093]],
+ ['disciples', ['disciple', 16236]],
+ ['daughters', ['daughter', 14200]],
+ ['prophets', ['prophet', 42815]],
+ ['mountains', ['mountain', 35850]],
+ ['reigned', ['reign', 45171]],
+ ['says', ['say', 47605]],
+ ['saith', ['say', 47605]],
+ ['fathers', ['father', 21334]],
+ ['eyes', ['eye', 20952]],
+ ['hands', ['hand', 25642]],
+ ['cities', ['city', 10056]],
+ ['princes', ['prince', 42401]],
+ ['waters', ['water', 60916]],
+ ['gods', ['god', 24607]],
+ ['hosts', ['host', 27138]],
+ ['cubits', ['cubit', 13706]],
+ ['works', ['work', 61993]],
+ ['ways', ['way', 61038]],
+ ['places', ['place', 40755]],
+ ['elders', ['elder', 18480]],
+ ['sins', ['sin', 49649]],
+ ['offerings', ['offering', 37552]],
+ ['inhabitants', ['inhabitant', 29619]],
+ ['stones', ['stone', 51924]],
+ ['heavens', ['heaven', 26125]],
+ ['houses', ['house', 27185]],
+ ['times', ['time', 54900]],
+ ['gates', ['gate', 23944]],
+ ['ears', ['ear', 18116]],
+ ['hearts', ['heart', 26048]],
+ ['heads', ['head', 25977]],
+ ['beasts', ['beast', 5314]],
+ ['descendants', ['descendant', 15327]],
+ ['vessels', ['vessel', 60130]],
+ ['lips', ['lip', 32780]],
+ ['trees', ['tree', 55696]],
+ ['idols', ['idol', 27708]],
+ ['brothers', ['brother', 7445]],
+ ['horses', ['horse', 27061]],
+ ['tribes', ['tribe', 55768]],
+ ['generations', ['generation', 24068]],
+ ['chariots', ['chariot', 9316]],
+ ['garments', ['garment', 23893]],
+ ['shekels', ['shekel', 49166]],
+ ['bones', ['bone', 6733]],
+ ['peoples', ['people', 39772]],
+ ['angels', ['angel', 2468]],
+ ['names', ['name', 36275]],
+ ['saints', ['saint', 47218]],
+ ['captains', ['captain', 8366]],
+ ['pillars', ['pillar', 40562]],
+ ['judgments', ['judgment', 31343]],
+ ['flocks', ['flock', 22345]],
+ ['villages', ['village', 60272]],
+ ['rams', ['ram', 44034]],
+ ['lambs', ['lamb', 31870]],
+ ['rulers', ['ruler', 46968]],
+ ['wings', ['wing', 61699]],
+ ['abominations', ['abomination', 178]],
+ ['walls', ['wall', 60710]],
+ ['horns', ['horn', 27014]],
+ ['goats', ['goat', 24589]],
+ ['doors', ['door', 17442]],
+ ['faces', ['face', 21009]],
+ ['souls', ['soul', 50636]],
+ ['scribes', ['scribe', 47991]],
+ ['signs', ['sign', 49518]],
+ ['officers', ['officer', 37556]],
+ ['commandments', ['commandment', 11029]],
+ ['statutes', ['statute', 51562]],
+ ['pieces', ['piece', 40489]],
+ ['sacrifices', ['sacrifice', 47142]],
+ ['cometh', ['come', 10983]],
+ ['died', ['die', 15826]],
+ ['began', ['begin', 5518]],
+ ['dwelt', ['dwell', 18064]],
+ ['begat', ['beget', 5503]],
+ ['departed', ['depart', 15133]],
+ ['replied', ['reply', 45665]],
+ ['families', ['family', 21176]],
+ ['carried', ['carry', 8565]],
+ ['doth', ['do', 17253]],
+ ['looked', ['look', 33098]],
+ ['didst', ['do', 17253]],
+ ['sinned', ['sin', 49649]],
+ ['buried', ['bury', 7743]],
+ ['giveth', ['give', 24324]],
+ ['maketh', ['make', 33661]],
+ ['goeth', ['go', 24582]],
+ ['lived', ['live', 32905]],
+ ['declares', ['declare', 14476]],
+ ['mayest', ['may', 34290]],
+ ['appeared', ['appear', 3125]],
+ ['doeth', ['do', 17253]],
+ ['branches', ['branch', 7080]],
+ ['liveth', ['live', 32905]],
+ ['hearkened', ['hearken', 26040]],
+ ['remained', ['remain', 45386]],
+ ['oxen', ['ox', 38665]],
+ ['known', ['know', 31715]],
+ ['drew', ['draw', 17690]],
+ ['others', ['other', 38155]],
+ ['ones', ['one', 37700]],
+ ['yourselves', ['yourself', 62288]],
+ ['acts', ['act', 635]],
+ ['greater', ['great', 25024]]]);
 function websterHeadword(english){
  const raw=String(english||'').trim();
  // Prefer an exact printed headword. Never strip an unpaired apostrophe or split a compound.
  if(sotwWebsterData?.[normalizeWebsterHeadword(raw)]?.some?.(row=>typeof row?.[1]==='string'&&row[1].trim()))return raw;
  const bare=raw.replace(/^[“"(\[]+|[.,;:!?…”")\]]+$/gu,'');
- return /^(?:‘.*’|'.*')$/u.test(bare)?bare.slice(1,-1).replace(/[.,;:!?…]+$/u,''):bare;
+ const token=/^(?:‘.*’|'.*')$/u.test(bare)?bare.slice(1,-1).replace(/[.,;:!?…]+$/u,''):bare;
+ const pair=reviewedWebsterForms.get(token);
+ if(!pair||sotwWebsterData?.[normalizeWebsterHeadword(token)]?.length)return token;
+ const [base,record]=pair;
+ return sotwWebsterData?.[base]?.some(row=>row[2]===record&&row[1]?.trim())?base:token;
 }
 function websterDefinitionsFor(english){
  const key=normalizeWebsterHeadword(websterHeadword(english));
  const rows=key&&sotwWebsterData?sotwWebsterData[key]:null;
  return Array.isArray(rows)?rows.filter(row=>Array.isArray(row)&&typeof row[1]==='string'&&row[1].trim().length>0):[];
+}
+// Reviewed inflection only. Webster 41698, noun examples 11–12; KJV Romans 13:1 uses
+// both forms for G1849. Keep unlinked words, other senses and exact headwords independent.
+function websterLinkedHeadword(english,id,edition){
+ const word=websterHeadword(english);
+ if(word==='powers'&&edition==='KJV1769'&&id==='strongs:G1849'&&!websterDefinitionsFor(word).length&&
+    websterDefinitionsFor('power').some(row=>row[2]===41698))return 'power';
+ return word;
 }
 function showWebsterDictionary(english){
  const rows=websterDefinitionsFor(english);
@@ -2875,6 +3006,7 @@ function showWebsterDictionary(english){
 }
 function offerWebster1828(english,request){
  if(request!==modernStudyRequest||!document.body.classList.contains('study-open'))return;
+ if(currentLexical?.english===english)english=websterLinkedHeadword(english,currentLexical.id,state.edition);
  if(!websterDefinitionsFor(english).length)return;
  if(betaWordDetail.querySelector('.lex-webster'))return;
  const btn=document.createElement('button');btn.type='button';btn.className='lex-webster';btn.textContent='Webster 1828 ›';
@@ -3043,7 +3175,7 @@ editionModal.veil.addEventListener('click',event=>{
  if(event.target===editionModal.veil)event.stopImmediatePropagation();
 },true);
 </script>
-<script src="./study-ux-repair.js?v=webster-punct2"></script>
+<script src="./study-ux-repair.js?v=webster-power1"></script>
 <script src="./book-display.js?v=20261226-reader1"></script>
 <script src="./discovery-integrations.js?v=webster-nav1"></script>
 <script src="./reader-return.js?v=20261128-finalnav1"></script>

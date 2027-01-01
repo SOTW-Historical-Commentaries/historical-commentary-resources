@@ -319,7 +319,7 @@
           });
           return;
         }
-        const dictionary=atlasDictionaryButton(websterHeadword(englishWord));
+        const dictionary=atlasDictionaryButton(websterLinkedHeadword(englishWord,row.strongs_ids?.length===1?id:null,state.edition));
         if(dictionary)lexicalActions(left).append(dictionary);
       }).catch(()=>{/* Absent dictionary data must not display a dead control. */});
     }
