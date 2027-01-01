@@ -299,7 +299,7 @@
       const grammar=document.createElement('span');grammar.className='word-atlas-grammar';
       grammar.textContent=descriptor.morph;left.append(grammar);
     }
-    left.append(original);card.append(left);wrapper.append(card);
+    left.append(original);window.addOccurrences?.(left,row.strongs_ids||[]);card.append(left);wrapper.append(card);
     const match=id.match(/^strongs:([HG])(\d+)$/);
     const lang=match?.[1],num=Number(match?.[2]||0);
     if(Number.isInteger(num)&&num>0&&num<=(lang==='H'?8674:5624)){

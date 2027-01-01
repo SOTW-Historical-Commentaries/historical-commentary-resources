@@ -572,6 +572,7 @@ function inlineTerms(slot,title,data,terms){
      line.append(el('b','',label+' · '),value);body.append(line);
     }
    }
+   window.addOccurrences?.(body,[id]);
   }
   const related=t.term==='Undiluted'&&t.forms[0]?.strong==='G194'?'Dilute':'';
   const senses=data.webster[related||t.term];
