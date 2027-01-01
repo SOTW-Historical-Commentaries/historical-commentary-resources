@@ -232,6 +232,14 @@ const termsURL=new URL('key-terms.v1.json?v=kt7',document.currentScript.src);
 let termsRequest;
 const keyStyle=el('style','');
 keyStyle.textContent=`
+#studyOverlay[data-view="author"] #studyOverlayBody .jacob-expository-unit .native-commentary:has(~ :is(.kt-list,.jt-section,.jacob-connections,.discussed):not([hidden]))>.commentary-section:last-child{border-bottom:0!important}
+
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body :is(.kt-list,.jt-section,.jacob-connections,.discussed):not([hidden]){
+ border-top:2px solid #597885!important;
+}
+body.mobile-beta.beta-light #studyOverlay[data-view="author"] #studyOverlayBody .voice-body :is(.kt-list,.jt-section,.jacob-connections,.discussed):not([hidden]){border-top-color:#78949d!important}
+#studyOverlay[data-view="author"] #studyOverlayBody .voice-body .discussed{padding-top:10px}
+
 .kt-list{--kt:#a6cbd7;--kt-line:#41535d;margin:12px 0 2px;border-top:1px solid var(--kt-line);overflow-anchor:none}
 .beta-light .kt-list{--kt:#285c71;--kt-line:#bccdd4}
 .kt-list svg{color:var(--kt)}
@@ -248,6 +256,8 @@ keyStyle.textContent=`
 .kt-body{padding:0 6px 12px;line-height:1.45;font-size:16px}
 .kt-form{font-size:15px;line-height:1.45;margin:5px 0}.kt-form b{font-weight:600;color:var(--kt)}.kt-greek{margin:13px 0 7px;font-weight:650}
 .kt-label{color:var(--kt);font-size:15px;font-weight:650;padding:15px 0 5px}
+.kt-body>.kt-next{position:relative}
+.kt-body>.kt-next::before{content:"";position:absolute;top:4px;left:0;right:0;height:1px;background:linear-gradient(to right,var(--kt-line) 50%,transparent)}
 .kt-block{padding-bottom:15px;border-bottom:1px solid var(--kt-line)}
 .kt-note{font-size:13px;color:var(--kt);margin-top:12px}
 .kt-note a{color:inherit;text-decoration:underline}
@@ -553,7 +563,7 @@ function inlineTerms(slot,title,data,terms){
   body.replaceChildren();body.hidden=close.hidden=false;
   for(const id of new Set(t.forms.map(x=>x.strong))){
    const [lemma,meaning]=data.strongs[id];
-   body.append(el('div','kt-label','Strong’s '+id+' · '+greekLabel(lemma)),el('div','kt-block',meaning));
+   body.append(el('div',body.childElementCount?'kt-label kt-next':'kt-label','Strong’s '+id+' · '+greekLabel(lemma)),el('div','kt-block',meaning));
    const info=data.strongsDetails?.[id];
    if(info){
     for(const [label,value] of [['Pronunciation',info.pronunciation],['Derivation',info.derivation?.replace(/;$/,'.')],['KJV',info.kjv?.replace(/^:--/,'')]]){
@@ -566,7 +576,7 @@ function inlineTerms(slot,title,data,terms){
   const related=t.term==='Undiluted'&&t.forms[0]?.strong==='G194'?'Dilute':'';
   const senses=data.webster[related||t.term];
   if(senses){
-   body.append(el('div','kt-label',related?'Webster’s 1828 · Related word: '+related:'Webster’s 1828 · Applicable sense'+(senses.length>1?'s':'')));
+   body.append(el('div','kt-label kt-next',related?'Webster’s 1828 · Related word: '+related:'Webster’s 1828 · Applicable sense'+(senses.length>1?'s':'')));
    const block=el('div','kt-block');
    for(const s of senses)block.append(el('div','kt-note',s.pos+(s.number?' '+s.number:'')),el('div','',s.text));
    body.append(block);
