@@ -319,28 +319,48 @@
           });
           return;
         }
-        if(!websterDefinitionsFor(englishWord).length)return;
-        const dictionary=document.createElement('button');dictionary.type='button';
-        dictionary.className='lex-webster';
-        dictionary.textContent='Webster 1828 ›';
-        dictionary.setAttribute('aria-label','Read Webster’s 1828 dictionary definition for '+englishWord);
-        dictionary.addEventListener('click',event=>{
-          event.stopPropagation();
-          if(!websterDefinitionsFor(englishWord).length)return;
-          dictionaryReturnToAtlas=true;
-          atlasReturn={nodes:Array.from(studyOverlayBody.children).filter(n=>n.id!=='voices'),scroll:studyOverlayBody.scrollTop,request:modernStudyRequest,focus:dictionary};
-          showWebsterDictionary(englishWord);
-        });
-        lexicalActions(left).append(dictionary);
+        const dictionary=atlasDictionaryButton(englishWord);
+        if(dictionary)lexicalActions(left).append(dictionary);
       }).catch(()=>{/* Absent dictionary data must not display a dead control. */});
     }
     return wrapper;
+  }
+  function atlasDictionaryButton(englishWord){
+    if(!websterDefinitionsFor(englishWord).length)return;
+    const dictionary=document.createElement('button');dictionary.type='button';
+    dictionary.className='lex-webster';
+    dictionary.textContent='Webster 1828 ›';
+    dictionary.setAttribute('aria-label','Read Webster’s 1828 dictionary definition for '+englishWord);
+    dictionary.addEventListener('click',event=>{
+      event.stopPropagation();
+      if(!websterDefinitionsFor(englishWord).length)return;
+      dictionaryReturnToAtlas=true;
+      atlasReturn={nodes:Array.from(studyOverlayBody.children).filter(n=>n.id!=='voices'),scroll:studyOverlayBody.scrollTop,request:modernStudyRequest,focus:dictionary};
+      showWebsterDictionary(englishWord);
+    });
+    return dictionary;
   }
   function makeWordLine(word){
     const line=document.createElement('div');line.className='word-sequence-plain';
     const content=document.createElement('span');content.textContent=word;
     const rule=document.createElement('span');rule.className='word-sequence-rule';
-    rule.setAttribute('aria-hidden','true');line.append(content,rule);return line;
+    rule.setAttribute('aria-hidden','true');line.append(content,rule);
+    // Use the same English word boundaries as the verse box. Never add Strong’s here.
+    getSotwWebster1828().then(()=>{
+      if(!line.isConnected||studyView!=='source-forms')return;
+      const words=Array.from(word.matchAll(/\p{L}+(?:['’]\p{L}+)*/gu));
+      if(!words.some(m=>websterDefinitionsFor(m[0]).length))return;
+      const fragment=document.createDocumentFragment();
+      words.forEach((m,i)=>{
+        const row=line.cloneNode(true);
+        row.firstChild.textContent=word.slice(i?m.index:0,words[i+1]?.index);
+        const button=atlasDictionaryButton(m[0]);
+        if(button){row.classList.add('lex-actions');row.append(button);}
+        fragment.append(row);
+      });
+      line.replaceWith(fragment);
+    }).catch(()=>{/* Keep the plain word when the dictionary is unavailable. */});
+    return line;
   }
   function makeVerseNavigation(){
     const bar=document.createElement('nav');bar.className='word-sequence-nav';
@@ -757,6 +777,15 @@ function renderFullLexical(btn,row,id,english,text){
 (()=>{
  const css=document.createElement('style');
  css.textContent=`
+ body.mobile-beta #studyBodyScroll #modernStudyVerse button.webster-word{ text-decoration:underline dotted #73b4dc 1px!important;text-underline-offset:3px }
+ body.mobile-beta.beta-light #studyBodyScroll #modernStudyVerse button.webster-word{ text-decoration-color:#286c9a!important }
+ body.mobile-beta #studyOverlayBody .word-sequence-plain.lex-actions{box-sizing:border-box;align-items:center;overflow-wrap:anywhere;flex-wrap:nowrap!important;gap:10px!important}
+ body.mobile-beta #studyOverlayBody .word-sequence-plain.lex-actions>span:first-child{min-width:0}
+ body.mobile-beta #studyOverlayBody .word-sequence-plain.lex-actions>.word-sequence-rule{flex:1 1 0;min-width:0;height:1px;background:currentColor!important;opacity:.32;mask-image:linear-gradient(to right,black 50%,transparent);-webkit-mask-image:linear-gradient(to right,black 50%,transparent)}
+ body.mobile-beta #studyOverlayBody .word-sequence-plain.lex-actions>.lex-webster{flex:none;white-space:nowrap}
+ body.mobile-beta #studyOverlayBody .word-sequence-card .word-atlas-text>.lex-actions{margin-top:-4px!important;padding-top:0!important}
+ body.mobile-beta #studyOverlayBody .word-sequence-card .word-atlas-text>.lex-actions button{margin-block:0!important}
+ body.mobile-beta #studyOverlayBody:has(.word-sequence-list){margin-top:10px}
  body.mobile-beta .phrase-row{border-top:1px solid #859fad33;font:500 16px system-ui;min-height:39px}
  body.mobile-beta .phrase-row span{overflow-wrap:anywhere;min-width:0}
  body.mobile-beta :is(.lex-actions,.phrase-row){display:flex!important;align-items:center;gap:4px;width:100%;grid-column:1/-1}

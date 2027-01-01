@@ -703,8 +703,35 @@ function createContextNavigation({pane,body,categoryHeading,closeCategory,catego
  const crumb=el('div','shared-context-crumb');footer.append(crumb);
  const actions=el('div','shared-context-actions');footer.append(actions);
  let active=null,frame=0,observer=null,heading=null;
+ let section=null,lastTarget=null;
+ // Use the existing inline controls so focus, animations and lookup state stay intact.
+ function currentSection(p,y){
+  const regions=[];
+  for(const node of body.querySelectorAll('.kt-list:has(.kt-body:not([hidden])),.jt-row:has(.jt-answer),.jacob-connections[open],.jt-refs[open],.jacob-connections .jacob-doctrine-commentary[open],:is(.jt-row,.jacob-connections) .discovery-reference-entry:has(.discovery-inline-close)')){
+   if(node.closest('[hidden]')||!node.getClientRects().length)continue;
+   const r=node.getBoundingClientRect();
+   if(r.top>=p.bottom||r.bottom<=p.top)continue;
+   const term=node.querySelector('.kt-row [aria-pressed=true]');
+   const question=node.querySelector(':scope > .jt-question');
+   const preview=node.matches('.discovery-reference-entry');
+   const target=term||question||node.querySelector(preview?'.discovery-inline-trigger':':scope > summary');
+   if(!target)continue;
+   const control=term?node.querySelector('.kt-close'):preview?node.querySelector('.discovery-inline-close'):target;
+   const title=term?'Key Terms':question?'Q&A':preview?'Scripture':node.matches('.jacob-connections')?'Scripture Connections':node.matches('.jt-refs')?'Scripture References':'Commentary';
+   regions.push({node,target,control,title,cross:r.top<=y&&r.bottom>y});
+  }
+  const deep=regions.reverse();
+  const chosen=deep.find(x=>x.node.contains(lastTarget))||deep.find(x=>x.cross)||deep.at(-1);
+  if(!chosen?.node.contains(lastTarget))lastTarget=null;
+  return chosen;
+ }
  const back=button(actions,'Back to heading ↑',()=>{if(heading===categoryHeading&&!pane.contains(heading)){pane.scrollTop=0;}else if(heading)returnToDisclosureHeading(heading);},'shared-context-action');
  const close=button(actions,rootCloseLabel,()=>{
+  if(section?.control?.isConnected){
+   const {target,control,node}=section;
+   const parent=node.parentElement;section=null;
+   control.click();lastTarget=parent;returnToDisclosureHeading(target);schedule();return;
+  }
   if(active){const item=active,target=item.querySelector(':scope > summary');item.open=false;active=item.parentElement.closest('details[open]');returnToDisclosureHeading(target);schedule();}
   else closeCategory(true);
  },'shared-context-action');
@@ -731,15 +758,17 @@ function createContextNavigation({pane,body,categoryHeading,closeCategory,catego
   }else if(crossing.length)active=crossing[crossing.length-1];
   else if(body===pane&&!active){const inView=open.filter(d=>{const r=d.getBoundingClientRect();return r.bottom>p.top&&r.top<p.bottom;});if(inView.length)active=inView[0];}
   else if(active){const r=active.getBoundingClientRect();if(r.bottom<=p.top||r.top>=p.bottom)active=null;}
+  section=null;
   let readingUnit=null;
   if(footer.dataset.contextSurface==='overlay'&&studyView==='author'){
+   section=currentSection(p,y);
    const units=[...body.querySelectorAll('.commentary-reading-unit')].filter(node=>node.getClientRects().length&&!node.closest('[hidden],details:not([open])'));
    readingUnit=[...units].reverse().find(node=>{const r=node.getBoundingClientRect();return r.top<=y&&r.bottom>y;})||units.find(node=>{const r=node.getBoundingClientRect();return r.bottom>p.top&&r.top<p.bottom;})||units[0]||null;
    const intro=body.querySelector('.commentary-intro[open]');
    active=[...open].reverse().find(d=>d!==intro&&(!readingUnit||d.contains(readingUnit)||readingUnit.contains(d))&&crossing.includes(d))||intro||null;
   }
   const scopeTab=(readingUnit?.classList.contains('jacob-expository-unit')||body.querySelector('.historical-nav'))&&(!active||active.classList.contains('commentary-intro'))&&body.querySelector('.jacob-tabs [aria-selected="true"],.historical-nav .jacob-tab[aria-expanded="true"],.historical-nav:not(:has(.jacob-tabs)) .commentary-context-reference');
-  const next=scopeTab||(active?active.querySelector(':scope > summary'):readingUnit?.querySelector(':scope > .commentary-scope-label')||categoryHeading);
+  const next=section?.target||scopeTab||(active?active.querySelector(':scope > summary'):readingUnit?.querySelector(':scope > .commentary-scope-label')||categoryHeading);
   if(next!==heading){observer?.disconnect();heading=next;if(typeof IntersectionObserver==='function'&&pane.contains(heading)){observer=new IntersectionObserver(()=>{back.hidden=visible(heading);},{root:pane,threshold:[0,1]});observer.observe(heading);}}
   back.hidden=heading===categoryHeading&&!pane.contains(heading)?pane.scrollTop<=2:visible(heading);
   const category=typeof categoryName==='function'?categoryName():categoryName;
@@ -752,22 +781,23 @@ function createContextNavigation({pane,body,categoryHeading,closeCategory,catego
    const scope=readingUnit?.dataset.commentaryScope||active?.dataset.commentaryScope;
    if(scope)trail=[category,scope,...parents.filter(title=>title!==scope&&title!==category),...(active&&!active.classList.contains('commentary-intro')&&name!==scope?[name]:[])];
   }
+  if(section)trail=[section.title,readingUnit?.dataset.commentaryScope?.split(' · ').pop()].filter(Boolean);
   const location=trail.join(' › ');
   if(crumb.textContent!==location)crumb.textContent=location;
   const shortName=footer.dataset.contextSurface==='search'?({'Bible Questions':'Q&A','Bible Topics':'Topics','Lannom Commentary':'Commentary'}[name]||name):name;
-  const closeText=active?(active.classList.contains('discovery-subtopic-references')?'Close subsection ×':shortName.length>32?'Close section ×':'Close '+shortName+' ×'):(typeof rootCloseLabel==='function'?rootCloseLabel():rootCloseLabel);
-  const closeAria=active?'Close '+name:(typeof rootCloseAria==='function'?rootCloseAria():rootCloseAria);
+  const closeText=section?(section.title==='Scripture'?'Close Scripture ×':'Close section ×'):active?(active.classList.contains('discovery-subtopic-references')?'Close subsection ×':shortName.length>32?'Close section ×':'Close '+shortName+' ×'):(typeof rootCloseLabel==='function'?rootCloseLabel():rootCloseLabel);
+  const closeAria=section?'Close '+section.title:active?'Close '+name:(typeof rootCloseAria==='function'?rootCloseAria():rootCloseAria);
   if(close.textContent!==closeText)close.textContent=closeText;
   if(close.getAttribute('aria-label')!==closeAria)close.setAttribute('aria-label',closeAria);
  }
  function schedule(){if(!frame)frame=requestAnimationFrame(update);}
  body.addEventListener('toggle',e=>{if(e.target.matches('details')&&e.target.open)active=e.target;schedule();},true);
- body.addEventListener('click',e=>{const d=e.target.closest('details');if(d&&d.open)active=d;schedule();});
+ body.addEventListener('click',e=>{if(pane.id==='studyOverlayBody')lastTarget=e.target.closest('.kt-list,.jt-row,.jacob-connections')?e.target:null;const d=e.target.closest('details');if(d&&d.open)active=d;schedule();});
  pane.addEventListener('scroll',schedule,{passive:true});
  const changes=new MutationObserver(schedule);changes.observe(body,{childList:true,subtree:true,attributes:true,attributeFilter:['open','hidden','aria-expanded','disabled']});
  const visibility=visibilityRoot?new MutationObserver(schedule):null;visibility?.observe(visibilityRoot,{attributes:true,attributeFilter:['class','hidden']});
  window.addEventListener('resize',schedule,{passive:true});schedule();
- return {refresh:schedule,reset(){active=null;heading=null;observer?.disconnect();footer.hidden=true;schedule();},destroy(){changes.disconnect();visibility?.disconnect();observer?.disconnect();cancelAnimationFrame(frame);pane.removeEventListener('scroll',schedule);window.removeEventListener('resize',schedule);footer.remove();}};
+ return {refresh:schedule,reset(){section=lastTarget=null;active=null;heading=null;observer?.disconnect();footer.hidden=true;schedule();},destroy(){changes.disconnect();visibility?.disconnect();observer?.disconnect();cancelAnimationFrame(frame);pane.removeEventListener('scroll',schedule);window.removeEventListener('resize',schedule);footer.remove();}};
 }
 // One active footer in the overview. Q&A takes over only when its body
 // intersects the reading anchor; otherwise the accepted Topics footer owns it.
