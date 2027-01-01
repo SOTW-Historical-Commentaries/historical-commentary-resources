@@ -2705,25 +2705,33 @@ async function openAuthorCommentary(author,fromChooser=false,prepared){
    share.title='Share '+description;
    return share;
   }
-  // CGBC only. Stable player IDs with both modes verified, pinned to sermon date.
+  // CGBC only: reviewed primary scope -> episode, date, complete contributor set.
+  // Withhold a changed contributor set until primary attribution is reviewed.
   function appendEpisodeActions(label,entry){
-   const episodes={
-    "media-14syhl": "2026-12-13",
-    "media-4vosdo": "2026-11-18",
-    "media-5ixxs5": "2026-12-20",
-    "media-6xn8kf": "2026-12-06",
-    "media-bgo90k": "2026-10-28",
-    "media-daqi89": "2026-11-01",
-    "media-f9oh8t": "2026-11-04",
-    "media-lopbt8": "2026-11-29",
-    "media-s16yev": "2026-12-27",
-    "media-vo86yt": "2026-09-20",
-    "media-wqvm4d": "2026-11-15"
-};
+   const principal={
+    "MAT.16.15-19": ["media-vo86yt", "2026-09-20", "media-vo86yt"],
+    "REV.14.1-5": ["media-bgo90k", "2026-10-28", "media-bgo90k"],
+    "REV.14.6-7": ["media-bgo90k", "2026-10-28", "media-bgo90k"],
+    "REV.14.8": ["media-bgo90k", "2026-10-28", "media-bgo90k"],
+    "ROM.12.17": ["media-fie2dj", "2026-11-08", "media-fie2dj,media-wqvm4d"],
+    "ROM.12.18": ["media-wqvm4d", "2026-11-15", "media-14syhl,media-wqvm4d"],
+    "REV.14.14-16": ["media-4vosdo", "2026-11-18", "media-4vosdo"],
+    "REV.14.17-20": ["media-4vosdo", "2026-11-18", "media-4vosdo"],
+    "ROM.12.19": ["media-lopbt8", "2026-11-29", "media-lopbt8"],
+    "ROM.12.20": ["media-lopbt8", "2026-11-29", "media-lopbt8"],
+    "ROM.12.21": ["media-lopbt8", "2026-11-29", "media-lopbt8"],
+    "ROM.13.1": ["media-6xn8kf", "2026-12-06", "media-14syhl,media-6xn8kf"],
+    "ROM.13.2": ["media-14syhl", "2026-12-13", "media-14syhl"],
+    "ROM.13.3-4": ["media-14syhl", "2026-12-13", "media-14syhl"],
+    "ROM.13.5-7": ["media-5ixxs5", "2026-12-20", "media-5ixxs5"],
+    "ROM.13.8-10": ["media-s16yev", "2026-12-27", "media-s16yev"],
+    "ROM.13.11": ["media-s16yev", "2026-12-27", "media-s16yev"]
+   };
    const sources=entry.supportingOccasions;
-   if(entry.scopeType!=='PASSAGE'||!Array.isArray(sources)||!sources.length)return;
-   const id=sources[0]?.sermonId;
-   if(!Object.hasOwn(episodes,id)||!sources.every(s=>s?.sermonId===id&&s.sermonDate===episodes[id]))return;
+   if(entry.scopeType!=='PASSAGE'||!Object.hasOwn(principal,entry.scopeKey)||!Array.isArray(sources))return;
+   const [id,date,contributors]=principal[entry.scopeKey];
+   if(!sources.every(s=>s?.sermonId && (s.sermonId!==id || s.sermonDate===date)))return;
+   if([...new Set(sources.map(s=>s.sermonId))].sort().join(',')!==contributors)return;
    const group=document.createElement('span');
    group.className='cgbc-episode';
    for(const [name,path] of [['Watch','<circle cx="12" cy="12" r="9.6"/><path d="M10 7.8 16.5 12 10 16.2Z" fill="currentColor" stroke="none"/>'],['Listen','<path d="M3 15v-3a9 9 0 0 1 18 0v3"/><rect x="3" y="12" width="4.6" height="8" rx="1.6"/><rect x="16.4" y="12" width="4.6" height="8" rx="1.6"/>']]){
