@@ -27,6 +27,11 @@ body.mobile-beta.study-open #studyBodyScroll #mapRow{background:transparent!impo
 #atlas .item{display:flex;width:100%;gap:14px;align-items:center;text-align:left;color:var(--ink);border-top:1px solid var(--line);padding:10px 0}
 #atlas .item img{width:62px;height:58px;object-fit:contain;background:transparent}
 #atlas small{display:block;font:13px/1.45 system-ui;color:var(--sky)}
+#atlas a.atlasRef{display:inline-block;font:14px/1.45 system-ui;color:var(--sky);text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+#atlas details>a.atlasRef{margin:0 0 6px 76px;max-width:calc(100% - 76px)}
+#atlas details>button.item:has(+a){padding-bottom:0}
+#atlas small.scope{display:inline-block;margin-left:8px}
+#modernReaderHeader #atlasReturn{display:block;border:0;background:none;color:inherit;font:14px system-ui;padding:6px;cursor:pointer}
 #atlas .item span{flex:1}
 #atlas .viewer{display:flex;flex:1;min-height:0;flex-direction:column;text-align:center;padding-bottom:env(safe-area-inset-bottom)}
 #atlas .canvas{position:relative;overflow:hidden;flex:1;touch-action:none;cursor:grab;background:#0002}
@@ -40,17 +45,48 @@ const dialog=document.createElement('dialog');dialog.id='atlas';dialog.setAttrib
 dialog.innerHTML='<div class="bar"><button aria-label="Back">‹ Back</button><strong></strong><button aria-label="Return to Reader">'+icon+'</button><button aria-label="Close maps" style="font-size:26px">×</button></div><div class="list"></div><div class="viewer" hidden><div tabindex="0" class="canvas" aria-label="Map. Arrow keys pan, plus and minus zoom."><img draggable="false"></div><div class="controls"><button aria-label="Zoom out">−</button><button>Fit</button><button aria-label="Zoom in">+</button><button>Reset</button></div><small class="source"></small></div>'
 document.body.append(dialog)
 const [bar,list,viewer]=dialog.children,[back,title,flip,close]=bar.children,[canvas,controls,source]=viewer.children,img=canvas.firstChild
-const open=document.createElement('button');open.id='mapOpen';open.innerHTML=icon;open.setAttribute('aria-label','Maps & Atlas');open.onclick=()=>show()
+const open=document.createElement('button');open.id='mapOpen';open.innerHTML=icon;open.setAttribute('aria-label','Maps & Atlas');open.onclick=()=>resume?resume():show()
 document.querySelector('#readerEdition').before(open)
 const credit='ASV · Thomas Nelson & Sons, 1901 · Princeton Theological Seminary Library'
-const label=m=>m.scope_type==='book'?m.book+' · Whole book':m.start?m.start+' – '+m.end+(m.scope_type==='event-derived'?' · Event':''):''
+let resume
+function scripture(m){
+ const [b,c,v]=(m.start||m.book+'.1.1').split('.')
+ const name=k=>globalThis.readerBookDisplay?.(k)?.label||k
+ const a=document.createElement('a')
+ a.className='jacob-passage-link atlasRef'
+ a.href=location.pathname+'?'+new URLSearchParams({book:b,chapter:c,verse:v,translation:state.edition})
+ a.textContent=name(b)
+ if(m.start){
+  const [end,ch,n]=m.end.split('.')
+  a.textContent+=' '+c+':'+v+'–'+(end!==b?name(end)+' '+ch+':':ch!==c?ch+':':'')+n
+ }
+ a.onclick=e=>{
+  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return
+  const top=list.scrollTop,pose=[x,y,z,min],width=canvas.clientWidth,height=canvas.clientHeight
+  clearGesture();dialog.close()
+  const ret=document.createElement('button')
+  ret.id='atlasReturn';ret.textContent='‹ Back to Maps'
+  document.querySelector('#modernReaderHeader .location-line').after(ret)
+  resume=ret.onclick=()=>{
+   resume=null;ret.remove();dialog.showModal();list.scrollTop=top
+   if(width&&width===canvas.clientWidth&&height===canvas.clientHeight&&pose[2]){
+    ;[x,y,z,min]=pose;draw();skipFit=true
+    requestAnimationFrame(()=>requestAnimationFrame(()=>skipFit=false))
+   }
+   a.focus({preventScroll:true})
+  }
+ }
+ return a
+}
+let skipFit=false
 const src=(m,t='')=>new URL(m.source_scan_index+t+'.jpg',base).href
 let origin,last,scroll,one=false
-function exit(){dialog.close();origin?.focus({preventScroll:true})}
+function exit(){clearGesture();dialog.close();origin?.focus({preventScroll:true})}
 flip.onclick=close.onclick=exit
-back.onclick=()=>{if(viewer.hidden||one)return exit();viewer.hidden=true;list.hidden=false;title.textContent='Maps & Atlas';list.scrollTop=scroll;last?.focus({preventScroll:true})}
+back.onclick=()=>{clearGesture();if(viewer.hidden||one)return exit();viewer.hidden=true;list.hidden=false;title.textContent='Maps & Atlas';list.scrollTop=scroll;last?.focus({preventScroll:true})}
 dialog.oncancel=e=>{e.preventDefault();back.click()}
 function show(matches){
+ resume=null;document.getElementById("atlasReturn")?.remove()
  origin=matches?row:open;one=matches?.length===1
  viewer.hidden=true;list.hidden=false;title.textContent='Maps & Atlas';list.replaceChildren()
  const info=document.createElement('small');info.textContent=credit+'. Historical interpretations, not present-day geography.';list.append(info)
@@ -58,7 +94,9 @@ function show(matches){
  const group=document.createElement('details');group.open=!!matches
  group.innerHTML='<summary>'+heading+' · '+items.length+'</summary>';list.append(group)
  group.ontoggle=()=>{if(group.open&&!group.dataset.ready){group.dataset.ready='1'
- for(const m of items){const el=document.createElement('button');el.className='item';el.innerHTML='<img loading="lazy" alt=""><span></span>›';el.firstChild.src=src(m,'t');el.children[1].textContent=m.title;const meta=document.createElement('small');meta.textContent=label(m)||'Scan n'+m.source_scan_index;el.children[1].append(meta);el.onclick=()=>detail(m,el);group.append(el)}
+ for(const m of items){const el=document.createElement('button');el.className='item';el.innerHTML='<img loading="lazy" alt=""><span></span>›';el.firstChild.src=src(m,'t');el.children[1].textContent=m.title;el.onclick=()=>detail(m,el);group.append(el)
+ if(m.testament){const ref=scripture(m);group.append(ref);if(m.scope_type!=='range')ref.after(Object.assign(document.createElement('small'),{className:'scope',textContent:m.scope_type==='book'?'Whole book':'Event'}))}
+}
  }}
  }
  dialog.showModal();list.scrollTop=0;if(one)detail(matches[0])
@@ -66,27 +104,57 @@ function show(matches){
 let x,y,z,min;const pointers=new Map()
 function detail(m,el){
  last=el;scroll=list.scrollTop;list.hidden=true;viewer.hidden=false;title.textContent=m.title
- source.textContent=[label(m),credit,m.testament?'Maps © 1913 · Frank Lloyd Rose / Wilbert W. White':'','Internet Archive · holybible00newy · n'+m.source_scan_index].filter(Boolean).join(' · ')
- pointers.clear();img.style.visibility='hidden';img.onload=fit;img.onerror=()=>source.textContent='Scan unavailable · n'+m.source_scan_index;img.alt=m.title;img.src=src(m);canvas.focus()
+ source.textContent=[credit,m.testament?'Maps © 1913 · Frank Lloyd Rose / Wilbert W. White':'','Internet Archive · holybible00newy · n'+m.source_scan_index].filter(Boolean).join(' · ')
+ if(m.testament)source.prepend(scripture(m)," · ")
+ clearGesture();img.style.visibility='hidden';img.onload=fit;img.onerror=()=>source.textContent='Scan unavailable · n'+m.source_scan_index;img.alt=m.title;img.src=src(m);canvas.focus()
 }
 function draw(){
  const clamp=(a,b)=>b>=0?b/2:Math.min(0,Math.max(b,a))
  x=clamp(x,canvas.clientWidth-img.naturalWidth*z);y=clamp(y,canvas.clientHeight-img.naturalHeight*z)
  img.style.width=(img.naturalWidth*z)+'px';img.style.height=(img.naturalHeight*z)+'px';img.style.transform='translate('+x+'px,'+y+'px)'
 }
-function fit(){if(viewer.hidden||!img.naturalWidth||!canvas.clientWidth)return;min=z=Math.min(canvas.clientWidth/img.naturalWidth,canvas.clientHeight/img.naturalHeight);x=y=0;draw();img.style.visibility='visible'}
-new ResizeObserver(fit).observe(canvas)
+function fit(){clearGesture();if(viewer.hidden||!img.naturalWidth||!canvas.clientWidth)return;min=z=Math.min(canvas.clientWidth/img.naturalWidth,canvas.clientHeight/img.naturalHeight);x=y=0;draw();img.style.visibility='visible'}
+new ResizeObserver(()=>{if(!skipFit)fit()}).observe(canvas)
 function zoom(f,a=canvas.clientWidth/2,b=canvas.clientHeight/2){if(!z)return;const old=z;z=Math.max(min,Math.min(min*16,z*f));x=a-(a-x)*z/old;y=b-(b-y)*z/old;draw()}
 const [minus,reset,plus,home]=controls.children;minus.onclick=()=>zoom(.67);plus.onclick=()=>zoom(1.5);reset.onclick=home.onclick=fit
 canvas.onwheel=e=>{e.preventDefault();zoom(e.deltaY<0?1.2:1/1.2,e.offsetX,e.offsetY)}
 canvas.onkeydown=e=>{if(['+','=','-'].includes(e.key))zoom(e.key==='-'?.67:1.5);else if(e.key.startsWith('Arrow')){e.preventDefault();x+=({ArrowRight:-45,ArrowLeft:45}[e.key]||0);y+=({ArrowDown:-45,ArrowUp:45}[e.key]||0);draw()}}
-canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,[e.offsetX,e.offsetY])}
-canvas.onlostpointercapture=e=>pointers.delete(e.pointerId)
-canvas.onpointermove=e=>{const prev=pointers.get(e.pointerId);if(!prev)return
- const a=e.offsetX,b=e.offsetY,other=[...pointers].find(([id])=>id!==e.pointerId)?.[1]
- pointers.set(e.pointerId,[a,b])
- if(other){const [u,v]=other;zoom(Math.hypot(a-u,b-v)/Math.max(1,Math.hypot(prev[0]-u,prev[1]-v)),(u+prev[0])/2,(v+prev[1])/2)}
- x+=(a-prev[0])/(other?2:1);y+=(b-prev[1])/(other?2:1);draw()}
+// Measure from one stable pose until the set of contacts changes.
+let gesture
+function clearGesture(){
+ const ids=[...pointers.keys()]
+ pointers.clear();gesture=null
+ for(const id of ids)if(canvas.hasPointerCapture(id))canvas.releasePointerCapture(id)
+}
+function point(e){const r=canvas.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]}
+function measure(){
+ const [a,b=a]=pointers.values()
+ return {cx:(a[0]+b[0])/2,cy:(a[1]+b[1])/2,d:Math.hypot(a[0]-b[0],a[1]-b[1]),x,y,z}
+}
+function seed(){gesture=pointers.size&&pointers.size<=2&&z?measure():null}
+canvas.onpointerdown=e=>{
+ if(e.isPrimary&&pointers.size)clearGesture()
+ pointers.set(e.pointerId,point(e));seed()
+ try{canvas.setPointerCapture(e.pointerId)}catch{}
+}
+canvas.onpointerup=canvas.onpointercancel=canvas.onlostpointercapture=e=>{
+ if(pointers.delete(e.pointerId))seed()
+}
+canvas.onpointermove=e=>{
+ if(!pointers.has(e.pointerId))return
+ pointers.set(e.pointerId,point(e))
+ if(!gesture)return
+ const g=gesture,p=measure()
+ const ratio=g.d>1?p.d/g.d:1
+ z=Math.max(min,Math.min(min*16,g.z*ratio))
+ x=p.cx-(g.cx-g.x)*z/g.z;y=p.cy-(g.cy-g.y)*z/g.z
+ draw()
+}
+for(const type of ['touchend','touchcancel'])canvas.addEventListener(type,e=>{
+ if(!e.targetTouches.length)clearGesture()
+},{passive:true})
+window.addEventListener('blur',clearGesture)
+document.addEventListener('visibilitychange',()=>{if(document.hidden)clearGesture()})
 function rank(key){const [book,c,v]=key.split('.');const i=BOOKS.findIndex(b=>b.code===book);return i<0?NaN:i*1000000+c*1000+Number(v)}
 function matches(key){const n=rank(key);return data.slice(0,25).filter(m=>m.scope_type==='book'?m.book===key.split('.')[0]:rank(m.start)<=n&&n<=rank(m.end))}
 const row=document.createElement('button')
