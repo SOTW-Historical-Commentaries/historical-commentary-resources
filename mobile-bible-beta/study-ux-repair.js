@@ -337,7 +337,7 @@
           return;
         }
         const dictionary=atlasDictionaryButton(websterLinkedHeadword(englishWord,row.strongs_ids?.length===1?id:null,state.edition));
-        if(dictionary)lexicalActions(left).append(dictionary);
+        if(dictionary)(left.querySelector('.oc-bar')||lexicalActions(left)).append(dictionary);
       }).catch(()=>{/* Absent dictionary data must not display a dead control. */});
     }
     return wrapper;
@@ -753,7 +753,7 @@ function linkPhraseHeadwords(heading,phrase,beforeOpen){
 }
 function lexicalActions(parent){
  let bar=parent.querySelector('.lex-actions');
- if(!bar){bar=document.createElement('div');bar.className='lex-actions';parent.append(bar);}
+ if(!bar){bar=document.createElement('div');bar.className='lex-actions';parent.insertBefore(bar,parent.querySelector(':scope > .oc-study'));}
  return bar;
 }
 function offerFullStrong(parent,row,id,english){

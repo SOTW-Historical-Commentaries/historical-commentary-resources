@@ -851,6 +851,23 @@ body.mobile-beta #studyOverlay[data-view="author"]:has(.jacob-expository-unit) #
 body.mobile-beta #studyOverlay[data-view="author"]:has(.jacob-expository-unit) #studyOverlayBody .voice-body .jacob-expository-unit .discussed{padding-left:0!important}
 body.mobile-beta #studyOverlay[data-view="author"]:has(.jacob-expository-unit) #studyOverlayBody .voice-body .jacob-expository-unit .discussed>strong{margin-left:0}
 </style>
+<style>
+.jacob-expository-unit .jt-row .jt-answer .jt-refs{border:0!important;box-shadow:none!important;background-image:none!important;padding:0!important;margin:0!important}.jacob-expository-unit .jt-row .jt-answer .jt-refs::before{display:none!important}.jacob-expository-unit .jt-row .jt-answer{background:transparent!important;margin:6px 0 12px 18px!important;padding:1px 0 0 14px!important;border-left:2px solid color-mix(in srgb,var(--accent) 54%,transparent)!important}.jacob-expository-unit .jt-answer details.jt-refs summary{border:none!important;margin:3px 0 0!important;padding:6px 0!important;min-height:36px} 
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body .jacob-expository-unit .jt-row .jt-answer details.jt-refs{margin-top:6px!important}
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body .jacob-expository-unit .jt-row .jt-answer details.jt-refs>summary{margin-top:0!important;padding-block:1px 6px!important;min-height:36px}
+</style>
+<style>
+body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body .jacob-expository-unit .jacob-connections :is(.jacob-connection-guide,.jacob-relation-note,.jacob-doctrine-commentary-title,.jacob-doctrine-commentary-label,.native-copy,.native-copy p,.discovery-inline-trigger,.discovery-inline-text){font-family:Georgia,"Times New Roman",serif!important}
+@media(prefers-reduced-motion:no-preference){
+ @keyframes jlRule{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+ @keyframes jlAnswer{from{opacity:.35;transform:translateX(-8px)}to{opacity:1;transform:none}}
+ @keyframes jlFlow{from{opacity:.4;transform:translateY(-7px)}to{opacity:1;transform:none}}
+ .jacob-expository-unit .jt-row .jt-answer{position:relative;border-left-color:transparent!important}
+ .jacob-expository-unit .jt-answer:before{content:"";position:absolute;inset:0 auto 0 -2px;width:2px;pointer-events:none;background:color-mix(in srgb,var(--accent) 54%,transparent);transform-origin:top;animation:jlRule 1.5s cubic-bezier(.2,.68,.3,1)}
+ .jacob-expository-unit .jt-answer>div:first-child{animation:jlAnswer 1.5s cubic-bezier(.2,.68,.3,1)}
+ .jacob-expository-unit :is(.commentary-section[open]>.commentary-section-content,.jacob-connections[open]>.jacob-connection-flags,.jacob-connection-panel:not([hidden]),.jacob-doctrine-commentary[open]>.jacob-doctrine-commentary-content){animation:jlFlow 1.5s cubic-bezier(.2,.68,.3,1)}
+}
+</style>
 </head>
 <body class="mobile-beta">
 <header><div class="head-inner"><div><div class="brand">Servants of the Way · Scripture Library</div><h1>Servants of the Way Bible</h1><p>Scripture first. Study when you want to go deeper.</p></div><nav class="head-links" aria-label="Related libraries"><a href="../review-jacob-coverage.html" target="_blank" rel="noopener">Jacob coverage archive</a><a href="../review-jake-scripture.html" target="_blank" rel="noopener">Jacob-only reader</a><a href="../index.html" target="_blank" rel="noopener">Historical library</a></nav></div></header>
@@ -871,7 +888,7 @@ body.mobile-beta #studyOverlay[data-view="author"]:has(.jacob-expository-unit) #
 <p class="foot">This is a read-only research and comparison interface, not an editorial statement that the authors agree. Historical verse records use the source's original KJV-linked indexing; selecting ASV, BSB or Webster changes the Bible text, not the attribution or original commentary. Chapter introductions and other P material are separate from verse exposition. A missing entry means no published or indexed entry here, not that the author never wrote about the subject. Only currently published Jacob commentary is shown; drafts are not displayed.</p>
 </main>
 <link rel="stylesheet" href="../mobile-bible-beta/native-commentary.css?v=20261225-navigation1">
-<script src="../mobile-bible-beta/native-commentary.js?v=20261227-continuity1"></script>
+<script src="../mobile-bible-beta/native-commentary.js?v=jl-flow1"></script>
 <script src="../mobile-bible-beta/commentary-verse-nav.js?v=20261225-navigation1"></script>
 <script src="../mobile-bible-beta/jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
 <script src="../mobile-bible-beta/related-doctrine.js?v=themes1"></script>
@@ -1393,6 +1410,11 @@ addMoreResource('Pastoral Commentary','Jacob Lannom became senior pastor of Ceda
 addMoreResource('Original Language Resources','The Old Testament was written chiefly in Hebrew, with portions in Aramaic; the New Testament was written in Greek. Our resources help readers explore attested source forms, grammatical information, Strong’s identifiers and lexicon entries. Where verified word alignment is available, English words can be connected to original-language evidence. Together these resources open a window into the vocabulary, structure and richness of the biblical languages.');
 addMoreResource('Bible Study Tools','Use these resources to investigate a passage, compare Scripture and develop familiarity with biblical language.');
 appendGuideEntries(sourcesSection.lastElementChild,[
+ ["Strong’s Occurrences",
+  "Tap Occurrences in Quick Lookup, Word by Word or Jacob Lannom’s Key Terms to find a Strong’s number across the Bible in your translation.",
+  "Choose a book and an underlined verse. Quick Lookup shows a lone reference directly. Tap × to close the verse or × Occurrences to close the list.",
+  "×2 means two uses in one verse. BSB counts tagged original-language words. KJV counts tags, so a phrase with one tag counts once.",
+  "ASV 1901 and Webster 1833 count verified links derived from KJV tags. These totals may omit uses that could not be matched."],
  ["Book Outlines",
   "The public-domain Berean Book Outlines preserve the published headings and Scripture ranges. You can use them with any Bible translation in the reader.",
   "Select the outline icon beside the translation selector. Use the arrows to expand or collapse sections. Select a heading with a verified Scripture range to open the passage at its first verse.",
@@ -2691,6 +2713,9 @@ async function openAuthorCommentary(author,fromChooser=false,prepared){
    try{if(!globalThis.SOTWNativeCommentary)throw Error('Native reader unavailable');globalThis.SOTWNativeCommentary.render(container,entry.commentary,entry,'jacob-lannom',navigation.get(entry.scopeKey));}catch(e){appendVisibleCommentary(container,entry.commentary);console.warn('Native commentary fallback:',e.message);}
    doctrineReady.push(globalThis.mountTeaching?.(container,entry,author.teachingId));
    doctrineReady.push(appendJacobScriptureReferences(container,entry));
+   const terms=container.querySelector(':scope > .kt-list');
+   const preceding=container.querySelector(':scope > .jacob-connections')||container.querySelector(':scope > .jt-section');
+   if(terms&&preceding)preceding.after(terms);
   }
   let bookControl,chapterControl;
   if(bookIntros.length){bookControl=commentaryIntroControl(ctx,'Book Introduction');for(const entry of bookIntros)renderJacobEntry(bookControl.content,entry);}
@@ -3219,8 +3244,8 @@ editionModal.veil.addEventListener('click',event=>{
  if(event.target===editionModal.veil)event.stopImmediatePropagation();
 },true);
 </script>
-<script src="../mobile-bible-beta/occurrences.js?v=oc1"></script>
-<script src="../mobile-bible-beta/study-ux-repair.js?v=oc1"></script>
+<script src="../mobile-bible-beta/occurrences.js?v=oc2"></script>
+<script src="../mobile-bible-beta/study-ux-repair.js?v=oc2"></script>
 <script src="../mobile-bible-beta/book-display.js?v=20261226-reader1"></script>
 <script src="../mobile-bible-beta/discovery-integrations.js?v=webster-nav1"></script>
 <script src="../mobile-bible-beta/reader-return.js?v=20261128-finalnav1"></script>

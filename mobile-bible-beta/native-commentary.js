@@ -337,7 +337,9 @@ function mountScopeTabs(ctx,book,chapter,historical){
     const shift=previous.getBoundingClientRect().left-tab.getBoundingClientRect().left;
     tab.style.setProperty('--scope-offset',shift+'px');
     tab.classList.add('scope-moving');
-    panel.animate([{opacity:.65},{opacity:1}],{id:'scope-in',duration:115,easing:'ease-out'});
+    if(historical)panel.animate([{opacity:.65},{opacity:1}],{id:'scope-in',duration:115,easing:'ease-out'});
+    else panel.animate([{opacity:.45,transform:'translateY(-8px)'},{opacity:1,transform:'none'}],
+     {id:'scope-in',duration:1500,easing:'cubic-bezier(.2,.68,.3,1)'});
    });
   }
   if(items.length){const dot=element('span','jacob-tab-dot','·');dot.setAttribute('aria-hidden','true');tabs.append(dot)}
