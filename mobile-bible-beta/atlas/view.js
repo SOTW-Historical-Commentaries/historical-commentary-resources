@@ -27,7 +27,9 @@ body.mobile-beta.study-open #studyBodyScroll #mapRow{background:transparent!impo
 #atlas .item{display:flex;width:100%;gap:14px;align-items:center;text-align:left;color:var(--ink);border-top:1px solid var(--line);padding:10px 0}
 #atlas .item img{width:62px;height:58px;object-fit:contain;background:transparent}
 #atlas small{display:block;font:13px/1.45 system-ui;color:var(--sky)}
-#atlas a.atlasRef{display:inline-block;font:14px/1.45 system-ui;color:var(--sky);text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+#atlas a.atlasRef{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;text-decoration:underline!important;min-height:32px;box-sizing:border-box;-webkit-tap-highlight-color:transparent;display:inline-block;font:14px/1.45 system-ui;color:var(--sky);text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+#atlas a.atlasRef:not(:focus-visible){outline:none!important}
+#atlas a.atlasRef:focus-visible{outline:2px solid currentColor!important;outline-offset:2px}
 #atlas details>a.atlasRef{margin:0 0 6px 76px;max-width:calc(100% - 76px)}
 #atlas details>button.item:has(+a){padding-bottom:0}
 #atlas small.scope{display:inline-block;margin-left:8px}
@@ -96,8 +98,8 @@ function exit(){
  const finish=()=>{closing=null;dialog.close();origin?.focus({preventScroll:true})}
  if(!dialog.animate||matchMedia('(prefers-reduced-motion: reduce)').matches)return finish()
  const style=getComputedStyle(dialog)
- closing=dialog.animate([{opacity:style.opacity,transform:style.transform},{opacity:.3,transform:'perspective(1200px) rotateY(-6deg)'}],{duration:220,easing:'ease-in',fill:'forwards'})
- closing.onfinish=()=>{closing.cancel();finish()}
+ closing=dialog.animate([{opacity:style.opacity,transform:style.transform},{opacity:0,transform:'perspective(1200px) rotateY(-6deg)'}],{duration:220,easing:'ease-in',fill:'forwards'})
+ const outgoing=closing;outgoing.finished.then(()=>{finish();outgoing.cancel()},finish)
 }
 flip.onclick=close.onclick=exit
 back.onclick=()=>{clearGesture();if(viewer.hidden||one)return exit();viewer.hidden=true;list.hidden=false;title.textContent='Maps & Atlas';list.scrollTop=scroll;last?.focus({preventScroll:true})}
