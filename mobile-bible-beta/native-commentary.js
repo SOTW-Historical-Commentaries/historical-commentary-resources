@@ -289,8 +289,14 @@ function mountHistoricalTabs(ctx,scopes,bookName){
  const control=slot=>ctx.introControls?.find(c=>c.details.dataset.introSlot===slot);
  mountScopeTabs(ctx,control('book'),control('chapter'),{bookName,hasDirect:scopes.length>0});
 }
+function revealJacobPanel(panel){
+ if(!panel?.animate||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ panel.animate([{opacity:.45,transform:'translateY(-8px)'},{opacity:1,transform:'none'}],
+     {id:'scope-in',duration:1500,easing:'cubic-bezier(.2,.68,.3,1)'});
+}
 function mountJacobTabs(ctx,book,chapter){
  mountScopeTabs(ctx,book,chapter);
+ revealJacobPanel(ctx.activeIntro?.content||ctx.passage);
 }
 function mountScopeTabs(ctx,book,chapter,historical){
  const introOnly=historical&&!historical.hasDirect;
@@ -338,8 +344,7 @@ function mountScopeTabs(ctx,book,chapter,historical){
     tab.style.setProperty('--scope-offset',shift+'px');
     tab.classList.add('scope-moving');
     if(historical)panel.animate([{opacity:.65},{opacity:1}],{id:'scope-in',duration:115,easing:'ease-out'});
-    else panel.animate([{opacity:.45,transform:'translateY(-8px)'},{opacity:1,transform:'none'}],
-     {id:'scope-in',duration:1500,easing:'cubic-bezier(.2,.68,.3,1)'});
+    else revealJacobPanel(panel);
    });
   }
   if(items.length){const dot=element('span','jacob-tab-dot','·');dot.setAttribute('aria-hidden','true');tabs.append(dot)}

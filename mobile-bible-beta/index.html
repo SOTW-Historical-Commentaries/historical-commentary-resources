@@ -902,9 +902,9 @@ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body
  @keyframes jlAnswer{from{opacity:.35;transform:translateX(-8px)}to{opacity:1;transform:none}}
  @keyframes jlFlow{from{opacity:.4;transform:translateY(-7px)}to{opacity:1;transform:none}}
  .jacob-expository-unit .jt-row .jt-answer{position:relative;border-left-color:transparent!important}
- .jacob-expository-unit .jt-answer:before{content:"";position:absolute;inset:0 auto 0 -2px;width:2px;pointer-events:none;background:color-mix(in srgb,var(--accent) 54%,transparent);transform-origin:top;animation:jlRule 1.5s cubic-bezier(.2,.68,.3,1)}
- .jacob-expository-unit .jt-answer>div:first-child{animation:jlAnswer 1.5s cubic-bezier(.2,.68,.3,1)}
- .jacob-expository-unit :is(.commentary-section[open]>.commentary-section-content,.jacob-connections[open]>.jacob-connection-flags,.jacob-connection-panel:not([hidden]),.jacob-doctrine-commentary[open]>.jacob-doctrine-commentary-content){animation:jlFlow 1.5s cubic-bezier(.2,.68,.3,1)}
+ .jacob-expository-unit .jt-answer:before{content:"";position:absolute;inset:0 auto 0 -2px;width:2px;pointer-events:none;background:color-mix(in srgb,var(--accent) 54%,transparent);transform-origin:top;animation:jlRule 1.25s cubic-bezier(.2,.68,.3,1)}
+ .jacob-expository-unit .jt-answer>div:first-child{animation:jlAnswer 1.25s cubic-bezier(.2,.68,.3,1)}
+ .jacob-expository-unit :is(.commentary-section[open]>.commentary-section-content,.jacob-connections[open]>.jacob-connection-flags,.jacob-connection-panel:not([hidden]),.jacob-doctrine-commentary[open]>.jacob-doctrine-commentary-content){animation:jlFlow 1.25s cubic-bezier(.2,.68,.3,1)}
 }
 </style>
 </head>
@@ -927,7 +927,7 @@ body.mobile-beta #studyOverlay[data-view="author"] #studyOverlayBody .voice-body
 <p class="foot">This is a read-only research and comparison interface, not an editorial statement that the authors agree. Historical verse records use the source's original KJV-linked indexing; selecting ASV, BSB or Webster changes the Bible text, not the attribution or original commentary. Chapter introductions and other P material are separate from verse exposition. A missing entry means no published or indexed entry here, not that the author never wrote about the subject. Only currently published Jacob commentary is shown; drafts are not displayed.</p>
 </main>
 <link rel="stylesheet" href="./native-commentary.css?v=20261225-navigation1">
-<script src="./native-commentary.js?v=jl-flow1"></script>
+<script src="./native-commentary.js?v=jl-flow2"></script>
 <script src="./commentary-verse-nav.js?v=20261225-navigation1"></script>
 <script src="./jacob-scripture-links.js?v=20261118-jacoblinks1"></script>
 <script src="../mobile-bible-beta/related-doctrine.js?v=themes1"></script>
@@ -2844,7 +2844,6 @@ async function openAuthorCommentary(author,fromChooser=false,prepared){
   };
   syncShare();
   globalThis.SOTWNativeCommentary?.mountJacobTabs?.(ctx,bookControl,chapterControl);
-  if(fromChooser&&body.querySelector('.native-commentary'))readerLevelMotion(studyOverlayBody);
   // Trail restoration must wait for the same disclosures and preview buttons.
   await Promise.all(doctrineReady);
   return;
@@ -3327,7 +3326,7 @@ editionModal.veil.addEventListener('click',event=>{
  if(event.target===editionModal.veil)event.stopImmediatePropagation();
 },true);
 </script>
-<script src="../mobile-bible-beta/occurrences.js?v=oc2"></script>
+<script src="../mobile-bible-beta/occurrences.js?v=oc3"></script>
 <script src="./study-ux-repair.js?v=oc2"></script>
 <script src="./book-display.js?v=20261226-reader1"></script>
 <script src="./discovery-integrations.js?v=webster-nav1"></script>
