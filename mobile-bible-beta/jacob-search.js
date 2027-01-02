@@ -615,7 +615,7 @@ function inlineTerms(slot,title,data,terms){
   const shift=previous.getBoundingClientRect().left-button.getBoundingClientRect().left;
   button.style.setProperty('--scope-offset',shift+'px');
   button.classList.add('scope-moving');
-  body.animate([{opacity:.65},{opacity:1}],{id:'scope-in',duration:115,easing:'ease-out'});
+  root.SOTWNativeCommentary?.revealJacobPanel?.(body);
  }
 }
 async function mountTerms(parent,entry){

@@ -375,5 +375,5 @@ function mountScopeTabs(ctx,book,chapter,historical){
  }
  ctx.syncTabs=sync;sync();
 }
-root.SOTWNativeCommentary={mountHistoricalTabs,mountJacobTabs,plan,render,scopes,loadNavigation,validNavigation};
+root.SOTWNativeCommentary={revealJacobPanel,mountHistoricalTabs,mountJacobTabs,plan,render,scopes,loadNavigation,validNavigation};
 })(globalThis);
