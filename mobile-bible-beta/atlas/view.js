@@ -38,6 +38,14 @@ body.mobile-beta.study-open #studyBodyScroll #mapRow{background:transparent!impo
 #atlas .canvas img{position:absolute;top:0;left:0;transform-origin:0 0;max-width:none;max-height:none;pointer-events:none}
 #atlas .controls{display:flex;align-items:center;justify-content:center;gap:9px}
 #atlas .source{padding:6px 12px 11px;font-size:12px}
+#atlas .item span{font-weight:650;font-size:17px;line-height:1.3}
+#atlas .item,#atlas details{border:0;background:linear-gradient(90deg,#86bada75,transparent) left top/100% 1px no-repeat}
+#atlas summary,#atlas .bar strong{font-weight:700;letter-spacing:.3px}
+#atlas .bar strong{font-size:18px}
+#atlas .list>small{margin-bottom:16px}
+#atlas .item img{height:auto;max-height:68px;box-sizing:border-box;padding:3px;border:1px solid #78afd2bb;border-radius:5px}
+#atlas .canvas{margin:11px 13px;clip-path:inset(-8px);overflow:visible}
+#atlas .canvas img{outline:1px solid #88bde5;outline-offset:6px}
 @media(prefers-reduced-motion:no-preference){#atlas[open]{animation:atlasOpen .22s ease-out}@keyframes atlasOpen{from{opacity:.3;transform:perspective(1200px) rotateY(-6deg)}}}
 `
 document.head.append(style)
@@ -81,9 +89,19 @@ function scripture(m){
 let skipFit=false
 const src=(m,t='')=>new URL(m.source_scan_index+t+'.jpg',base).href
 let origin,last,scroll,one=false
-function exit(){clearGesture();dialog.close();origin?.focus({preventScroll:true})}
+let closing
+function exit(){
+ if(closing||!dialog.open)return
+ clearGesture()
+ const finish=()=>{closing=null;dialog.close();origin?.focus({preventScroll:true})}
+ if(!dialog.animate||matchMedia('(prefers-reduced-motion: reduce)').matches)return finish()
+ const style=getComputedStyle(dialog)
+ closing=dialog.animate([{opacity:style.opacity,transform:style.transform},{opacity:.3,transform:'perspective(1200px) rotateY(-6deg)'}],{duration:220,easing:'ease-in',fill:'forwards'})
+ closing.onfinish=()=>{closing.cancel();finish()}
+}
 flip.onclick=close.onclick=exit
 back.onclick=()=>{clearGesture();if(viewer.hidden||one)return exit();viewer.hidden=true;list.hidden=false;title.textContent='Maps & Atlas';list.scrollTop=scroll;last?.focus({preventScroll:true})}
+dialog.addEventListener('click',e=>{if(closing){e.preventDefault();e.stopPropagation()}},true)
 dialog.oncancel=e=>{e.preventDefault();back.click()}
 function show(matches){
  resume=null;document.getElementById("atlasReturn")?.remove()
